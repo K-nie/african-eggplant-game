@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or its derived outputs, please cite it as below."
+title: "African eggplant GAME steroidal glycoalkaloid pathway domestication analysis"
+abstract: >-
+  Analysis code, per-analysis READMEs, and derived outputs supporting the study of
+  parallel fruit and leaf domestication of African eggplant (Solanum aethiopicum),
+  testing where selection reshaped the GAME steroidal glycoalkaloid pathway across
+  four chromosome-scale Solanum genomes.
+type: software
+authors:
+  - family-names: "Narh-Madey"
+    given-names: "Benjamin"
+version: 1.0.0
+date-released: 2026-09-14
+license: MIT
+repository-code: "https://github.com/K-nie/african-eggplant-game"
+url: "https://github.com/K-nie/african-eggplant-game"
+keywords:
+  - "Solanum aethiopicum"
+  - "African eggplant"
+  - "steroidal glycoalkaloids"
+  - "GAME pathway"
+  - "crop domestication"
+  - "comparative genomics"
