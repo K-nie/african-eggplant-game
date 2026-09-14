@@ -1,0 +1,9 @@
+Dataset	Species	Role	Data type	Accession	Repository	Citation	Confidence	Notes
+aethiopicum_Y11	Solanum aethiopicum	reference	genome+annotation	GCA_054833515.1	NCBI_GenBank	Yu et al. 2025 Hortic Res 13(1):uhaf248 doi:10.1093/hr/uhaf248	HIGH	T2T cv Y11, 1.10 Gb, ~37324 genes, BioProject PRJNA1275635
+melongena_Gui5	Solanum melongena	comparator	genome+annotation	GCA_054833465.1	NCBI_GenBank	Yu et al. 2025 Hortic Res uhaf248	HIGH	T2T cv Gui5, 1.131 Gb, companion assembly, BioProject PRJNA1274827
+anguivi	Solanum anguivi	progenitor	genome+annotation	pangenome_bundle	SolGenomics_FTP	Benoit et al. 2025 Nat Genet doi:10.1038/s41588-025-02178-2	HIGH	no GCA; gzipped tar FASTA+annot; polarization outgroup for selection
+macrocarpon	Solanum macrocarpon	comparator	genome+annotation	pangenome_bundle	SolGenomics_FTP	Benoit et al. 2025 Nat Genet	HIGH	no GCA; single accession; convergence-test only, not within-species scans
+torvum	Solanum torvum	outgroup	genome+annotation	pangenome_bundle	SolGenomics_FTP	Benoit et al. 2025 Nat Genet	HIGH	no GCA; rooting outgroup
+song2019_genome	Solanum aethiopicum	reference_alt	draft_genome+annotation	dataset_100642	GigaDB	Song et al. 2019 GigaScience 8(10):giz115 doi:10.1093/gigascience/giz115	MED	1.02 Gb draft; NLR/LTR expansion source; no GCA, fetch from GigaDB
+song2019_reseq	Solanum aethiopicum + S. anguivi	resequencing	WGS_reseq	PRJNA523664	NCBI_SRA	Song et al. 2019 GigaScience giz115	HIGH	65 accessions (~60 cultivated Gilo/Shum + ~5 wild anguivi); mirror CNGB CNP0000317; RQ0 SNP tree + freq contrasts
+song2019_rnaseq	Solanum aethiopicum	expression	RNA-seq	PRJNA523664	NCBI_SRA	Song et al. 2019 GigaScience giz115	MED	leaf/fruit RNA-seq under same BioProject; enumerate runs to split from DNA

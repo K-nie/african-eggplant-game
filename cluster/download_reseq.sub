@@ -1,0 +1,22 @@
+# Download PRJNA523664 FASTQ (Song et al. 2019) — one job per SRA run.
+# Writes directly to the shared cephfs project tree; throttled via max_materialize
+# so we keep at most 15 concurrent pulls against ENA.
+universe                = vanilla
+executable              = /home/glbrc.org/narhmadey/projects/eggplant/scripts/fetch_run.sh
+arguments               = $(run)
+
+output                  = /home/glbrc.org/narhmadey/projects/eggplant/logs/dl_$(run).out
+error                   = /home/glbrc.org/narhmadey/projects/eggplant/logs/dl_$(run).err
+log                     = /home/glbrc.org/narhmadey/projects/eggplant/logs/dl.log
+
+request_cpus            = 1
+request_memory          = 2GB
+request_disk            = 4GB
+
+should_transfer_files   = NO
+getenv                  = false
+
+max_retries             = 3
+max_materialize         = 15
+
+queue run from /home/glbrc.org/narhmadey/projects/eggplant/config/all_runs.txt

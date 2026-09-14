@@ -1,0 +1,13 @@
+universe                = vanilla
+executable              = /home/glbrc.org/narhmadey/projects/eggplant/scripts/genetree_batch.sh
+arguments               = $(batch)
+should_transfer_files   = NO
+request_cpus            = 1
+request_memory          = 2GB
+request_disk            = 2GB
+output                  = /home/glbrc.org/narhmadey/projects/eggplant/logs/gt_$(batch).out
+error                   = /home/glbrc.org/narhmadey/projects/eggplant/logs/gt_$(batch).err
+log                     = /home/glbrc.org/narhmadey/projects/eggplant/logs/gt.log
+max_retries             = 2
+max_materialize         = 20
+queue batch from /home/glbrc.org/narhmadey/projects/eggplant/phylo/genetrees/batch_list.txt

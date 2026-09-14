@@ -1,0 +1,15 @@
+# Joint variant calling scattered by chromosome (12 jobs). chroms.txt is written
+# by the DAG PRE-script make_lists.sh before this node is submitted.
+universe                = vanilla
+executable              = /home/glbrc.org/narhmadey/projects/eggplant/scripts/call_region.sh
+arguments               = $(chrom)
+output                  = /home/glbrc.org/narhmadey/projects/eggplant/logs/call_$(chrom).out
+error                   = /home/glbrc.org/narhmadey/projects/eggplant/logs/call_$(chrom).err
+log                     = /home/glbrc.org/narhmadey/projects/eggplant/logs/call.log
+request_cpus            = 2
+request_memory          = 8GB
+request_disk            = 10GB
+should_transfer_files   = NO
+getenv                  = false
+max_retries             = 2
+queue chrom from /home/glbrc.org/narhmadey/projects/eggplant/config/chroms.txt

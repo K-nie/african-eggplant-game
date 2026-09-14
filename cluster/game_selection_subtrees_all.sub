@@ -1,0 +1,13 @@
+universe                = vanilla
+executable              = /home/glbrc.org/narhmadey/projects/eggplant/scripts/game_selection_subtrees.sh
+arguments               = $(FAM)
+should_transfer_files   = NO
+getenv                  = True
+environment             = "OMP_NUM_THREADS=4"
+request_cpus            = 4
+request_memory          = 8GB
+request_disk            = 4GB
+log                     = /home/glbrc.org/narhmadey/projects/eggplant/game/selection/$(FAM)/subtrees/condor.log
+output                  = /home/glbrc.org/narhmadey/projects/eggplant/game/selection/$(FAM)/subtrees/condor.out
+error                   = /home/glbrc.org/narhmadey/projects/eggplant/game/selection/$(FAM)/subtrees/condor.err
+queue FAM in (GAME1 GAME2 GAME6 GAME7 GAME11 GAME18 SGT2 SGT3)

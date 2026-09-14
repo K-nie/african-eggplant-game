@@ -1,0 +1,16 @@
+species,gene,chrom,start,end,strand,tomato_ortholog,true_ortholog,annotation
+aethiopicum,Solaet3_06g020090,chr6,82369146,82372390,+,none,F,Cytochrome P450
+aethiopicum,Solaet3_08g005700,chr8,9906982,9915887,+,Solyc12g006460,T,Cytochrome P450
+aethiopicum,Solaet3_08g021040,chr8,81339823,81341120,-,Solyc10g007860,F,Cytochrome P450
+aethiopicum,Solaet3_08g021050,chr8,81341247,81342089,-,Solyc10g007860,F,Cytochrome P450
+aethiopicum,Solaet3_10g021600,chr10,77052248,77058843,+,Solyc12g006460,F,Cytochrome P450
+anguivi,Solang8_06g020290,chr6,81117851,81121129,+,none,F,Cytochrome P450
+anguivi,Solang8_08g006260,chr8,10219402,10228308,+,Solyc12g006460,T,Cytochrome P450
+anguivi,Solang8_08g022140,chr8,82129684,82130649,-,Solyc10g007860,F,Cytochrome P450
+anguivi,Solang8_10g021550,chr10,76954506,76961035,+,Solyc12g006460,F,Cytochrome P450
+macrocarpon,Solmac3_06g018450,chr6,95092276,95095473,+,none,F,Cytochrome P450
+macrocarpon,Solmac3_08g005930,chr8,11052536,11061530,+,Solyc12g006460,T,Cytochrome P450
+macrocarpon,Solmac3_08g019900,chr8,93014701,93017107,+,Solyc10g007860,F,Cytochrome P450
+macrocarpon,Solmac3_08g019910,chr8,93036348,93038754,+,Solyc10g007860,F,Cytochrome P450
+macrocarpon,Solmac3_10g020950,chr10,86556938,86562903,+,Solyc12g006460,F,Cytochrome P450
+torvum,Soltor1_08g005850,chr8,13530787,13539961,+,Solyc12g006460,T,Cytochrome P450

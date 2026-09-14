@@ -1,0 +1,7 @@
+# ddg_thermompnn kcal/mol (>0 destabilising); pmpnn_destab nats (>0 disfavoured). both_destab=1 -> ThermoMPNN >= 1.0 AND ProteinMPNN >= 2.0
+family	mutation	ddg_thermompnn	pmpnn_destab	both_destab
+GAME7	K66R	-0.09	1.22	0
+GAME7	S69Y	0.41	1.15	0
+GAME7	A136E	-0.25	-1.21	0
+GAME7	M187T	0.88	1.22	0
+GAME7	V393I	0.35	1.02	0

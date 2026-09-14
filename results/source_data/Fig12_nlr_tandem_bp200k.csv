@@ -1,0 +1,5 @@
+species,nlr_genes,nlr_loci,pct_in_arrays,max_array,priv_genes,priv_loci,gene_priv_pct,locus_priv_pct,locus_ratio_vs_genome,fisher_p_locus
+aethiopicum,384,151,74.7,20,7,4,1.82,2.65,0.66,8.56e-01
+anguivi,358,154,73.5,17,9,5,2.51,3.25,0.63,9.01e-01
+macrocarpon,340,151,71.2,20,15,3,4.41,1.99,0.27,9.99e-01
+torvum,378,157,73.5,21,61,12,16.14,7.64,0.65,9.66e-01

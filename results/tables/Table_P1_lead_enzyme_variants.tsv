@@ -1,0 +1,44 @@
+# Lead GAME enzyme variants — macrocarpon-branch substitutions on the aethiopicum WT scaffold (delta-delta-G targets)
+# WT scaffold = aethiopicum protein (== ancestral; aeth==anguivi). wild_conserved=1 -> WT residue shared by anguivi AND torvum
+# fold targets (top 4 by burden): GAME4, GAME1, GAME7, GAME2
+family	wt_pos	wt_res	mut_res	grantham	wild_conserved
+GAME1	44	P	T	37.6	1
+GAME1	125	T	S	57.7	1
+GAME1	204	A	G	60.0	0
+GAME1	283	P	R	102.7	1
+GAME1	514	E	S	79.8	0
+GAME1	515	C	H	173.8	0
+GAME11	285	I	V	29.6	1
+GAME18	110	I	L	4.9	1
+GAME18	188	A	D	125.7	1
+GAME18	423	K	T	77.7	1
+GAME2	296	L	V	31.8	1
+GAME2	324	P	S	73.4	1
+GAME2	339	G	D	93.8	1
+GAME2	499	N	D	23.0	1
+GAME4	13	C	F	204.5	0
+GAME4	19	I	T	89.3	0
+GAME4	76	A	S	99.1	0
+GAME4	112	Y	S	143.1	1
+GAME4	125	V	I	29.6	1
+GAME4	136	H	R	28.8	0
+GAME4	143	P	S	73.4	1
+GAME4	149	L	F	21.3	1
+GAME4	171	T	M	81.0	1
+GAME4	182	H	Y	83.3	0
+GAME4	196	D	G	93.8	1
+GAME4	198	V	I	29.6	1
+GAME4	220	L	F	21.3	1
+GAME4	337	N	D	23.0	1
+GAME6	186	G	D	93.8	1
+GAME6	258	M	I	10.1	1
+GAME6	262	N	D	23.0	1
+GAME7	66	K	R	26.0	1
+GAME7	69	S	Y	143.1	0
+GAME7	136	A	E	106.7	0
+GAME7	187	M	T	81.0	0
+GAME7	393	V	I	29.6	1
+SGT1	154	L	F	21.3	1
+SGT3	59	M	T	81.0	1
+SGT3	133	M	V	21.5	1
+SGT3	195	V	A	64.4	1

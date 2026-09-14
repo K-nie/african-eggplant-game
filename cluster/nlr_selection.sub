@@ -1,0 +1,13 @@
+universe                = vanilla
+executable              = /home/glbrc.org/narhmadey/projects/eggplant/scripts/nlr_selection.sh
+arguments               = $(CLADE)
+should_transfer_files   = NO
+getenv                  = True
+environment             = "OMP_NUM_THREADS=4"
+request_cpus            = 4
+request_memory          = 8GB
+request_disk            = 4GB
+log                     = /home/glbrc.org/narhmadey/projects/eggplant/nlr/selection/$(CLADE)/condor.log
+output                  = /home/glbrc.org/narhmadey/projects/eggplant/nlr/selection/$(CLADE)/condor.out
+error                   = /home/glbrc.org/narhmadey/projects/eggplant/nlr/selection/$(CLADE)/condor.err
+queue CLADE from /home/glbrc.org/narhmadey/projects/eggplant/nlr/selection/clades.txt

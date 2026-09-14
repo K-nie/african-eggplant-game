@@ -1,0 +1,20 @@
+# RQ5 Stage B: per-clade AlphaFold/ColabFold structure prediction.
+# ColabFold install + GPU queue confirmed on GLBRC (2026-09-12); see
+# nlr_alphafold.sh for the env (binary path, LD_LIBRARY_PATH fix, remote MSA).
+# GPU nodes present: `condor_status -constraint 'TotalGpus > 0'` -> scarcity-10/11/20.
+# NOTE: the per-clade log/output/error dirs below must exist at submit time
+# (HTCondor does not create parents) -- the PRE step / caller mkdir -p them.
+universe                = vanilla
+executable              = /home/glbrc.org/narhmadey/projects/eggplant/scripts/nlr_alphafold.sh
+arguments               = $(CLADE)
+should_transfer_files   = NO
+getenv                  = True
+request_cpus            = 8
+request_memory          = 32GB
+request_disk            = 20GB
+request_gpus            = 1
+require_gpus            = (GlobalMemoryMb >= 16000)
+log                     = /home/glbrc.org/narhmadey/projects/eggplant/nlr/selection/alphafold/$(CLADE)/condor.log
+output                  = /home/glbrc.org/narhmadey/projects/eggplant/nlr/selection/alphafold/$(CLADE)/condor.out
+error                   = /home/glbrc.org/narhmadey/projects/eggplant/nlr/selection/alphafold/$(CLADE)/condor.err
+queue CLADE from /home/glbrc.org/narhmadey/projects/eggplant/nlr/selection/clades.txt

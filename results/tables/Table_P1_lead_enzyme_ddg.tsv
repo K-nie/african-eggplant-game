@@ -1,0 +1,33 @@
+# Lead GAME enzyme ΔΔG — macrocarpon-branch substitutions on the aethiopicum WT AlphaFold scaffold, two structure-based predictors
+# ddg_thermompnn kcal/mol (>0 destabilising, stability-supervised); pmpnn_destab nats (>0 disfavoured, stability-unsupervised)
+# both_destab=1 -> ThermoMPNN >= 1.0 AND ProteinMPNN >= 2.0. mean_plddt = fold confidence of the WT scaffold
+family	mutation	grantham	wild_conserved	ddg_thermompnn	pmpnn_destab	both_destab	mean_plddt
+GAME1	A204G	60.0	0	0.39	1.78	0	81.7
+GAME1	C515H	173.8	0	0.31	-0.75	0	81.7
+GAME1	E514S	79.8	0	0.04	-0.62	0	81.7
+GAME1	P283R	102.7	1	0.63	1.94	0	81.7
+GAME1	P44T	37.6	1	0.33	2.69	0	81.7
+GAME1	T125S	57.7	1	-0.11	-1.24	0	81.7
+GAME2	G339D	93.8	1	0.64	2.11	0	90.3
+GAME2	L296V	31.8	1	0.55	1.06	0	90.3
+GAME2	N499D	23.0	1	-0.09	-0.45	0	90.3
+GAME2	P324S	73.4	1	1.22	4.84	1	90.3
+GAME4	A76S	99.1	0	0.06	-1.25	0	89.0
+GAME4	C13F	204.5	0	-0.11	-1.50	0	89.0
+GAME4	D196G	93.8	1	0.84	2.92	0	89.0
+GAME4	H136R	28.8	0	-0.24	0.09	0	89.0
+GAME4	H182Y	83.3	0	0.10	-0.52	0	89.0
+GAME4	I19T	89.3	0	1.08	1.93	0	89.0
+GAME4	L149F	21.3	1	0.35	-0.18	0	89.0
+GAME4	L220F	21.3	1	0.22	3.09	0	89.0
+GAME4	N337D	23.0	1	0.46	0.28	0	89.0
+GAME4	P143S	73.4	1	0.65	2.31	0	89.0
+GAME4	T171M	81.0	1	-0.24	0.68	0	89.0
+GAME4	V125I	29.6	1	0.03	-0.89	0	89.0
+GAME4	V198I	29.6	1	-0.18	-0.83	0	89.0
+GAME4	Y112S	143.1	1	0.19	-0.42	0	89.0
+GAME7	A136E	106.7	0	-0.25	-1.21	0	93.7
+GAME7	K66R	26.0	1	-0.09	1.22	0	93.7
+GAME7	M187T	81.0	0	0.88	1.22	0	93.7
+GAME7	S69Y	143.1	0	0.41	1.15	0	93.7
+GAME7	V393I	29.6	1	0.35	1.02	0	93.7

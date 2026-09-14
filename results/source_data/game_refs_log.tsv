@@ -1,0 +1,10 @@
+gene	accession	expect_kw	defline	length	status
+GAME1	NP_001233853.2	galactosyltransferase	NP_001233853.2 UDP-galactosyltransferase precursor [Solanum lycopersicum]	483	OK
+GAME2	NP_001233860.1	metabolism 2	NP_001233860.1 glycoalkaloid metabolism 2 [Solanum lycopersicum]	482	OK
+GAME4	NP_001352903.1	metabolism 4	NP_001352903.1 GLYCOALKALOID METABOLISM 4 [Solanum lycopersicum]	487	OK
+GAME6	NP_001352908.1	metabolism 6	NP_001352908.1 GLYCOALKALOID METABOLISM 6 [Solanum lycopersicum]	516	OK
+GAME7	NP_001352907.1	metabolism 7	NP_001352907.1 GLYCOALKALOID METABOLISM 7 [Solanum lycopersicum]	519	OK
+GAME11	NP_001233775.1	dioxygenase	NP_001233775.1 2-oxoglutarate-dependent dioxygenase 2 [Solanum lycopersicum]	342	OK
+SGT1	ATO74554.1	glucosyltransferase sgt1	ATO74554.1 UDP-glucose:sterol glucosyltransferase SGT1 [Solanum lycopersicum]	627	OK
+SGT2	ATO74555.1	glucosyltransferase sgt2	ATO74555.1 UDP-glucose:sterol glucosyltransferase SGT2 [Solanum lycopersicum]	601	OK
+SGT3	ATO74556.1	glucosyltransferase sgt3	ATO74556.1 UDP-glucose:sterol glucosyltransferase SGT3 [Solanum lycopersicum]	643	OK

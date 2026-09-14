@@ -1,0 +1,5 @@
+resolution,topology,n_loci,percent
+concordant,"(aeth,ang)|(mac,tor)",1800,90.0
+gDF1,"(aeth,mac)|(ang,tor)",155,7.8
+gDF2,"(aeth,tor)|(ang,mac)",45,2.2
+gDFP,unresolved/other,0,0.0

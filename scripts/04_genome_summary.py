@@ -1,0 +1,146 @@
+#!/usr/bin/env python
+"""Comparative genome + annotation summary: Table 1, Figure 1, source data.
+Reproducible: reads results/source_data/seqkit_genome_stats.tsv and the four
+Mikado GFF3s; writes TSV + XLSX + per-panel source CSV + PDF/TIFF figure.
+"""
+import os
+import subprocess
+from pathlib import Path
+import pandas as pd
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+
+ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
+TAB = ROOT / "results" / "tables"
+FIG = ROOT / "results" / "figures"
+SRC = ROOT / "results" / "source_data"
+for d in (TAB, FIG, SRC):
+    d.mkdir(parents=True, exist_ok=True)
+
+# genome_key -> metadata; order = table row order
+GENOMES = [
+    ("aethiopicum_Y11", dict(species="Solanum aethiopicum", cultivar="cv Y11",
+        role="Focal reference (coordinate anchor)", assembly="T2T", source="NCBI GCA_054833515.1",
+        fasta_tag="GCA_054833515.1_ASM5483351v1_genomic.fna", annot=None)),
+    ("aethiopicum", dict(species="Solanum aethiopicum", cultivar="pangenome",
+        role="Annotation backbone", assembly="chromosome-scale", source="SolGenomics (Benoit et al. 2025)",
+        fasta_tag="Saethiopicum.fasta", annot="Saethiopicum")),
+    ("anguivi", dict(species="Solanum anguivi", cultivar="wild",
+        role="Wild progenitor (polarization)", assembly="chromosome-scale", source="SolGenomics (Benoit et al. 2025)",
+        fasta_tag="Sanguivi.fasta", annot="Sanguivi")),
+    ("macrocarpon", dict(species="Solanum macrocarpon", cultivar="gboma",
+        role="Independent-domestication comparator", assembly="chromosome-scale", source="SolGenomics (Benoit et al. 2025)",
+        fasta_tag="Smacrocarpon.fasta", annot="Smacrocarpon")),
+    ("torvum", dict(species="Solanum torvum", cultivar="wild",
+        role="Outgroup (rooting)", assembly="chromosome-scale", source="SolGenomics (Benoit et al. 2025)",
+        fasta_tag="Storvum.fasta", annot="Storvum")),
+    ("melongena_Gui5", dict(species="Solanum melongena", cultivar="cv Gui5",
+        role="Brinjal comparator (coordinate anchor; annotation pending)", assembly="T2T",
+        source="NCBI GCA_054833465.1", fasta_tag="GCA_054833465.1_ASM5483346v1_genomic.fna", annot=None)),
+]
+
+# --- assembly stats from seqkit ---
+stats = pd.read_csv(SRC / "seqkit_genome_stats.tsv", sep="\t")
+stats["base"] = stats["file"].apply(lambda p: os.path.basename(p))
+stat_by_tag = {r["base"]: r for _, r in stats.iterrows()}
+
+def count_feature(gff, feat):
+    n = 0
+    with open(gff) as fh:
+        for line in fh:
+            if line.startswith("#"):
+                continue
+            f = line.split("\t")
+            if len(f) > 2 and f[2] == feat:
+                n += 1
+    return n
+
+def count_str(path, s):
+    n = 0
+    with open(path) as fh:
+        for line in fh:
+            if s in line:
+                n += 1
+    return n
+
+rows = []
+for key, m in GENOMES:
+    s = stat_by_tag[m["fasta_tag"]]
+    row = dict(
+        Genome=key,
+        Species=m["species"],
+        Cultivar=m["cultivar"],
+        Role=m["role"],
+        Assembly=m["assembly"],
+        Source=m["source"],
+        Assembly_size_Mb=round(s["sum_len"] / 1e6, 1),
+        Scaffolds=int(s["num_seqs"]),
+        Scaffold_N50_Mb=round(s["N50"] / 1e6, 1),
+        GC_pct=round(float(s["GC(%)"]), 2),
+    )
+    if m["annot"]:
+        gdir = ROOT / "data" / "genomes" / key
+        gff = gdir / f"{m['annot']}_genes.gff3"
+        row["Genes"] = count_feature(gff, "gene")
+        row["mRNAs"] = count_feature(gff, "mRNA")
+        row["Primary_transcripts"] = count_str(gff, "primary_isoform=True")
+        row["Proteins_OrthoFinder"] = count_str(ROOT / "data" / "proteomes" / f"{key}.fa", ">")
+    else:
+        for c in ("Genes", "mRNAs", "Primary_transcripts", "Proteins_OrthoFinder"):
+            row[c] = None
+    rows.append(row)
+
+df = pd.DataFrame(rows)
+
+# --- write table (TSV + XLSX) ---
+tsv = TAB / "Table1_genome_annotation_summary.tsv"
+df.to_csv(tsv, sep="\t", index=False)
+with pd.ExcelWriter(TAB / "Table1_genome_annotation_summary.xlsx", engine="openpyxl") as xl:
+    df.to_excel(xl, index=False, sheet_name="genome_summary")
+df.to_csv(SRC / "Table1_source.csv", index=False)
+print(f"wrote {tsv}")
+
+# --- Figure 1: assembly size (all) + gene count (annotated) ---
+OKABE = {"Solanum aethiopicum": "#0072B2", "Solanum anguivi": "#009E73",
+         "Solanum macrocarpon": "#E69F00", "Solanum torvum": "#CC79A7",
+         "Solanum melongena": "#D55E00"}
+short = {k: v["species"].replace("Solanum ", "S. ") + ("\n(T2T)" if v["assembly"] == "T2T" else "")
+         for k, v in GENOMES}
+labels = [short[k] for k, _ in GENOMES]
+colors = [OKABE[v["species"]] for _, v in GENOMES]
+hatch = ["//" if v["assembly"] == "T2T" else "" for _, v in GENOMES]
+
+fig, (axA, axB) = plt.subplots(1, 2, figsize=(7.2, 3.0))
+# Panel A: assembly size
+xa = range(len(df))
+bars = axA.bar(xa, df["Assembly_size_Mb"] / 1000, color=colors, edgecolor="black", linewidth=0.5)
+for b, h in zip(bars, hatch):
+    b.set_hatch(h)
+axA.set_xticks(list(xa)); axA.set_xticklabels(labels, rotation=45, ha="right", style="italic")
+axA.set_ylabel("Assembly size (Gb)")
+axA.set_title("a  Assembly size", loc="left", fontweight="bold")
+axA.axhline(0, color="black", lw=0.6)
+# Panel B: gene count (annotated only)
+ann = df[df["Genes"].notna()].reset_index(drop=True)
+blab = [short[k].split("\n")[0] for k in ann["Genome"]]
+bcol = [OKABE[sp] for sp in ann["Species"]]
+xb = range(len(ann))
+axB.bar(xb, ann["Genes"], color=bcol, edgecolor="black", linewidth=0.5)
+for i, v in enumerate(ann["Genes"]):
+    axB.text(i, v + 300, f"{int(v):,}", ha="center", va="bottom", fontsize=5)
+axB.set_xticks(list(xb)); axB.set_xticklabels(blab, rotation=45, ha="right", style="italic")
+axB.set_ylabel("Annotated protein-coding genes")
+axB.set_title("b  Gene count (consistent Mikado annotation)", loc="left", fontweight="bold")
+axB.set_ylim(0, ann["Genes"].max() * 1.12)
+
+fig.tight_layout()
+for ext in ("pdf", "png", "tiff"):
+    fig.savefig(FIG / f"Fig1_genome_annotation_summary.{ext}", dpi=600)
+print("wrote Fig1 (pdf/png/tiff)")
+
+# per-panel source data
+df[["Genome", "Species", "Assembly", "Assembly_size_Mb"]].to_csv(SRC / "Fig1a_assembly_size.csv", index=False)
+ann[["Genome", "Species", "Genes"]].to_csv(SRC / "Fig1b_gene_count.csv", index=False)
+print("wrote Fig1 source data")

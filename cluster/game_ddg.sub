@@ -1,0 +1,16 @@
+# Paper 1 structural Stage 2: two-predictor ddG on each lead GAME enzyme.
+# CPU-only (DDGun3D + ThermoMPNN are light at inference); no GPU requested.
+# Depends on Stage 1 (game_alphafold.sub) having written the rank-001 PDB per family.
+# NOTE: the per-family scores dir is created by the caller before condor_submit.
+universe                = vanilla
+executable              = /home/glbrc.org/narhmadey/projects/eggplant/scripts/game_ddg.sh
+arguments               = $(FAM)
+should_transfer_files   = NO
+getenv                  = True
+request_cpus            = 4
+request_memory          = 16GB
+request_disk            = 8GB
+log                     = /home/glbrc.org/narhmadey/projects/eggplant/game/ddg/scores/$(FAM).condor.log
+output                  = /home/glbrc.org/narhmadey/projects/eggplant/game/ddg/scores/$(FAM).condor.out
+error                   = /home/glbrc.org/narhmadey/projects/eggplant/game/ddg/scores/$(FAM).condor.err
+queue FAM from /home/glbrc.org/narhmadey/projects/eggplant/game/ddg/leadenz/fold_targets.txt

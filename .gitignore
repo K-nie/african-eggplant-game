@@ -1,0 +1,22 @@
+# Large raw data — the four Solanum assemblies + comparators are the published
+# Benoit et al. 2025 SolGenomics set; cite by accession (Supplementary Data P1S4).
+data/
+busco_downloads/
+logs/
+
+# Heavy regenerable intermediates (too large for version control)
+results/busco/
+results/cluster_pull/
+results/nlr_selection/
+results/game_cophylo/
+results/game_selection/
+
+# Manuscript drafts stay out of the public code archive until submission
+docs/manuscript/
+
+# OS / editor / Python cruft
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/

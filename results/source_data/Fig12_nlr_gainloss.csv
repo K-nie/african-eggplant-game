@@ -1,0 +1,8 @@
+branch,nlr_gains,nlr_losses,genome_gains,genome_losses,nlr_gain_frac,genome_gain_frac
+aethiopicum,7,13,1487,1171,0.0198,0.0340
+anguivi,8,22,1878,1047,0.0227,0.0429
+n2,21,29,2635,1185,0.0595,0.0603
+macrocarpon,14,40,2615,2019,0.0397,0.0598
+n1,43,0,2831,0,0.1218,0.0647
+torvum,41,0,4060,0,0.1161,0.0928
+root,219,0,28221,0,0.6204,0.6454

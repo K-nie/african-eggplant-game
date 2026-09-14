@@ -1,0 +1,34 @@
+# Publication figure defaults for the African eggplant project.
+# Use in scripts with: import matplotlib.pyplot as plt; plt.style.use(<path>)
+figure.dpi            : 600
+savefig.dpi           : 600
+savefig.bbox          : tight
+savefig.pad_inches    : 0.02
+savefig.transparent   : False
+pdf.fonttype          : 42
+ps.fonttype           : 42
+svg.fonttype          : none
+
+font.family           : sans-serif
+font.sans-serif       : Arial, Helvetica, DejaVu Sans
+font.size             : 7
+axes.titlesize        : 8
+axes.labelsize        : 7
+xtick.labelsize       : 6
+ytick.labelsize       : 6
+legend.fontsize       : 6
+
+axes.linewidth        : 0.6
+axes.spines.top       : False
+axes.spines.right     : False
+xtick.major.width     : 0.6
+ytick.major.width     : 0.6
+xtick.direction       : out
+ytick.direction       : out
+lines.linewidth       : 1.0
+lines.markersize      : 3
+
+legend.frameon        : False
+axes.grid             : False
+# Okabe-Ito colourblind-safe cycle
+axes.prop_cycle       : cycler('color', ['0072B2','E69F00','009E73','CC79A7','56B4E9','D55E00','F0E442','000000'])

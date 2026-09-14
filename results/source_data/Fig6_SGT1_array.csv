@@ -1,0 +1,13 @@
+species,gene,chrom,start,end,strand,tomato_ortholog,annotation
+aethiopicum,Solaet3_06g003140,chr6,4066318,4077836,-,Solyc06g007980,Sterol 3-beta-glucosyltransferase
+aethiopicum,Solaet3_06g003160,chr6,4093909,4105622,-,Solyc06g007980,Sterol 3-beta-glucosyltransferase
+aethiopicum,Solaet3_06g003180,chr6,4121786,4133470,-,Solyc06g007980,Sterol 3-beta-glucosyltransferase
+aethiopicum,Solaet3_06g003190,chr6,4149606,4161752,-,Solyc06g007980,Sterol 3-beta-glucosyltransferase
+aethiopicum,Solaet3_06g003210,chr6,4181759,4194031,-,Solyc06g007980,Sterol 3-beta-glucosyltransferase
+anguivi,Solang8_06g003170,chr6,3541813,3553291,-,Solyc06g007980,Sterol 3-beta-glucosyltransferase
+anguivi,Solang8_06g003190,chr6,3569474,3581141,-,Solyc06g007980,Sterol 3-beta-glucosyltransferase
+anguivi,Solang8_06g003200,chr6,3597275,3608994,-,Solyc06g007980,Sterol 3-beta-glucosyltransferase
+anguivi,Solang8_06g003210,chr6,3625121,3637272,-,Solyc06g007980,Sterol 3-beta-glucosyltransferase
+anguivi,Solang8_06g003230,chr6,3657267,3669713,-,Solyc06g007980,Sterol 3-beta-glucosyltransferase
+macrocarpon,Solmac3_06g002520,chr6,3276789,3289157,-,Solyc06g007980,Sterol 3-beta-glucosyltransferase
+torvum,Soltor1_06g002360,chr6,3700910,3718589,-,Solyc06g007980,Sterol 3-beta-glucosyltransferase

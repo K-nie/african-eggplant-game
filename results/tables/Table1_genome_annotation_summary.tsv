@@ -1,0 +1,7 @@
+Genome	Species	Cultivar	Role	Assembly	Source	Assembly_size_Mb	Scaffolds	Scaffold_N50_Mb	GC_pct	Genes	mRNAs	Primary_transcripts	Proteins_OrthoFinder
+aethiopicum_Y11	Solanum aethiopicum	cv Y11	Focal reference (coordinate anchor)	T2T	NCBI GCA_054833515.1	1095.0	12	93.3	36.33				
+aethiopicum	Solanum aethiopicum	pangenome	Annotation backbone	chromosome-scale	SolGenomics (Benoit et al. 2025)	1102.2	167	92.3	36.44	39435.0	43776.0	39435.0	38872.0
+anguivi	Solanum anguivi	wild	Wild progenitor (polarization)	chromosome-scale	SolGenomics (Benoit et al. 2025)	1107.8	218	93.6	36.47	40474.0	43947.0	40474.0	39937.0
+macrocarpon	Solanum macrocarpon	gboma	Independent-domestication comparator	chromosome-scale	SolGenomics (Benoit et al. 2025)	1256.8	543	107.5	36.3	38271.0	42218.0	38271.0	37669.0
+torvum	Solanum torvum	wild	Outgroup (rooting)	chromosome-scale	SolGenomics (Benoit et al. 2025)	1260.0	212	103.9	36.82	40050.0	43537.0	40050.0	39547.0
+melongena_Gui5	Solanum melongena	cv Gui5	Brinjal comparator (coordinate anchor; annotation pending)	T2T	NCBI GCA_054833465.1	1131.1	12	92.7	36.06				

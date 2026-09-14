@@ -1,0 +1,12 @@
+subtree	busted_p	relax_p	relax_k	absrel_tested	absrel_positive	absrel_dom_minp	absrel_dom_hits
+GAME1_sub01	0.4619	1	1.17	5	1	1	-
+GAME11_sub01	0.5	1	1.17	5	0	1	-
+GAME18_sub01	0.5	1	1.17	3	0	1	-
+GAME2_sub01	0.5	1	1.17	5	0	1	-
+GAME4_sub01	0.5	1	1.17	3	1	1	-
+GAME4_sub02	0.4953	0.8249	1.88	5	0	0.959	-
+GAME4_sub03	0.1773	0.469	2.45	3	0	0.45	-
+GAME6_sub01	0.5	1	1.17	5	1	1	-
+GAME7_sub01	0.1025	1	1.17	5	0	1	-
+SGT2_sub01	0.4148	0.9647	1.12	5	0	1	-
+SGT3_sub01	0.5	0.07387	45.4	5	0	1	-

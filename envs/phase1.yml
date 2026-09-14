@@ -1,0 +1,36 @@
+name: eggplant-phase1
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  # data acquisition
+  - ncbi-datasets-cli
+  - sra-tools
+  - entrez-direct
+  - wget
+  # sequence + format handling
+  - seqkit
+  - samtools
+  - bcftools
+  - gffread
+  - agat
+  - minimap2
+  # orthology + synteny backbone
+  - orthofinder
+  - diamond
+  - mcscanx
+  - generax
+  # alignment + trees
+  - mafft
+  - trimal
+  - iqtree>=2.2
+  - astral-tree
+  # codon-level selection (later Phase-1 steps)
+  - hyphy
+  - pal2nal
+  - phipack
+  # scripting
+  - pandas
+  - numpy
+  - biopython

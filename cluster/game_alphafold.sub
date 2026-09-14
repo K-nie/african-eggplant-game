@@ -1,0 +1,20 @@
+# Paper 1 structural Stage 1: fold the WT scaffold of each lead GAME enzyme.
+# ColabFold install + GPU queue confirmed on GLBRC (2026-09-12); see
+# game_alphafold.sh for the env (binary path, LD_LIBRARY_PATH fix, remote MSA).
+# GPU nodes present: `condor_status -constraint 'TotalGpus > 0'` -> scarcity-10/11/20.
+# NOTE: the per-family output dir below must exist at submit time (HTCondor does
+# not create parents) -- the caller mkdir -p's them before condor_submit.
+universe                = vanilla
+executable              = /home/glbrc.org/narhmadey/projects/eggplant/scripts/game_alphafold.sh
+arguments               = $(FAM)
+should_transfer_files   = NO
+getenv                  = True
+request_cpus            = 8
+request_memory          = 32GB
+request_disk            = 20GB
+request_gpus            = 1
+require_gpus            = (GlobalMemoryMb >= 16000)
+log                     = /home/glbrc.org/narhmadey/projects/eggplant/game/ddg/fold/$(FAM)/condor.log
+output                  = /home/glbrc.org/narhmadey/projects/eggplant/game/ddg/fold/$(FAM)/condor.out
+error                   = /home/glbrc.org/narhmadey/projects/eggplant/game/ddg/fold/$(FAM)/condor.err
+queue FAM from /home/glbrc.org/narhmadey/projects/eggplant/game/ddg/leadenz/fold_targets.txt
