@@ -10,8 +10,8 @@ type: software
 authors:
   - family-names: "Narh-Madey"
     given-names: "Benjamin"
-version: 1.0.0
-date-released: 2026-09-14
+version: 1.1.0
+date-released: 2026-09-15
 doi: 10.5281/zenodo.22758552
 license: MIT
 repository-code: "https://github.com/K-nie/african-eggplant-game"
