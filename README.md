@@ -7,7 +7,7 @@ In-silico comparative and evolutionary genomics across four *Solanum* genomes �
 manuscripts:
 
 - **Paper 1** — organ-targeted domestication of the GAME steroidal-glycoalkaloid pathway.
-- **Paper 2** — the NLR immune arsenal and its expansion across the four genomes.
+- **Paper 2** — *An expanded plant immune-receptor arsenal did not escape the cost of domestication but aims its diversity at the pathogen-recognition surface*
 
 Analysis plans live in `docs/paper1_research_plan.md` and `docs/paper2_research_plan.md`.
 

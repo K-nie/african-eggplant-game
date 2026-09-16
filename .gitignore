@@ -16,6 +16,10 @@ results/game_selection/
 # Manuscript drafts stay out of the public code archive until submission
 docs/manuscript/
 
+# Submission packages (manuscript + SI) stay out of the public repo until the
+# paper is published.
+submission/
+
 # OS / editor / Python cruft
 .DS_Store
 __pycache__/
