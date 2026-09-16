@@ -54,19 +54,39 @@ python scripts/33_nlr_load_metric.py --sesoi 0.1
 **Result (SESOI ±0.10).**
 - genes scored 38,872 | NLR in load 384 | NLR matched 343 | controls 1,715 |
   jackknife blocks 172
-- aggregate πN/πS: NLR **0.7448**, control **0.5203** (NLR ~43% higher)
-- θ = ln(NLR/ctrl) = **+0.3587** (SE **0.0376**) — θ/SE ≈ 9.5
-- 90% CI **[+0.2969, +0.4206]**
-- TOST p = **1 → NOT equivalent**. The CI floor (+0.297) sits ~3× above the
+- aggregate πN/πS: NLR **0.7448**, control **0.5152** (NLR ~45% higher)
+- θ = ln(NLR/ctrl) = **+0.3685** (SE **0.0384**) — θ/SE ≈ 9.6
+- 90% CI **[+0.3053, +0.4318]**
+- TOST p = **1 → NOT equivalent**. The CI floor (+0.305) sits ~3× above the
   +0.10 bound; equivalence is decisively rejected.
 - **Sensitivity (πS=0 genes):** 41 NLRs carry no synonymous polymorphism
   (per-gene ratio undefined) and are folded into the ratio-of-sums aggregate.
-  Excluding them: NLR πN/πS = 0.7421, θ = +0.3550 — a +0.0037 shift, negligible.
+  Excluding them: NLR πN/πS = 0.7421, θ = +0.3648 — a −0.0037 shift, negligible.
 
-**Interpretation.** NLRs carry ~43% higher πN/πS than length/GC-matched control
+_(Canonical, reproducible values — 2026-09-16 determinism fix; see the note
+following this block. They supersede the control-side figures 0.5203 / +0.3587 /
+SE 0.0376 / CI [+0.2969, +0.4206] that appear in the 2026-09-10 record below.)_
+
+**Interpretation.** NLRs carry ~45% higher πN/πS than length/GC-matched control
 genes; equivalence is rejected in the positive direction. The immune arsenal did
 **not** escape the cost of domestication — it shows the classic NLR
 relaxed-purifying / diversifying signature, consistent with RQ5.
+
+**Reproducibility fix — deterministic control matching (2026-09-16).** When the
+metric was extended to persist its outputs and feed Figure 2, re-runs disagreed on
+the *control* side while the NLR side was byte-stable (control πN/πS observed at
+0.5203, 0.5178, 0.5189 across runs). Cause: `match_controls()` picks k nearest
+controls per NLR *without replacement*, so the control set depends on the order NLRs
+claim neighbours — and that order came from iterating a Python `set` of gene IDs,
+whose order varies with the interpreter string-hash seed between runs. The
+documented `--seed 0` did not govern this (the seeded RNG was never used in the
+matcher). Fix: iterate `sorted(nlr_ids)` and break `argsort` ties stably; the unused
+RNG was removed. The estimator (Nei–Gojobori sites, Nei unbiased π, ratio-of-sums,
+jackknife, TOST) is untouched — only the control-visit order is now pinned. Verified
+deterministic: `PYTHONHASHSEED=random` and `PYTHONHASHSEED=12345` yield byte-identical
+`results/nlr_load/nlr_load_summary.json`. The canonical values in the Result block
+above are from this fixed, reproducible run and replace the earlier non-reproducible
+control-side draw; the conclusion (θ ≫ +0.10, TOST p = 1, NOT equivalent) is unchanged.
 
 **Key decisions / estimator corrections (2026-09-10, after statistical-genetics
 validation).** The first run used a Busing-weighted block jackknife and an

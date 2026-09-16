@@ -1,6 +1,8 @@
 # Large raw data — the four Solanum assemblies + comparators are the published
 # Benoit et al. 2025 SolGenomics set; cite by accession (Supplementary Data P1S4).
-data/
+# Root-anchored so it excludes only the top-level raw-data tree, not the small
+# curated data/ folders inside submission packages.
+/data/
 busco_downloads/
 logs/
 

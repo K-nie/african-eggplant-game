@@ -1,0 +1,10 @@
+
+===== NLR load metric  =====
+genes: 38872 scored | NLR in load: 384 | NLR matched: 343 | controls: 1715 | jackknife blocks: 172
+aggregate piN/piS  NLR=0.7448  control=0.5152
+theta = log(NLR/ctrl) = +0.3685  (SE 0.0384)
+SESOI = +/-0.100  90% CI [+0.3053, +0.4318]
+[sensitivity] 41 NLR(s) with no synonymous polymorphism folded into aggregate; excluding them: NLR piN/piS=0.7421, theta=+0.3648
+TOST p = 1  ->  NOT equivalent
+[write] per-gene load  -> results/nlr_load/nlr_load_per_gene.tsv  (38872 genes)
+[write] summary        -> results/nlr_load/nlr_load_summary.json

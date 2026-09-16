@@ -36,7 +36,7 @@ Run `python 33_nlr_load_metric.py --selftest` to exercise the whole machinery on
 a synthetic mock (no external data), which is what has been validated so far.
 """
 from __future__ import annotations
-import argparse, gzip, math, sys, tempfile, os
+import argparse, gzip, json, math, sys, tempfile, os
 from pathlib import Path
 from collections import defaultdict
 import numpy as np
@@ -262,8 +262,9 @@ def compute_gene_load(genes, genome, vcf_path):
 # ------------------------------------------------------------- control matching
 def match_controls(load, nlr_ids, k=5, seed=0):
     """Nearest-neighbour match each NLR to k non-NLR genes on standardized
-    (length, GC), sampling without replacement. Returns {nlr: [control ids]}."""
-    rng = np.random.default_rng(seed)
+    (length, GC), sampling without replacement. Deterministic given the input
+    (no RNG: greedy nearest-neighbour with a fixed claim order). Returns
+    {nlr: [control ids]}."""
     pool = [g for g in load if g not in nlr_ids and load[g]["S_sites"] > 0
             and math.isfinite(load[g]["ratio"])]
     if not pool:
@@ -273,12 +274,15 @@ def match_controls(load, nlr_ids, k=5, seed=0):
     Xs = (X - mu) / sd
     used = set()
     matches = {}
-    for nlr in nlr_ids:
+    # Deterministic claim order: without-replacement matching makes the control
+    # set depend on the order NLRs are visited, so iterate a fixed sort rather
+    # than set-iteration order (which varies with the string hash seed).
+    for nlr in sorted(nlr_ids):
         if nlr not in load or not math.isfinite(load[nlr]["ratio"]):
             continue
         q = (np.array([load[nlr]["length"], load[nlr]["gc"]]) - mu) / sd
         d = np.sqrt(((Xs - q) ** 2).sum(1))
-        order = np.argsort(d)
+        order = np.argsort(d, kind="stable")
         picks = []
         for j in order:
             if pool[j] in used:
@@ -388,8 +392,47 @@ def tost(theta, se, sesoi, alpha=0.05):
                 ci90=ci, theta=theta, se=se)
 
 
+# ------------------------------------------------------------- persist outputs
+def write_outputs(outdir, load, nlr_in_load, matches, ctrl_all, summary):
+    """Persist the per-gene load table and the aggregate/TOST summary so the RQ4
+    figure (and any reviewer re-check) reads from a file instead of stdout."""
+    outdir = Path(outdir)
+    outdir.mkdir(parents=True, exist_ok=True)
+    nlr_set = set(nlr_in_load)
+    ctrl_set = set(ctrl_all)
+    ctrl_to_nlr = defaultdict(list)                # control -> the NLR(s) it matches
+    for nlr, cs in matches.items():
+        for c in cs:
+            ctrl_to_nlr[c].append(nlr)
+    per_gene = outdir / "nlr_load_per_gene.tsv"
+    cols = ["gene", "gene_class", "matched_to", "piN", "piS", "ratio",
+            "N_sites", "S_sites", "piN_num", "piS_num", "length", "gc",
+            "chrom", "start", "mism"]
+    with open(per_gene, "w") as fh:
+        fh.write("\t".join(cols) + "\n")
+        for gene in sorted(load):
+            d = load[gene]
+            if gene in nlr_set:
+                cls, matched = "NLR", ""
+            elif gene in ctrl_set:
+                cls, matched = "control", ",".join(ctrl_to_nlr.get(gene, []))
+            else:
+                cls, matched = "other", ""
+            row = [gene, cls, matched,
+                   f"{d['piN']:.6g}", f"{d['piS']:.6g}", f"{d['ratio']:.6g}",
+                   f"{d['N_sites']:.4f}", f"{d['S_sites']:.4f}",
+                   f"{d['piN_num']:.6g}", f"{d['piS_num']:.6g}",
+                   str(d['length']), f"{d['gc']:.3f}",
+                   d['chrom'], str(d['start']), str(d['mism'])]
+            fh.write("\t".join(row) + "\n")
+    with open(outdir / "nlr_load_summary.json", "w") as fh:
+        json.dump(summary, fh, indent=2)
+    print(f"[write] per-gene load  -> {per_gene}  ({len(load)} genes)")
+    print(f"[write] summary        -> {outdir / 'nlr_load_summary.json'}")
+
+
 # ------------------------------------------------------------------------- run
-def run(cfg, sesoi, k, seed, tag=""):
+def run(cfg, sesoi, k, seed, tag="", outdir=None):
     for key in ("vcf", "ref", "gff", "nlr"):
         if not Path(cfg[key]).exists():
             sys.exit(f"MISSING input [{key}]: {cfg[key]}\n"
@@ -431,8 +474,24 @@ def run(cfg, sesoi, k, seed, tag=""):
     else:
         print(f"TOST p = {res['p_tost']:.3g}  ->  "
               f"{'EQUIVALENT (load escaped, within SESOI)' if res['equivalent'] else 'NOT equivalent'}")
+
+    theta_finite = (math.log(rN_finite) - math.log(rC)
+                    if math.isfinite(rN_finite) and rC > 0 else float("nan"))
+    summary = dict(
+        tag=tag, sesoi=sesoi, k=k, seed=seed,
+        n_genes_scored=len(load), n_nlr=len(nlr_in_load),
+        n_nlr_matched=len(matches), n_controls=len(ctrl_all),
+        jackknife_blocks=gblk,
+        rN=rN, rC=rC, theta=theta, se=se,
+        ci90_lo=res["ci90"][0], ci90_hi=res["ci90"][1],
+        tost_p=float(res["p_tost"]), tost_p_lower=float(res.get("p_lower")),
+        tost_p_upper=float(res.get("p_upper")),
+        equivalent=(bool(res["equivalent"]) if res["equivalent"] is not None else None),
+        n_nlr_no_syn=int(n_excl), rN_finite=rN_finite, theta_finite=theta_finite)
+    if outdir:
+        write_outputs(outdir, load, nlr_in_load, matches, ctrl_all, summary)
     return dict(load=load, matches=matches, theta=theta, se=se, tost=res,
-                rN=rN, rC=rC, blocks=gblk)
+                rN=rN, rC=rC, blocks=gblk, summary=summary)
 
 
 # --------------------------------------------------------------------- selftest
@@ -532,6 +591,8 @@ def main():
                          "for a real run, do not guess)")
     ap.add_argument("-k", type=int, default=5, help="controls per NLR")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--outdir", default=str(ROOT / "results/nlr_load"),
+                    help="where to persist the per-gene table + summary JSON")
     a = ap.parse_args()
     if a.selftest:
         sys.exit(selftest())
@@ -540,7 +601,7 @@ def main():
                  "cost-of-resistance magnitude (~9%, Tian et al. 2003); the "
                  "pipeline will not invent an equivalence margin. "
                  "(Use --selftest to dry-run.)")
-    run(CFG, sesoi=a.sesoi, k=a.k, seed=a.seed)
+    run(CFG, sesoi=a.sesoi, k=a.k, seed=a.seed, outdir=a.outdir)
 
 
 if __name__ == "__main__":

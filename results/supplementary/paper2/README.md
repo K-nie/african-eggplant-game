@@ -1,16 +1,21 @@
-# RQ5 supplementary data — LRR recognition-surface selection
+# Paper 2 supplementary data — NLR arsenal load and LRR-surface selection
 
-Supplementary Data and Supplementary Figure supporting the RQ5 section of Paper 2
-(*Solanum aethiopicum* NLR arsenal; "Diversifying selection concentrates on the LRR
-recognition surface"). All files derive from the canonical `--call either` Stage C
-run (script `scripts/38_lrr_surface_map.py`, 2026-09-13). Method, parameters, tool
-versions, and caveats are in `docs/analyses/11_nlr_lrr_selection.md`; the drafted
-Results/Discussion are in `docs/manuscript/rq5_recognition_surface.md`.
+Supplementary Data and Supplementary Figure for Paper 2 (*Solanum aethiopicum* NLR
+arsenal; "An expanded plant immune-receptor arsenal did not escape the cost of
+domestication but aims its diversity at the pathogen-recognition surface"). S1–S4 back
+the RQ5 recognition-surface selection analysis and derive from the canonical `--call
+either` Stage C run (script `scripts/38_lrr_surface_map.py`, 2026-09-13); S5 records
+data provenance; S6 backs the RQ4 deleterious-load analysis and derives from the
+reproducible 2026-09-16 load run (`scripts/33_nlr_load_metric.py`). Method, parameters,
+tool versions, and caveats are in `docs/analyses/11_nlr_lrr_selection.md` (RQ5) and
+`docs/analyses/10_nlr_load_metric.md` (RQ4); the drafted Results/Discussion are in
+`docs/manuscript/paper2_manuscript.md`.
 
-These are frozen copies of the primary outputs under `results/nlr_selection/`,
-renamed to the Supplementary Data labels cited in the manuscript and held in
-`results/supplementary/paper2/`. Regenerate the primaries with
-`python scripts/38_lrr_surface_map.py` (no arguments = `--call either`).
+These are frozen copies of the primary outputs under `results/nlr_selection/` (S1–S4)
+and `results/nlr_load/` (S6), renamed to the Supplementary Data labels cited in the
+manuscript and held in `results/supplementary/paper2/`. Regenerate the RQ5 primaries
+with `python scripts/38_lrr_surface_map.py` (no arguments = `--call either`) and the
+RQ4 primary with `python scripts/33_nlr_load_metric.py --sesoi 0.1 --outdir results/nlr_load`.
 
 ## Files
 
@@ -53,6 +58,17 @@ folded representative), `resname`, `plddt` (AlphaFold2 per-residue confidence),
 Data-source provenance and accession/version record for every genome, annotation,
 and resequencing dataset used. Shared with Paper 1 (there labelled P1S4). Source:
 `results/tables/TableS1_data_provenance.tsv`.
+
+### SupplementaryData_S6_nlr_load_per_gene.tsv
+Per-gene NLR deleterious-load record backing the RQ4 πN/πS contrast and TOST
+equivalence test (main-text Figure 2). One row per gene for the 384-gene NLR
+complement and its 1,715 matched controls (2,099 rows); the 36,773 non-matched
+candidate-pool genes in the full scored table are omitted here. Columns: `gene`,
+`gene_class` (NLR / control), `matched_to` (for a control, the NLR it matches),
+per-gene `piN`, `piS`, `ratio`, Nei–Gojobori `N_sites` / `S_sites`, diversity
+numerators `piN_num` / `piS_num`, `length`, `gc`, `chrom`, `start`, and `mism` (SNPs
+discarded on reference-codon mismatch). Source: `results/nlr_load/nlr_load_per_gene.tsv`
+(filtered to NLR + control), from the reproducible 2026-09-16 determinism-fixed run.
 
 ## Supplementary Figure
 
