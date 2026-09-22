@@ -1,0 +1,15 @@
+# Genome-wide population-structure / kinship control
+# SNPs (MAF>=0.05, 10kb-thinned, polymorphic): 102959 | samples: 54
+metric	value
+PC1_var_explained	0.2080
+PC2_var_explained	0.1209
+PC3_var_explained	0.0975
+PC4_var_explained	0.0677
+PC5_var_explained	0.0521
+PC6_var_explained	0.0408
+PC1_group_eta2	0.3740
+PC2_group_eta2	0.2003
+PC3_group_eta2	0.0601
+genomewide_Fst_gilo_shum	0.1733
+genomewide_Fst_gilo_anguivi	0.1293
+genomewide_Fst_shum_anguivi	0.0709
