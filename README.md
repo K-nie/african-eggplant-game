@@ -49,7 +49,7 @@ results/
 | `11_game_cophylo.py` | per-gene cophylo/tanglegram inputs + tree congruence | Table5 |
 | `12_ggtree_game_figures.R` | per-gene GAME ggtree figures, tanglegrams, composite | `figures/genetrees/*` |
 | `13_sgt1_array_figure.py` | SGT1 chr06 tandem-array synteny cartoon | Fig6 |
-| `14_game4_neighbourhood_figure.py` | GAME4 CYP72 neighbourhood map | Fig7 |
+| `14_game4_neighbourhood_figure.py` | GAME4 CYP88B1 neighbourhood map | Fig7 |
 | `15_gcf_concordance_figure.py` | RQ0 gene-/site-concordance decomposition | Fig8 |
 | `16_nlr_nbarc_tree.R` | NB-ARC backbone fan tree of the whole NLR repertoire (1,460 tips) | Fig9 |
 | `17_nlr_expansion_clades.R` | composition of the aeth+ang domestication-lineage expansion clades | Table6 |

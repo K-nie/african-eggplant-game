@@ -104,7 +104,7 @@ def main():
 
     fig = plt.figure(figsize=(13.2, 12.6))
     fig.suptitle(
-        "D  S. macrocarpon-branch substitutions mapped onto AlphaFold enzyme folds",
+        "S. macrocarpon-branch substitutions mapped onto AlphaFold enzyme folds",
         x=0.012, ha="left", fontsize=11.5, fontweight="bold", y=0.993)
 
     gs = GridSpec(4, 4, figure=fig,
@@ -127,6 +127,8 @@ def main():
              color=C_BUR, family="monospace",
              bbox=dict(boxstyle="round,pad=0.3", fc="white", ec=C_BUR, lw=0.8,
                        alpha=0.92))
+    axh.text(-0.04, 1.0, "A", transform=axh.transAxes, fontsize=11,
+             fontweight="bold", va="top", ha="left", color="#000")
 
     # small multiples: 2 top-right, 2 in row1-right, 4 in row2
     slots = [gs[0, 2], gs[0, 3], gs[1, 2], gs[1, 3],
@@ -153,6 +155,8 @@ def main():
     axb.set_ylabel("substitutions", fontsize=8.5)
     axb.set_title("Burial split per enzyme (40 total: 13 buried / 27 surface)",
                   fontsize=9, fontweight="bold", loc="left")
+    axb.text(-0.10, 1.14, "B", transform=axb.transAxes, fontsize=11,
+             fontweight="bold", va="top", ha="left", color="#000")
     axb.legend(fontsize=7.2, loc="upper right", frameon=False)
     axb.spines[["top", "right"]].set_visible(False)
     axb.tick_params(labelsize=7.5)
@@ -178,6 +182,8 @@ def main():
     axd.set_ylabel("ProteinMPNN destab. (nats)", fontsize=8.2)
     axd.set_title("Predicted stability effect (GAME1/2/4/7)", fontsize=9,
                   fontweight="bold", loc="left")
+    axd.text(-0.10, 1.14, "C", transform=axd.transAxes, fontsize=11,
+             fontweight="bold", va="top", ha="left", color="#000")
     axd.spines[["top", "right"]].set_visible(False)
     axd.tick_params(labelsize=7.5)
     fam_handles = [Patch(color=c, label=f) for f, c in fam_col.items()]

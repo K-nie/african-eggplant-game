@@ -1,9 +1,8 @@
 # Paper 1 supplementary data — parallel fruit and leaf domestication reshapes the steroidal glycoalkaloid pathway through regulatory divergence
 
 Supplementary Data supporting Paper 1 (*Solanum aethiopicum* GAME steroidal-
-glycoalkaloid pathway; "Parallel fruit and leaf domestication of a single wild eggplant
-reshapes the steroidal glycoalkaloid pathway through regulatory rather than
-protein-coding divergence"). Files are frozen copies of primary outputs under `results/tables/`,
+glycoalkaloid pathway; "Parallel fruit and leaf domestication of a wild eggplant
+reshapes the steroidal glycoalkaloid pathway through regulatory divergence"). Files are frozen copies of primary outputs under `results/tables/`,
 `results/source_data/`, and `results/game_selection/`, renamed to the Supplementary
 Data labels cited in the manuscript. Method, parameters, and tool versions live in
 the per-analysis READMEs under `docs/analyses/` (01 genome summary, 02 orthology,

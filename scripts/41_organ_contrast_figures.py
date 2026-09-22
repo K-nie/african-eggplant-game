@@ -46,10 +46,17 @@ C_WILD = "#8a8a8a"
 C_BG = "#b9c4d0"
 
 plt.rcParams.update({
-    "font.size": 8, "axes.titlesize": 9, "axes.labelsize": 8,
-    "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 7,
+    "font.size": 9, "axes.titlesize": 10, "axes.labelsize": 9,
+    "xtick.labelsize": 8, "ytick.labelsize": 8, "legend.fontsize": 8,
     "axes.spines.top": False, "axes.spines.right": False, "figure.dpi": 150,
 })
+
+# panel-letter styling (global rule: bold, uppercase, 11 pt)
+PANEL_KW = dict(fontsize=11, fontweight="bold", va="top", ha="right")
+
+
+def panel_letter(ax, letter):
+    ax.text(-0.08, 1.12, letter, transform=ax.transAxes, **PANEL_KW)
 
 
 def load_genes():
@@ -110,7 +117,7 @@ def panel_genefst(ax, genes, bg):
                 f"p={r['emp_p']:.3f}{star}", va="center", fontsize=6)
     ax.set_yticks(y); ax.set_yticklabels(names)
     ax.set_xlabel(r"gene-level $F_{ST}$ (Gilo vs Shum)")
-    ax.set_title("A  Pathway loci vs genome background")
+    ax.set_title("Pathway loci vs genome background")
     ax.set_xlim(0, max(vals) * 1.25)
     ax.legend(loc="lower right", frameon=False, fontsize=6)
 
@@ -129,7 +136,7 @@ def panel_pbs(ax, genes):
     ax.axvline(0, color="black", lw=0.6)
     ax.set_yticks(y); ax.set_yticklabels(names)
     ax.set_xlabel("population-branch statistic (PBS) vs wild anguivi")
-    ax.set_title("B  Which organ's branch carries the divergence")
+    ax.set_title("Which organ's branch carries the divergence")
     ax.legend(loc="lower right", frameon=False)
 
 
@@ -157,7 +164,7 @@ def panel_delta(ax, snps, genes):
     ax.set_xticks(x); ax.set_xticklabels(order, rotation=45, ha="right")
     ax.set_ylabel(r"per-SNP $\delta = |p_{Gilo}-p_{Shum}|$")
     ax.set_ylim(0, 1.0)
-    ax.set_title("C  Allele-frequency divergence per SNP (count above floor)")
+    ax.set_title("Allele-frequency divergence per SNP (count above floor)")
     ax.legend(loc="upper right", frameon=False)
 
 
@@ -187,7 +194,7 @@ def panel_chr7(ax, snps, genes):
     ax.set_xlabel("chr7 position (Mb)")
     ax.set_ylabel(r"per-SNP $F_{ST}$")
     ax.set_ylim(0, 1.0)
-    ax.set_title("D  chr7 GAME cluster (per-SNP zoom)")
+    ax.set_title("chr7 GAME cluster (per-SNP zoom)")
     ax.legend(loc="upper left", frameon=False)
 
 
@@ -214,7 +221,7 @@ def panel_freqtraj(ax, snps, genes):
     ax.set_xticks([0, 1, 2]); ax.set_xticklabels(xlab)
     ax.set_ylabel("alt-allele frequency (top-quartile δ SNPs)")
     ax.set_ylim(-0.02, 1.02)
-    ax.set_title("E  Frequency shift from wild into each organ")
+    ax.set_title("Frequency shift from wild into each organ")
     ax.legend(loc="upper right", frameon=False)
 
 
@@ -231,7 +238,7 @@ def panel_null(ax, genes, bg):
                 fontsize=6, arrowprops=dict(arrowstyle="->", lw=0.6))
     ax.set_xlabel(r"window-mean $F_{ST}$")
     ax.set_ylabel("background windows")
-    ax.set_title("F  Genome background null (GAME loci overlaid)")
+    ax.set_title("Genome background null (GAME loci overlaid)")
     handles = [Patch(color=C_GILO, label="Gilo-biased locus"),
                Patch(color=C_SHUM, label="Shum-biased locus")]
     ax.legend(handles=handles, loc="upper right", frameon=False)
@@ -263,16 +270,23 @@ def main():
     savefig(fig, "Fig_P1_organ_contrast_F_null")
 
     # ---- composite ----
-    fig, axes = plt.subplots(2, 3, figsize=(15, 8.4))
-    panel_genefst(axes[0, 0], genes, bg)
-    panel_pbs(axes[0, 1], genes)
-    panel_null(axes[0, 2], genes, bg)
-    panel_delta(axes[1, 0], snps, genes)
-    panel_chr7(axes[1, 1], snps, genes)
-    panel_freqtraj(axes[1, 2], snps, genes)
+    fig, axes = plt.subplots(2, 3, figsize=(16, 9.2))
+    # physical grid follows caption letter order A-F in reading order
+    panel_genefst(axes[0, 0], genes, bg)   # A
+    panel_pbs(axes[0, 1], genes)           # B
+    panel_delta(axes[0, 2], snps, genes)   # C
+    panel_chr7(axes[1, 0], snps, genes)    # D
+    panel_freqtraj(axes[1, 1], snps, genes)  # E
+    panel_null(axes[1, 2], genes, bg)      # F
+    for ax, letter in zip(
+            (axes[0, 0], axes[0, 1], axes[0, 2],
+             axes[1, 0], axes[1, 1], axes[1, 2]),
+            ("A", "B", "C", "D", "E", "F")):
+        panel_letter(ax, letter)
     fig.suptitle("Gilo-vs-Shum organ-partitioned allele-frequency contrast at "
-                 "GAME steroidal-glycoalkaloid loci", fontsize=11, y=1.005)
-    fig.tight_layout()
+                 "GAME steroidal-glycoalkaloid loci", fontsize=12,
+                 fontweight="bold", y=1.005)
+    fig.tight_layout(rect=(0, 0, 1, 0.98))
     savefig(fig, "Fig_P1_organ_contrast_composite")
 
     print("wrote figures to", FIGDIR)

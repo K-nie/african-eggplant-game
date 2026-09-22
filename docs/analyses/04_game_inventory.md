@@ -32,3 +32,15 @@ held steady across the four genomes relative to tomato.
 - Table3 is the inventoried subset. The broader Paper 1 candidate set is a
   superset — some candidates (e.g. GAME8/12/25) are discussed but not in the
   copy-number matrix. Keep that distinction when citing counts.
+- **Copy calls are not read-depth-validated (limitation, not run).** The
+  differential-count loci (SGT1, GAME6, GAME2) rest on assembly + annotation +
+  orthogroup assignment, and the confirmation trees test that the counted copies are
+  real orthologs — but neither checks a **coverage-ratio** across the four assemblies.
+  Congruent gene trees do **not** exclude a tandem-array count that is inflated or
+  collapsed by a local misassembly (a collapsed tandem repeat would present one
+  well-supported model where the biology has two). A per-assembly short-read
+  coverage-ratio validation over the tandem arrays would settle this but was not
+  performed; the copy numbers should be reported as annotation-derived and the tandem
+  counts (esp. the SGT1 chr06 array) flagged as assembly-sensitive. This is the honest
+  reframe of the copy-number-validation reviewer point — a stated limitation in place
+  of a read-depth CNV analysis.

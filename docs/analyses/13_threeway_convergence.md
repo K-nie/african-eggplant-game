@@ -91,8 +91,8 @@ GAME through the same residues.
 the single locus implicated on all three independent axes — highest macrocarpon coding
 burden (14), second-highest aethiopicum organ F_ST (0.36), and the only BUSTED
 diversifying-selection hit (q_BH = 0.125). Two independent domestications (plus the
-pathway-wide selection scan) converge on the same GAME4 locus (a CYP72 cytochrome
-P450), but via different mechanisms — macrocarpon through coding change, aethiopicum
+pathway-wide selection scan) converge on the same GAME4 locus (the CYP88B1 cytochrome
+P450; Itkin et al. 2013), but via different mechanisms — macrocarpon through coding change, aethiopicum
 through allele-frequency partitioning between the fruit and leaf crops.
 
 ## Caveats
@@ -106,6 +106,25 @@ through allele-frequency partitioning between the fruit and leaf crops.
   domestication), not a data artifact.
 - **RELAX k not plotted** (SGT3 k = 48.4 is NS and unstable); BUSTED used for the
   selection axis.
+- **RELAX/BUSTED are underpowered here — the non-rejections are a power limitation,
+  not evidence of no selection (limitation, not a power sim).** Each family test runs
+  on 4 taxa across shallow *Solanum* divergence, so the branch counts and substitution
+  numbers are small; a test with this little signal has low power to reject the k = 1
+  (no-shift) null even when a real selection-regime shift exists. The repeated
+  "little power to reject k = 1" statement should therefore be read as a design
+  limitation of the 4-taxon, shallow-divergence sample. A formal minimum-detectable-k
+  power simulation (simulate under k = 2, 5, 10 on the empirical tree/branch lengths,
+  count α = 0.05 rejections) would put a number on this floor; it was **not run** and
+  is recorded here as the honest reframe. Treat every non-significant RELAX/BUSTED
+  result as "not powered to detect," never as "selection absent."
+- **The concatenated pathway-level RELAX/BUSTED scan is a sanity check, not a
+  partitioned estimate (limitation).** The 5,359-codon concatenation pools
+  heterogeneous GAME families under one shared ω/k, so a single family (e.g. the
+  long-branch SGT3 blow-up) can dominate the pooled signal and the estimate is not
+  interpretable per family. The interpretable selection axis is the **per-family
+  battery**, and the concatenated scan should be demoted to a whole-pathway sanity
+  check rather than cited as a pathway ω. A properly partitioned (per-family-ω)
+  reanalysis is the upgrade if the concatenated number is retained.
 - Parsimony (not ML/marginal) ancestral reconstruction — adequate for a 4-taxon tree
   where states are near-determined; would be upgraded to IQ-TREE marginal ASR only if
   a deeper taxon sample were added.

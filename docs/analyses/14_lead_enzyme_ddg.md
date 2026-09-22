@@ -64,7 +64,7 @@ python scripts/43_lead_enzyme_variants.py
 - **29 / 40** fall at wild-conserved sites; **7 / 40** are radical (Grantham ≥ 100):
   GAME4 C13F (204.5) and Y112S (143.1), GAME1 C515H (173.8) and P283R (102.7), GAME7
   S69Y (143.1) and A136E (106.7), GAME18 A188D (125.7).
-- **GAME4** again leads — highest burden (14) and two radical changes on the CYP72
+- **GAME4** again leads — highest burden (14) and two radical changes on the CYP88B1
   P450 — consistent with its locus-level triangulation (README 13).
 
 ### Caveat (GAME18 count)

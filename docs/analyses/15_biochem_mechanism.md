@@ -192,6 +192,14 @@ python scripts/48_struct_pdf_export.py           # labeled PNG+PDF per enzyme
   multiples ≤1100 px). Embedding the full 3000-px rasters made the composite PDF write
   stall / error; the panels display small, so downsampling keeps the PDF light without
   visible quality loss.
+- **Display-figure split and panel letters (revised 2026-09-19).** The four scripts were
+  originally lettered A/B (44), C (45), D (46+47) as if one combined figure, but they ship
+  as three separate display figures: Figure 16 = mechanism composite (panels A pathway,
+  B routes); Figure 14 = chemistry (`45`); Figure 15 = substitution-to-structure (`47`).
+  The orphan "C"/"D" title prefixes were removed from scripts 45 and 47 so Figures 14 and
+  15 stand alone; Figure 15's three real panels are now labelled A (structure gallery),
+  B (burial split), C (stability scatter). All panel letters are bold, uppercase, 11 pt
+  per the global figure-labelling standard.
 - **Greek α + encoding in script 49:** captions are injected as an SVG `<text>` element
   (RDKit's font lacks α), and the SVG is retagged `iso-8859-1 → utf-8` before cairosvg
   reads it, or α/`·` mojibake. Do not remove either step.

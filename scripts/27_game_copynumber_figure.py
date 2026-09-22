@@ -69,8 +69,7 @@ for i, r in enumerate(rows):
                     color="white" if c >= 3 else "#222222", fontweight="bold")
     ax.text(-0.15, y + 0.5, r["gene"], ha="right", va="center", fontsize=8)
 
-# domesticated | wild divider + group headers
-ax.axvline(2, color="#333333", lw=2.0)
+# domesticated | wild group headers
 ax.text(1.0, n + 0.28, "domesticated", ha="center", va="bottom", fontsize=8,
         fontweight="bold", color="#0072B2")
 ax.text(3.0, n + 0.28, "wild", ha="center", va="bottom", fontsize=8,

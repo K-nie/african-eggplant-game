@@ -286,7 +286,9 @@ def main():
            label="macrocarpon branch")
     ax.set_xticks(x); ax.set_xticklabels(FAMILIES, rotation=45, ha="right")
     ax.set_ylabel("branch substitutions")
-    ax.set_title("A  Branch substitution burden")
+    ax.set_title("Branch substitution burden")
+    ax.text(-0.10, 1.12, "A", transform=ax.transAxes,
+            fontsize=11, fontweight="bold", va="top", ha="right")
     ax.legend(frameon=False, loc="upper right")
     ax = axes[1]
     ax.bar(x - w, mac_n, width=w, color=C_MAC, edgecolor="black", lw=0.3,
@@ -298,10 +300,12 @@ def main():
     ax.axvspan(gi - 0.45, gi + 0.45, color="#fff2b0", alpha=0.5, zorder=0)
     ax.set_xticks(x); ax.set_xticklabels(FAMILIES, rotation=45, ha="right")
     ax.set_ylabel("scaled signal")
-    ax.set_title("B  Locus-level triangulation (GAME4 lit by all three)")
+    ax.set_title("Locus-level triangulation (GAME4 lit by all three)")
+    ax.text(-0.10, 1.12, "B", transform=ax.transAxes,
+            fontsize=11, fontweight="bold", va="top", ha="right")
     ax.legend(frameon=False, loc="upper right", fontsize=6.5)
     fig.suptitle("Independent Solanum domestications converge on GAME loci through "
-                 "different molecular routes (2.5-way, descriptive)", fontsize=11,
+                 "different molecular routes", fontsize=11, fontweight="bold",
                  y=1.04)
     fig.tight_layout()
     savefig(fig, "Fig_P1_convergence_composite")

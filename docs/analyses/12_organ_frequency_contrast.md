@@ -81,7 +81,10 @@ python scripts/41_organ_contrast_figures.py
   - **D** chr7 GAME cluster per-SNP zoom (GAME2/11/6/1 at ~97.4–97.96 Mb).
   - **E** wild→organ allele-frequency shift for the top Gilo- and Shum-biased locus.
   - **F** background null histogram with GAME loci overlaid.
-  - **composite** 2×3 of A,B,F / C,D,E.
+  - **composite** 2×3 laid out in reading order A,B,C / D,E,F (matching the panel
+    letters above); panel letters are drawn bold, uppercase, 11 pt per the global
+    figure standard, and the per-panel titles carry no embedded letter prefix.
+    This is Paper 1 Figure 10 (`submission/paper1/figures/Figure10.{png,pdf}`).
 
 ## Result (honest read)
 

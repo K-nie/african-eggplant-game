@@ -82,6 +82,9 @@ axB = fig.add_axes([0.16, 0.10, 0.52, 0.38])
 axC = fig.add_axes([0.80, 0.10, 0.165, 0.83])
 OFF = 0.16   # vertical split of the two tests within a row
 
+# panel-letter styling (global rule: bold, uppercase, 11 pt)
+PANEL_KW = dict(fontsize=11, fontweight="bold", va="top", ha="left")
+
 
 def dot_panel(ax, rows, labels, get_relax, get_busted, title):
     n = len(rows)
@@ -112,7 +115,8 @@ def dot_panel(ax, rows, labels, get_relax, get_busted, title):
 # --- Panel A: per-family battery ---
 ysA = dot_panel(axA, perfam, [r["family"] for r in perfam],
                 lambda r: r["relax_p"], lambda r: r["busted_p"],
-                "A   Per-family battery (RELAX + BUSTED)")
+                "Per-family battery (RELAX + BUSTED)")
+fig.text(0.05, 0.965, "A", **PANEL_KW)
 # annotate the one nominal hit: GAME4 BUSTED
 g4 = next(r for r in perfam if r["family"] == "GAME4")
 yg4 = ysA[[r["family"] for r in perfam].index("GAME4")]
@@ -124,12 +128,8 @@ axA.annotate(f"GAME4 BUSTED p = {float(g4['busted_p']):.3g}\nn.s. after FDR (q =
 # --- Panel B: subtree scan ---
 dot_panel(axB, subt, [r["subtree"].replace("_sub", " sub") for r in subt],
           lambda r: r["relax_p"], lambda r: r["busted_p"],
-          "B   Ortholog-clean subtree scan (RELAX + BUSTED + aBSREL)")
-n_hit = sum(int(r["absrel_positive"]) for r in subt)
-axB.text(2.10, -0.55,
-         f"aBSREL: {n_hit} branch hits, all wild $S.\\ macrocarpon$;\n"
-         f"0 on $S.\\ aethiopicum$ / $S.\\ anguivi$ (SGT1 has no clean subclade)",
-         fontsize=6.0, color="#555555", ha="right", va="bottom")
+          "Ortholog subtree scan (RELAX + BUSTED + aBSREL)")
+fig.text(0.05, 0.485, "B", **PANEL_KW)
 
 # --- Panel C: global dN/dS ---
 bars = [("domesticated\n(aeth+ang)", dnds_test, C_TEST),
@@ -139,8 +139,8 @@ for i, (lab, val, col) in enumerate(bars):
     axC.text(i, val + 0.02, f"{val:.2f}", ha="center", va="bottom",
              fontsize=8, fontweight="bold", color="#333333")
 axC.axhline(1.0, color="#B22222", ls="--", lw=1.0)
-axC.text(0.5, 1.0, "neutrality  $\\omega=1$", color="#B22222", fontsize=6.3,
-         ha="center", va="bottom")
+axC.text(0.5, 0.98, "neutrality  $\\omega=1$", color="#B22222", fontsize=6.3,
+         ha="center", va="top")
 axC.set_xticks([0, 1])
 axC.set_xticklabels([b[0] for b in bars], fontsize=6.8)
 axC.set_ylim(0, 1.12)
@@ -148,7 +148,8 @@ axC.set_ylabel(r"global dN/dS ($\omega$)", fontsize=8)
 axC.tick_params(axis="y", labelsize=6.8)
 for s in ("right", "top"):
     axC.spines[s].set_visible(False)
-axC.set_title("C   Global dN/dS", fontsize=9, fontweight="bold", loc="left")
+axC.set_title("Global dN/dS", fontsize=9, fontweight="bold", loc="left")
+fig.text(0.75, 0.965, "C", **PANEL_KW)
 
 # --- shared legend for the dot panels ---
 handles = [Line2D([0], [0], marker="o", color="w", markerfacecolor=C_RELAX,

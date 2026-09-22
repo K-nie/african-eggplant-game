@@ -80,6 +80,9 @@ fig = plt.figure(figsize=(7.4, 3.0))
 axT = fig.add_axes([0.02, 0.10, 0.42, 0.78])
 axB = fig.add_axes([0.56, 0.24, 0.40, 0.52])
 
+# panel-letter styling (global rule: bold, uppercase, 11 pt)
+PANEL_KW = dict(fontsize=11, fontweight="bold", va="top", ha="left")
+
 # --- Panel A: species cladogram (tor,(mac,(aeth,ang))) ---
 # tip y positions
 y = {"aethiopicum": 3, "anguivi": 2, "macrocarpon": 1, "torvum": 0}
@@ -126,7 +129,9 @@ axT.annotate(f"{c['concordant']:,}/{n:,} loci", xy=(x_branch, y_ae_ang),
 axT.set_xlim(-0.2, 5.2)
 axT.set_ylim(-0.6, 3.6)
 axT.axis("off")
-axT.set_title("RQ0 species tree", fontsize=9, fontweight="bold", loc="left")
+fig.text(0.02, 0.97, "A", **PANEL_KW)
+fig.text(0.07, 0.965, "Species tree", fontsize=9, fontweight="bold", va="top",
+         ha="left")
 
 # --- Panel B: horizontal 100% stacked bar ---
 segs = [("concordant\n(aeth,ang)|(mac,tor)", gcf, C_CONC),
@@ -156,6 +161,7 @@ for s in ("left", "right", "top"):
     axB.spines[s].set_visible(False)
 axB.set_title("Gene-tree concordance decomposition", fontsize=9, fontweight="bold",
               loc="left")
+fig.text(0.50, 0.83, "B", **PANEL_KW)
 
 # legend for the bar
 from matplotlib.patches import Patch

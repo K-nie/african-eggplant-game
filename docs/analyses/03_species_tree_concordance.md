@@ -29,3 +29,14 @@ this frame, so it needs both a tree and an honest measure of its support.
 - Only five taxa, so the topology is shallow; the value is in the concordance
   decomposition (how much of the genome tells a different story), not in a
   contested topology.
+- **The contested-node quartet asymmetry is reported descriptively, not tested as a
+  polytomy (limitation, not run).** At the contested internal branch the two minority
+  quartet-frequency alternatives are unequal (the ~7.8% vs ~2.2% split), which under a
+  strict ILS-only expectation should be roughly symmetric; an asymmetry can indicate
+  gene flow / introgression rather than pure incomplete lineage sorting. A formal
+  ASTRAL polytomy-null test at that node (does the branch differ from a hard polytomy?)
+  would put a p-value on whether the node is resolvable, and a symmetry test would
+  separate ILS from introgression. Neither was run. The node is therefore presented as
+  a low-concordance branch with an asymmetric minority signal, **not** as a resolved
+  bifurcation nor a tested polytomy — cite the gCF/sCF decomposition and the asymmetry,
+  and avoid asserting the node is confidently resolved.

@@ -1,0 +1,12 @@
+gene	class	enzyme	torvum	macrocarpon	anguivi	aethiopicum	N0	N1	N2
+GAME1	core	UDP-galactosyltransferase	1	1	1	1	1	1	1
+GAME2	core	GAME2	2	1	1	1	1-2	1	1
+GAME4	core	cytochrome P450 (CYP88B1)	1	1	1	1	1	1	1
+GAME6	core	cytochrome P450	1	2	1	1	1	1	1
+GAME7	core	cytochrome P450	1	1	1	1	1	1	1
+GAME11	core	2-oxoglutarate dioxygenase	1	1	1	1	1	1	1
+GAME17	decorating GT	UDP-glucosyltransferase	0	0	1	1	0	0	1
+GAME18	decorating GT	UDP-glucosyltransferase	0	1	1	1	0-1	1	1
+SGT1	sterol GT	sterol glucosyltransferase	1	1	5	5	1	1	5
+SGT2	sterol GT	sterol glucosyltransferase	1	1	1	1	1	1	1
+SGT3	sterol GT	sterol glucosyltransferase	1	1	1	1	1	1	1

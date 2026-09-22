@@ -105,6 +105,7 @@ def main():
             o.write(f"{fam}\t{mut}\t{g}\t{cons}\t{dts}\t{dps}\t{both}\t{pls}\n")
 
     # figure: predictor agreement scatter + per-family fold confidence
+    PANEL_KW = dict(fontsize=11, fontweight="bold", va="top", ha="left")
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4.0),
                                    gridspec_kw={"width_ratios": [2.1, 1]})
     fams = sorted({r[0] for r in ddg})
@@ -126,7 +127,8 @@ def main():
     ax1.axvline(0, color="#ccc", lw=0.6); ax1.axhline(0, color="#ccc", lw=0.6)
     ax1.set_xlabel("ThermoMPNN ΔΔG (kcal/mol, >0 destabilising)")
     ax1.set_ylabel("ProteinMPNN zero-shot (−LLR, >0 disfavoured)")
-    ax1.set_title("A  Two-predictor agreement on macrocarpon substitutions")
+    ax1.set_title("Two-predictor agreement on macrocarpon substitutions")
+    ax1.text(-0.10, 1.06, "A", transform=ax1.transAxes, **PANEL_KW)
     fam_handles = [plt.Line2D([], [], marker=markers[f], color="w",
                               markerfacecolor="#555", markeredgecolor="black",
                               markersize=6, label=f) for f in fams]
@@ -148,7 +150,8 @@ def main():
     ax2.set_xticks(x); ax2.set_xticklabels(fams, rotation=45, ha="right")
     ax2.set_ylabel("mean CA pLDDT")
     ax2.set_ylim(0, 100)
-    ax2.set_title("B  WT scaffold fold confidence")
+    ax2.set_title("WT scaffold fold confidence")
+    ax2.text(-0.18, 1.06, "B", transform=ax2.transAxes, **PANEL_KW)
     ax2.legend(frameon=False, loc="lower right")
     fig.suptitle("Structural ΔΔG of macrocarpon-route lead-enzyme substitutions "
                  "(AlphaFold WT scaffold, two predictors)", fontsize=10, y=1.02)

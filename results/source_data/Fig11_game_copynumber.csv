@@ -1,7 +1,7 @@
 gene,class,enzyme,aethiopicum,anguivi,macrocarpon,torvum,interpretation,og_count_flag
 GAME1,core,UDP-galactosyltransferase,1,1,1,1,single-copy family,
 GAME2,core,GAME2,1,1,1,2,,
-GAME4,core,cytochrome P450 (CYP72),5,4,5,1,OG count inflated by P450 neighbors; true ortholog 1:1:1:1,OG-inflated
+GAME4,core,cytochrome P450 (CYP88B1),5,4,5,1,OG count inflated by P450 neighbors; true ortholog 1:1:1:1,OG-inflated
 GAME6,core,cytochrome P450,1,1,2,1,,
 GAME7,core,cytochrome P450,1,1,1,1,single-copy family,
 GAME11,core,2-oxoglutarate dioxygenase,1,1,1,1,single-copy family,

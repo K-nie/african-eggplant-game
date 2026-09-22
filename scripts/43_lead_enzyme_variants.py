@@ -34,6 +34,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.lines import Line2D
 
 ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
 SELDIR = ROOT / "results/game_selection/_pathway"
@@ -171,12 +172,20 @@ def main():
             label="wild-variable site")
     ax1.set_xticks(x); ax1.set_xticklabels(fams, rotation=45, ha="right")
     ax1.set_ylabel("macrocarpon-branch substitutions")
-    ax1.set_title("A  Macrocarpon coding substitutions per lead enzyme")
-    ax1.legend(frameon=False, loc="upper right")
+    ax1.set_title("Macrocarpon coding substitutions per lead enzyme")
+    ax1.text(-0.09, 1.12, "A", transform=ax1.transAxes,
+             fontsize=11, fontweight="bold", va="top", ha="right")
+    # mark the enzymes carried forward to AlphaFold ΔΔG (top-N by burden)
     for xi, f in enumerate(fams):
         if f in targets:
-            ax1.text(xi, cons_ct[xi] + var_ct[xi] + 0.2, "fold", ha="center",
-                     fontsize=6, color="#2e6b8f")
+            ax1.scatter(xi, cons_ct[xi] + var_ct[xi] + 0.45, marker="v", s=28,
+                        color="#2e6b8f", zorder=5, clip_on=False)
+    tgt_handle = Line2D([0], [0], marker="v", color="w",
+                        markerfacecolor="#2e6b8f", markersize=7,
+                        label=f"AlphaFold ΔΔG target (top {N_FOLD_TARGETS} by burden)")
+    h, _ = ax1.get_legend_handles_labels()
+    ax1.legend(handles=h + [tgt_handle], frameon=False, loc="upper right",
+               fontsize=6)
 
     # Grantham severity strip by enzyme, colored by conservation
     for xi, f in enumerate(fams):
@@ -189,10 +198,13 @@ def main():
                 label="Grantham 100 (radical)")
     ax2.set_xticks(x); ax2.set_xticklabels(fams, rotation=45, ha="right")
     ax2.set_ylabel("Grantham distance (WT → macrocarpon)")
-    ax2.set_title("B  Physicochemical severity of each substitution")
+    ax2.set_title("Physicochemical severity of each substitution")
+    ax2.text(-0.09, 1.12, "B", transform=ax2.transAxes,
+             fontsize=11, fontweight="bold", va="top", ha="right")
     ax2.legend(frameon=False, loc="upper right")
     fig.suptitle("Lead GAME enzyme domestication substitutions (macrocarpon route) "
-                 "— structural-consequence targets", fontsize=11, y=1.03)
+                 "— structural-consequence targets", fontsize=11, fontweight="bold",
+                 y=1.03)
     fig.tight_layout()
     for ext in ("pdf", "png"):
         fig.savefig(f"{FIG}.{ext}", bbox_inches="tight")

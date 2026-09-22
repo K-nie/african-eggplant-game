@@ -64,7 +64,7 @@ def main():
     by = {r["name"]: r for r in rows}
 
     fig = plt.figure(figsize=(12.5, 7.4))
-    fig.suptitle("C  Metabolites of the steroidal glycoalkaloid pathway",
+    fig.suptitle("Metabolites of the steroidal glycoalkaloid pathway",
                  x=0.012, ha="left", fontsize=11, fontweight="bold", y=0.995)
 
     pretty = {"alpha-Solasonine": "α-Solasonine",
@@ -99,13 +99,14 @@ def main():
 
     # backbone step (cholesterol -> solasodine, within top row)
     arrow(0.335, 0.395, 0.74, STEP_BACK)
-    # glycosylation step (aglycone, top -> products, bottom)
-    ov.add_patch(FancyArrowPatch((0.55, 0.55), (0.30, 0.46), arrowstyle="-|>",
-                 mutation_scale=18, lw=1.8, color="#6b6455",
-                 connectionstyle="arc3,rad=0.15"))
-    ov.text(0.47, 0.52, STEP_GLY, ha="center", va="center", fontsize=7.2,
+    # glycosylation step: the aglycone (top) branches to both glycoalkaloids (bottom)
+    gly_kw = dict(arrowstyle="-|>", mutation_scale=16, lw=1.8, color="#6b6455")
+    ov.add_patch(FancyArrowPatch((0.50, 0.555), (0.29, 0.465),
+                 connectionstyle="arc3,rad=0.22", **gly_kw))   # -> alpha-solasonine
+    ov.add_patch(FancyArrowPatch((0.60, 0.555), (0.73, 0.465),
+                 connectionstyle="arc3,rad=-0.22", **gly_kw))  # -> alpha-solamargine
+    ov.text(0.545, 0.508, STEP_GLY, ha="center", va="center", fontsize=7.2,
             style="italic", color="#555")
-    ov.text(0.50, 0.485, "+", ha="center", va="center", fontsize=13, color="#777")
     ov.text(0.50, 0.015, "bitter / antinutritional end-products (glycoside isomers of the same aglycone)",
             fontsize=7.4, color="#274d2f", ha="center", style="italic")
 

@@ -10,6 +10,10 @@ import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.patches import Patch
+
+# panel-letter styling (global rule: bold, uppercase, 11 pt)
+PANEL_KW = dict(fontsize=11, fontweight="bold", va="top", ha="left")
 
 ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
 plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
@@ -120,8 +124,17 @@ for b, h in zip(bars, hatch):
     b.set_hatch(h)
 axA.set_xticks(list(xa)); axA.set_xticklabels(labels, rotation=45, ha="right", style="italic")
 axA.set_ylabel("Assembly size (Gb)")
-axA.set_title("a  Assembly size", loc="left", fontweight="bold")
+axA.set_title("Assembly size (all six genomes)", loc="left", fontweight="bold")
 axA.axhline(0, color="black", lw=0.6)
+# headroom so the T2T/chromosome-scale key clears the tallest bars
+axA.set_ylim(0, (df["Assembly_size_Mb"].max() / 1000) * 1.30)
+axA.text(-0.10, 1.12, "A", transform=axA.transAxes, **PANEL_KW)
+# hatch key: hatched bars are the two T2T assemblies
+axA.legend(handles=[Patch(facecolor="white", edgecolor="black", hatch="//",
+                          label="T2T assembly"),
+                    Patch(facecolor="white", edgecolor="black",
+                          label="chromosome-scale")],
+           loc="upper right", frameon=False, fontsize=5.5, handlelength=1.4)
 # Panel B: gene count (annotated only)
 ann = df[df["Genes"].notna()].reset_index(drop=True)
 blab = [short[k].split("\n")[0] for k in ann["Genome"]]
@@ -132,8 +145,13 @@ for i, v in enumerate(ann["Genes"]):
     axB.text(i, v + 300, f"{int(v):,}", ha="center", va="bottom", fontsize=5)
 axB.set_xticks(list(xb)); axB.set_xticklabels(blab, rotation=45, ha="right", style="italic")
 axB.set_ylabel("Annotated protein-coding genes")
-axB.set_title("b  Gene count (consistent Mikado annotation)", loc="left", fontweight="bold")
+axB.set_title("Gene count (consistent Mikado annotation)", loc="left", fontweight="bold")
 axB.set_ylim(0, ann["Genes"].max() * 1.12)
+axB.text(-0.10, 1.12, "B", transform=axB.transAxes, **PANEL_KW)
+# 4 of the 6 genomes carry the consistent Mikado annotation; the two T2T
+# assemblies (panel A) are unannotated here, so this panel shows 4 bars.
+axB.text(0.98, 0.02, "annotated genomes only (4 of 6)", transform=axB.transAxes,
+         ha="right", va="bottom", fontsize=5, style="italic", color="#555555")
 
 fig.tight_layout()
 for ext in ("pdf", "png", "tiff"):

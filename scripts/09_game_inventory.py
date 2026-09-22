@@ -27,9 +27,12 @@ SPECIES = ["aethiopicum", "anguivi", "macrocarpon", "torvum"]
 SP_IT = ["S. aethiopicum", "S. anguivi", "S. macrocarpon", "S. torvum"]
 rows = list(csv.DictReader(open(PULL / "game/out/game_inventory.tsv"), delimiter="\t"))
 
+# panel-letter styling (global rule: bold, uppercase, 11 pt)
+PANEL_KW = dict(fontsize=11, fontweight="bold", va="top", ha="left")
+
 # ---------- Panel A: copy-number matrix ----------
-fig = plt.figure(figsize=(7.2, 4.3))
-axA = fig.add_axes([0.16, 0.56, 0.50, 0.38])
+fig = plt.figure(figsize=(9.6, 8.4))
+axA = fig.add_axes([0.14, 0.63, 0.30, 0.29])
 genes = [r["gene"] for r in rows]
 ng = len(genes)
 for i, r in enumerate(rows):          # rows top->bottom
@@ -46,27 +49,31 @@ for i, r in enumerate(rows):          # rows top->bottom
         axA.add_patch(Rectangle((j, yy), 1, 1, facecolor=fc,
                                 edgecolor="white", linewidth=1.2))
         axA.text(j + 0.5, yy + 0.5, str(n), ha="center", va="center",
-                 fontsize=6.5, fontweight="bold" if n > 1 else "normal",
+                 fontsize=7.5, fontweight="bold" if n > 1 else "normal",
                  color="black")
 axA.set_xlim(0, 4); axA.set_ylim(0, ng)
 axA.set_xticks([j + 0.5 for j in range(4)])
-axA.set_xticklabels(SP_IT, style="italic", rotation=30, ha="right", fontsize=6)
+axA.set_xticklabels(SP_IT, style="italic", rotation=30, ha="right", fontsize=7)
 axA.set_yticks([ng - 1 - i + 0.5 for i in range(ng)])
-axA.set_yticklabels(genes, fontsize=6.5)
+axA.set_yticklabels(genes, fontsize=7.5)
 axA.tick_params(length=0)
 for s in axA.spines.values():
     s.set_visible(False)
-axA.set_title("A  Orthogroup copy number (verified GAME/SGT genes)",
-              loc="left", fontweight="bold", fontsize=8)
-# legend
+axA.set_title("Orthogroup copy number (verified GAME/SGT genes)",
+              loc="left", fontweight="bold", fontsize=8.5)
+fig.text(0.03, 0.955, "A", **PANEL_KW)
+
+# copy-number legend — vertical stack in the gap to the right of the matrix
+axLg = fig.add_axes([0.455, 0.66, 0.14, 0.24]); axLg.axis("off")
 for k, (lab, col) in enumerate([("absent in OG", "#DDDDDD"),
                                 ("single-copy", "#CFE8F3"),
                                 ("expanded (>1)", "#E69F00")]):
-    axA.add_patch(Rectangle((0.05 + k * 1.35, ng + 0.25), 0.28, 0.5,
-                            facecolor=col, edgecolor="white",
-                            clip_on=False))
-    axA.text(0.38 + k * 1.35, ng + 0.5, lab, va="center", fontsize=5.3,
-             clip_on=False)
+    y = 0.82 - k * 0.26
+    axLg.add_patch(Rectangle((0.0, y), 0.16, 0.14, facecolor=col,
+                             edgecolor="#999999", lw=0.5,
+                             transform=axLg.transAxes, clip_on=False))
+    axLg.text(0.22, y + 0.07, lab, va="center", fontsize=6.5,
+              transform=axLg.transAxes)
 
 # ---------- Panels B & C: confirmation trees ----------
 OKABE = {"aethiopicum": "#0072B2", "anguivi": "#009E73",
@@ -112,31 +119,33 @@ def draw_tree(ax, nwk_path, title, subtitle):
     for t in terms:
         sp = sp_of(t.name)
         x, y = xo[id(t)], yo[id(t)]
-        ax.plot(x, y, "o", markersize=3.2, color=OKABE[sp],
+        ax.plot(x, y, "o", markersize=4.0, color=OKABE[sp],
                 markeredgecolor="black", markeredgewidth=0.3, zorder=5)
         lab = "tomato GAME ref" if sp == "REF" else t.name.split("__")[1]
-        ax.text(x + xmax * 0.02, y, lab, va="center", fontsize=4.2,
+        ax.text(x + xmax * 0.02, y, lab, va="center", fontsize=5.6,
                 fontstyle="italic" if sp == "REF" else "normal")
     ax.set_xlim(-xmax * 0.02, xmax * 1.5)
     ax.set_ylim(0.3, len(terms) + 0.7)
     ax.set_yticks([]); ax.set_xticks([])
     for s in ax.spines.values():
         s.set_visible(False)
-    ax.set_title(title, loc="left", fontweight="bold", fontsize=8)
-    ax.text(0, len(terms) + 0.5, subtitle, fontsize=5.2, color="#555555",
+    ax.set_title(title, loc="left", fontweight="bold", fontsize=8.5)
+    ax.text(0, len(terms) + 0.5, subtitle, fontsize=6.5, color="#555555",
             va="bottom")
 
-axB = fig.add_axes([0.71, 0.55, 0.27, 0.40])
+axB = fig.add_axes([0.62, 0.60, 0.35, 0.33])
 draw_tree(axB, PULL / "game/confirm/OG0000319_GAME4.treefile",
-          "B  GAME4 orthogroup (P450)",
+          "GAME4 orthogroup (P450)",
           "true ortholog 1:1:1:1; extra copies = neighbouring P450s")
-axC = fig.add_axes([0.09, 0.06, 0.42, 0.40])
+fig.text(0.55, 0.955, "B", **PANEL_KW)
+axC = fig.add_axes([0.15, 0.10, 0.50, 0.38])
 draw_tree(axC, PULL / "game/confirm/OG0000500_SGT1.treefile",
-          "C  SGT1 orthogroup (sterol GT)",
+          "SGT1 orthogroup (sterol GT)",
           "tandem expansion to 5 copies in aethiopicum + anguivi")
+fig.text(0.04, 0.52, "C", **PANEL_KW)
 
 # species colour key (shared)
-axK = fig.add_axes([0.60, 0.08, 0.36, 0.30]); axK.axis("off")
+axK = fig.add_axes([0.70, 0.12, 0.26, 0.30]); axK.axis("off")
 for k, sp in enumerate(SPECIES):
     axK.plot(0.05, 0.8 - k * 0.16, "o", markersize=5, color=OKABE[sp],
              markeredgecolor="black", markeredgewidth=0.3, transform=axK.transAxes)

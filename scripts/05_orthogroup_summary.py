@@ -11,6 +11,9 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
+# panel-letter styling (global rule: bold, uppercase, 11 pt)
+PANEL_KW = dict(fontsize=11, fontweight="bold", va="top", ha="right")
+
 ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
 plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
 RES = Path(sorted(glob.glob(str(ROOT / "data/orthofinder_out/Results_*")))[-1])
@@ -72,7 +75,8 @@ axA.set_yticks(range(len(part))[::-1]); axA.set_yticklabels(part.index)
 for i, v in zip(range(len(part))[::-1], part.values):
     axA.text(v + part.max() * 0.01, i, f"{v:,}", va="center", fontsize=5.5)
 axA.set_xlabel("Orthogroups"); axA.set_xlim(0, part.max() * 1.18)
-axA.set_title("a  Orthogroup partition", loc="left", fontweight="bold")
+axA.set_title("Orthogroup partition", loc="left", fontweight="bold")
+axA.text(-0.05, 1.12, "A", transform=axA.transAxes, **PANEL_KW)
 
 # (b) genes assigned vs unassigned per species
 axB = fig.add_subplot(gs[0, 1])
@@ -85,8 +89,13 @@ axB.bar(x, [unassigned[s] for s in SPECIES], bottom=[assigned[s] for s in SPECIE
         color="#DDDDDD", edgecolor="black", linewidth=0.4, label="unassigned")
 axB.set_xticks(list(x)); axB.set_xticklabels([ITAL[s] for s in SPECIES],
         rotation=30, ha="right", style="italic")
-axB.set_ylabel("Genes"); axB.legend(loc="lower right", fontsize=5)
-axB.set_title("b  Gene assignment", loc="left", fontweight="bold")
+# headroom above the tallest stack so the legend clears the bars
+_tot = [int(assigned[s]) + int(unassigned[s]) for s in SPECIES]
+axB.set_ylim(0, max(_tot) * 1.22)
+axB.set_ylabel("Genes")
+axB.legend(loc="upper right", fontsize=5, frameon=False)
+axB.set_title("Gene assignment", loc="left", fontweight="bold")
+axB.text(-0.05, 1.12, "B", transform=axB.transAxes, **PANEL_KW)
 
 for ext in ("pdf", "png", "tiff"):
     fig.savefig(FIG / f"Fig2_orthogroup_summary.{ext}", dpi=600)
@@ -101,7 +110,8 @@ try:
     UpSet(data, subset_size="count", show_counts=True, sort_by="cardinality",
           facecolor="#0072B2").plot(fig=fig2)
     fig2.suptitle("Shared orthogroups across the four annotated genomes",
-                  x=0.02, ha="left", fontweight="bold", fontsize=8)
+                  x=0.045, ha="left", fontweight="bold", fontsize=8)
+    fig2.text(0.006, 0.985, "C", fontsize=11, fontweight="bold", va="top", ha="left")
     for ext in ("pdf", "png", "tiff"):
         fig2.savefig(FIG / f"Fig2c_orthogroup_upset.{ext}", dpi=600)
     print("wrote Fig2c UpSet (pdf/png/tiff)")
