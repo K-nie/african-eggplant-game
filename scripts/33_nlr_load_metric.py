@@ -43,7 +43,7 @@ import numpy as np
 from scipy.stats import norm
 from Bio.Seq import Seq
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 VAR = ROOT / "results/cluster_pull/variants"
 # Path B: panel mapped to the annotated Saethiopicum (Solaet3 v1.5) assembly. Only the
 # VCF is pulled from the cluster; the reference, gene models, and the NLR gene-id list

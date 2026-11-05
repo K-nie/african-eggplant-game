@@ -1,0 +1,15 @@
+# Per-family lineage-specific coding substitutions (descriptive; §3.7 reduced).
+# aeth_branch_sub ~ 0 across families = coding conserved in the focal S. aethiopicum domesticate.
+# mac_branch_sub = independent S. macrocarpon-branch load. GAME4 recomputed on the TRUE chr10 ortholog,
+# tomato+potato-polarised (no S. torvum chr10 copy). No concentration-null test (dropped per plan).
+family	enzyme_class	gene_note	outgroup	aeth_branch_sub	mac_branch_sub	note
+GAME4	GAME	Solaet3_10g021600 (chr10)	tomato+potato	0	13	re-anchored; was chr8/torvum aeth0 mac14
+GAME1	GAME		S. torvum	0	6	
+GAME7	GAME		S. torvum	0	5	
+GAME2	GAME		S. torvum	0	4	
+GAME6	GAME		S. torvum	0	3	
+GAME18	GAME		none(3-taxon)	3	3	
+SGT3	sterol_GT(UGT80)		S. torvum	0	3	
+GAME11	GAME		S. torvum	0	1	
+SGT1	sterol_GT(UGT80)		S. torvum	0	1	
+SGT2	sterol_GT(UGT80)		S. torvum	1	0	

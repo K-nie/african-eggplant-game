@@ -1,4 +1,5 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Paper 1 structural-consequence Stage 2: score each macrocarpon-branch substitution
 # on the WT scaffold of one lead GAME enzyme with TWO independent, MSA-free,
 # structure-based predictors so no single method's bias drives the call:
@@ -20,9 +21,9 @@
 #         pmpnn_destab, both_destab)
 set -euo pipefail
 FAM=${1:?usage: game_ddg.sh FAM}
-B=/home/glbrc.org/narhmadey/projects/eggplant
-TMPNN=/home/glbrc.org/narhmadey/tools/ThermoMPNN
-PY=/home/glbrc.org/narhmadey/envs/ddg/bin/python
+B=$PROJECT_DIR
+TMPNN=$HOME/tools/ThermoMPNN
+PY=$HOME/envs/ddg/bin/python
 
 FOLD=$B/game/ddg/fold/${FAM}
 MUT=$B/game/ddg/leadenz/${FAM}.mutations.txt

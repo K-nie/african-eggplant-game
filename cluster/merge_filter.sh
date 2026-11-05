@@ -1,9 +1,10 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Gather per-chromosome VCFs -> concat -> biallelic-SNP filter. Thresholds are
 # deliberately mild here; refine (depth, MAF, HWE) downstream per analysis.
 set -euo pipefail
-B=/home/glbrc.org/narhmadey/projects/eggplant
-BCF=/home/glbrc.org/narhmadey/.conda/envs/nordic_barley_phylo/bin/bcftools
+B=$PROJECT_DIR
+BCF=$HOME/.conda/envs/nordic_barley_phylo/bin/bcftools
 OUT=$B/data/vcf
 
 ls "$OUT"/*.vcf.gz | grep -vE 'reseq\.' | sort -V > "$B/config/vcf_parts.txt"

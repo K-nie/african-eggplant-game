@@ -1,0 +1,16 @@
+# Protein features for Table 3: length, Pfam domains (--cut_ga vs Pfam-A), family-defining domain + %HMM coverage, intact call, full domain architecture.
+# Family split is clean at the Pfam level: p450 (CYP) | DIOX_N+2OG-FeII_Oxy (2OGD) | UDPGT+Glyco_transf_N (UGT family-1, the GAME glycoalkaloid GTs) | Glyco_transf_28+EryCIII-like_C (sterol GTs SGT1/2/3).
+# The chr8 GAME4 copy carries an intact p450 domain (same coverage as chr10), i.e. not detectably expressed but structurally intact.
+gene	protein_id	length_aa	chrom	assigned_family	family_domain_coverage	domain_complete	domain_architecture
+GAME1	Solaet3_07g025830	554	chr7	UGT family-1 (UDP-glycosyltransferase, PF00201)	UDPGT 64%	yes	UDPGT(cov=64%,ali107-459)
+GAME2	Solaet3_07g025770	502	chr7	UGT family-1 (UDP-glycosyltransferase, PF00201)	UDPGT 21%	yes	UDPGT(cov=21%,ali293-415); Glyco_transf_N(cov=97%,ali14-251)
+GAME4_chr10	Solaet3_10g021600	482	chr10	CYP (cytochrome P450)	p450 96%	yes	p450(cov=96%,ali44-465)
+GAME4_chr8_copy	Solaet3_08g005700	488	chr8	CYP (cytochrome P450)	p450 96%	yes	p450(cov=96%,ali44-465)
+GAME6	Solaet3_07g025820	516	chr7	CYP (cytochrome P450)	p450 93%	yes	p450(cov=93%,ali82-504)
+GAME7	Solaet3_07g036450	518	chr7	CYP (cytochrome P450)	p450 89%	yes	p450(cov=89%,ali90-495)
+GAME11	Solaet3_07g025790	341	chr7	2OGD (2-oxoglutarate/Fe(II) dioxygenase)	DIOX_N 92%	yes	DIOX_N(cov=92%,ali37-151); 2OG-FeII_Oxy(cov=97%,ali196-291)
+GAME17	Solaet3_07g008740	466	chr7	UGT family-1 (UDP-glycosyltransferase, PF00201)	UDPGT 21%	yes	Glyco_transf_N(cov=100%,ali23-243); UDPGT(cov=21%,ali266-392)
+GAME18	Solaet3_12g007260	468	chr12	UGT family-1 (UDP-glycosyltransferase, PF00201)	UDPGT 24%	yes	UDPGT(cov=24%,ali265-400); Glyco_transf_N(cov=91%,ali32-232)
+SGT1	Solaet3_06g003210	624	chr6	sterol GT (Glyco_transf_28 / UGT80 type)	Glyco_transf_28 99%	yes	Glyco_transf_28(cov=99%,ali183-326); EryCIII-like_C(cov=69%,ali483-582)
+SGT2	Solaet3_09g014820	624	chr9	sterol GT (Glyco_transf_28 / UGT80 type)	Glyco_transf_28 99%	yes	Glyco_transf_28(cov=99%,ali183-326); EryCIII-like_C(cov=70%,ali483-583)
+SGT3	Solaet3_11g011340	670	chr11	sterol GT (Glyco_transf_28 / UGT80 type)	Glyco_transf_28 99%	yes	Glyco_transf_28(cov=99%,ali218-361); EryCIII-like_C(cov=61%,ali513-601); UDPGT(cov=32%,ali457-615)

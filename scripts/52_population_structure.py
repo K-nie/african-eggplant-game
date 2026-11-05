@@ -27,7 +27,7 @@ import subprocess, csv
 from pathlib import Path
 import numpy as np
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 BCFTOOLS = Path.home() / "miniconda3/envs/eggplant-phase1/bin/bcftools"
 VCF = ROOT / "results/cluster_pull/variants/reseq.thinned_maf05_10kb.vcf.gz"
 GROUPS = ROOT / "config/reseq_sample_groups.tsv"
@@ -172,7 +172,7 @@ def make_figure(samples, groups, pcs, var_expl, G, fst_gs, fst_ga, fst_sa):
     style = ROOT / "config/eggplant_pub.mplstyle"
     if style.exists():
         plt.style.use(str(style))
-    plt.rcParams["font.family"] = "sans-serif"
+    plt.rcParams["font.family"] = "serif"  # Paper 1: Times New Roman (set by the shared mplstyle)
 
     colour = {"gilo": "#D55E00", "shum": "#0072B2", "anguivi": "#009E73"}
     label = {"gilo": "Gilo (fruit)", "shum": "Shum (leaf)", "anguivi": "anguivi (wild)"}
@@ -186,7 +186,7 @@ def make_figure(samples, groups, pcs, var_expl, G, fst_gs, fst_ga, fst_sa):
     axA.set_xlabel(f"PC1 ({100*var_expl[0]:.1f}%)")
     axA.set_ylabel(f"PC2 ({100*var_expl[1]:.1f}%)")
     axA.legend(fontsize=7, frameon=False, loc="best")
-    axA.text(-0.02, 1.02, "A", transform=axA.transAxes,
+    axA.text(-0.02, 1.02, "a", transform=axA.transAxes,
              fontweight="bold", fontsize=11, va="bottom", ha="right")
 
     # kinship heatmap ordered gilo, shum, anguivi
@@ -205,7 +205,7 @@ def make_figure(samples, groups, pcs, var_expl, G, fst_gs, fst_ga, fst_sa):
     axB.set_yticks([b1 / 2, (b1 + b2) / 2, (b2 + len(order)) / 2])
     axB.set_yticklabels(["Gilo", "Shum", "wild"], fontsize=8)
     fig.colorbar(im, ax=axB, fraction=0.046, pad=0.04, label="VanRaden kinship")
-    axB.text(-0.02, 1.02, "B", transform=axB.transAxes,
+    axB.text(-0.02, 1.02, "b", transform=axB.transAxes,
              fontweight="bold", fontsize=11, va="bottom", ha="right")
 
     fig.tight_layout()

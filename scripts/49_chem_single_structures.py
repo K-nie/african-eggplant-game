@@ -24,7 +24,7 @@ from rdkit import Chem
 from rdkit.Chem import AllChem
 from rdkit.Chem.Draw import rdMolDraw2D
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 CHEM = ROOT / "results/source_data/chem/sga_metabolites.tsv"
 OUT = ROOT / "results/figures/chem_structures"
 

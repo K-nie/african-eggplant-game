@@ -1,10 +1,11 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Split an ENA single-file paired run (mate blocks R1.. then R2.., headers tagged
 # /1 and /2) into synchronized _1/_2 fastq.gz for uniform downstream mapping.
 # One streaming pass; routes each 4-line record to R1 or R2 by mate tag.
 set -euo pipefail
 RUN="${1:?usage: split_single.sh <run>}"
-B=/home/glbrc.org/narhmadey/projects/eggplant
+B=$PROJECT_DIR
 D=$B/data/resequencing/$RUN
 SRC=$D/${RUN}.fastq.gz
 R1=$D/${RUN}_1.fastq.gz

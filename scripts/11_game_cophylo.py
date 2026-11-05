@@ -22,7 +22,7 @@ import matplotlib.pyplot as plt
 from Bio import Phylo
 from io import StringIO
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
 FAM = ROOT / "results" / "cluster_pull" / "game" / "family"
 OUT = ROOT / "results" / "game_cophylo"

@@ -1,4 +1,5 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Identify which Y11 genes are NLRs, so the load pipeline (scripts/33_nlr_load_metric.py)
 # can split NLR vs control on the Y11-mapped resequencing panel. The assembly-space
 # NLR scan (cluster/nlr_scan.sh) lives in Saethiopicum/Sanguivi/... coordinates and
@@ -13,10 +14,10 @@
 # pull script fetches and script 33 reads) and nlr/out/Y11_nlr_genes.tsv (class +
 # transcript provenance).
 set -euo pipefail
-B=/home/glbrc.org/narhmadey/projects/eggplant
-HMMSEARCH=/home/glbrc.org/narhmadey/.conda/envs/myconote/bin/hmmsearch
-PY=/home/glbrc.org/narhmadey/.conda/envs/phylo_env/bin/python
-GFFREAD="${GFFREAD:-/home/glbrc.org/narhmadey/.conda/envs/myconote/bin/gffread}"
+B=$PROJECT_DIR
+HMMSEARCH=$HOME/.conda/envs/myconote/bin/hmmsearch
+PY=$HOME/.conda/envs/phylo_env/bin/python
+GFFREAD="${GFFREAD:-$HOME/.conda/envs/myconote/bin/gffread}"
 HMM=$B/nlr/hmm
 G=$B/data/genomes
 OUT=$B/nlr/out; mkdir -p "$OUT"

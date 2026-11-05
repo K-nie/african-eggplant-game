@@ -24,10 +24,10 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
 
-# panel-letter styling (Paper 1 rule: bold, uppercase, 11 pt)
+# panel-letter styling (Paper 1 rule: bold, lowercase, 11 pt)
 PANEL_KW = dict(fontsize=11, fontweight="bold", va="top", ha="left")
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
 PC = ROOT / "results" / "game_phylocorrect"
 FIG = ROOT / "results" / "figures"
@@ -99,7 +99,8 @@ def event_label(child):
     for _, r in sub.iterrows():
         sign = "+" if r["delta"] > 0 else "−"
         amb = "*" if r["ambiguous"] else ""
-        parts.append(f"{r['gene']} {sign}{abs(int(r['delta']))}{amb}")
+        gname = "SGT1 (sterol GT)" if r["gene"] == "SGT1" else r["gene"]
+        parts.append(f"{gname} {sign}{abs(int(r['delta']))}{amb}")
     return "\n".join(parts)
 
 EV_COL = {"N2": "#D55E00"}  # shared ancestral branch events in the highlight colour
@@ -116,14 +117,16 @@ for child, (p, c) in BRANCH.items():
              bbox=dict(boxstyle="round,pad=0.18", fc="white",
                        ec=col, lw=0.8, alpha=0.95))
 
+# This italic line is an in-panel explanatory annotation on the highlighted
+# branch, not a figure title, so it stays. The "Copy-number events mapped by
+# parsimony" set_title was a baked-in title and moves to the caption.
 axA.text(2.0, -0.5, "shared ancestral gains predate domestication",
          ha="center", va="top", fontsize=5.8, style="italic", color="#D55E00")
-axA.set_title("Copy-number events mapped by parsimony", loc="left", fontweight="bold")
-axA.text(-0.10, 1.10, "A", transform=axA.transAxes, **PANEL_KW)
+axA.text(-0.10, 1.10, "a", transform=axA.transAxes, **PANEL_KW)
 
 # ---------- Panel B: copy-number heatmap (departure families) ----------
 axB = fig.add_subplot(gs[0, 1])
-DEP = ["GAME2", "GAME6", "GAME17", "GAME18", "SGT1"]
+DEP = ["GAME2", "GAME6", "GAME17", "GAME18", "GAME4", "SGT1"]
 TIPS_ORD = ["torvum", "macrocarpon", "anguivi", "aethiopicum"]  # top->bottom
 mat = anc.set_index("gene").loc[DEP, TIPS_ORD].astype(int)
 M = mat.values.T  # rows=tips, cols=genes
@@ -137,16 +140,32 @@ for i in range(M.shape[0]):
         v = M[i, j]
         axB.text(j, i, str(v), ha="center", va="center", fontsize=6.5,
                  color="white" if v >= 3 else "#222222")
-axB.set_title("Gene copies per genome", loc="left", fontweight="bold")
-axB.text(-0.28, 1.10, "B", transform=axB.transAxes, **PANEL_KW)
+# divider + group labels: SGT1 (last column) is a UGT80 sterol glucosyltransferase, not a GAME gene.
+_sgt_col = DEP.index("SGT1")
+axB.axvline(_sgt_col - 0.5, color="#333333", lw=1.1, zorder=5)
+axB.text((_sgt_col - 1) / 2.0, -0.72, "GAME genes", ha="center", va="bottom",
+         fontsize=6.0, fontweight="bold", color="#333333")
+axB.text(_sgt_col, -0.72, "sterol GT", ha="center", va="bottom",
+         fontsize=6.0, fontweight="bold", color="#D55E00")
+axB.set_ylim(M.shape[0] - 0.5, -1.05)  # headroom for the group labels; keep top->bottom order
+# Panel title dropped -> caption; the gene x-ticks, tip y-labels and colourbar
+# already name what each cell is.
+axB.text(-0.28, 1.10, "b", transform=axB.transAxes, **PANEL_KW)
 cb = fig.colorbar(im, ax=axB, fraction=0.046, pad=0.04)
 cb.set_label("copies", fontsize=6.5); cb.ax.tick_params(labelsize=6)
 
-fig.text(0.01, 0.015, "* branch assignment ambiguous under parsimony (root state unresolved). "
-         "GAME4 treated as single-copy (orthogroup inflated by neighbouring P450s).",
-         fontsize=5.2, color="#555555", ha="left")
+# Footnote wrapped to three short lines kept under panel a (left region), clear of panel b's
+# rotated gene labels (which the tight_layout rect lifts into the reserved bottom band).
+fig.text(0.01, 0.012,
+         "* branch assignment ambiguous under parsimony (root state unresolved).\n"
+         "   GAME4 = 1:1:1:0 (true chr10 ortholog in S. aethiopicum/anguivi/macrocarpon,\n"
+         "   absent in S. torvum); as with GAME18, the torvum-branch gain/loss is ambiguous.",
+         fontsize=5.2, color="#555555", ha="left", va="bottom", linespacing=1.35)
 
-fig.tight_layout(rect=(0, 0.03, 1, 1))
+fig.tight_layout(rect=(0, 0.14, 1, 1))
 for ext in ("pdf", "png", "tiff"):
     fig.savefig(FIG / f"Fig_P1_game_copynumber_phylo.{ext}", dpi=600)
-print("wrote Fig_P1_game_copynumber_phylo (pdf/png/tiff)")
+# staged copy for the manuscript upload folder
+DELIV = ROOT / "docs" / "manuscript" / "manuscript_pass_tables"
+fig.savefig(DELIV / "FigS10_sankoff_copynumber.png", dpi=600)
+print("wrote Fig_P1_game_copynumber_phylo (pdf/png/tiff) + FigS10_sankoff_copynumber.png")

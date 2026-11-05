@@ -1,0 +1,20 @@
+# S6 Dataset. Per-family RELAX and BUSTED coding-selection results (chr10-corrected GAME4).
+# Source analysis: scripts/19 + HyPhy RELAX/BUSTED (per family, 4-taxon).
+# Columns:
+#   family — GAME/SGT family
+#   relax_p — RELAX p-value (relaxation/intensification)
+#   relax_q_BH — RELAX Benjamini-Hochberg q
+#   relax_k — RELAX selection-intensity parameter K
+#   busted_p — BUSTED p-value (episodic diversifying selection)
+#   busted_q_BH — BUSTED BH q
+family	relax_p	relax_q_BH	relax_k	busted_p	busted_q_BH
+GAME1	0.5214	0.9402	1.77	0.4728	0.5
+GAME11	0.1951	0.9402	0	0.5	0.5
+GAME18	1	1	1	0.5	0.5
+GAME2	0.8461	0.9402	0	0.5	0.5
+GAME4	0.5197	0.9402	0.564	0.1743	0.5
+GAME6	0.6463	0.9402	0.409	0.3546	0.5
+GAME7	0.7032	0.9402	1.32	0.1027	0.5
+SGT1	0.2155	0.9402	19.8	0.4922	0.5
+SGT2	0.7967	0.9402	1.25	0.4825	0.5
+SGT3	0.3146	0.9402	2.04	0.5	0.5

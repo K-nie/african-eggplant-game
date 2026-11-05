@@ -38,7 +38,7 @@ from pathlib import Path
 import numpy as np
 from scipy.stats import false_discovery_control, binom
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 BCFTOOLS = Path.home() / "miniconda3/envs/eggplant-phase1/bin/bcftools"
 VCF = ROOT / "results/cluster_pull/variants/reseq.snps.filtered.vcf.gz"
 GROUPS = ROOT / "config/reseq_sample_groups.tsv"
@@ -145,6 +145,19 @@ def matched_fst_null(idx, samples, genes, rng):
     ps, ns = pop_freqs(gts, idx["shum"])
     ok = (ng >= 2 * len(idx["gilo"]) * MIN_CALLED) & \
          (ns >= 2 * len(idx["shum"]) * MIN_CALLED)
+    # QC exclusion (reviewer pass, 2026-11-03): drop locus SNPs failing per-SNP QC
+    # (scripts/60). Fail positions lie only within the 11 loci, so the genome-wide
+    # matched-null background windows below are unaffected.
+    _qcf = ROOT / "results/source_data/organ_qc_fail_positions.tsv"
+    if _qcf.exists():
+        _fail = set()
+        for _ln in _qcf.read_text().splitlines():
+            if _ln.strip():
+                _c, _p = _ln.split("\t"); _fail.add((_c, int(_p)))
+        _qc_ok = np.array([(chroms[i], int(poss[i])) not in _fail
+                           for i in range(len(poss))])
+        print(f"QC: excluded {int((ok & ~_qc_ok).sum())} locus SNPs failing per-SNP QC")
+        ok = ok & _qc_ok
     num_gs, den_gs = fst_persite(pg, ng, ps, ns)
 
     obs = {}
@@ -315,11 +328,14 @@ def make_figure(fst_rows, burden):
     style = ROOT / "config/eggplant_pub.mplstyle"
     if style.exists():
         plt.style.use(str(style))
-    plt.rcParams["font.family"] = "sans-serif"
+    plt.rcParams["font.family"] = "serif"  # Paper 1: Times New Roman (set by the shared mplstyle)
 
-    fig, (axA, axB) = plt.subplots(1, 2, figsize=(7.4, 4.0))
+    # Reviewer pass (2026-11-03): S6 is now a SINGLE panel — the SNP-count-matched F_ST
+    # null. The former coding-burden panel is dropped (the length/rate-aware concentration
+    # nulls were removed from §3.7; the macrocarpon counts are reported descriptively only).
+    fig, axA = plt.subplots(1, 1, figsize=(4.2, 4.0))
 
-    # panel A: observed gene F_ST vs matched-null 95th percentile
+    # observed gene F_ST vs matched-null 95th percentile
     tested = [r for r in fst_rows if r.get("n_snp", 0) > 0 and
               np.isfinite(r.get("emp_p_matched", np.nan))]
     tested = sorted(tested, key=lambda r: r["gene_fst_gs"])
@@ -334,19 +350,6 @@ def make_figure(fst_rows, burden):
     axA.set_yticks(yy); axA.set_yticklabels(labs)
     axA.set_xlabel("gene F_ST (Gilo, Shum)")
     axA.legend(fontsize=7, loc="lower right", frameon=False)
-    axA.text(-0.02, 1.02, "A", transform=axA.transAxes,
-             fontweight="bold", fontsize=11, va="bottom", ha="right")
-
-    # panel B: coding-burden observed vs expected-by-length
-    fams = burden["fams"]; xb = np.arange(len(fams))
-    axB.bar(xb - 0.2, burden["obs"], width=0.4, color="#D55E00", label="observed")
-    axB.bar(xb + 0.2, burden["exp"], width=0.4, color="0.7",
-            label="expected (prop. to protein length)")
-    axB.set_xticks(xb); axB.set_xticklabels(fams, rotation=45, ha="right", fontsize=7)
-    axB.set_ylabel("macrocarpon-branch substitutions")
-    axB.legend(fontsize=7, frameon=False)
-    axB.text(-0.02, 1.02, "B", transform=axB.transAxes,
-             fontweight="bold", fontsize=11, va="bottom", ha="right")
 
     fig.tight_layout()
     for ext in ("pdf", "png"):

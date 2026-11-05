@@ -15,7 +15,7 @@ aggregate enrichment has no subfamily texture worth elevating.
 from pathlib import Path
 import csv, glob, re
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 OF = Path(sorted(glob.glob(str(ROOT / "data/orthofinder_out/Results_*")))[-1])
 NLR = ROOT / "results/cluster_pull/nlr/out/nlr_genes.tsv"
 TAB = ROOT / "results/tables"

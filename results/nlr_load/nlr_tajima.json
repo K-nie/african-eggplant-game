@@ -1,0 +1,67 @@
+{
+  "NLR_N": {
+    "S": 13862,
+    "pi": 2673.9705980525023,
+    "theta_w": 2661.0006420667896,
+    "pi_per_site": 0.19289933617461422,
+    "theta_w_per_site": 0.1919636879286387,
+    "D": 0.016609570266481983,
+    "n_eff": 103,
+    "mean_nc": 103.4681864088876,
+    "var": 609761.7980513517,
+    "n_sites_total": 13895,
+    "n_sites_dropped": 33
+  },
+  "NLR_S": {
+    "S": 5048,
+    "pi": 967.8370986815909,
+    "theta_w": 968.7074692037787,
+    "pi_per_site": 0.1917268420526131,
+    "theta_w_per_site": 0.19189926093577234,
+    "D": -0.0030623378346868874,
+    "n_eff": 104,
+    "mean_nc": 103.6351030110935,
+    "var": 80779.683580177,
+    "n_sites_total": 5060,
+    "n_sites_dropped": 12
+  },
+  "control_N": {
+    "S": 24101,
+    "pi": 4925.223476354227,
+    "theta_w": 4605.945353838504,
+    "pi_per_site": 0.20435763978068244,
+    "theta_w_per_site": 0.19111013459352327,
+    "D": 0.23590677592263398,
+    "n_eff": 106,
+    "mean_nc": 105.78183477863989,
+    "var": 1831713.2687114754,
+    "n_sites_total": 24192,
+    "n_sites_dropped": 91
+  },
+  "control_S": {
+    "S": 12546,
+    "pi": 2645.281011418408,
+    "theta_w": 2396.003021520382,
+    "pi_per_site": 0.2108465655522404,
+    "theta_w_per_site": 0.1909774447250424,
+    "D": 0.35376799723355856,
+    "n_eff": 106,
+    "mean_nc": 106.14028375577874,
+    "var": 496513.18079217884,
+    "n_sites_total": 12581,
+    "n_sites_dropped": 35
+  },
+  "_meta": {
+    "tag": "all54",
+    "n_samples": 54,
+    "n_biallelic_snps_scanned": 15463578,
+    "n_coding_snps_in_sets": 55728,
+    "n_nlr_genes": 384,
+    "n_control_genes": 1715
+  },
+  "_published_reference": {
+    "rN_all54": 0.744839694455246,
+    "rC_all54": 0.5152400173895056,
+    "interpretation": "balancing/deep-genealogy predicts NLR D > control D and the shift visible at NLR-S; strongly negative NLR D would contradict the balancing reading"
+  }
+}

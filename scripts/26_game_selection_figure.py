@@ -5,12 +5,15 @@ Panel A  per-family RELAX + BUSTED (10 families) as -log10 p. The only marker
          past the alpha = 0.05 line is GAME4 BUSTED (p = 0.0125), and it fails
          BH-FDR (q = 0.12), so it is annotated as non-significant after correction.
 Panel B  the ortholog-clean per-subtree scan (11 subtrees) as -log10 p for RELAX
-         and BUSTED. aBSREL flagged three branches in total, all wild
-         S. macrocarpon and none on the domesticated tips -- stated in-panel,
-         because that per-branch null is the localisation BUSTED cannot give.
-Panel C  the global MG94xREV dN/dS contrast, domesticated (Test = aeth+ang) vs
-         wild (Reference = mac+tor); both sit far below the omega = 1 neutrality
-         line, i.e. strong purifying selection in both lineages.
+         and BUSTED. aBSREL (foreground-free) flagged three branches in total,
+         all on S. macrocarpon -- which under the corrected 2026-10-09 foreground
+         is a DOMESTICATED tip, so the per-branch episodic-selection localisation
+         now falls on a domesticate (GAME1_sub01, GAME4_sub01, GAME6_sub01).
+Panel C  per-branch MG94xREV dN/dS (GAME families only), MLE + 95% likelihood-profile
+         CI: S. torvum (wild), S. macrocarpon, and S. macrocarpon with GAME4 excluded.
+         The S. aethiopicum and S. anguivi terminal branches carry ~0 substitutions, so
+         omega is not estimable (noted in-panel). All estimable branches sit well below
+         omega = 1. (Replaces the earlier pooled domesticated-vs-wild bars, 2026-11-03.)
 Values are read straight from perfamily_selection_summary.tsv,
 subtree_selection_summary.tsv and pathway.RELAX.json -- no hand-entered numbers.
 """
@@ -21,7 +24,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
 PW = ROOT / "results" / "game_selection" / "_pathway"
 FIG = ROOT / "results" / "figures"
@@ -55,6 +58,19 @@ mg = json.load(open(PW / "pathway.RELAX.json"))["fits"][
 dnds_test = mg["non-synonymous/synonymous rate ratio for *Test*"][0][0]
 dnds_ref = mg["non-synonymous/synonymous rate ratio for *Reference*"][0][0]
 
+# per-branch MG94xREV dN/dS (FitMG94.bf local fit, GAME families only) for panel C.
+# Replaces the old pooled domesticated-vs-wild bars (which no longer match the per-branch text).
+PWG = ROOT / "results" / "game_selection" / "_pathway_GAMEonly"
+def _load_perbranch(path):
+    ba = json.load(open(path))["branch attributes"]["0"]
+    out = {}
+    for br, att in ba.items():
+        ci = att.get("Confidence Intervals", {})
+        out[br] = (ci.get("MLE"), ci.get("LB"), ci.get("UB"))
+    return out
+pb_all = _load_perbranch(PWG / "GAMEonly.FitMG94.local.json")
+pb_no4 = _load_perbranch(PWG / "GAMEnoGAME4.FitMG94.local.json")
+
 FAM_ORDER = ["GAME1", "GAME2", "GAME4", "GAME6", "GAME7",
              "GAME11", "GAME18", "SGT1", "SGT2", "SGT3"]
 perfam.sort(key=lambda r: FAM_ORDER.index(r["family"]))
@@ -71,9 +87,17 @@ with open(SRC / "Fig10_selection_summary.csv", "w", newline="") as fh:
     for r in subt:
         w.writerow(["subtree", r["subtree"], r["relax_p"], r["relax_k"],
                     r["busted_p"], "", r["absrel_positive"], r["absrel_dom_hits"]])
-    w.writerow(["global_dnds", "Test_domesticated", "", "", "", "", "", ""])
-    w.writerow(["global_dnds", "aeth+ang", f"{dnds_test:.4f}", "", "", "", "", ""])
-    w.writerow(["global_dnds", "mac+tor", f"{dnds_ref:.4f}", "", "", "", "", ""])
+    w.writerow(["perbranch_dnds", "header: unit = mle (LB-UB)", "", "", "", "", "", ""])
+    for lab, d in (("torvum_GAMEonly", pb_all["torvum"]),
+                   ("macrocarpon_GAMEonly", pb_all["macrocarpon"]),
+                   ("macrocarpon_noGAME4", pb_no4["macrocarpon"]),
+                   ("aethiopicum_GAMEonly", pb_all["aethiopicum"]),
+                   ("anguivi_GAMEonly", pb_all["anguivi"])):
+        m, lb, ub = d
+        w.writerow(["perbranch_dnds", lab,
+                    ("not_estimable" if (m is None or m == 0 or m > 50) else f"{m:.4f}"),
+                    ("" if lb is None else f"{lb:.4f}"),
+                    ("" if ub is None else f"{ub:.4f}"), "", "", ""])
 
 # ---------- figure ----------
 fig = plt.figure(figsize=(7.4, 5.4))
@@ -82,8 +106,11 @@ axB = fig.add_axes([0.16, 0.10, 0.52, 0.38])
 axC = fig.add_axes([0.80, 0.10, 0.165, 0.83])
 OFF = 0.16   # vertical split of the two tests within a row
 
-# panel-letter styling (global rule: bold, uppercase, 11 pt)
+# panel-letter styling (global rule: lowercase bold, top-left, 11 pt)
 PANEL_KW = dict(fontsize=11, fontweight="bold", va="top", ha="left")
+
+
+XMAX = 2.15   # x-axis cap; points past this are a boundary-k blow-up (clamped + flagged)
 
 
 def dot_panel(ax, rows, labels, get_relax, get_busted, title):
@@ -91,11 +118,16 @@ def dot_panel(ax, rows, labels, get_relax, get_busted, title):
     ys = list(range(n))[::-1]                # first row at top
     for y, r in zip(ys, rows):
         rp, bp = get_relax(r), get_busted(r)
-        ax.plot([0, max(nlp(rp), nlp(bp), NLA + 0.3)], [y, y],
+        xr, xb = nlp(rp), nlp(bp)
+        ax.plot([0, max(min(xr, XMAX), min(xb, XMAX), NLA + 0.3)], [y, y],
                 color="#E8E8E8", lw=0.8, zorder=0)
-        ax.scatter(nlp(rp), y + OFF, s=34, color=C_RELAX, zorder=3,
+        # points past XMAX are drawn clamped at the edge with a '>' to mark
+        # them off-scale (an unstable boundary-k blow-up, not a reliable hit).
+        ax.scatter(min(xr, XMAX), y + OFF, s=34, color=C_RELAX, zorder=3,
+                   marker=(">" if xr > XMAX else "o"),
                    edgecolor="white", linewidth=0.5)
-        ax.scatter(nlp(bp), y - OFF, s=34, color=C_BUSTED, zorder=3,
+        ax.scatter(min(xb, XMAX), y - OFF, s=34, color=C_BUSTED, zorder=3,
+                   marker=(">" if xb > XMAX else "o"),
                    edgecolor="white", linewidth=0.5)
     ax.axvline(NLA, color="#B22222", ls="--", lw=1.0, zorder=1)
     ax.text(NLA, n - 0.35, "  p = 0.05", color="#B22222", fontsize=6.5,
@@ -103,12 +135,13 @@ def dot_panel(ax, rows, labels, get_relax, get_busted, title):
     ax.set_yticks(ys)
     ax.set_yticklabels(labels, fontsize=7.5)
     ax.set_ylim(-0.7, n - 0.3)
-    ax.set_xlim(-0.05, 2.15)
+    ax.set_xlim(-0.05, XMAX)
     ax.set_xlabel(r"$-\log_{10}\,p$", fontsize=8)
     ax.tick_params(axis="x", labelsize=6.8)
     for s in ("right", "top"):
         ax.spines[s].set_visible(False)
-    ax.set_title(title, fontsize=9, fontweight="bold", loc="left")
+    # No in-panel title (global rule: the caption carries the title; only the
+    # bold panel letter labels the panel). `title` arg retained but unused.
     return ys
 
 
@@ -116,7 +149,7 @@ def dot_panel(ax, rows, labels, get_relax, get_busted, title):
 ysA = dot_panel(axA, perfam, [r["family"] for r in perfam],
                 lambda r: r["relax_p"], lambda r: r["busted_p"],
                 "Per-family battery (RELAX + BUSTED)")
-fig.text(0.05, 0.965, "A", **PANEL_KW)
+fig.text(0.05, 0.965, "a", **PANEL_KW)
 # annotate the one nominal hit: GAME4 BUSTED
 g4 = next(r for r in perfam if r["family"] == "GAME4")
 yg4 = ysA[[r["family"] for r in perfam].index("GAME4")]
@@ -126,30 +159,55 @@ axA.annotate(f"GAME4 BUSTED p = {float(g4['busted_p']):.3g}\nn.s. after FDR (q =
              arrowprops=dict(arrowstyle="->", lw=0.7, color="#888888"))
 
 # --- Panel B: subtree scan ---
-dot_panel(axB, subt, [r["subtree"].replace("_sub", " sub") for r in subt],
-          lambda r: r["relax_p"], lambda r: r["busted_p"],
-          "Ortholog subtree scan (RELAX + BUSTED + aBSREL)")
-fig.text(0.05, 0.485, "B", **PANEL_KW)
+# GAME4's three OG0000319 subtrees are paralog clades, not GAME4 copies: relabel them by
+# clade so the figure cannot be misread (sub01 = chr6 paralog, sub02 = chr8 paralog,
+# sub03 = the true chr10 GAME4). Other families keep their subNN labels.
+_GAME4_CLADE = {"GAME4_sub01": "GAME4 chr6-paralog", "GAME4_sub02": "GAME4 chr8-paralog",
+                "GAME4_sub03": "GAME4 (chr10)"}
+_sub_label = lambda s: _GAME4_CLADE.get(s, s.replace("_sub", " sub"))
+ysB = dot_panel(axB, subt, [_sub_label(r["subtree"]) for r in subt],
+                lambda r: r["relax_p"], lambda r: r["busted_p"],
+                "Ortholog subtree scan (RELAX + BUSTED + aBSREL)")
+fig.text(0.05, 0.485, "b", **PANEL_KW)
+# flag the one off-scale RELAX point: GAME6_sub01 k on the upper boundary, a
+# long-macrocarpon-paralog-branch blow-up (uninterpretable, not a reliable hit).
+_g6 = next((r for r in subt if r["subtree"] == "GAME6_sub01"), None)
+if _g6 is not None and nlp(_g6["relax_p"]) > XMAX:
+    yg6 = ysB[[r["subtree"] for r in subt].index("GAME6_sub01")]
+    axB.annotate(f"GAME6 sub01 RELAX p = {float(_g6['relax_p']):.1e}\n"
+                 f"k = {float(_g6['relax_k']):.3g} (boundary blow-up, off-scale)",
+                 xy=(XMAX, yg6 + OFF), xytext=(1.02, yg6 + 1.7),
+                 fontsize=6.0, color="#333333", ha="left", va="center",
+                 arrowprops=dict(arrowstyle="->", lw=0.7, color="#888888"))
 
-# --- Panel C: global dN/dS ---
-bars = [("domesticated\n(aeth+ang)", dnds_test, C_TEST),
-        ("wild\n(mac+tor)", dnds_ref, C_REF)]
-for i, (lab, val, col) in enumerate(bars):
-    axC.bar(i, val, width=0.62, color=col, edgecolor="white", zorder=3)
-    axC.text(i, val + 0.02, f"{val:.2f}", ha="center", va="bottom",
-             fontsize=8, fontweight="bold", color="#333333")
+# --- Panel C: per-branch dN/dS (GAME families only), MLE + 95% profile CI ---
+# torvum (wild) and macrocarpon, plus macrocarpon with GAME4 excluded; the aethiopicum
+# and anguivi terminal branches carry ~0 substitutions, so omega is not estimable.
+pc = [(r"$S.\ torvum$ (wild)",            pb_all["torvum"],      C_REF),
+      (r"$S.\ macrocarpon$",             pb_all["macrocarpon"], C_TEST),
+      (r"$S.\ macrocarpon$ $-$GAME4",    pb_no4["macrocarpon"], "#7FB3D5")]
+for i, (lab, (mle, lb, ub), col) in enumerate(pc):
+    axC.errorbar(i, mle, yerr=[[mle - lb], [ub - mle]], fmt="o", ms=6, color=col,
+                 ecolor=col, elinewidth=1.4, capsize=3, zorder=3)
+    axC.text(i + 0.14, mle, f"{mle:.2f}", ha="left", va="center",
+             fontsize=6.6, fontweight="bold", color="#333333")
 axC.axhline(1.0, color="#B22222", ls="--", lw=1.0)
-axC.text(0.5, 0.98, "neutrality  $\\omega=1$", color="#B22222", fontsize=6.3,
+axC.text(1.0, 1.0, "neutrality  $\\omega=1$", color="#B22222", fontsize=5.8,
          ha="center", va="top")
-axC.set_xticks([0, 1])
-axC.set_xticklabels([b[0] for b in bars], fontsize=6.8)
+axC.text(0.5, 0.70, r"$S.\ aethiopicum$, $S.\ anguivi$:" + "\nnot estimable\n($\\approx$0 substitutions)",
+         transform=axC.transAxes, ha="center", va="center", fontsize=5.4,
+         color="#555555", style="italic")
+axC.set_xticks(range(len(pc)))
+axC.set_xticklabels([p[0] for p in pc], fontsize=5.8, rotation=30, ha="right",
+                    rotation_mode="anchor")
+axC.set_xlim(-0.6, len(pc) - 0.4)
 axC.set_ylim(0, 1.12)
-axC.set_ylabel(r"global dN/dS ($\omega$)", fontsize=8)
+axC.set_ylabel(r"per-branch dN/dS ($\omega$), GAME only", fontsize=7.2)
 axC.tick_params(axis="y", labelsize=6.8)
 for s in ("right", "top"):
     axC.spines[s].set_visible(False)
-axC.set_title("Global dN/dS", fontsize=9, fontweight="bold", loc="left")
-fig.text(0.75, 0.965, "C", **PANEL_KW)
+# No in-panel title (global rule): caption carries the title, panel letter labels it.
+fig.text(0.75, 0.965, "c", **PANEL_KW)
 
 # --- shared legend for the dot panels ---
 handles = [Line2D([0], [0], marker="o", color="w", markerfacecolor=C_RELAX,
@@ -163,5 +221,6 @@ for ext, kw in (("pdf", {}), ("png", {"dpi": 300}), ("tiff", {"dpi": 300})):
     fig.savefig(FIG / f"Fig10_game_selection_summary.{ext}", **kw)
 
 print(f"dN/dS Test={dnds_test:.4f} Reference={dnds_ref:.4f}")
-print(f"aBSREL domesticated-branch hits across {len(subt)} subtrees: 0")
+_domhits = sum(1 for r in subt if r.get("absrel_dom_hits") not in ("", "-", None))
+print(f"aBSREL domesticated-tip (aeth/mac) hits across {len(subt)} subtrees: {_domhits}")
 print("wrote Fig10_game_selection_summary.{pdf,png,tiff} + source_data/Fig10_selection_summary.csv")

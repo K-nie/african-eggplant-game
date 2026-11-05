@@ -1,4 +1,5 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # NLR NB-ARC backbone phylogeny across the four eggplant-clade genomes.
 # The NB-ARC domain (PF00931) is the one conserved module every NLR carries, so a
 # tree over the NB-ARC domain alone is the standard way to see lineage-specific
@@ -7,9 +8,9 @@
 #   -> MAFFT --auto -> trimAl -gappyout -> IQ-TREE (LG+F+R4, UFBoot 1000 + SH-aLRT).
 # Tips are named <species>__<gene> so downstream colouring by species/class is trivial.
 set -euo pipefail
-B=/home/glbrc.org/narhmadey/projects/eggplant
-PBIN=/home/glbrc.org/narhmadey/.conda/envs/phylo_env/bin
-EBIN=/home/glbrc.org/narhmadey/.conda/envs/myconote/bin
+B=$PROJECT_DIR
+PBIN=$HOME/.conda/envs/phylo_env/bin
+EBIN=$HOME/.conda/envs/myconote/bin
 MAFFT=$PBIN/mafft
 TRIMAL=$PBIN/trimal
 IQTREE=$PBIN/iqtree3

@@ -1,10 +1,10 @@
 # Resequencing variant pipeline: map (66 samples) -> call (12 chromosomes) -> merge+filter.
 # Submit from the project root once all FASTQ downloads (cluster 142135) have finished.
-JOB   map    /home/glbrc.org/narhmadey/projects/eggplant/scripts/map_samples.sub
-JOB   call   /home/glbrc.org/narhmadey/projects/eggplant/scripts/call_regions.sub
-JOB   merge  /home/glbrc.org/narhmadey/projects/eggplant/scripts/merge_filter.sub
+JOB   map    <repo>/scripts/map_samples.sub
+JOB   call   <repo>/scripts/call_regions.sub
+JOB   merge  <repo>/scripts/merge_filter.sub
 
-SCRIPT PRE call /home/glbrc.org/narhmadey/projects/eggplant/scripts/make_lists.sh
+SCRIPT PRE call <repo>/scripts/make_lists.sh
 
 PARENT map  CHILD call
 PARENT call CHILD merge

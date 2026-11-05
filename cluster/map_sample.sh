@@ -1,4 +1,5 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Map one biosample's resequencing runs to Saethiopicum: fastp trim -> bwa mem (with @RG)
 # -> sort -> merge runs -> markdup -> index. Output: data/bam/<sample>.bam(+.bai).
 # Reads fastq from shared cephfs; all scratch work in the Condor job sandbox.
@@ -11,10 +12,10 @@
 set -uo pipefail
 
 SAMPLE="${1:?usage: map_sample.sh <sample_accession>}"
-B=/home/glbrc.org/narhmadey/projects/eggplant
-BWA=/home/glbrc.org/narhmadey/.conda/envs/comparegenome_env/bin/bwa
-ST=/home/glbrc.org/narhmadey/.conda/envs/nordic_barley_phylo/bin/samtools
-FASTP=/home/glbrc.org/narhmadey/.conda/envs/myconote/bin/fastp
+B=$PROJECT_DIR
+BWA=$HOME/.conda/envs/comparegenome_env/bin/bwa
+ST=$HOME/.conda/envs/nordic_barley_phylo/bin/samtools
+FASTP=$HOME/.conda/envs/myconote/bin/fastp
 REF=$B/data/genomes/Saethiopicum.fasta
 THREADS="${OMP_NUM_THREADS:-8}"
 MANI=$B/config/dna_samples.tsv

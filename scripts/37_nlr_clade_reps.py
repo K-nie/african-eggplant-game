@@ -36,7 +36,7 @@ import csv
 from pathlib import Path
 from Bio import SeqIO
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 SELDIR = ROOT / "results/nlr_selection"
 AFDIR = SELDIR / "alphafold"
 REPS_OUT = ROOT / "config/nlr_clade_reps.tsv"

@@ -19,13 +19,23 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+# Paper 1 font override (Benjamin, 2026-10-12): Times New Roman 10 pt, serif, for
+# the matplotlib overlay text (step labels, captions, panel letters). The in-molecule
+# atom labels are drawn by RDKit's Cairo backend, which carries its own glyph set and
+# is not a matplotlib text path -- those stay as RDKit renders them.
+plt.rcParams.update({
+    "font.family": "serif", "font.serif": ["Times New Roman", "DejaVu Serif"],
+    "mathtext.fontset": "stix",
+    "font.size": 10, "axes.titlesize": 10, "axes.labelsize": 10,
+    "xtick.labelsize": 10, "ytick.labelsize": 10, "legend.fontsize": 10,
+})
 from matplotlib.patches import FancyArrowPatch
 from rdkit import Chem
 from rdkit.Chem.Draw import rdMolDraw2D
 from rdkit.Chem import AllChem
 import numpy as np
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 CHEM = ROOT / "results/source_data/chem/sga_metabolites.tsv"
 FIGDIR = ROOT / "results/figures"
 
@@ -64,8 +74,7 @@ def main():
     by = {r["name"]: r for r in rows}
 
     fig = plt.figure(figsize=(12.5, 7.4))
-    fig.suptitle("Metabolites of the steroidal glycoalkaloid pathway",
-                 x=0.012, ha="left", fontsize=11, fontweight="bold", y=0.995)
+    # No suptitle (global rule): the caption carries the descriptive title.
 
     pretty = {"alpha-Solasonine": "α-Solasonine",
               "alpha-Solamargine": "α-Solamargine"}
@@ -84,9 +93,13 @@ def main():
         ax.imshow(render_mol(r["isomeric_smiles"], w, h))
         ax.axis("off")
         disp = pretty.get(name, name)
-        ax.set_title(f"{disp}   ({r['formula']} · {r['role']})", fontsize=8.4,
-                     color="#274d2f" if "glycoalkaloid" in r["role"] else "#333",
-                     fontweight="bold")
+        # Metabolite identifier as an in-axes label, not a matplotlib title: the
+        # structures are meaningless without their names, so the name+formula
+        # stays on the art while the descriptive title lives in the caption.
+        ax.text(0.5, 1.0, f"{disp}   ({r['formula']} · {r['role']})",
+                transform=ax.transAxes, ha="center", va="bottom", fontsize=8.4,
+                color="#274d2f" if "glycoalkaloid" in r["role"] else "#333",
+                fontweight="bold")
 
     ov = fig.add_axes([0, 0, 1, 1]); ov.axis("off")
     ov.set_xlim(0, 1); ov.set_ylim(0, 1)

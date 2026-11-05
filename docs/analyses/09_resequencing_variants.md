@@ -20,6 +20,20 @@ NLR gene ids.
 `index_ref` → `download_reseq` → `split_single` → `map_samples` →
 `merge_filter` → `call_regions`. Reads → mapped BAMs → filtered regional VCFs.
 
+Tools and parameters per step (recorded in the cluster shell scripts):
+- **map_samples** (`cluster/map_sample.sh`): fastp trim → `bwa mem` (per-run `@RG`) →
+  `samtools sort`/`merge` → duplicate marking (`samtools collate → fixmate -m → sort →
+  markdup`) → `samtools index`. bwa from `comparegenome_env`, samtools 1.24 from
+  `nordic_barley_phylo`, fastp from `myconote`.
+- **call_regions** (`cluster/call_region.sh`): joint call across all BAMs, scattered per
+  chromosome, `bcftools mpileup -a AD,DP -q 20 -Q 20` (min mapping & base quality 20) →
+  `bcftools call -mv` (multiallelic caller, default diploid). bcftools 1.24 (htslib 1.24).
+- **merge_filter** (`cluster/merge_filter.sh`): `bcftools concat` →
+  `bcftools view -m2 -M2 -v snps` (biallelic SNPs) →
+  `bcftools filter -e 'QUAL<30 || F_MISSING>0.2'` (QUAL ≥ 30, call rate ≥ 80%).
+- **No MAF/MAC/HWE/depth filter at panel build** — deliberately mild (see the header
+  comment in `merge_filter.sh`), deferred to each downstream analysis.
+
 **Outputs (present).**
 - `../../results/cluster_pull/variants/reseq.snps.filtered.vcf.gz` (+ `.csi`,
   `.stats.txt`) — merged, filtered biallelic-SNP panel, pulled via
@@ -38,7 +52,7 @@ NLR gene ids.
 
 **Load pipeline (complete).**
 - `cluster/pull_variants.sh` — rsync the filtered panel VCF (+ index, stats) from
-  `glbrc` into `results/cluster_pull/variants/`. The Saethiopicum reference, GFF,
+  `cluster` into `results/cluster_pull/variants/`. The Saethiopicum reference, GFF,
   and NLR-id list already ship in-repo.
 - `scripts/33_nlr_load_metric.py` — per-gene pi(N)/pi(S) from the panel
   (Nei-Gojobori site denominators on Saethiopicum CDS), NLR vs controls matched on

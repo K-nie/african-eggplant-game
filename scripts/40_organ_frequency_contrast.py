@@ -36,7 +36,7 @@ import subprocess, sys, csv, io
 from pathlib import Path
 import numpy as np
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 BCFTOOLS = Path.home() / "miniconda3/envs/eggplant-phase1/bin/bcftools"
 VCF = ROOT / "results/cluster_pull/variants/reseq.snps.filtered.vcf.gz"
 GROUPS = ROOT / "config/reseq_sample_groups.tsv"
@@ -163,6 +163,26 @@ def main():
     # per-SNP quantities (guard tiny pop sizes; anguivi n=4 -> 2N up to 8)
     ok = (ng >= 2 * len(idx["gilo"]) * MIN_CALLED) & \
          (ns >= 2 * len(idx["shum"]) * MIN_CALLED)
+    # QC exclusion (reviewer pass, 2026-11-03): drop locus SNPs that failed per-SNP QC
+    # (ExcHet/DP/MQ/MQ0F; scripts/60). Fail positions lie only within the 11 loci, so
+    # the genome-wide background windows below are unaffected. If the fail list is
+    # absent the analysis runs unfiltered (pre-QC behaviour).
+    qc_fail = set()
+    qcf = ROOT / "results/source_data/organ_qc_fail_positions.tsv"
+    if qcf.exists():
+        for ln in qcf.read_text().splitlines():
+            if not ln.strip():
+                continue
+            cc, pp = ln.split("\t")
+            qc_fail.add((cc, int(pp)))
+        qc_ok = np.array([(chroms[i], int(poss[i])) not in qc_fail
+                          for i in range(len(poss))])
+        n_qc_drop = int((ok & ~qc_ok).sum())
+        ok = ok & qc_ok
+        print(f"QC: excluded {n_qc_drop} locus SNPs failing per-SNP QC "
+              f"({len(qc_fail)} fail positions loaded)")
+    else:
+        print("QC: no fail-position list found — running UNFILTERED")
     delta = np.abs(pg - ps)
     num_gs, den_gs = hudson_fst_persite(pg, ng, ps, ns)
     fst_gs = np.where(den_gs > 0, num_gs / den_gs, np.nan)
@@ -204,19 +224,32 @@ def main():
     bnum, bden = hudson_fst_persite(bpg, bng, bps, bns)
     bfst = np.where(bden > 0, np.clip(bnum / bden, 0, None), np.nan)
 
-    # background null distribution of window-mean F_ST
+    # background null distribution of window RATIO-OF-SUMS F_ST (reviewer pass,
+    # 2026-11-03): the per-gene statistic the figure reports and the empirical p is
+    # taken on is the Bhatia/Hudson ratio-of-sums gene_fst_gs = sum(num)/sum(den), so
+    # the background windows must use the SAME estimator (not a window MEAN of per-SNP
+    # F_ST). Window membership is IDENTICAL to the earlier scheme (>=10 Gilo+Shum-called,
+    # finite-F_ST SNPs per 5 kb window, one window per 1 Mb) so the 1,002-window set and
+    # script 56's validation gate are preserved; only the per-window aggregation changes
+    # from a mean of per-SNP F_ST to the ratio-of-sums over the window's called SNPs.
     bg_win_fst = []
-    win_start = {}
+    wids_all = bp // BG_SPACING
     for c in [f"chr{i}" for i in range(1, 13)]:
         cm = (bc == c) & bok & np.isfinite(bfst)
         if cm.sum() == 0:
             continue
-        wp = bp[cm]; wf = bfst[cm]
-        wids = wp // BG_SPACING
-        for w in np.unique(wids):
-            m = wids == w
-            if m.sum() >= BG_MIN_SNPS:
-                bg_win_fst.append(np.nanmean(wf[m]))
+        for w in np.unique(wids_all[cm]):
+            in_win = (bc == c) & (wids_all == w)
+            member = in_win & bok & np.isfinite(bfst)
+            if member.sum() < BG_MIN_SNPS:
+                continue
+            gs_mask = in_win & bok
+            dsum = np.nansum(bden[gs_mask])
+            if dsum > 0:
+                # raw (unclipped) ratio-of-sums, matching gene_fst() and script 56's
+                # per-window ros so the emp_p compares like with like; negative values
+                # are normal Hudson/Bhatia noise around 0 and are kept.
+                bg_win_fst.append(np.nansum(bnum[gs_mask]) / dsum)
     bg_win_fst = np.array(bg_win_fst)
     print(f"background windows (>= {BG_MIN_SNPS} SNPs): {len(bg_win_fst)}  "
           f"median F_ST={np.median(bg_win_fst):.4f}")
@@ -241,7 +274,9 @@ def main():
         mean_fst = np.nanmean(fst_gs[gm])
         max_delta = np.nanmax(delta[gm])
         n_floor = int(np.sum((delta[gm] >= DELTA_FLOOR) & (fst_gs[gm] >= FST_FLOOR)))
-        emp_p = (np.sum(bg_win_fst >= mean_fst) + 1) / (len(bg_win_fst) + 1)
+        # empirical p on the SAME statistic reported (ratio-of-sums gene F_ST), against
+        # the ratio-of-sums background-window null (reviewer pass, 2026-11-03).
+        emp_p = (np.sum(bg_win_fst >= fgs) + 1) / (len(bg_win_fst) + 1)
         results.append({**g, "n_snp": nsnp, "gene_fst_gs": fgs,
                         "mean_snp_fst": mean_fst, "max_delta": max_delta,
                         "n_snp_above_floor": n_floor, "pbs_gilo": pbs_gilo,

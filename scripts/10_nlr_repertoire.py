@@ -10,7 +10,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
 PULL = ROOT / "results" / "cluster_pull"
 FIG = ROOT / "results" / "figures"

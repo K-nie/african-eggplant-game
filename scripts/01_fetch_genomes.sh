@@ -5,12 +5,12 @@
 # for the SolGenomics pangenome bundles.
 set -euo pipefail
 
-ROOT="/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis"
+ROOT="<repo>"
 GEN="$ROOT/data/genomes"
 LOG="$ROOT/logs"
 mkdir -p "$GEN" "$LOG"
 
-source /Users/black_einstein/miniconda3/etc/profile.d/conda.sh
+source $HOME/miniconda3/etc/profile.d/conda.sh
 set +u                          # conda activation hooks reference unbound vars
 conda activate eggplant-phase1
 set -u

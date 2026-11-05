@@ -1,12 +1,13 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Preflight for the NLR load-metric chain: one ssh round-trip that checks, on the
-# GLBRC side, that every input and tool the chain needs is actually there BEFORE
+# the HTCondor cluster side, that every input and tool the chain needs is actually there BEFORE
 # you submit anything. Prints a per-item checklist and a final GO / NO-GO, so you
 # don't queue nlr_scan_y11 / pull_variants only to have them die on a missing
 # annotation or an un-produced VCF. Read-only: submits nothing, moves nothing.
 set -uo pipefail
-HOST="${GLBRC_HOST:-glbrc}"
-REMOTE="/home/glbrc.org/narhmadey/projects/eggplant"
+HOST="${CLUSTER_HOST:-cluster}"
+REMOTE="$PROJECT_DIR"
 
 echo "== preflight against ${HOST}:${REMOTE}"
 ssh "$HOST" REMOTE="$REMOTE" 'bash -s' <<'RSH'
@@ -15,8 +16,8 @@ B="$REMOTE"
 G="$B/data/genomes"
 HMM="$B/nlr/hmm"
 VCF="$B/data/vcf/reseq.snps.filtered.vcf.gz"
-HMMSEARCH=/home/glbrc.org/narhmadey/.conda/envs/myconote/bin/hmmsearch
-GFFREAD="${GFFREAD:-/home/glbrc.org/narhmadey/.conda/envs/myconote/bin/gffread}"
+HMMSEARCH=$HOME/.conda/envs/myconote/bin/hmmsearch
+GFFREAD="${GFFREAD:-$HOME/.conda/envs/myconote/bin/gffread}"
 
 pass=0; warn=0; fail=0
 ok(){   printf "  [ OK   ] %s\n" "$1"; }

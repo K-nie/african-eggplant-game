@@ -1,0 +1,16 @@
+# S. macrocarpon-branch coding substitutions by enzyme class.
+# GAME4: of 13, positions 220 (L->F) and 337 (N->D) are SHARED with S. aethiopicum PI 441895
+#   (standing variation, ancestral in anguivi+tomato+potato); position 76 is RECURRENT (macro A->S, Gilo A->P).
+#   'N337D' corrected from 'N336D' (off-by-one). See Table_P1_game4_shared_sites.tsv.
+family	class	aeth_branch_sub	mac_branch_sub	note
+GAME4	GAME	0	13	re-anchored; was chr8/torvum aeth0 mac14 [of 13: 220,337 shared w/ PI441895; 76 recurrent]
+GAME1	GAME	0	6	
+GAME7	GAME	0	5	
+GAME2	GAME	0	4	
+GAME6	GAME	0	3	
+GAME18	GAME	3	3	
+GAME11	GAME	0	1	
+SGT3	sterol_GT	0	3	
+SGT1	sterol_GT	0	1	
+SGT2	sterol_GT	1	0	
+# TOTAL mac_branch_sub: GAME=35, sterol_GT=4, all=39

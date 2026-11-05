@@ -1,12 +1,12 @@
-gene	class	enzyme	primary_OG	tomato_sollyc	aethiopicum	anguivi	macrocarpon	torvum	interpretation
-GAME1	core	UDP-galactosyltransferase	OG0019922	Solyc07g043490	1	1	1	1	single-copy family
-GAME2	core	GAME2	OG0005623	Solyc07g043410	1	1	1	2
-GAME4	core	cytochrome P450 (CYP88B1)	OG0000319	Solyc12g006460	5	4	5	1	OG count inflated by P450 neighbors; true ortholog 1:1:1:1
-GAME6	core	cytochrome P450	OG0005624	Solyc07g043460	1	1	2	1
-GAME7	core	cytochrome P450	OG0006618	Solyc07g062510/Solyc07g062520	1	1	1	1	single-copy family
-GAME11	core	2-oxoglutarate dioxygenase	OG0009603	NA	1	1	1	1	single-copy family; no sollyc4.0_ID assigned in annotation
-GAME17	decorating GT	UDP-glucosyltransferase	OG0031951	Solyc07g043450/Solyc07g043480	1	1	0	0
-GAME18	decorating GT	UDP-glucosyltransferase	OG0029049	Solyc02g065670	1	1	1	0
-SGT1	sterol GT	sterol glucosyltransferase	OG0000500	Solyc06g007980	5	5	1	1	genuine tandem expansion in aethiopicum+anguivi lineage
-SGT2	sterol GT	sterol glucosyltransferase	OG0007191	Solyc09g061860	1	1	1	1	single-copy family
-SGT3	sterol GT	sterol glucosyltransferase	OG0024367	Solyc04g071540	1	1	1	1	single-copy family
+gene	enzyme_class	class	enzyme	primary_OG	tomato_sollyc	aethiopicum	anguivi	macrocarpon	torvum	interpretation
+GAME1	GAME	core	UDP-galactosyltransferase	OG0019922	Solyc07g043490	1	1	1	1	single-copy family
+GAME2	GAME	core	GAME2	OG0005623	Solyc07g043410	1	1	1	2
+GAME4	GAME	core	cytochrome P450 (CYP88B1)	OG0000319	Solyc12g006460	5	4	5	1	true ortholog = chr10 Solaet3_10g021600 (tomato-chr12-syntenic, Fig S11); the chr8 copy Solaet3_08g005700 is a transposed paralog carrying the same best-hit tag; S. torvum has only the chr8-lineage paralog, so true GAME4 is 1:1:1 in aeth/ang/mac and absent in torvum (README 26)
+GAME6	GAME	core	cytochrome P450	OG0005624	Solyc07g043460	1	1	2	1
+GAME7	GAME	core	cytochrome P450	OG0006618	Solyc07g062510/Solyc07g062520	1	1	1	1	single-copy family
+GAME11	GAME	core	2-oxoglutarate dioxygenase	OG0009603	NA	1	1	1	1	single-copy family; no sollyc4.0_ID assigned in annotation
+GAME17	GAME	decorating GT	UDP-glucosyltransferase	OG0031951	Solyc07g043450/Solyc07g043480	1	1	0	0
+GAME18	GAME	decorating GT	UDP-glucosyltransferase	OG0029049	Solyc02g065670	1	1	1	0
+SGT1	sterol_GT(UGT80)	sterol GT	sterol glucosyltransferase	OG0000500	Solyc06g007980	5	5	1	1	genuine tandem expansion in aethiopicum+anguivi lineage
+SGT2	sterol_GT(UGT80)	sterol GT	sterol glucosyltransferase	OG0007191	Solyc09g061860	1	1	1	1	single-copy family
+SGT3	sterol_GT(UGT80)	sterol GT	sterol glucosyltransferase	OG0024367	Solyc04g071540	1	1	1	1	single-copy family

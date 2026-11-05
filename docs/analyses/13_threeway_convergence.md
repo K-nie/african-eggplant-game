@@ -30,7 +30,14 @@ Gilo/Shum organ split). No inferential convergence claim across three species is
 - `results/tables/Table_P1_organ_contrast.tsv` — aethiopicum Gilo-vs-Shum gene F_ST
   (README [12](12_organ_frequency_contrast.md)).
 - `results/source_data/Fig10_selection_summary.csv` — per-family RELAX k / BUSTED q_BH
-  (game_selection README).
+  (selection-scan README [21](21_game_selection_scan.md)).
+
+> **Foreground correction 2026-10-09.** The RELAX test set was corrected to the two
+> independent domesticates {aethiopicum, macrocarpon} vs wild {anguivi, torvum} (README 21).
+> The `relax_k` column of `Table_P1_convergence.tsv` was updated to the recomputed values;
+> `busted_q` is foreground-free and unchanged. The convergence (branch-substitution /
+> both-changed) analysis itself is unaffected (parsimony on the fixed tree, no foreground).
+> Note the figure's BUSTED-based selection axis is unchanged.
 
 ## Method
 

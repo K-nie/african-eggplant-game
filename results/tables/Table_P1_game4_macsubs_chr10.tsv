@@ -1,0 +1,17 @@
+# GAME4 (chr10 Solaet3_10g021600) lineage substitutions, tomato+potato-polarised
+# alignment L=510, scored columns (gap-free, all 5 taxa)=481
+# macrocarpon-branch substitutions = 13; aethiopicum-branch = 0
+site	branch	ancestral	derived
+13	macrocarpon	C	F
+76	macrocarpon	A	S
+94	macrocarpon	T	S
+112	macrocarpon	Y	S
+136	macrocarpon	H	R
+143	macrocarpon	P	S
+149	macrocarpon	L	F
+171	macrocarpon	T	M
+182	macrocarpon	H	Y
+196	macrocarpon	D	G
+198	macrocarpon	V	I
+220	macrocarpon	L	F
+336	macrocarpon	N	D

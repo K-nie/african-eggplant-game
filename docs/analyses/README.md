@@ -23,7 +23,9 @@ Every unit maps to scripts in `../../scripts/` and outputs in `../../results/`.
 | [11_nlr_lrr_selection](11_nlr_lrr_selection.md) | `34`, `35`, `36`, `37` (`38` planned) | nlr_clades.tsv, MEME/FUBAR sites (RQ5) | Paper 2 |
 | [12_organ_frequency_contrast](12_organ_frequency_contrast.md) | `40`, `41` | Table_P1_organ_contrast, Fig_P1_organ_contrast_* | Paper 1 |
 | [13_threeway_convergence](13_threeway_convergence.md) | `42` | Table_P1_convergence, Fig_P1_convergence_* | Paper 1 |
+| [21_game_selection_scan](21_game_selection_scan.md) | `19`–`26`; cluster `game_pathway_relax`/`game_pathway_perfamily`/`game_selection_subtrees` | Fig10, P1S6, P1S7, selection_writeup | Paper 1 |
 | [14_lead_enzyme_ddg](14_lead_enzyme_ddg.md) | `43`, `game_ddg_merge`; cluster `game_alphafold`/`game_ddg` | Table_P1_lead_enzyme_variants, Fig_P1_lead_enzyme_variants, game/ddg/scores | Paper 1 |
+| [19_tajima_structure_sensitivity](19_tajima_structure_sensitivity.md) | `40` (reuses `33`) | nlr_tajima.{json,tsv}, nlr_cultivated_only_load.json | Paper 2 (RQ4 reviewer response) |
 
 There is no `03` or `07` script — the numbering has gaps; the pipeline is not
 strictly sequential.

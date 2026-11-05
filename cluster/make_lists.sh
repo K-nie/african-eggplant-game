@@ -1,12 +1,13 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # DAG PRE-script for the call node: build the BAM list and chromosome list once the map
 # node finishes. Because map failures are non-fatal (see map_sample.sh), the panel that
 # reaches calling is "whatever mapped cleanly" -- so validate every BAM with
 # `samtools quickcheck` and only list the good ones. A partial/truncated BAM left by an
 # OOM-killed job must never enter the joint call.
 set -euo pipefail
-B=/home/glbrc.org/narhmadey/projects/eggplant
-ST=/home/glbrc.org/narhmadey/.conda/envs/nordic_barley_phylo/bin/samtools
+B=$PROJECT_DIR
+ST=$HOME/.conda/envs/nordic_barley_phylo/bin/samtools
 MINBAM=31   # abort if fewer than this survive -- catches a systemic break (e.g. bad index)
 
 : > "$B/config/bam_list.txt"

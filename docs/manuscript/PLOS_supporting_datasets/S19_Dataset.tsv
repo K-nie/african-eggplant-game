@@ -1,0 +1,21 @@
+# S19 Dataset. Per-model template-superposition QC: RMSD and TM-score; SGT1/2/3 fitted to a family-1 template (wrong family) flagged.
+# Source analysis: scripts/72 (tmtools TM-align); README Item 19 v2.
+# Columns:
+#   gene — GAME/SGT family
+#   enzyme_class — P450 / UGT_family1 / UGT80_sterol_GT
+#   template — superposition template PDB (6A15 or 2C1Z)
+#   rmsd_A — superposition RMSD (A)
+#   tmscore_model — TM-score normalised by model length
+#   tmscore_template — TM-score normalised by template length
+#   model_len — model length (aa)
+#   family_fit — appropriate / WRONG_FAMILY
+gene	enzyme_class	template	rmsd_A	tmscore_model	tmscore_template	model_len	family_fit
+GAME4	P450	6A15	2.44	0.820	0.896	482	appropriate
+GAME6	P450	6A15	2.38	0.764	0.890	516	appropriate
+GAME7	P450	6A15	2.32	0.759	0.888	518	appropriate
+GAME1	UGT_family1	2C1Z	2.73	0.712	0.887	554	appropriate
+GAME2	UGT_family1	2C1Z	2.99	0.764	0.864	502	appropriate
+GAME18	UGT_family1	2C1Z	3.01	0.772	0.819	468	appropriate
+SGT1	UGT80_sterol_GT	2C1Z	4.28	0.520	0.714	624	WRONG_FAMILY(UGT80 vs family-1 template)
+SGT2	UGT80_sterol_GT	2C1Z	4.27	0.521	0.716	624	WRONG_FAMILY(UGT80 vs family-1 template)
+SGT3	UGT80_sterol_GT	2C1Z	4.19	0.490	0.719	670	WRONG_FAMILY(UGT80 vs family-1 template)

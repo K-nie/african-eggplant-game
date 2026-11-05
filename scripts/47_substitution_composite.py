@@ -25,12 +25,21 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+# Paper 1 font override (Benjamin, 2026-10-12): Times New Roman 10 pt, serif, for all
+# matplotlib text. The structure panels are PyMOL-rendered PNGs pasted in as images;
+# any text baked into those raster inputs is external and untouched here.
+plt.rcParams.update({
+    "font.family": "serif", "font.serif": ["Times New Roman", "DejaVu Serif"],
+    "mathtext.fontset": "stix",
+    "font.size": 10, "axes.titlesize": 10, "axes.labelsize": 10,
+    "xtick.labelsize": 10, "ytick.labelsize": 10, "legend.fontsize": 10,
+})
 from matplotlib.gridspec import GridSpec
 from matplotlib.patches import Patch
 import numpy as np
 from PIL import Image
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 STRUCT = ROOT / "results/source_data/leadenz/struct"
 DDG = ROOT / "results/source_data/leadenz/ddg"
 FIGDIR = ROOT / "results/figures"
@@ -91,8 +100,12 @@ def add_render(ax, fam, counts):
     ax.imshow(load_img(fam, 1100))
     ax.axis("off")
     b, s = counts[fam]
-    ax.set_title(f"{fam}   {b}● / {s}●", fontsize=8.0, color="#222",
-                 fontweight="bold", pad=1.5)
+    # Enzyme identifier as an in-axes category label, not a matplotlib title: a
+    # grid of near-identical folds is unreadable without naming each render, so
+    # this stays on the art (the descriptive title still lives in the caption).
+    ax.text(0.5, 1.01, f"{fam}   {b}● / {s}●", transform=ax.transAxes,
+            ha="center", va="bottom", fontsize=8.0, color="#222",
+            fontweight="bold")
 
 
 def main():
@@ -103,9 +116,7 @@ def main():
                    for r in rows if r["class"] == "buried"}
 
     fig = plt.figure(figsize=(13.2, 12.6))
-    fig.suptitle(
-        "S. macrocarpon-branch substitutions mapped onto AlphaFold enzyme folds",
-        x=0.012, ha="left", fontsize=11.5, fontweight="bold", y=0.993)
+    # No suptitle (global rule): the caption carries the descriptive title.
 
     gs = GridSpec(4, 4, figure=fig,
                   height_ratios=[1.35, 1.0, 1.0, 0.95],
@@ -116,18 +127,20 @@ def main():
     axh = fig.add_subplot(gs[0:2, 0:2])
     axh.imshow(load_img(HERO, 1900))
     axh.axis("off")
-    axh.set_title(
-        f"{HERO} / CYP88B1  —  {counts[HERO][0]}● buried / "
-        f"{counts[HERO][1]}● surface   (14 substitutions, heaviest coding load)",
-        fontsize=9.6, fontweight="bold", color="#7a1f1f", pad=3)
+    # Hero enzyme identifier as an in-axes label (not a title); the descriptive
+    # "heaviest coding load" framing moves to the caption per the global rule.
+    axh.text(0.5, 1.012, f"{HERO} / CYP88B1   {counts[HERO][0]}● buried / "
+             f"{counts[HERO][1]}● surface", transform=axh.transAxes,
+             ha="center", va="bottom", fontsize=9.6, fontweight="bold",
+             color="#7a1f1f")
     axh.text(0.015, 0.02,
              "buried core cluster (res 125–198):\n"
              "V125I H136R P143S L149F H182Y V198I",
              transform=axh.transAxes, fontsize=7.6, va="bottom", ha="left",
-             color=C_BUR, family="monospace",
+             color=C_BUR,  # Paper 1: serif (Times New Roman), was monospace
              bbox=dict(boxstyle="round,pad=0.3", fc="white", ec=C_BUR, lw=0.8,
                        alpha=0.92))
-    axh.text(-0.04, 1.0, "A", transform=axh.transAxes, fontsize=11,
+    axh.text(-0.04, 1.0, "a", transform=axh.transAxes, fontsize=11,
              fontweight="bold", va="top", ha="left", color="#000")
 
     # small multiples: 2 top-right, 2 in row1-right, 4 in row2
@@ -153,9 +166,8 @@ def main():
     axb.set_xticks(x)
     axb.set_xticklabels(order, rotation=40, ha="right", fontsize=8)
     axb.set_ylabel("substitutions", fontsize=8.5)
-    axb.set_title("Burial split per enzyme (40 total: 13 buried / 27 surface)",
-                  fontsize=9, fontweight="bold", loc="left")
-    axb.text(-0.10, 1.14, "B", transform=axb.transAxes, fontsize=11,
+    # No baked-in title (global rule): the caption carries the descriptive title.
+    axb.text(-0.10, 1.14, "b", transform=axb.transAxes, fontsize=11,
              fontweight="bold", va="top", ha="left", color="#000")
     axb.legend(fontsize=7.2, loc="upper right", frameon=False)
     axb.spines[["top", "right"]].set_visible(False)
@@ -180,9 +192,8 @@ def main():
     axd.axvline(1.0, color="#999", ls="--", lw=0.8)
     axd.set_xlabel("ThermoMPNN ΔΔG (kcal/mol, >0 destabilising)", fontsize=8.2)
     axd.set_ylabel("ProteinMPNN destab. (nats)", fontsize=8.2)
-    axd.set_title("Predicted stability effect (GAME1/2/4/7)", fontsize=9,
-                  fontweight="bold", loc="left")
-    axd.text(-0.10, 1.14, "C", transform=axd.transAxes, fontsize=11,
+    # No baked-in title (global rule): the caption carries the descriptive title.
+    axd.text(-0.10, 1.14, "c", transform=axd.transAxes, fontsize=11,
              fontweight="bold", va="top", ha="left", color="#000")
     axd.spines[["top", "right"]].set_visible(False)
     axd.tick_params(labelsize=7.5)

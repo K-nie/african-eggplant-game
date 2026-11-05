@@ -1,0 +1,24 @@
+# S22 Dataset. Formal MCScanX collinearity of the GAME/SGT loci vs tomato ITAG4.0, confirming the flanking-window synteny calls.
+# Source analysis: scripts/80 (DIAMOND aeth+tomato all-vs-all + MCScanX -s 5 -m 25); README #2 confirmation.
+# Columns:
+#   locus — GAME/SGT locus
+#   gene_id — S. aethiopicum gene ID
+#   focal_anchor — is the focal gene an individual collinearity anchor
+#   block_id — MCScanX collinear block ID
+#   n_anchors — anchor pairs in the block (n)
+#   mcscanx_tomato_chr — tomato chromosome of the block
+#   flank_tom_chr — flanking-window tomato chromosome
+#   agreement — AGREE / details
+locus	gene_id	focal_anchor	block_id	n_anchors	mcscanx_tomato_chr	flank_tom_chr	agreement
+GAME4 (chr10)	Solaet3_10g021600	yes	795	191	12	12	AGREE
+GAME4 chr8 copy	Solaet3_08g005700	no (transposed; region anchored)	659	10	08	08	AGREE (tom8 region, NOT the tom12 block of true GAME4)
+GAME1	Solaet3_07g025830	yes	598	259	07	07	AGREE
+GAME2	Solaet3_07g025770	yes	598	259	07	07	AGREE
+GAME6	Solaet3_07g025820	yes	598	259	07	07	AGREE
+GAME11	Solaet3_07g025790	yes	598	259	07	07	AGREE
+GAME7	Solaet3_07g036450	yes	597	406	07	07	AGREE
+GAME17	Solaet3_07g008740	no (region anchored)	13	29	04	04	AGREE (tom4 region; named ortholog tom7 = similarity not synteny)
+GAME18	Solaet3_12g007260	yes	879	482	05	05	AGREE
+SGT1	Solaet3_06g003210	no (tandem array; region anchored)	527	~20	06	06	AGREE (tom6 region; array copies not individual anchors)
+SGT2	Solaet3_09g014820	yes	716	700	09	09	AGREE
+SGT3	Solaet3_11g011340	yes	821	155	04	04	AGREE

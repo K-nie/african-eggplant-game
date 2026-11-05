@@ -1,0 +1,12 @@
+universe = vanilla
+executable = scripts/rna_genotype_4tissue.sh
+should_transfer_files = NO
+getenv = True
+environment = "OMP_NUM_THREADS=8"
+request_cpus = 8
+request_memory = 32GB
+request_disk = 20GB
+log    = rna_genotype_4tissue/condor.log
+output = rna_genotype_4tissue/condor.out
+error  = rna_genotype_4tissue/condor.err
+queue 1

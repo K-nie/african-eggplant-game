@@ -1,0 +1,12 @@
+# S8 Dataset. Alignment sites changed on BOTH the S. aethiopicum and S. macrocarpon branches (convergence test; empty, K=0).
+# Source analysis: Fitch ancestral reconstruction; both-changed-site scan.
+# Columns:
+#   family — GAME/SGT family
+#   aln_col — alignment column (1-based)
+#   aeth_res — S. aethiopicum residue
+#   aeth_anc — aeth ancestral residue
+#   mac_res — S. macrocarpon residue
+#   mac_anc — macrocarpon ancestral residue
+#   class — convergent/divergent
+#   has_outgroup — outgroup available (bool)
+family	aln_col	aeth_res	aeth_anc	mac_res	mac_anc	class	has_outgroup

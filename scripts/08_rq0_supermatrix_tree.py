@@ -12,7 +12,7 @@ import matplotlib.pyplot as plt
 from Bio import Phylo
 from io import StringIO
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
 PULL = ROOT / "results" / "cluster_pull"
 FIG = ROOT / "results" / "figures"
@@ -102,8 +102,9 @@ ax.set_ylim(0.3, len(terms) + 0.9)
 ax.set_xlabel("Substitutions per site")
 ax.set_yticks([])
 ax.spines["left"].set_visible(False)
-ax.set_title("Species tree from 18,941 single-copy orthogroups (supermatrix ML)",
-             loc="left", fontweight="bold", fontsize=8)
+# No baked-in title (standing no-title figure rule). The descriptive title
+# ("Species tree from 18,941 single-copy orthogroups, supermatrix ML") lives in
+# the Figure 2 caption, not on the art.
 sb = round(xmax / 4, 3)
 sb_x0 = xmax * 0.62
 ax.plot([sb_x0, sb_x0 + sb], [0.6, 0.6], color="black", lw=1.2)

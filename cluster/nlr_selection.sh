@@ -1,4 +1,5 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # RQ5 codon-level selection scan for one NLR subfamily clade.
 #
 # Takes the unaligned full-length protein + CDS for a clade (staged by
@@ -22,9 +23,9 @@
 # untrimmed alignment (the GAME-scan route) if trimAl -backtrans errors.
 set -euo pipefail
 CLADE=${1:?usage: nlr_selection.sh CLADE}
-B=/home/glbrc.org/narhmadey/projects/eggplant
-PBIN=/home/glbrc.org/narhmadey/.conda/envs/phylo_env/bin
-SBIN=/home/glbrc.org/narhmadey/.conda/envs/selection_env/bin
+B=$PROJECT_DIR
+PBIN=$HOME/.conda/envs/phylo_env/bin
+SBIN=$HOME/.conda/envs/selection_env/bin
 MAFFT=$PBIN/mafft
 TRIMAL=$PBIN/trimal
 IQTREE=$PBIN/iqtree3

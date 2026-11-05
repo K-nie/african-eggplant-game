@@ -37,7 +37,7 @@ that the coding route is not pure neutral surface drift.
 | `results/game_selection/perfamily_selection_summary.tsv` | 44 | RELAX/BUSTED battery (analysis 29) |
 | `results/source_data/leadenz/<FAM>.mutations.txt` | 44, 46 | *macrocarpon*-branch substitutions, `<WT><pos><MUT>`, 1-based ungapped *aethiopicum* WT scaffold index (analysis, script 43) |
 | `results/source_data/chem/sga_metabolites.tsv` | 45 | PubChem isomeric SMILES (see below) |
-| `results/source_data/leadenz/fold/**/<FAM>_*_relaxed_rank_001*.pdb` | 46 | AlphaFold2/localColabFold monomer, relaxed rank-001 (GLBRC clusters 143004 / 143033) |
+| `results/source_data/leadenz/fold/**/<FAM>_*_relaxed_rank_001*.pdb` | 46 | AlphaFold2/localColabFold monomer, relaxed rank-001 (cluster jobs 143004 / 143033) |
 | `results/source_data/leadenz/ddg/<FAM>.ddg.tsv` | 47 | ThermoMPNN + ProteinMPNN ΔΔG (analysis 14) |
 
 ### Metabolite SMILES (script 45 input)

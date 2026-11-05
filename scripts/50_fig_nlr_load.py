@@ -30,7 +30,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 LOAD = ROOT / "results/nlr_load"
 SUMMARY = LOAD / "nlr_load_summary.json"
 PERGENE = LOAD / "nlr_load_per_gene.tsv"

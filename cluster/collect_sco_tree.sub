@@ -1,11 +1,11 @@
 universe                = vanilla
-executable              = /home/glbrc.org/narhmadey/projects/eggplant/scripts/collect_sco_tree.sh
+executable              = scripts/collect_sco_tree.sh
 environment             = "OMP_NUM_THREADS=4"
 should_transfer_files   = NO
 request_cpus            = 4
 request_memory          = 8GB
 request_disk            = 4GB
-output                  = /home/glbrc.org/narhmadey/projects/eggplant/logs/collect_sco.out
-error                   = /home/glbrc.org/narhmadey/projects/eggplant/logs/collect_sco.err
-log                     = /home/glbrc.org/narhmadey/projects/eggplant/logs/collect_sco.log
+output                  = logs/collect_sco.out
+error                   = logs/collect_sco.err
+log                     = logs/collect_sco.log
 queue

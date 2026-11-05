@@ -1,0 +1,29 @@
+# Atlas-plant cultivar assignment from RNA-seq genotype concordance + PCA projection vs the 54-accession panel.
+# Caveat: RNA genotypes undercall hets (allele-specific expression); read the RELATIVE group ordering, not absolute concordance.
+metric	value
+rna_sites_used	16781
+mean_IBS_dist_gilo	0.3402
+mean_concordance_homo_gilo	0.3340
+mean_IBS_dist_shum	0.3359
+mean_concordance_homo_shum	0.3380
+mean_IBS_dist_anguivi	0.3625
+mean_concordance_homo_anguivi	0.3066
+nearest_group_by_mean_concordance	shum (thin: diff +0.0040)
+welch_t_shum_vs_gilo_conc_homo	0.50
+kNN_vote_top5	shum
+kNN_vote_top10	shum
+kNN_vote_top15	gilo
+kNN_vote_top20	gilo
+kNN_vote_stable_across_k	False
+# PCA centroid distances below are skewed by Shum outliers (groups overlap in PCA); not a clean separation.
+pca_dist_to_gilo_centroid	26.493
+pca_dist_to_shum_centroid	14.286
+pca_dist_to_anguivi_centroid	23.399
+rna_PC1	-4.182
+rna_PC2	1.402
+VERDICT	INCONCLUSIVE: Gilo and Shum are statistically indistinguishable for this plant (mean conc_homo diff +0.0040, Welch t=0.50; kNN vote flips with k: {5: 'shum', 10: 'shum', 15: 'gilo', 20: 'gilo'}); consistent with modest Gilo-Shum F_ST (0.17) and RNA het-undercalling
+closest_by_IBS	SAMN10986308 (shum) ibs=0.257 conc_homo=0.432 n=3447
+closest_by_IBS	SAMN10986278 (shum) ibs=0.270 conc_homo=0.398 n=3390
+closest_by_IBS	SAMN10986296 (shum) ibs=0.285 conc_homo=0.389 n=3448
+closest_by_IBS	SAMN10986305 (shum) ibs=0.293 conc_homo=0.370 n=3442
+closest_by_IBS	SAMN10986263 (gilo) ibs=0.297 conc_homo=0.352 n=3449

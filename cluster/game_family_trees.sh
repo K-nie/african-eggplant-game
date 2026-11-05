@@ -1,4 +1,5 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Detailed per-gene phylogenetics for the GAME/SGT steroidal-glycoalkaloid pathway.
 # For each verified reference gene, pull its OrthoFinder orthogroup members across the
 # four eggplant-clade proteomes, add the tomato reference protein, then build a gene
@@ -8,8 +9,8 @@
 # Rooted downstream on the tomato reference. Outputs feed the cophenetic / cophylo
 # congruence comparisons (RAxML vs IQ-TREE, gene tree vs species tree).
 set -euo pipefail
-B=/home/glbrc.org/narhmadey/projects/eggplant
-BIN=/home/glbrc.org/narhmadey/.conda/envs/phylo_env/bin
+B=$PROJECT_DIR
+BIN=$HOME/.conda/envs/phylo_env/bin
 PY=$BIN/python
 MAFFT=$BIN/mafft
 TRIMAL=$BIN/trimal

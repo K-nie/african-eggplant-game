@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 from Bio import Phylo
 from io import StringIO
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
 RES = Path(sorted(glob.glob(str(ROOT / "data/orthofinder_out/Results_*")))[-1])
 FIG = ROOT / "results" / "figures"
@@ -104,8 +104,7 @@ ax.set_xlabel("Substitutions per site")
 ax.set_yticks([])
 ax.set_ylabel("")
 ax.spines["left"].set_visible(False)
-ax.set_title("Species tree from 18,942 single-copy orthogroups",
-             loc="left", fontweight="bold", fontsize=8)
+# No baked-in title (global rule): the caption carries the descriptive title.
 # scale bar
 sb = round(xmax / 4, 3)
 ax.plot([0, sb], [0.5, 0.5], color="black", lw=1.2)

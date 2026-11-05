@@ -1,0 +1,6 @@
+# RELATIVE per-group nucleotide diversity (SNP-based, thinned MAF>=0.05; NOT absolute pi -- no all-sites VCF)
+# mean per-site expected heterozygosity 2pq*n/(n-1) over segregating sites; anguivi n=4 so noisy
+group	n	mean_pi_persite
+anguivi	4	0.3604
+gilo	21	0.3551
+shum	29	0.3295

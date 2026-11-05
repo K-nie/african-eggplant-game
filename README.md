@@ -28,11 +28,23 @@ results/
 
 ## Environments
 
-- **Local plotting** — `~/miniconda3/envs/eggplant-phase1/bin/python` (matplotlib,
-  biopython, openpyxl); figure style `config/eggplant_pub.mplstyle` (Okabe-Ito, 600 dpi).
-- **Local trees/ggtree** — system `/usr/local/bin/Rscript` (treeio, ggtree, ape, ggnewscale).
-- **Cluster (GLBRC HTCondor)** — conda envs `phylo_env` (mafft, trimal, iqtree3,
-  raxml-ng) and `myconote` (hmmsearch, esl-sfetch). SSH alias `glbrc`.
+The scripts call tools by name (on `PATH`), so create and activate the project
+environment before running anything:
+
+```
+conda env create -f envs/phase1.yml   # creates env `eggplant-phase1`
+conda activate eggplant-phase1
+```
+
+- **Local plotting / analysis** — env `eggplant-phase1` (`envs/phase1.yml`): python 3.10,
+  matplotlib, biopython, pandas, openpyxl, mafft, samtools, MCScanX; figure style
+  `config/eggplant_pub.mplstyle` (Okabe-Ito, 600 dpi).
+- **Local trees / ggtree** — system `Rscript` (treeio, ggtree, ape, ggnewscale).
+- **Supplementary-figure renderers** — `scripts/82_rideogram_s13.R` needs R with
+  RIdeogram 0.2.2; `scripts/83_jcvi_s9.sh` needs JCVI 1.6.9 (env `jcvi3`, not bundled).
+- **Cluster (HTCondor)** — conda envs `phylo_env` (mafft, trimal, iqtree3, raxml-ng)
+  and `myconote` (hmmsearch, esl-sfetch). Cluster scripts default `PROJECT_DIR` to
+  `$HOME/african-eggplant-game`; set `CLUSTER_HOST` (or an ssh alias) to your submit node.
 
 ## Local pipeline (scripts → outputs)
 

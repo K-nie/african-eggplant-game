@@ -1,11 +1,12 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Download one SRA run's FASTQ from ENA (direct, md5-verified) into the eggplant
 # project tree. GENOMIC runs -> data/resequencing/<run>, TRANSCRIPTOMIC -> data/rnaseq/<run>.
 # Idempotent: a file whose md5 already matches is skipped, so failed jobs re-run cheaply.
 set -euo pipefail
 
 RUN="${1:?usage: fetch_run.sh <run_accession>}"
-BASE="/home/glbrc.org/narhmadey/projects/eggplant"
+BASE="$PROJECT_DIR"
 TSV="$BASE/config/PRJNA523664_files.tsv"
 
 row=$(awk -F'\t' -v r="$RUN" '$1==r{print; exit}' "$TSV")

@@ -1,0 +1,26 @@
+# S3 Dataset. Per-family GAME/SGT gene-tree congruence between the two ML engines (IQ-TREE vs RAxML-NG). GAME4 = 16-taxon OG0000319 orthogroup tree.
+# Source analysis: scripts/11_game_cophylo.py; MAFFT + IQ-TREE ModelFinder/UFBoot and RAxML-NG.
+# Columns:
+#   gene — GAME/SGT family
+#   n_taxa — tips in the family tree (n)
+#   aln_cols — MAFFT alignment columns (n)
+#   trim_cols — columns retained after TrimAl (n)
+#   iqtree_model — IQ-TREE best-fit model (BIC)
+#   mean_UFBoot — mean IQ-TREE ultrafast-bootstrap support (%)
+#   mean_RAxML_BS — mean RAxML-NG bootstrap support (%)
+#   RF_raxml_iqtree — Robinson-Foulds distance between the IQ-TREE and RAxML-NG trees (bipartitions)
+#   RF_max — maximum possible RF for the two trees (bipartitions)
+#   normRF — normalised RF (RF/RF_max, 0-1)
+#   cophenetic_pearson_r — Pearson r of the two engines' patristic distance matrices
+#   cophenetic_spearman_r — Spearman rho of the two engines' patristic distance matrices
+gene	n_taxa	aln_cols	trim_cols	iqtree_model	mean_UFBoot	mean_RAxML_BS	RF_raxml_iqtree	RF_max	normRF	cophenetic_pearson_r	cophenetic_spearman_r
+GAME1	5	559	524	JTT	99.0	100.0	0	4	0.0	0.9998	1.0
+GAME2	6	503	489	Q.PLANT	87.7	89.7	0	6	0.0	1.0	1.0
+GAME4	16	543	470	Q.PLANT+G4	92.5	98.0	0	26	0.0	0.9996	0.987
+GAME6	6	516	112	Q.YEAST	60.3	86.3	0	6	0.0	1.0	1.0
+GAME7	5	520	512	Q.PLANT	100.0	100.0	0	4	0.0	1.0	1.0
+GAME11	5	342	341	WAG	97.5	100.0	0	4	0.0	0.9993	1.0
+GAME18	4	499	431	Q.PLANT+G4	84.0	100.0	0	2	0.0	1.0	1.0
+SGT1	13	664	593	JTTDCMUT+I	82.8	90.0	0	20	0.0	0.9999	1.0
+SGT2	5	650	602	JTT+G4	99.0	100.0	0	4	0.0	0.9999	1.0
+SGT3	5	698	615	JTT	97.5	99.0	0	4	0.0	0.9999	1.0

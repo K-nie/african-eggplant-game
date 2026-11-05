@@ -1,5 +1,6 @@
 #!/bin/bash
-# Pull the resequencing panel VCF from the GLBRC submit node into the local project
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
+# Pull the resequencing panel VCF from the HTCondor submit node into the local project
 # tree, so the load-metric pipeline (scripts/33_nlr_load_metric.py) has its one
 # cluster-side input. Nothing here is produced locally: the DAG cluster/variants.dag
 # emits data/vcf/reseq.snps.filtered.vcf.gz on the cluster, and this brings it home.
@@ -11,8 +12,8 @@
 # needs pulling. Idempotent: rsync transfers only what changed.
 set -uo pipefail
 
-HOST="${GLBRC_HOST:-glbrc}"                       # ~/.ssh/config Host glbrc -> scarcity-submit.glbrc.org
-REMOTE="/home/glbrc.org/narhmadey/projects/eggplant"
+HOST="${CLUSTER_HOST:-cluster}"                       # ~/.ssh/config Host cluster -> the HTCondor submit node
+REMOTE="$PROJECT_DIR"
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 DEST="$HERE/results/cluster_pull/variants"
 mkdir -p "$DEST"

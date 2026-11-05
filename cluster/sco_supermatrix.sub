@@ -1,11 +1,11 @@
 universe                = vanilla
-executable              = /home/glbrc.org/narhmadey/projects/eggplant/scripts/sco_supermatrix.sh
+executable              = scripts/sco_supermatrix.sh
 environment             = "OMP_NUM_THREADS=8"
 should_transfer_files   = NO
 request_cpus            = 8
 request_memory          = 16GB
 request_disk            = 8GB
-output                  = /home/glbrc.org/narhmadey/projects/eggplant/logs/sco_supermatrix.out
-error                   = /home/glbrc.org/narhmadey/projects/eggplant/logs/sco_supermatrix.err
-log                     = /home/glbrc.org/narhmadey/projects/eggplant/logs/sco_supermatrix.log
+output                  = logs/sco_supermatrix.out
+error                   = logs/sco_supermatrix.err
+log                     = logs/sco_supermatrix.log
 queue

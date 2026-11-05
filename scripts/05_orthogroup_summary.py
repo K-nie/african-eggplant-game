@@ -1,8 +1,11 @@
 #!/usr/bin/env python
 """Orthogroup partition summary from OrthoFinder: Table 2, Figure 2, source data.
-Figure 2: (a) orthogroup partition core/shared/species-specific with single-copy
-core highlighted, (b) UpSet of shared orthogroups across the four genomes,
-(c) OrthoFinder species tree. Reproducible from the Results_* directory.
+Fig2_orthogroup_summary (the canonical supplementary panel): (a) orthogroup
+partition core/shared/species-specific with the single-copy core highlighted,
+(b) genes assigned vs unassigned per genome. A separate UpSet of shared
+orthogroups is written as Fig2c_orthogroup_upset — it is not cited in the
+manuscript, so it ships only as an optional standalone. Reproducible from the
+Results_* directory.
 """
 from pathlib import Path
 import glob
@@ -11,10 +14,10 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-# panel-letter styling (global rule: bold, uppercase, 11 pt)
+# panel-letter styling (global rule: bold, lowercase, 11 pt)
 PANEL_KW = dict(fontsize=11, fontweight="bold", va="top", ha="right")
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
 RES = Path(sorted(glob.glob(str(ROOT / "data/orthofinder_out/Results_*")))[-1])
 TAB = ROOT / "results" / "tables"
@@ -75,8 +78,9 @@ axA.set_yticks(range(len(part))[::-1]); axA.set_yticklabels(part.index)
 for i, v in zip(range(len(part))[::-1], part.values):
     axA.text(v + part.max() * 0.01, i, f"{v:,}", va="center", fontsize=5.5)
 axA.set_xlabel("Orthogroups"); axA.set_xlim(0, part.max() * 1.18)
-axA.set_title("Orthogroup partition", loc="left", fontweight="bold")
-axA.text(-0.05, 1.12, "A", transform=axA.transAxes, **PANEL_KW)
+# Panel title ("Orthogroup partition") dropped -> caption; the y-tick category
+# names already name every partition class.
+axA.text(-0.05, 1.12, "a", transform=axA.transAxes, **PANEL_KW)
 
 # (b) genes assigned vs unassigned per species
 axB = fig.add_subplot(gs[0, 1])
@@ -94,8 +98,9 @@ _tot = [int(assigned[s]) + int(unassigned[s]) for s in SPECIES]
 axB.set_ylim(0, max(_tot) * 1.22)
 axB.set_ylabel("Genes")
 axB.legend(loc="upper right", fontsize=5, frameon=False)
-axB.set_title("Gene assignment", loc="left", fontweight="bold")
-axB.text(-0.05, 1.12, "B", transform=axB.transAxes, **PANEL_KW)
+# Panel title ("Gene assignment") dropped -> caption; the y-label + legend already
+# say these are genes in vs out of orthogroups.
+axB.text(-0.05, 1.12, "b", transform=axB.transAxes, **PANEL_KW)
 
 for ext in ("pdf", "png", "tiff"):
     fig.savefig(FIG / f"Fig2_orthogroup_summary.{ext}", dpi=600)
@@ -109,9 +114,9 @@ try:
     fig2 = plt.figure(figsize=(5.5, 3.6))
     UpSet(data, subset_size="count", show_counts=True, sort_by="cardinality",
           facecolor="#0072B2").plot(fig=fig2)
-    fig2.suptitle("Shared orthogroups across the four annotated genomes",
-                  x=0.045, ha="left", fontweight="bold", fontsize=8)
-    fig2.text(0.006, 0.985, "C", fontsize=11, fontweight="bold", va="top", ha="left")
+    # Standalone orphan figure (not cited in the manuscript): no baked-in title and
+    # no panel letter — it stands alone, so a lone "C" would be meaningless. The
+    # UpSet matrix labels the genome sets itself; any heading lives in a caption.
     for ext in ("pdf", "png", "tiff"):
         fig2.savefig(FIG / f"Fig2c_orthogroup_upset.{ext}", dpi=600)
     print("wrote Fig2c UpSet (pdf/png/tiff)")

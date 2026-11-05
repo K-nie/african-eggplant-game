@@ -46,7 +46,7 @@ import argparse, csv, sys, glob, re, math
 from pathlib import Path
 from collections import defaultdict
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 SELDIR = ROOT / "results/nlr_selection"
 AFDIR = SELDIR / "alphafold"
 DOMDIR = ROOT / "results/cluster_pull/nlr/out"

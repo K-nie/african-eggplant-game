@@ -4,10 +4,10 @@
 For every <FAM>_sub* under results/game_selection/*/subtrees/ this reads the three
 HyPhy JSONs and reports, per subtree:
   BUSTED  gene-wide episodic diversifying selection p
-  RELAX   k (relaxation <1 / intensification >1) and LRT p on the {Test}=aeth+ang set
+  RELAX   k (relaxation <1 / intensification >1) and LRT p on the {Test}=aeth+mac set
   aBSREL  per-branch episodic selection -- how many branches were tested, how many
           survive correction, and -- the localisation the whole-gene BUSTED cannot
-          give -- whether any DOMESTICATED tip branch (aethiopicum__/anguivi__) is
+          give -- whether any DOMESTICATED tip branch (aethiopicum__/macrocarpon__) is
           itself flagged, with its corrected p.
 Because these subclades are single-copy orthologs (no paralog mixing) dN/dS is
 interpretable here; the price is 3-4 taxon trees, so per-subtree power is low and a
@@ -15,9 +15,9 @@ null is expected. Stdlib only -- runs after the JSONs are pulled from the cluste
 """
 import json, glob, os
 
-ROOT = "/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = f"{ROOT}/results/game_selection"
-TEST_PREFIX = ("aethiopicum__", "anguivi__")   # domesticated tips
+TEST_PREFIX = ("aethiopicum__", "macrocarpon__")   # domesticated tips (CORRECTED 2026-10-09)
 
 
 def busted_p(path):

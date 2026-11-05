@@ -1,9 +1,9 @@
 # Gather + filter into the final biallelic-SNP VCF (single job).
 universe                = vanilla
-executable              = /home/glbrc.org/narhmadey/projects/eggplant/scripts/merge_filter.sh
-output                  = /home/glbrc.org/narhmadey/projects/eggplant/logs/merge_filter.out
-error                   = /home/glbrc.org/narhmadey/projects/eggplant/logs/merge_filter.err
-log                     = /home/glbrc.org/narhmadey/projects/eggplant/logs/merge_filter.log
+executable              = scripts/merge_filter.sh
+output                  = logs/merge_filter.out
+error                   = logs/merge_filter.err
+log                     = logs/merge_filter.log
 request_cpus            = 2
 request_memory          = 8GB
 request_disk            = 40GB

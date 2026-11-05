@@ -15,7 +15,7 @@ from matplotlib.patches import Rectangle
 from Bio import Phylo
 from io import StringIO
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
 PULL = ROOT / "results" / "cluster_pull"
 FIG = ROOT / "results" / "figures"
@@ -27,7 +27,7 @@ SPECIES = ["aethiopicum", "anguivi", "macrocarpon", "torvum"]
 SP_IT = ["S. aethiopicum", "S. anguivi", "S. macrocarpon", "S. torvum"]
 rows = list(csv.DictReader(open(PULL / "game/out/game_inventory.tsv"), delimiter="\t"))
 
-# panel-letter styling (global rule: bold, uppercase, 11 pt)
+# panel-letter styling (global rule: lowercase bold, top-left, 11 pt)
 PANEL_KW = dict(fontsize=11, fontweight="bold", va="top", ha="left")
 
 # ---------- Panel A: copy-number matrix ----------
@@ -55,13 +55,17 @@ axA.set_xlim(0, 4); axA.set_ylim(0, ng)
 axA.set_xticks([j + 0.5 for j in range(4)])
 axA.set_xticklabels(SP_IT, style="italic", rotation=30, ha="right", fontsize=7)
 axA.set_yticks([ng - 1 - i + 0.5 for i in range(ng)])
-axA.set_yticklabels(genes, fontsize=7.5)
+axA.set_yticklabels([g + " *" if g == "GAME4" else g for g in genes], fontsize=7.5)
+# asterisk note (moved to the figure bottom so it clears the rotated x-axis species labels)
+fig.text(0.04, 0.025,
+         "* GAME4 raw orthogroup counts (5:4:5:1) inflated by dispersed P450 paralogs; "
+         "true chr10 ortholog is 1:1:1:0 (Figs 8, S1, S9).",
+         fontsize=6.0, color="#555555", ha="left")
 axA.tick_params(length=0)
 for s in axA.spines.values():
     s.set_visible(False)
-axA.set_title("Orthogroup copy number (verified GAME/SGT genes)",
-              loc="left", fontweight="bold", fontsize=8.5)
-fig.text(0.03, 0.955, "A", **PANEL_KW)
+# No baked-in title (global rule): the caption carries the descriptive title.
+fig.text(0.03, 0.955, "a", **PANEL_KW)
 
 # copy-number legend — vertical stack in the gap to the right of the matrix
 axLg = fig.add_axes([0.455, 0.66, 0.14, 0.24]); axLg.axis("off")
@@ -129,20 +133,21 @@ def draw_tree(ax, nwk_path, title, subtitle):
     ax.set_yticks([]); ax.set_xticks([])
     for s in ax.spines.values():
         s.set_visible(False)
-    ax.set_title(title, loc="left", fontweight="bold", fontsize=8.5)
+    # No matplotlib title (global rule): the caption names each orthogroup. We
+    # keep only the grey explanatory note — a data annotation, not a heading.
     ax.text(0, len(terms) + 0.5, subtitle, fontsize=6.5, color="#555555",
             va="bottom")
 
 axB = fig.add_axes([0.62, 0.60, 0.35, 0.33])
 draw_tree(axB, PULL / "game/confirm/OG0000319_GAME4.treefile",
           "GAME4 orthogroup (P450)",
-          "true ortholog 1:1:1:1; extra copies = neighbouring P450s")
-fig.text(0.55, 0.955, "B", **PANEL_KW)
+          "true ortholog 1:1:1:0 (chr10; torvum has only the chr8 paralog); extra OG copies = dispersed P450 paralogs")
+fig.text(0.55, 0.955, "b", **PANEL_KW)
 axC = fig.add_axes([0.15, 0.10, 0.50, 0.38])
 draw_tree(axC, PULL / "game/confirm/OG0000500_SGT1.treefile",
           "SGT1 orthogroup (sterol GT)",
           "tandem expansion to 5 copies in aethiopicum + anguivi")
-fig.text(0.04, 0.52, "C", **PANEL_KW)
+fig.text(0.04, 0.52, "c", **PANEL_KW)
 
 # species colour key (shared)
 axK = fig.add_axes([0.70, 0.12, 0.26, 0.30]); axK.axis("off")

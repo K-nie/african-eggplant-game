@@ -30,7 +30,7 @@ import re
 import colorsys
 from pymol import cmd
 
-ROOT = "/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEAD = f"{ROOT}/results/source_data/leadenz"
 OUT = f"{LEAD}/struct"
 os.makedirs(OUT, exist_ok=True)

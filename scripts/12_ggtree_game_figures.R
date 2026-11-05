@@ -12,7 +12,7 @@ suppressMessages({
   library(ape); library(patchwork); library(phytools)
 })
 
-ROOT <- "/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis"
+ROOT <- { a <- commandArgs(trailingOnly=FALSE); normalizePath(file.path(dirname(sub("^--file=","",a[grep("^--file=",a)])), "..")) }
 FAM  <- file.path(ROOT, "results/cluster_pull/game/family")
 OUT  <- file.path(ROOT, "results/figures/genetrees")
 dir.create(OUT, recursive = TRUE, showWarnings = FALSE)

@@ -4,14 +4,19 @@
 The coding-sequence selection scan came back null, so the structural signal of
 SGA domestication -- if there is one -- lives in gene dosage, not dN/dS. This
 grid reads the curated per-family inventory (game_inventory.tsv) and shows copy
-number per family per species, with the domesticated pair (aeth, ang) split from
-the wild pair (mac, tor). Three rows carry the domestication-relevant signal and
-are annotated verbatim from the inventory's interpretation column:
-  SGT1    5:5:1:1  genuine tandem expansion in the domesticated lineage
-  GAME17  1:1:0:0  present in both domesticated genomes, absent in both wild
+number per family per species, each species labelled by its role (aethiopicum
+domesticated; anguivi its wild progenitor; macrocarpon an independent
+domestication; torvum the wild outgroup). The tree is (((aeth,anguivi),mac),tor),
+so aeth+anguivi form a clade but mac+torvum do not -- an earlier
+"domesticated/wild" 2+2 split was both phylogenetically wrong (mac+torvum are not
+a clade) and biologically backwards (anguivi is wild, macrocarpon is a
+domesticate), so copy-number signal is read per species, not per imposed pair.
+Three rows carry the pathway signal and are annotated from the inventory:
+  SGT1    5:5:1:1  tandem expansion shared by aeth + anguivi -> predates domestication
+  GAME17  1:1:0:0  present in aeth + anguivi, absent in macrocarpon + torvum
   GAME18  1:1:1:0  absent in torvum
-GAME4's raw orthogroup count (5:4:5:1) is inflated by neighbouring P450s; its
-true ortholog is 1:1:1:1, marked with * so the grid is not read as an expansion.
+GAME4's raw orthogroup count (5:4:5:1) is inflated by dispersed P450 paralogs; its
+true ortholog is 1:1:1:0 (chr10; torvum absent), marked with * so the grid is not read as an expansion.
 """
 from pathlib import Path
 import csv
@@ -22,15 +27,17 @@ from matplotlib.patches import Rectangle
 from matplotlib.cm import ScalarMappable
 from matplotlib.colors import Normalize
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
 INV = ROOT / "results/cluster_pull/game/out/game_inventory.tsv"
 FIG = ROOT / "results/figures"
 SRC = ROOT / "results/source_data"
 
 SPP = ["aethiopicum", "anguivi", "macrocarpon", "torvum"]
-LINEAGE = {"aethiopicum": "domesticated", "anguivi": "domesticated",
-           "macrocarpon": "wild", "torvum": "wild"}
+# per-species role, consistent with Fig_P1_game_copynumber_phylo (S14) and the
+# species tree (((aeth,anguivi),mac),tor); no false domesticated/wild 2+2 split
+ROLE = {"aethiopicum": "domesticated", "anguivi": "wild\nprogenitor",
+        "macrocarpon": "independent\ndomestication", "torvum": "wild\noutgroup"}
 # families whose displayed OG count overstates the true ortholog dosage
 CURATION_FLAG = {"GAME4"}
 
@@ -69,26 +76,26 @@ for i, r in enumerate(rows):
                     color="white" if c >= 3 else "#222222", fontweight="bold")
     ax.text(-0.15, y + 0.5, r["gene"], ha="right", va="center", fontsize=8)
 
-# domesticated | wild group headers
-ax.text(1.0, n + 0.28, "domesticated", ha="center", va="bottom", fontsize=8,
-        fontweight="bold", color="#0072B2")
-ax.text(3.0, n + 0.28, "wild", ha="center", va="bottom", fontsize=8,
-        fontweight="bold", color="#E69F00")
+# per-species header: italic name + role (no false domesticated/wild grouping)
+ROLE_COL = {"aethiopicum": "#0072B2", "anguivi": "#009E73",
+            "macrocarpon": "#E69F00", "torvum": "#555555"}
 for j, sp in enumerate(SPP):
-    ax.text(j + 0.5, n + 0.02, f"S. {sp}", ha="center", va="bottom", fontsize=6.8,
+    ax.text(j + 0.5, n + 0.42, f"S. {sp}", ha="center", va="bottom", fontsize=6.8,
             style="italic", rotation=0)
+    ax.text(j + 0.5, n + 0.06, ROLE[sp], ha="center", va="bottom", fontsize=5.6,
+            color=ROLE_COL[sp], fontweight="bold", linespacing=0.95)
 
 ax.set_xlim(-1.6, 4.05)
-ax.set_ylim(-0.05, n + 0.75)
+ax.set_ylim(-0.05, n + 1.05)
 ax.axis("off")
-ax.set_title("GAME/SGT copy number & presence-absence", fontsize=9.5,
-             fontweight="bold", loc="left", x=-0.28)
+# Baked-in title removed -> caption. The per-species name+role headers, gene-name
+# row and the colourbar already carry every data identifier.
 
 # ---------- interpretation call-outs ----------
-notes = {"SGT1": ("tandem expansion in the\ndomesticated lineage", "#238B45"),
-         "GAME17": ("present in domesticated,\nabsent in both wild genomes", "#B22222"),
+notes = {"SGT1": ("tandem expansion shared by\naeth + anguivi (predates domestication)", "#238B45"),
+         "GAME17": ("present in aeth + anguivi,\nabsent in macrocarpon + torvum", "#B22222"),
          "GAME18": ("absent in S. torvum", "#B22222"),
-         "GAME4": ("* orthogroup count inflated by\nneighbouring P450s; true ortholog 1:1:1:1",
+         "GAME4": ("* orthogroup count inflated by\ndispersed P450 paralogs; true ortholog 1:1:1:0 (chr10, torvum absent)",
                    "#555555")}
 for i, r in enumerate(rows):
     if r["gene"] in notes:
@@ -113,6 +120,6 @@ exp = [r["gene"] for r in rows if r["gene"] not in CURATION_FLAG
        and int(r["aethiopicum"]) > int(r["macrocarpon"])]
 pav = [r["gene"] for r in rows if 0 in (int(r["macrocarpon"]), int(r["torvum"]),
        int(r["aethiopicum"]), int(r["anguivi"]))]
-print(f"domesticated-lineage expansions: {exp}")
+print(f"aeth/anguivi-clade expansions (vs macrocarpon): {exp}")
 print(f"presence/absence families: {pav}")
 print("wrote Fig11_game_copynumber.{pdf,png,tiff} + source_data/Fig11_game_copynumber.csv")

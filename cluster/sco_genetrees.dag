@@ -1,4 +1,4 @@
-JOB   gt       /home/glbrc.org/narhmadey/projects/eggplant/scripts/genetree_batch.sub
-JOB   collect  /home/glbrc.org/narhmadey/projects/eggplant/scripts/collect_sco_tree.sub
+JOB   gt       <repo>/scripts/genetree_batch.sub
+JOB   collect  <repo>/scripts/collect_sco_tree.sub
 PARENT gt CHILD collect
 RETRY gt 1

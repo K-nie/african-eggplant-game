@@ -1,7 +1,8 @@
 gene	primary_OG	aeth_besthit	gff_note	sollyc4.0_ID	n_sollyc_ids	note
 GAME1	OG0019922	Solaet3_07g025830	Glycosyltransferase	Solyc07g043490.1	1	chr7 GAME cluster (Solyc07g0434xx)
 GAME2	OG0005623	Solaet3_07g025770	Glycosyltransferase	Solyc07g043410.1	1	chr7 GAME cluster
-GAME4	OG0000319	Solaet3_08g005700	Cytochrome P450	Solyc12g006460.2	1	matches Fig7 true-ortholog anchor
+GAME4	OG0000319	Solaet3_10g021600	Cytochrome P450 (CYP88B1)	Solyc12g006460.2	1	CORRECTED 2026-11-02: true GAME4 = chr10 copy, syntenic to tomato chr12 (window 23/25), fruit-expressed 105.7 TPM, intact ORF (483 aa); see docs/analyses/26
+GAME4_chr8_paralog	OG0000319	Solaet3_08g005700	Cytochrome P450	Solyc12g006460.2	1	NOT GAME4: transposed paralog in a tomato-chr8 block, 0 reads in all 10 libraries; prior anchor (pre-2026-11-02); duplication timing (in- vs out-paralog) unresolved, AU p-AU 0.42; see docs/analyses/26
 GAME6	OG0005624	Solaet3_07g025820	Cytochrome P450	Solyc07g043460.3	1	chr7 GAME cluster
 GAME7	OG0006618	Solaet3_07g036450	Cytochrome P450 (GO)	Solyc07g062510.2, Solyc07g062520.3	2	two assigned tomato orthologs
 GAME11	OG0009603	Solaet3_07g025790	2-oxoglutarate-dependent dioxygenase 2	NA	0	no sollyc4.0_ID assigned in annotation

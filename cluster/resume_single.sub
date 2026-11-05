@@ -1,12 +1,12 @@
 universe                = vanilla
-executable              = /home/glbrc.org/narhmadey/projects/eggplant/scripts/resume_single.sh
+executable              = scripts/resume_single.sh
 arguments               = $(run)
 should_transfer_files   = NO
 request_cpus            = 1
 request_memory          = 2GB
 request_disk            = 60GB
-output                  = /home/glbrc.org/narhmadey/projects/eggplant/logs/resume_$(run).out
-error                   = /home/glbrc.org/narhmadey/projects/eggplant/logs/resume_$(run).err
-log                     = /home/glbrc.org/narhmadey/projects/eggplant/logs/resume.log
+output                  = logs/resume_$(run).out
+error                   = logs/resume_$(run).err
+log                     = logs/resume.log
 max_retries             = 3
-queue run from /home/glbrc.org/narhmadey/projects/eggplant/config/partial_runs.txt
+queue run from config/partial_runs.txt

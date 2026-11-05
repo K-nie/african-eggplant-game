@@ -1,0 +1,26 @@
+{
+  "read_files": [
+    "<repo>/data/transcriptomes/gilo_rnaseq/SRR8640169_1.fastq.gz",
+    "<repo>/data/transcriptomes/gilo_rnaseq/SRR8640169_2.fastq.gz"
+  ],
+  "expected_format": "ISR",
+  "compatible_fragment_ratio": 0.5355732442398442,
+  "num_compatible_fragments": 417429,
+  "num_incompatible_fragments": 361977,
+  "num_assigned_fragments": 417429,
+  "num_frags_with_concordant_consistent_mappings": 379412,
+  "num_frags_with_inconsistent_or_orphan_mappings": 467837,
+  "strand_mapping_bias": 0.5064816139648018,
+  "IU": 0,
+  "ISF": 389378,
+  "ISR": 379412,
+  "OU": 0,
+  "OSF": 0,
+  "OSR": 0,
+  "MU": 0,
+  "MSF": 0,
+  "MSR": 0,
+  "U": 0,
+  "SF": 43776,
+  "SR": 34683
+}

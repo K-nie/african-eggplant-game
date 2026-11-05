@@ -1,9 +1,10 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Resume a stalled ENA single-file download (wget -c), md5-verify against the
 # manifest, then split into _1/_2. For the 2 WGA runs that stalled mid-stream.
 set -euo pipefail
 RUN="${1:?usage: resume_single.sh <run>}"
-B=/home/glbrc.org/narhmadey/projects/eggplant
+B=$PROJECT_DIR
 D=$B/data/resequencing/$RUN
 MANI=$B/config/PRJNA523664_files.tsv
 mkdir -p "$D"

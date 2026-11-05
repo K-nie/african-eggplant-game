@@ -1,5 +1,13 @@
 # Structural consequences of lead-enzyme substitutions (macrocarpon route)
 
+> **SUPERSEDED — not part of the final Paper 1.** The structural ΔΔG / ThermoMPNN
+> analysis described below was dropped from the final manuscript. Its raw predictor
+> logs (`results/source_data/leadenz/ddg/*.{pmpnn,thermompnn}.log`) and the
+> AlphaFold / fold outputs (`results/source_data/leadenz/{fold,struct}/`) are **not
+> archived** in this release. Scripts `44_lead_enzyme_ddg_combine.py`,
+> `47_substitution_composite.py` and `57_figure_renumber.py` keep references to these
+> paths for provenance only; the record below is retained for the same reason.
+
 **Status: complete (2026-09-13). All three parts done — focal-species ΔΔG documented
 as empty (part 1), local characterization run (part 2), cluster AlphaFold + two-
 predictor ΔΔG scored on all four fold targets (part 3).** This is the plan Fig 4
@@ -84,12 +92,12 @@ Fold targets (top 4 by burden): **GAME4, GAME1, GAME7, GAME2**.
 
 ### Stage 1 — structure (GPU)
 localColabFold / AlphaFold2 monomer fold of each `<FAM>.WT.fasta` (5 models, 3
-recycles, amber-relaxed, ranked by pLDDT). Same GLBRC ColabFold install validated for
+recycles, amber-relaxed, ranked by pLDDT). Same the cluster ColabFold install validated for
 the NLR structures (README [11](11_nlr_lrr_selection.md); binary
 `$HOME/localcolabfold/colabfold-conda/bin/colabfold_batch`, remote MMseqs2 MSA,
 `LD_LIBRARY_PATH` GLIBCXX fix).
 ```bash
-# on GLBRC
+# on the HTCondor cluster
 condor_submit cluster/game_alphafold.sub     # queues FAM from fold_targets.txt
 ```
 Output: `game/ddg/fold/<FAM>/*_relaxed_rank_001*.pdb` + pLDDT/PAE.
@@ -113,7 +121,7 @@ sequence-profile term hard-requires hhblits + the ~25 GB uniclust30 DB).
 Confident structural call (`both_destab = 1`): ThermoMPNN ΔΔG ≥ 1 kcal/mol AND
 ProteinMPNN `pmpnn_destab` ≥ 2 nats (≈ mutant 7× less probable than WT).
 ```bash
-# on GLBRC, after Stage 1 lands
+# on the HTCondor cluster, after Stage 1 lands
 condor_submit cluster/game_ddg.sub
 ```
 Predictor scripts: ThermoMPNN `analysis/custom_inference.py` (site-saturation);
@@ -179,5 +187,5 @@ Python 3.12.3 (local, script 43); numpy 2.4.6; matplotlib 3.10.9. Grantham dista
 from Grantham (1974). Cluster: localColabFold / AlphaFold2 (ColabFold, remote MMseqs2
 MSA); ThermoMPNN (Kuhlman-Lab, thermoMPNN_default.pt) + ProteinMPNN vanilla
 v_48_020 zero-shot (both via the ThermoMPNN repo). ddg env: python 3.10, torch (CPU)
-at GLBRC `/home/glbrc.org/narhmadey/envs/ddg`. Predictor commits/weights pinned at run
+at the HTCondor cluster `$HOME/envs/ddg`. Predictor commits/weights pinned at run
 time in `game/ddg/scores/*.log`.

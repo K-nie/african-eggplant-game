@@ -1,0 +1,17 @@
+# GAME4 (chr10 Solaet3_10g021600) shared-site readout across taxa; reference-renumbered.
+# aethiopicum reference = AlphaFold model; MAFFT L-INS-i alignment of chr10 orthologs + tomato/potato GAME4 + torvum chr8 paralog.
+# '-' = gap (residue absent in that taxon at the aligned column). torvum has NO chr10 GAME4 (chr8 paralog shown with caveat).
+ref_pos	aethiopicum(chr10,GAME4,ref)	anguivi(chr10,GAME4)	macrocarpon(chr10,GAME4)	tomato(NP_001352903)	potato(XP_006351981)	torvum(chr8_paralog;_NO_chr10_GAME4)	note
+13	C	C	F	L	L	L	13  (macro C->F)
+76	A	A	S	A	A	V	76  (macro A->S / Gilo A->P : same variable site, different derived alleles)
+94	T	T	S	T	T	S	94 (macro T->S)
+112	Y	Y	S	Y	Y	Y	112 (macro Y->S)
+136	H	H	R	Y	Y	Y	136 (macro H->R)
+143	P	P	S	P	P	P	143 (macro P->S)
+149	L	L	F	L	L	L	149 (macro L->F)
+171	T	T	M	T	T	T	171 (macro T->M)
+182	H	H	Y	H	H	K	182 (macro H->Y)
+196	D	D	G	D	D	D	196 (macro D->G)
+198	V	V	I	V	V	V	198 (macro V->I)
+220	L	L	F	L	L	L	220 (L->F in BOTH macro and Gilo : same derived allele)
+337	N	N	D	N	N	N	337 (N->D in BOTH; macro was mislabelled 336 -> off-by-one)

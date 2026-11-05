@@ -2,11 +2,11 @@
 # request_memory bumped 24->36GB: observed peak was 25-26GB against the 1.1GB Saethiopicum
 # index (the old 24GB cap left normal samples over-allocation and at OOM risk).
 universe                = vanilla
-executable              = /home/glbrc.org/narhmadey/projects/eggplant/scripts/map_sample.sh
+executable              = scripts/map_sample.sh
 arguments               = $(sample)
-output                  = /home/glbrc.org/narhmadey/projects/eggplant/logs/map_$(sample).out
-error                   = /home/glbrc.org/narhmadey/projects/eggplant/logs/map_$(sample).err
-log                     = /home/glbrc.org/narhmadey/projects/eggplant/logs/map.log
+output                  = logs/map_$(sample).out
+error                   = logs/map_$(sample).err
+log                     = logs/map.log
 request_cpus            = 8
 request_memory          = 36GB
 request_disk            = 100GB
@@ -15,4 +15,4 @@ should_transfer_files   = NO
 getenv                  = false
 max_retries             = 2
 max_materialize         = 12
-queue sample from /home/glbrc.org/narhmadey/projects/eggplant/config/dna_sample_list.ready.txt
+queue sample from config/dna_sample_list.ready.txt

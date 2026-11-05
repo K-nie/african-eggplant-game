@@ -33,7 +33,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Rectangle, Patch
 from matplotlib.lines import Line2D
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 INV = ROOT / "results/tables/Table3_GAME_inventory.tsv"
 ORG = ROOT / "results/tables/Table_P1_organ_contrast.tsv"
 SEL = ROOT / "results/game_selection/_pathway/perfamily_selection_summary.tsv"
@@ -50,14 +50,17 @@ C_NODE = "#f4f1ea"
 C_EDGE = "#5b5648"
 C_CROSS = "#d9a441"  # GAME4 crossover highlight
 
+# Paper 1 font override (Benjamin, 2026-10-12): Times New Roman 10 pt, serif.
 plt.rcParams.update({
-    "font.size": 8, "axes.titlesize": 9.5, "axes.labelsize": 8,
-    "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 7,
+    "font.size": 10, "axes.titlesize": 10, "axes.labelsize": 10,
+    "xtick.labelsize": 10, "ytick.labelsize": 10, "legend.fontsize": 10,
     "figure.dpi": 150,
-    "font.family": "sans-serif",
-    "font.sans-serif": ["Helvetica", "Arial", "DejaVu Sans"],
+    "font.family": "serif",
+    "font.serif": ["Times New Roman", "DejaVu Serif"],
+    "mathtext.fontset": "stix",
 })
 
+# panel-letter styling (global rule: lowercase bold, top-left, 11 pt)
 PANEL_KW = dict(fontsize=11, fontweight="bold", va="top", ha="left")
 
 
@@ -208,9 +211,8 @@ def panel_pathway(ax, D):
     ax.set_xlim(0, 1)
     ax.set_ylim(0, 1)
     ax.axis("off")
-    ax.set_title("Steroidal glycoalkaloid pathway — per-enzyme evidence across four genomes",
-                 loc="left", fontsize=11, fontweight="bold")
-    ax.text(-0.02, 1.06, "A", transform=ax.transAxes, **PANEL_KW)
+    # No baked-in title (global rule): the caption carries the descriptive title.
+    ax.text(-0.02, 1.06, "a", transform=ax.transAxes, **PANEL_KW)
 
     nw, nh = 0.112, 0.185
     yb = 0.735         # backbone tier
@@ -288,9 +290,8 @@ def panel_routes(ax, D):
     ax.set_xlim(0, 1)
     ax.set_ylim(0, 1)
     ax.axis("off")
-    ax.set_title("Two molecular routes to a less-bitter edible organ",
-                 loc="left", fontsize=11, fontweight="bold")
-    ax.text(-0.02, 1.06, "B", transform=ax.transAxes, **PANEL_KW)
+    # No baked-in title (global rule): the caption carries the descriptive title.
+    ax.text(-0.02, 1.06, "b", transform=ax.transAxes, **PANEL_KW)
 
     # central divider stops well above the shared crossover callout
     ax.axvline(0.50, 0.20, 0.90, color="#ddd8cc", lw=1)

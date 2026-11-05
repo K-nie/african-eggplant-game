@@ -31,7 +31,7 @@ from __future__ import annotations
 import argparse, csv, json, sys
 from pathlib import Path
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 SELDIR = ROOT / "results/nlr_selection"
 SITES_OUT = SELDIR / "selected_sites.tsv"
 SUMMARY_OUT = SELDIR / "clade_selection_summary.tsv"

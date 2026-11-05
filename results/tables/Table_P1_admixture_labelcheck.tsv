@@ -1,0 +1,14 @@
+# ADMIXTURE group-label QC (102,959 LD-thinned SNPs; CV K2=0.807)
+K=2 mean ancestry per group
+group	n	cluster1	cluster2
+gilo	21	0.257	0.743
+shum	29	0.755	0.245
+anguivi	4	0.539	0.461
+# K=2 Gilo own-cluster=2, Shum own-cluster=1; cultivated samples whose majority cluster matches label: 40/50
+
+K=3 mean ancestry per group
+group	n	cluster1	cluster2	cluster3
+gilo	21	0.681	0.187	0.132
+shum	29	0.113	0.516	0.372
+anguivi	4	0.182	0.715	0.103
+

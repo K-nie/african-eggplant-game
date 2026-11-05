@@ -173,6 +173,122 @@ reject/accept call.
   wrongly declared; reporting non-equivalence is self-protecting against SE error.
   172 blocks + the log transform make the normal-approx TOST sound.
 
-**Tool versions (pinned).** python 3.12.3, numpy 2.4.6, scipy 1.17.1,
-biopython 1.81. Self-test: `python scripts/33_nlr_load_metric.py --selftest`
-(synthetic mock, no external data).
+## πN vs πS decomposition (2026-09-24, reviewer-response)
+
+Computed directly from the persisted `results/nlr_load/nlr_load_per_gene.tsv`
+(ratio-of-sums over each gene class; reproduces the canonical
+`nlr_load_summary.json` aggregate exactly: NLR πN/πS 0.7448, control 0.5152). The
+elevation is decomposed into its two site classes:
+
+| quantity | NLR | control | NLR/control |
+| --- | --- | --- | --- |
+| πN | 0.003013 | 0.001203 | 2.505× |
+| πS | 0.004045 | 0.002334 | 1.733× |
+| πN/πS | 0.7448 | 0.5152 | 1.446× |
+
+**Reading.** Nonsynonymous diversity is elevated more than synonymous (2.5× vs
+1.7×), so the *ratio* is genuinely higher — the headline stands. But synonymous
+(near-neutral) diversity is itself **73% higher** at NLRs. That matters for three
+reviewer points:
+
+- **Adaptive vs relaxed-constraint load.** Pure relaxed purifying constraint on
+  redundant copies would inflate πN while leaving πS near background. The large πS
+  elevation is instead the signature of *deep allelic genealogies* — long-term
+  balancing / diversifying selection (an arms race maintains anciently diverged
+  alleles, inflating diversity at both site classes). This favours the
+  diversifying-selection reading over a "domestication accumulated load" reading.
+- **Reference-mapping / paralog collapse.** Collapsing multi-copy tandem NLRs onto
+  one reference locus would also inflate within-locus diversity at *both* site
+  classes — a live alternative for part of the πS (and πN) elevation. Mitigation:
+  collapse inflates the numerator and denominator of each π and largely cancels in
+  the πN/πS *ratio*, so the ratio (0.7448 vs 0.5152) is more robust to collapse
+  than the absolute π values. This is the argument to make; it does not fully
+  exclude paralog collapse, which needs callable-fraction / paralog-aware
+  genotyping (BAMs not held locally).
+- **Cost-of-domestication frame.** Because the expansion predates domestication
+  (RQ1/Result 1) and πS is co-elevated, the elevation is better read as
+  deep-genealogy / architecture than as a domestication-induced load — supports
+  softening the "did not escape the cost of domestication" thesis.
+
+Command (reproduces the table):
+`python3` over `results/nlr_load/nlr_load_per_gene.tsv`, ratio-of-sums per
+`gene_class` on `piN_num`/`N_sites` and `piS_num`/`S_sites`.
+
+## Folded site-frequency spectrum (SFS) (2026-09-24, reviewer-response)
+
+**Question.** A raised πN/πS is consistent with two opposite processes that the
+aggregate ratio cannot separate: (a) *deleterious load* — relaxed purifying
+selection lets weakly-deleterious nonsynonymous variants drift up, leaving an
+**excess of rare** derived alleles at N sites; or (b) *balancing / diversifying
+selection* — long-lived recognition-surface diversity leaves an **excess of
+intermediate-frequency** N alleles. These leave opposite signatures in the folded
+SFS. This analysis measures that signature directly.
+
+**Method.** `scripts/39_nlr_sfs.py` imports the load module (`scripts/33_...`) and
+rebuilds the **identical** NLR complement and matched controls (compute_gene_load →
+match_controls; same reference/GFF/NLR-id list, k=5, seed=0 → 384 NLR, 1,715
+controls, confirming set identity with `nlr_load_summary.json`). A second pass over
+the panel VCF bins every coding SNP falling in an NLR or matched control by
+**minor-allele frequency** (folded — no outgroup), keeping N and S sites separate.
+MAF is a proportion `min(ac, n−ac)/n_called` (not a raw count) so per-site
+missing-data variation across the 54-accession panel does not distort bins. 55,557
+coding SNPs binned. Ran on the HTCondor cluster (job 144555, `cluster/nlr_sfs.{sh,sub}`,
+env `ML_Pipeline`) rather than locally — two streamed passes over the 4.2 GB VCF
+are single-core gzip-decode-bound and hold the 1.1 GB reference in RAM.
+
+Folded SFS (fraction of that class's SNPs per MAF bin):
+
+| class · site | [0,0.05) | [0.05,0.10) | [0.10,0.20) | [0.20,0.30) | [0.30,0.40) | [0.40,0.50] | n |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| NLR · N | 0.350 | 0.219 | 0.212 | 0.105 | 0.067 | 0.047 | 13,862 |
+| NLR · S | 0.353 | 0.219 | 0.213 | 0.103 | 0.069 | 0.044 | 5,048 |
+| control · N | 0.360 | 0.187 | 0.183 | 0.122 | 0.081 | 0.067 | 24,101 |
+| control · S | 0.346 | 0.180 | 0.190 | 0.123 | 0.083 | 0.078 | 12,546 |
+
+Rare (MAF<0.05): NLR·N 0.350, NLR·S 0.353, ctrl·N 0.360, ctrl·S 0.346.
+Common (MAF≥0.20): NLR·N 0.219, NLR·S 0.215, ctrl·N 0.270, ctrl·S 0.283.
+
+**Reading.**
+- **The load signature is absent.** A deleterious-load reading predicts an *excess
+  of rare nonsynonymous variants* at NLRs. There is none: the NLR nonsynonymous
+  rare fraction (0.350) matches its own synonymous baseline (0.353) and is if
+  anything *below* the matched-control nonsynonymous fraction (0.360). No
+  rare-variant pile-up specific to protein-changing sites.
+- **The NLR–control difference is site-class-blind, so genealogical not selective.**
+  The NLR spectrum departs from controls (enriched at MAF 0.05–0.20, depleted at
+  MAF ≥ 0.20) — but the *synonymous* spectrum is shifted in exact parallel
+  (χ² on N-site shape = 192.7, dof 5, p = 1.0×10⁻³⁹; χ² on **S-site** shape = 122.4,
+  dof 5, p = 9.6×10⁻²⁵). A difference that hits synonymous and nonsynonymous sites
+  equally is a property of the shared genealogy of NLR regions — consistent with
+  their 73% higher synonymous diversity (decomposition above) — not amino-acid
+  selection.
+- **Within-region N-vs-S.** Controls show the usual weak purifying skew (N slightly
+  more rare-shifted than S: common fraction 0.270 vs 0.283); at NLRs N and S are
+  indistinguishable (0.219 vs 0.215). NLRs therefore carry *no* excess of rare
+  nonsynonymous variants relative to their own synonymous baseline.
+
+**Bottom line.** The SFS does not support a deleterious-load interpretation of the
+elevated NLR πN/πS — the rare-N pile-up that load requires is absent. It is
+consistent with the deep-genealogy / architecture reading (co-elevated πS; expansion
+predating domestication) but does **not** by itself demonstrate classic balancing
+selection (there is no N-*specific* intermediate-frequency excess), so the manuscript
+should not claim balancing selection from the SFS alone.
+
+**Caveats.** Folded spectrum (no outgroup to polarise ancestral/derived), so this
+sees frequency *shape*, not directional (derived-allele) skew. Same 384/1,715
+length/GC-matched sets and the same paralog-collapse caveat as the load metric carry
+over. Outputs: `results/nlr_load/nlr_sfs_bins.tsv`, `results/nlr_load/nlr_sfs_summary.json`.
+The bins TSV ships as Supplementary Data S7
+(`results/supplementary/paper2/SupplementaryData_S7_nlr_sfs_bins.tsv`); the two spectra
+are rendered as Supplementary Figure S2 by `scripts/51_fig_nlr_sfs.py` →
+`results/figures/FigS2_nlr_sfs.{pdf,png,tiff}` (reads `nlr_sfs_summary.json`, recomputes
+nothing).
+
+Command: `python scripts/39_nlr_sfs.py` (local, uses script-33 CFG) or the cluster
+wrapper `cluster/nlr_sfs.sh` (sets `NLR_VCF/REF/GFF/IDS/OUTDIR` for the cluster paths);
+then `python scripts/51_fig_nlr_sfs.py` for the figure.
+
+**Tool versions (pinned).** Local decomposition: python 3.12.3, numpy 2.4.6,
+scipy 1.17.1, biopython 1.81. SFS on the HTCondor cluster (`ML_Pipeline` env): python 3.x,
+numpy 1.23.5, scipy 1.14.1, biopython 1.83. Self-test:
+`python scripts/33_nlr_load_metric.py --selftest` (synthetic mock, no external data).

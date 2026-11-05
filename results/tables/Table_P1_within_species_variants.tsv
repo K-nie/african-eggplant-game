@@ -1,0 +1,19 @@
+# Verified within-species coding variants in the GAME/SGT pathway (S. aethiopicum), input for structural mapping.
+# GAME4 (PI247828) excluded: chr10 ortholog present-but-unannotated (paralog artifact), not divergent. GAME4 (PI441895) = genuine within-species variation.
+# GAME1 (PI441899) rows removed 2026-11-03: hit was a 514-aa vs 554-aa truncated gene model, not a clean substitution set.
+# SGT2 is a UGT80 sterol glucosyltransferase (not a glycoalkaloid enzyme); its two sites are listed as segregating missense.
+gene	source	change	position_ref	type	note
+SGT2	54-accession reseq panel (P1S5, passes QC)	E306K	chr9:71918471	missense (segregating)	derived K 0.31 Gilo / 0.12 Shum / 0.00 anguivi; delta 0.19, F_ST 0.080 (P1S5); weakly differentiated
+SGT2	54-accession reseq panel (P1S5, passes QC)	Q499R	chr9:71920281	missense (segregating)	derived R 0.60 Gilo / 0.14 Shum / 0.25 anguivi; delta 0.46, F_ST 0.354 (P1S5); reference is ancestral Q
+GAME4	Saet_PI441895 (Gilo)	I18M	-	missense (clean)	within-species; full-length chr10 copy
+GAME4	Saet_PI441895 (Gilo)	N67D	-	missense (clean)
+GAME4	Saet_PI441895 (Gilo)	A76P	-	missense (clean)
+GAME4	Saet_PI441895 (Gilo)	S151F	-	missense (clean)
+GAME4	Saet_PI441895 (Gilo)	Q209K	-	missense (clean)
+GAME4	Saet_PI441895 (Gilo)	L220F	-	missense (clean)	derived allele also on macrocarpon branch -> shared standing variation (Table_P1_game4_shared_sites)
+GAME4	Saet_PI441895 (Gilo)	N337D	-	missense (clean)	derived allele also on macrocarpon branch -> shared standing variation (Table_P1_game4_shared_sites)
+GAME7	Saet_PI247828	S121L	-	missense (clean)	within-species
+GAME7	Saet_PI247828	M187T	-	missense (clean)
+GAME18	Saet_PI247828	R19H	-	missense (clean)	N-terminal cluster (19-23); gene-model verified real (ref vs PI247828 both 468 aa, gap-free, 3 isolated diffs); disordered N-term pLDDT 31-34
+GAME18	Saet_PI247828	E21D	-	missense (clean)
+GAME18	Saet_PI247828	I23N	-	missense (clean)

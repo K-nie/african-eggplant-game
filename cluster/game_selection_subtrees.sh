@@ -1,4 +1,5 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Ortholog-clean codon selection scan for one GAME family. Loops over the
 # single-copy ortholog subclades staged under game/selection/$FAM/subtrees/
 # (built by scripts 20_game_subtrees.R + 21_game_subtree_seqs.py). For each:
@@ -8,8 +9,8 @@
 # subtree failing must not abort the rest.
 set -uo pipefail
 FAM=${1:?usage: game_selection_subtrees.sh FAMILY}
-B=/home/glbrc.org/narhmadey/projects/eggplant
-BIN=/home/glbrc.org/narhmadey/.conda/envs/selection_env/bin
+B=$PROJECT_DIR
+BIN=$HOME/.conda/envs/selection_env/bin
 PAL=$BIN/pal2nal.pl
 HYPHY=$BIN/hyphy
 CPU=${OMP_NUM_THREADS:-4}

@@ -16,12 +16,15 @@
 # Outputs (results/game_phylocorrect/):
 #   ancestral_states.tsv   tip + internal-node MPR copy-number states per gene
 #   branch_events.tsv      per-branch copy-number changes (gains/losses)
-# GAME4 is forced to the true 1:1:1:1 ortholog count (the OG is inflated by
-# neighbouring P450s, per the inventory interpretation column).
+# GAME4 is forced to the true 1:1:1:0 ortholog count (chr10 Solaet3_10g021600 present in
+# aethiopicum/anguivi/macrocarpon, ABSENT in S. torvum, which carries only the chr8-lineage
+# transposed paralog; README 26). The raw OG count (5:4:5:1) is inflated by dispersed P450
+# paralogs. Like GAME18 (0:1:1:1), torvum=0 leaves the root state unresolved under parsimony,
+# so the single event is an ambiguous gain (eggplant-clade ancestor) or loss (torvum branch).
 
 suppressMessages(library(ape))
 
-ROOT <- "/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis"
+ROOT <- { a <- commandArgs(trailingOnly=FALSE); normalizePath(file.path(dirname(sub("^--file=","",a[grep("^--file=",a)])), "..")) }
 OUT  <- file.path(ROOT, "results", "game_phylocorrect")
 dir.create(OUT, showWarnings = FALSE, recursive = TRUE)
 
@@ -31,10 +34,12 @@ inv  <- read.delim(file.path(ROOT, "results", "cluster_pull", "game", "out", "ga
 
 TIPS <- c("aethiopicum", "anguivi", "macrocarpon", "torvum")
 
-# GAME4 OG count is inflated by adjacent P450s; the true steroidal ortholog is
-# single-copy in every genome. Use the corrected count so the reconstruction
-# reflects biology, not annotation artefact.
-inv[inv$gene == "GAME4", TIPS] <- 1L
+# GAME4 OG count is inflated by dispersed P450 paralogs; the true steroidal ortholog is the
+# chr10 copy, single-copy in aethiopicum/anguivi/macrocarpon and ABSENT in S. torvum (whose
+# only orthogroup member is the chr8-lineage transposed paralog). Use the corrected 1:1:1:0
+# count so the reconstruction reflects biology, not annotation artefact.
+inv[inv$gene == "GAME4", c("aethiopicum", "anguivi", "macrocarpon")] <- 1L
+inv[inv$gene == "GAME4", "torvum"] <- 0L
 
 # ---- ordered Sankoff parsimony on the fixed rooted 4-taxon tree ----
 # Tree is rooted with torvum as outgroup, which polarises gain vs loss.

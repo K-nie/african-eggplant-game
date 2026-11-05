@@ -1,0 +1,15 @@
+# Organ-partition null, GAME units ONLY. Sterol GTs reported separately.
+# clean = one organ-branch PBS>genomewide p90 AND the other < median (scripts/56 thresholds).
+# GAME units (5): chr7_cluster_GAME1_2_6_11(none), GAME17(none), GAME18(none), GAME4_chr10(none), GAME7(leaf)
+# sterol GTs: SGT1(none), SGT2(fruit), SGT3(none)
+metric	value
+game_units	5
+observed_clean_GAME	1
+null_mean	0.346
+null_sd	0.561
+null_p95	1
+empirical_p	0.3050
+sterol_clean	1
+sterol_SGT1	none
+sterol_SGT2	fruit
+sterol_SGT3	none

@@ -1,9 +1,10 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Joint-call variants on one chromosome across all sample BAMs (scatter step).
 set -euo pipefail
 CHROM="${1:?usage: call_region.sh <chrom>}"
-B=/home/glbrc.org/narhmadey/projects/eggplant
-BCF=/home/glbrc.org/narhmadey/.conda/envs/nordic_barley_phylo/bin/bcftools
+B=$PROJECT_DIR
+BCF=$HOME/.conda/envs/nordic_barley_phylo/bin/bcftools
 REF=$B/data/genomes/Saethiopicum.fasta
 BL=$B/config/bam_list.txt
 OUT=$B/data/vcf; mkdir -p "$OUT"

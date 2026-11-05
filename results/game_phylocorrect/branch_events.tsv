@@ -1,5 +1,6 @@
 gene	class	branch	parent_state	child_state	delta	event	ambiguous
 GAME2	core	N0->torvum	1	2	1	gain	TRUE
+GAME4	core	N0->N1	0	1	1	gain	TRUE
 GAME6	core	N1->macrocarpon	1	2	1	gain	FALSE
 GAME17	decorating GT	N1->N2	0	1	1	gain	FALSE
 GAME18	decorating GT	N0->N1	0	1	1	gain	TRUE

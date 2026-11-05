@@ -1,0 +1,23 @@
+# S4 Dataset. Provenance of every genome, annotation and sequencing dataset used.
+# Source analysis: Data-source audit.
+# Columns:
+#   Dataset — internal dataset ID
+#   Species — source species
+#   Role — role in the study
+#   Data type — data category
+#   Accession — repository accession/version
+#   Repository — hosting repository
+#   Citation — source publication
+#   Confidence — provenance confidence (HIGH/MED)
+#   Notes — free-text notes
+Dataset	Species	Role	Data type	Accession	Repository	Citation	Confidence	Notes
+aethiopicum_Solaet3	Solanum aethiopicum	annotation backbone + read-mapping reference	genome+annotation	Solaet3 v1.5 (PI 424860)	SolGenomics_FTP	Benoit et al. 2025 Nature 640:135-145 doi:10.1038/s41586-025-08619-6	HIGH	Gilo-group accession PI 424860 (fruit type); 1.102 Gb, 39435 genes; SCO/ortholog annotation backbone AND bwa-mem read-mapping reference for the 54-accession reseq contrast
+aethiopicum_Y11	Solanum aethiopicum	coordinate anchor (T2T)	genome+annotation	GCA_054833515.1	NCBI_GenBank	Yu et al. 2025 Hortic Res 13(1):uhaf248 doi:10.1093/hr/uhaf248	HIGH	T2T cv Y11, 1.10 Gb, ~37324 genes, BioProject PRJNA1275635; genome-level coordinate comparator, not the ortholog/mapping reference
+melongena_Gui5	Solanum melongena	size/completeness reference	genome+annotation	GCA_054833465.1	NCBI_GenBank	Yu et al. 2025 Hortic Res uhaf248	HIGH	T2T cv Gui5, 1.131 Gb, companion assembly, BioProject PRJNA1274827; annotation unavailable, excluded from ortholog work
+anguivi	Solanum anguivi	progenitor	genome+annotation	pangenome_bundle	SolGenomics_FTP	Benoit et al. 2025 Nature 640:135-145 doi:10.1038/s41586-025-08619-6	HIGH	no GCA; gzipped tar FASTA+annot; polarization outgroup for selection
+macrocarpon	Solanum macrocarpon	comparator	genome+annotation	pangenome_bundle	SolGenomics_FTP	Benoit et al. 2025 Nature 640:135-145 doi:10.1038/s41586-025-08619-6	HIGH	no GCA; single accession; convergence-test only, not within-species scans
+torvum	Solanum torvum	outgroup	genome+annotation	pangenome_bundle	SolGenomics_FTP	Benoit et al. 2025 Nature 640:135-145 doi:10.1038/s41586-025-08619-6	HIGH	no GCA; rooting outgroup
+lycopersicum_ITAG4	Solanum lycopersicum	species-tree root + GAME anchor source	genome+annotation	SL4.0 / ITAG4.0 (cv Heinz 1706)	SolGenomics_Network	Sol Genomics Network ITAG4.0	HIGH	Solyc4.0 gene models anchor the 11 GAME/SGT loci and root the five-taxon SCO species tree; exact SGN release/accession to confirm at submission
+song2019_genome	Solanum aethiopicum	reference_alt	draft_genome+annotation	dataset_100642	GigaDB	Song et al. 2019 GigaScience 8(10):giz115 doi:10.1093/gigascience/giz115	MED	1.02 Gb draft; NLR/LTR expansion source; no GCA, fetch from GigaDB
+song2019_reseq	Solanum aethiopicum + S. anguivi	resequencing	WGS_reseq	PRJNA523664	NCBI_SRA	Song et al. 2019 GigaScience giz115	HIGH	65 accessions (~60 cultivated Gilo/Shum + ~5 wild anguivi); mirror CNGB CNP0000317; RQ0 SNP tree + freq contrasts
+song2019_rnaseq	Solanum aethiopicum	expression	RNA-seq	PRJNA523664	NCBI_SRA	Song et al. 2019 GigaScience giz115	MED	ten runs from one plant (leaf, fruit, flower, root), cultivar group not recorded

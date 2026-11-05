@@ -25,8 +25,17 @@ from Bio import Phylo
 ROOT = prep.ROOT
 CDS = prep.CDS
 SPP = ["aethiopicum", "anguivi", "macrocarpon", "torvum"]
-TEST_SPP = {"aethiopicum", "anguivi"}
+TEST_SPP = {"aethiopicum", "macrocarpon"}   # CORRECTED 2026-10-09: domesticated tips
 FAMILIES = ["GAME1","GAME2","GAME4","GAME6","GAME7","GAME11","GAME18","SGT1","SGT2","SGT3"]
+# Families to run without S. torvum because its only OG copy is a non-orthologous
+# paralog, not the true ortholog. GAME4 CORRECTED 2026-11-02: the true GAME4 is the
+# chr10 clade (aeth Solaet3_10g021600, ang Solang8_10g021550, mac Solmac3_10g020950,
+# syntenic to tomato chr12). S. torvum lacks a chr10 copy -- its only OG0000319 member
+# Soltor1_08g005850 is the chr8 transposed paralog (tblastn best hit tomato chr8 90.5%,
+# vs 34.6% to the chr10 GAME4), so including it mixes a paralog into the ortholog set.
+# Dropping torvum makes GAME4 a 3-taxon family exactly like GAME18 (which has no torvum
+# copy at all). See docs/analyses/26_game4_identity.md.
+DROP_TORVUM = {"GAME4"}
 RQ0 = f"{ROOT}/results/source_data/Fig3_rq0_supermatrix.nwk"
 
 
@@ -79,7 +88,8 @@ def main():
         pep = dict(read_aln(aln))
         # one tip per species (already single-copy); keep in SPP order
         by_sp = {species_of(t): t for t in tips}
-        use = [(sp, by_sp[sp]) for sp in SPP if sp in by_sp]
+        spp = [s for s in SPP if not (fam in DROP_TORVUM and s == "torvum")]
+        use = [(sp, by_sp[sp]) for sp in spp if sp in by_sp]
         # subset + degap the protein alignment across the chosen tips
         seqs = [pep[t] for _, t in use]
         L = len(seqs[0])

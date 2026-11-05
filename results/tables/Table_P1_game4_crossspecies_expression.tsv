@@ -1,0 +1,15 @@
+# Cross-species GAME4 expression (item 7): chr10 GAME4 vs chr8 transposed paralog, TPM.
+# Source: SolPanGenomics_RNAexpression_TPM.tar.gz (SolGenomics pangenome FTP; Benoit et al. 2025),
+#   per-species TPM matrices; mean/max over all libraries in each species file (no tissue labels).
+# Result: the chr8-lineage paralog is transcriptionally silent in all four species (max < 0.35 TPM),
+#   while the chr10 GAME4 is strongly expressed wherever it exists -> clade-wide support that
+#   chr10 Solaet3_10g021600 is the functional GAME4 and chr8 is a silent transposed paralog (README 26).
+species	copy	gene_id	mean_TPM	max_TPM
+S. aethiopicum	chr10_GAME4	Solaet3_10g021600	55.1	250
+S. anguivi	chr10_GAME4	Solang8_10g021550	55.4	329
+S. macrocarpon	chr10_GAME4	Solmac3_10g020950	238.9	487
+S. torvum	chr10_GAME4	NA (no chr10 copy)	NA	NA
+S. aethiopicum	chr8_paralog	Solaet3_08g005700	0.00	0.05
+S. anguivi	chr8_paralog	Solang8_08g006260	0.00	0.00
+S. macrocarpon	chr8_paralog	Solmac3_08g005930	0.02	0.25
+S. torvum	chr8_paralog	Soltor1_08g005850	0.06	0.32

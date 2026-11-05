@@ -1,12 +1,13 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Map GAME/SGT tomato references onto the eggplant-clade proteomes: DIAMOND blastp
 # vs a combined 4-species DB, assign each hit's species by header prefix and its
 # orthogroup via Orthogroups.tsv, then tabulate per-species copy number for every
 # GAME-seeded orthogroup. Species prefixes: Solaet3/Solang8/Solmac3/Soltor1.
 set -euo pipefail
-B=/home/glbrc.org/narhmadey/projects/eggplant
-DIAMOND=/home/glbrc.org/narhmadey/.conda/envs/myconote_diamond/bin/diamond
-PY=/home/glbrc.org/narhmadey/.conda/envs/phylo_env/bin/python
+B=$PROJECT_DIR
+DIAMOND=$HOME/.conda/envs/myconote_diamond/bin/diamond
+PY=$HOME/.conda/envs/phylo_env/bin/python
 PROT=$B/orthology/proteomes
 OG=$B/orthology/Orthogroups.tsv
 GC=$B/orthology/Orthogroups.GeneCount.tsv

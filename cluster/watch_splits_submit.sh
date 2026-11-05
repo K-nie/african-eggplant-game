@@ -1,10 +1,11 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Wait for the split (142155) and resume (142156) recovery jobs to drain, then
 # build the map sample list from samples whose every run has paired _1/_2 fastq
 # on disk, point the mapping submit at it, and launch variants.dag. Self-adjusts
 # to however many samples are recoverable (64 core, up to 66 with the 2 WGA runs).
 set -uo pipefail
-B=/home/glbrc.org/narhmadey/projects/eggplant
+B=$PROJECT_DIR
 LOG=$B/logs/watch_splits.log
 SPLIT="${1:-142155}"
 RESUME="${2:-142156}"

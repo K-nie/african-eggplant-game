@@ -1,12 +1,13 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # NLR repertoire: hmmsearch NB-ARC (PF00931) + TIR/RPW8/LRR domains against each
 # proteome (Pfam gathering thresholds). NB-ARC-bearing proteins = NLR candidates;
 # classify TNL (has TIR), RNL (has RPW8), else CNL/other. Emits per-species counts
 # and per-gene domain-architecture assignments.
 set -euo pipefail
-B=/home/glbrc.org/narhmadey/projects/eggplant
-HMMSEARCH=/home/glbrc.org/narhmadey/.conda/envs/myconote/bin/hmmsearch
-PY=/home/glbrc.org/narhmadey/.conda/envs/phylo_env/bin/python
+B=$PROJECT_DIR
+HMMSEARCH=$HOME/.conda/envs/myconote/bin/hmmsearch
+PY=$HOME/.conda/envs/phylo_env/bin/python
 HMM=$B/nlr/hmm
 PROT=$B/orthology/proteomes
 OUT=$B/nlr/out; mkdir -p "$OUT"

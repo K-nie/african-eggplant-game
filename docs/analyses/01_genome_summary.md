@@ -16,7 +16,18 @@ of them?
   assembly + annotation metrics.
 - `results/tables/TableS1_data_provenance.{tsv,xlsx}` — accession/provenance
   table for every genome used.
-- `results/figures/Fig1_genome_annotation_summary.{pdf,png,tiff}`.
+- `results/figures/Fig1_genome_annotation_summary.{pdf,png,tiff}` — four panels:
+  (a) assembly size and (c) scaffold N50 for all six genomes; (b) gene count and
+  (d) BUSCO completeness for the four Mikado-annotated genomes. Panel d reads
+  `BUSCO_complete_pct` from `../../results/supplementary/paper1/SupplementaryData_P1S1_genome_parity_busco.tsv`;
+  panel c reads `Scaffold_N50_Mb` from Table1. Per-panel source CSVs land in
+  `results/source_data/Fig1{a,b,c,d}_*.csv`.
+
+**Figure style (2026-10-10 compliance pass).** Panel letters are lowercase bold
+(a/b/c/d); no `set_title`/`suptitle` on the art (the descriptive title lives in
+the manuscript caption). Panel d uses a full 0–100 % axis so the ~97 % BUSCO
+values are not visually exaggerated by a truncated scale. Regenerate with base
+conda python (matplotlib 3.10.9).
 
 **Caveats.**
 - The five genomes come from different projects and assembly generations;

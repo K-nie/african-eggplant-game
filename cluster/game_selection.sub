@@ -1,5 +1,5 @@
 universe                = vanilla
-executable              = /home/glbrc.org/narhmadey/projects/eggplant/scripts/game_selection.sh
+executable              = scripts/game_selection.sh
 arguments               = GAME4
 should_transfer_files   = NO
 getenv                  = True
@@ -7,7 +7,7 @@ environment             = "OMP_NUM_THREADS=4"
 request_cpus            = 4
 request_memory          = 8GB
 request_disk            = 4GB
-log                     = /home/glbrc.org/narhmadey/projects/eggplant/game/selection/GAME4/condor.log
-output                  = /home/glbrc.org/narhmadey/projects/eggplant/game/selection/GAME4/condor.out
-error                   = /home/glbrc.org/narhmadey/projects/eggplant/game/selection/GAME4/condor.err
+log                     = game/selection/GAME4/condor.log
+output                  = game/selection/GAME4/condor.out
+error                   = game/selection/GAME4/condor.err
 queue 1

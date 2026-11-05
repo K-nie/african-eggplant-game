@@ -1,0 +1,27 @@
+[load] reference, gene models, NLR ids, sample groups ...
+[panel] VCF samples: 54 | cultivated (gilo+shum): 50 | wild (anguivi): 4
+[index] building gene->CDS->position index (no VCF read yet) ...
+[index] 38872 genes with usable CDS
+[controls] rebuilding all-54 load table to reproduce published control set ...
+[controls] NLR in load: 384 | matched NLR: 343 | controls: 1715
+[controls] all-54 piN/piS  NLR=0.7448  control=0.5152  theta=+0.3685  (reproduces published)
+
+[A1] Tajima's D per site class (all 54 samples) ...
+      biallelic SNPs scanned: 15463578  coding SNPs in NLR/control sets: 55728
+   NLR_N        S= 13862  pi=2673.971  thetaW=2661.001  D=+0.0166  n_eff=103  mean_nc=103.47  (dropped nc<4: 33)
+   NLR_S        S=  5048  pi=967.837  thetaW=968.707  D=-0.0031  n_eff=104  mean_nc=103.64  (dropped nc<4: 12)
+   control_N    S= 24101  pi=4925.223  thetaW=4605.945  D=+0.2359  n_eff=106  mean_nc=105.78  (dropped nc<4: 91)
+   control_S    S= 12546  pi=2645.281  thetaW=2396.003  D=+0.3538  n_eff=106  mean_nc=106.14  (dropped nc<4: 35)
+
+[A2] cultivated-only piN/piS sensitivity (n=50) ...
+   NLR in load: 384 | controls: 1715 | jackknife blocks: 172
+   piN/piS  NLR=0.7464  control=0.5146
+   piN  NLR=0.003032  control=0.001213  (2.499x)
+   piS  NLR=0.004062  control=0.002358  (1.723x)
+   theta=ln(rN)-ln(rC) = +0.3720  (SE 0.0381)
+   SESOI=+/-0.100  TOST p=1 -> NOT equivalent
+
+[write] <repo>/results/nlr_load/nlr_tajima.json
+[write] <repo>/results/nlr_load/nlr_tajima.tsv
+[write] <repo>/results/nlr_load/nlr_cultivated_only_load.json
+[verify] all three outputs written and re-parsed OK

@@ -13,7 +13,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyArrow
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
 SRC = ROOT / "results" / "source_data"
 FIG = ROOT / "results" / "figures"
@@ -69,8 +69,7 @@ for ax, sp in zip(axes, ORDER):
     ax.tick_params(axis="x", length=2, pad=1)
     ax.set_xlabel("chr6 position (Mb)", fontsize=6, labelpad=1)
 
-axes[0].set_title("SGT1 (Solyc06g007980, sterol 3-β-glucosyltransferase) locus on chr6",
-                  fontsize=9, fontweight="bold")
+# No baked-in title (global rule): the caption carries the descriptive title.
 
 for ext, kw in (("pdf", {}), ("png", {"dpi": 300}), ("tiff", {"dpi": 300})):
     fig.savefig(FIG / f"Fig6_SGT1_tandem_array.{ext}", **kw)

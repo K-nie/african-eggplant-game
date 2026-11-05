@@ -5,7 +5,8 @@ Takes the per-family protein alignment + gene tree already built on the cluster,
 pulls the matching CDS for the four focal Solanum genomes, and stages:
   <FAM>.pep.aln.faa   ingroup protein alignment (tomato REF dropped)
   <FAM>.cds.fna       unaligned ingroup CDS, headers == alignment tip names
-  <FAM>.tips.tsv      tip -> species, RELAX role (test = aeth+ang, ref = mac+tor)
+  <FAM>.tips.tsv      tip -> species, RELAX role (test = aeth+mac domesticated,
+                       ref = anguivi+torvum wild)
   <FAM>.ingroup.nwk   family gene tree with the tomato REF_ tip pruned
 The codon alignment (pal2nal) and the HyPhy runs happen on the cluster; this
 script only builds the inputs so the laptop stays light. The ingroup tree feeds
@@ -15,14 +16,18 @@ Tomato is dropped for now (no local tomato CDS); the scan is ingroup-only.
 """
 import argparse, glob, os, re, sys
 
-ROOT = "/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CDS = {
     "aethiopicum": f"{ROOT}/data/genomes/aethiopicum/Saethiopicum_cds.fasta",
     "anguivi":     f"{ROOT}/data/genomes/anguivi/Sanguivi_cds.fasta",
     "macrocarpon": f"{ROOT}/data/genomes/macrocarpon/Smacrocarpon_cds.fasta",
     "torvum":      f"{ROOT}/data/genomes/torvum/Storvum_cds.fasta",
 }
-TEST_SPP = {"aethiopicum", "anguivi"}   # domestication lineage -> RELAX test set
+TEST_SPP = {"aethiopicum", "macrocarpon"}   # domesticated tips -> RELAX test set
+#   CORRECTED 2026-10-09: the domestication contrast is the two independent
+#   domesticates (S. aethiopicum, S. macrocarpon) vs their wild relatives
+#   (S. anguivi, S. torvum). The former {aeth, ang} test set was backwards:
+#   anguivi is the wild progenitor and macrocarpon an independent domesticate.
 
 
 def read_fasta(path):
@@ -110,8 +115,8 @@ def main():
         print(f"[{fam}] WARNING: no treefile found -> ingroup.nwk not written")
 
     n_test = sum(1 for r in tip_rows if "\ttest\n" in r)
-    print(f"[{fam}] ingroup tips: {len(tip_rows)}  (test/aeth+ang: {n_test}, "
-          f"reference/mac+tor: {len(tip_rows)-n_test})")
+    print(f"[{fam}] ingroup tips: {len(tip_rows)}  (test/aeth+mac: {n_test}, "
+          f"reference/anguivi+torvum: {len(tip_rows)-n_test})")
     print(f"[{fam}] dropped (no local CDS): {dropped}")
     print(f"[{fam}] wrote pep.aln.faa, cds.fna, tips.tsv, ingroup.nwk -> {outdir}")
 

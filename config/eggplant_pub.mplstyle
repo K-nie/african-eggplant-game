@@ -9,14 +9,21 @@ pdf.fonttype          : 42
 ps.fonttype           : 42
 svg.fonttype          : none
 
-font.family           : sans-serif
-font.sans-serif       : Arial, Helvetica, DejaVu Sans
-font.size             : 7
-axes.titlesize        : 8
-axes.labelsize        : 7
-xtick.labelsize       : 6
-ytick.labelsize       : 6
-legend.fontsize       : 6
+# Paper 1 override (per Benjamin, 2026-10-12): Times New Roman 10 pt throughout.
+# This supersedes the standing Nature sans-serif default for THIS paper only -- the
+# figure-labelling rule lets a per-document font choice win. DejaVu Serif is the
+# last-resort fallback so a missing TNR never silently drops to a sans face.
+font.family           : serif
+font.serif            : Times New Roman, DejaVu Serif
+# Math ($F_{ST}$, $\omega$, subscripts) renders via STIX -- a Times-matched serif math
+# face -- so inline math stays serif instead of dropping to DejaVu Sans.
+mathtext.fontset      : stix
+font.size             : 10
+axes.titlesize        : 10
+axes.labelsize        : 10
+xtick.labelsize       : 10
+ytick.labelsize       : 10
+legend.fontsize       : 10
 
 axes.linewidth        : 0.6
 axes.spines.top       : False

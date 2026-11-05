@@ -1,15 +1,16 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Pathway-level concatenated selection test across the GAME/SGT families.
 # For each family: pal2nal the species-named protein alignment onto its CDS to a
 # codon alignment. Concatenate the per-family blocks into a 4-taxon supermatrix
 # (gap-padding any family missing a species), then run HyPhy RELAX (test =
-# aethiopicum+anguivi domestication lineage vs macrocarpon+torvum wild reference)
-# and BUSTED on the supermatrix. One properly-powered pathway test, unlike the
+# aethiopicum+macrocarpon domesticated tips vs anguivi+torvum wild reference;
+# CORRECTED 2026-10-09) and BUSTED on the supermatrix. One properly-powered pathway test, unlike the
 # 3-4 taxon per-family subtree scans. No `set -e`: a single family's pal2nal
 # failing must not abort the concatenation.
 set -uo pipefail
-B=/home/glbrc.org/narhmadey/projects/eggplant
-BIN=/home/glbrc.org/narhmadey/.conda/envs/selection_env/bin
+B=$PROJECT_DIR
+BIN=$HOME/.conda/envs/selection_env/bin
 PAL=$BIN/pal2nal.pl
 HYPHY=$BIN/hyphy
 PY=/usr/bin/python3

@@ -1,12 +1,12 @@
-subtree	busted_p	relax_p	relax_k	absrel_tested	absrel_positive	absrel_dom_minp	absrel_dom_hits
-GAME1_sub01	0.4619	1	1.17	5	1	1	-
-GAME11_sub01	0.5	1	1.17	5	0	1	-
-GAME18_sub01	0.5	1	1.17	3	0	1	-
-GAME2_sub01	0.5	1	1.17	5	0	1	-
-GAME4_sub01	0.5	1	1.17	3	1	1	-
-GAME4_sub02	0.4953	0.8249	1.88	5	0	0.959	-
-GAME4_sub03	0.1773	0.469	2.45	3	0	0.45	-
-GAME6_sub01	0.5	1	1.17	5	1	1	-
-GAME7_sub01	0.1025	1	1.17	5	0	1	-
-SGT2_sub01	0.4148	0.9647	1.12	5	0	1	-
-SGT3_sub01	0.5	0.07387	45.4	5	0	1	-
+subtree	clade	busted_p	relax_p	relax_k	absrel_tested	absrel_positive	absrel_dom_minp	absrel_dom_hits
+GAME1_sub01	GAME1 (single-copy ortholog)	0.4619	0.4624	1.56	5	1	0.0362	macrocarpon(0.0362)
+GAME11_sub01	GAME11 (single-copy ortholog)	0.5	0.1951	0	5	0	1	-
+GAME18_sub01	GAME18 (single-copy ortholog)	0.5	0.9959	0.839	3	0	1	-
+GAME2_sub01	GAME2 (single-copy ortholog)	0.5	0.3281	0	5	0	1	-
+GAME4_sub01	chr6 paralog	0.5	1	1	3	1	1.5e-06	macrocarpon(1.5e-06)
+GAME4_sub02	chr8 paralog	0.4953	0.5008	0.553	5	0	1	-
+GAME4_sub03	GAME4 (chr10 ortholog)	0.1773	0.5376	0.624	3	0	0.413	-
+GAME6_sub01	GAME6 (single-copy ortholog)	0.5	1.046e-05	50	5	1	6.85e-07	macrocarpon(6.85e-07)
+GAME7_sub01	GAME7 (single-copy ortholog)	0.1025	0.7372	1.3	5	0	1	-
+SGT2_sub01	SGT2 (single-copy ortholog)	0.4148	0.8074	1.25	5	0	1	-
+SGT3_sub01	SGT3 (single-copy ortholog)	0.5	0.9951	1	5	0	1	-

@@ -1,7 +1,8 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # RQ5 Stage B: fold one NLR clade representative (localColabFold / AlphaFold2).
 #
-# ColabFold install confirmed on GLBRC (localcolabfold, 2026-09-12):
+# ColabFold install confirmed on the HTCondor cluster (localcolabfold, 2026-09-12):
 #   binary  : $HOME/localcolabfold/colabfold-conda/bin/colabfold_batch
 #   MSA      : remote MMseqs2 server (api.colabfold.com) -- no local databases,
 #              so the GPU exec node needs outbound HTTPS.
@@ -16,8 +17,8 @@
 #         pLDDT >= 70 and low PAE for the LRR-surface mapping).
 set -euo pipefail
 CLADE=${1:?usage: nlr_alphafold.sh CLADE}
-B=/home/glbrc.org/narhmadey/projects/eggplant
-CB=/home/glbrc.org/narhmadey/localcolabfold/colabfold-conda
+B=$PROJECT_DIR
+CB=$HOME/localcolabfold/colabfold-conda
 export LD_LIBRARY_PATH=$CB/lib:${LD_LIBRARY_PATH:-}
 COLABFOLD=$CB/bin/colabfold_batch
 

@@ -1,9 +1,10 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Detached watcher: wait until the resequencing download cluster drains, confirm
 # all 81 runs verified (DONE markers) and the Y11 reference is fully indexed,
 # then submit the variant-calling DAG. Refuses to submit on incomplete downloads.
 set -uo pipefail
-B=/home/glbrc.org/narhmadey/projects/eggplant
+B=$PROJECT_DIR
 LOG=$B/logs/watch_submit.log
 DLCLUSTER="${1:-142135}"
 NEED=81

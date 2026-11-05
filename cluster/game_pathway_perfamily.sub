@@ -1,12 +1,12 @@
 universe                = vanilla
-executable              = /home/glbrc.org/narhmadey/projects/eggplant/scripts/game_pathway_perfamily.sh
+executable              = scripts/game_pathway_perfamily.sh
 should_transfer_files   = NO
 getenv                  = True
 environment             = "OMP_NUM_THREADS=4"
 request_cpus            = 4
 request_memory          = 8GB
 request_disk            = 4GB
-log                     = /home/glbrc.org/narhmadey/projects/eggplant/game/selection/_pathway/perfamily.condor.log
-output                  = /home/glbrc.org/narhmadey/projects/eggplant/game/selection/_pathway/perfamily.condor.out
-error                   = /home/glbrc.org/narhmadey/projects/eggplant/game/selection/_pathway/perfamily.condor.err
+log                     = game/selection/_pathway/perfamily.condor.log
+output                  = game/selection/_pathway/perfamily.condor.out
+error                   = game/selection/_pathway/perfamily.condor.err
 queue 1

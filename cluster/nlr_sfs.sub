@@ -1,0 +1,11 @@
+universe                = vanilla
+executable              = cluster/nlr_sfs.sh
+should_transfer_files   = NO
+getenv                  = True
+request_cpus            = 1
+request_memory          = 16GB
+request_disk            = 4GB
+log                     = results/nlr_load/condor.log
+output                  = results/nlr_load/condor.out
+error                   = results/nlr_load/condor.err
+queue

@@ -1,0 +1,56 @@
+# Structural mapping v2 (item 19, revised). Min HEAVY-ATOM distance (side chain incl.) to superposed features.
+# P450 features: cholesterol (CLR) + heme Fe, template 6A15 (CYP90B1). UGT features: UDP-sugar (U2F) + acceptor (KMP), template 2C1Z (UGT71G1).
+# Feature positions are superposed (carry RMSD; see superposition_qc) -> distances approximate to a few A. 'in-core' = <6A of substrate/donor. No ddG/docking.
+# SGT1/SGT2/SGT3 = UGT80 sterol 3-beta-GTs: 2C1Z is the WRONG family -> distances NOT interpretable.
+gene	group	variant	enzyme_class	super_rmsd_A	super_tmscore_model	d_substrate/donor_A	d_heme/acceptor_A	featA	featB	RSA	exposure	pLDDT	pLDDT>=50	call	note
+SGT2	within_species	E306K	UGT80_sterol_GT	4.27	0.521	23.9	23.5	UDP_sugar	acceptor	0.55	surf	94	Y	not_interpretable(wrong-family template)	
+SGT2	within_species	Q499R	UGT80_sterol_GT	4.27	0.521	12.6	26.3	UDP_sugar	acceptor	0.25	surf	98	Y	not_interpretable(wrong-family template)	
+GAME4	within_species	I18M	P450	2.44	0.820	29.4	44.0	cholesterol	heme_Fe	0.65	surf	90	Y	away(>10A)	
+GAME4	within_species	N67D	P450	2.44	0.820	15.1	23.1	cholesterol	heme_Fe	0.46	surf	79	Y	away(>10A)	
+GAME4	within_species	A76P	P450	2.44	0.820	19.9	28.4	cholesterol	heme_Fe	0.24	bur	93	Y	away(>10A)	
+GAME4	within_species	S151F	P450	2.44	0.820	19.3	17.7	cholesterol	heme_Fe	0.30	surf	87	Y	away(>10A)	
+GAME4	within_species	Q209K	P450	2.44	0.820	13.0	18.6	cholesterol	heme_Fe	0.13	bur	97	Y	away(>10A)	
+GAME4	within_species	L220F	P450	2.44	0.820	8.8	21.7	cholesterol	heme_Fe	0.29	surf	88	Y	near(6-10A)	derived allele also on macrocarpon branch -> shared standing variation (see Table_P1_game4_shared_sites)
+GAME4	within_species	N337D	P450	2.44	0.820	33.7	30.8	cholesterol	heme_Fe	0.33	surf	76	Y	away(>10A)	derived allele also on macrocarpon branch -> shared standing variation (see Table_P1_game4_shared_sites)
+GAME7	within_species	S121L	P450	2.32	0.759	15.6	16.1	cholesterol	heme_Fe	0.32	surf	97	Y	away(>10A)	
+GAME7	within_species	M187T	P450	2.32	0.759	28.3	30.1	cholesterol	heme_Fe	0.38	surf	96	Y	away(>10A)	
+GAME18	within_species	R19H	UGT_family1	3.01	0.772	50.2	53.4	UDP_sugar	acceptor	0.85	surf	31	N	excluded(pLDDT<50) [50.2A]	
+GAME18	within_species	E21D	UGT_family1	3.01	0.772	46.7	49.6	UDP_sugar	acceptor	0.70	surf	32	N	excluded(pLDDT<50) [46.7A]	
+GAME18	within_species	I23N	UGT_family1	3.01	0.772	42.7	45.3	UDP_sugar	acceptor	0.74	surf	34	N	excluded(pLDDT<50) [42.7A]	
+GAME4	segregating_organ	Q209K	P450	2.44	0.820	13.0	18.6	cholesterol	heme_Fe	0.13	bur	97	Y	away(>10A)	
+GAME4	segregating_organ	N337D	P450	2.44	0.820	33.7	30.8	cholesterol	heme_Fe	0.33	surf	76	Y	away(>10A)	derived allele also on macrocarpon branch -> shared standing variation (see Table_P1_game4_shared_sites)
+GAME4	macrocarpon_branch	C13F	P450	2.44	0.820	35.0	49.9	cholesterol	heme_Fe	0.44	surf	93	Y	away(>10A)	
+GAME4	macrocarpon_branch	A76S	P450	2.44	0.820	19.9	28.4	cholesterol	heme_Fe	0.24	bur	93	Y	away(>10A)	
+GAME4	macrocarpon_branch	T94S	P450	2.44	0.820	10.0	21.2	cholesterol	heme_Fe	0.00	bur	97	Y	away(>10A)	
+GAME4	macrocarpon_branch	Y112S	P450	2.44	0.820	17.7	21.2	cholesterol	heme_Fe	0.38	surf	91	Y	away(>10A)	
+GAME4	macrocarpon_branch	H136R	P450	2.44	0.820	12.1	15.8	cholesterol	heme_Fe	0.15	bur	85	Y	away(>10A)	
+GAME4	macrocarpon_branch	P143S	P450	2.44	0.820	12.6	13.0	cholesterol	heme_Fe	0.24	bur	83	Y	away(>10A)	
+GAME4	macrocarpon_branch	L149F	P450	2.44	0.820	13.7	14.5	cholesterol	heme_Fe	0.08	bur	82	Y	away(>10A)	
+GAME4	macrocarpon_branch	T171M	P450	2.44	0.820	29.1	30.8	cholesterol	heme_Fe	0.40	surf	90	Y	away(>10A)	
+GAME4	macrocarpon_branch	H182Y	P450	2.44	0.820	11.3	14.4	cholesterol	heme_Fe	0.09	bur	95	Y	away(>10A)	
+GAME4	macrocarpon_branch	D196G	P450	2.44	0.820	18.9	21.8	cholesterol	heme_Fe	0.51	surf	78	Y	away(>10A)	
+GAME4	macrocarpon_branch	V198I	P450	2.44	0.820	17.5	21.9	cholesterol	heme_Fe	0.10	bur	81	Y	away(>10A)	
+GAME4	macrocarpon_branch	L220F	P450	2.44	0.820	8.8	21.7	cholesterol	heme_Fe	0.29	surf	88	Y	near(6-10A)	
+GAME4	macrocarpon_branch	N337D	P450	2.44	0.820	33.7	30.8	cholesterol	heme_Fe	0.33	surf	76	Y	away(>10A)	corrected from N336D (off-by-one); same residue as within-species N337D (shared standing var.)
+GAME7	macrocarpon_branch	K66R	P450	2.32	0.759	14.0	25.6	cholesterol	heme_Fe	0.75	surf	94	Y	away(>10A)	
+GAME7	macrocarpon_branch	S69Y	P450	2.32	0.759	13.6	23.2	cholesterol	heme_Fe	0.05	bur	94	Y	away(>10A)	
+GAME7	macrocarpon_branch	A136E	P450	2.32	0.759	10.7	18.2	cholesterol	heme_Fe	0.20	bur	80	Y	away(>10A)	
+GAME7	macrocarpon_branch	M187T	P450	2.32	0.759	28.3	30.1	cholesterol	heme_Fe	0.38	surf	96	Y	away(>10A)	
+GAME7	macrocarpon_branch	V393I	P450	2.32	0.759	6.3	11.8	cholesterol	heme_Fe	0.08	bur	97	Y	near(6-10A)	
+GAME1	macrocarpon_branch	P44T	UGT_family1	2.73	0.712	18.8	17.5	UDP_sugar	acceptor	0.33	surf	97	Y	away(>10A)	
+GAME1	macrocarpon_branch	T125S	UGT_family1	2.73	0.712	7.5	6.9	UDP_sugar	acceptor	0.02	bur	96	Y	near(6-10A)	
+GAME1	macrocarpon_branch	A204G	UGT_family1	2.73	0.712	17.4	11.4	UDP_sugar	acceptor	0.52	surf	93	Y	away(>10A)	
+GAME1	macrocarpon_branch	P283R	UGT_family1	2.73	0.712	19.8	32.2	UDP_sugar	acceptor	0.59	surf	96	Y	away(>10A)	
+GAME1	macrocarpon_branch	E514S	UGT_family1	2.73	0.712	52.1	59.0	UDP_sugar	acceptor	0.80	surf	30	N	excluded(pLDDT<50) [52.1A]	
+GAME1	macrocarpon_branch	C515H	UGT_family1	2.73	0.712	48.7	56.2	UDP_sugar	acceptor	0.65	surf	27	N	excluded(pLDDT<50) [48.7A]	
+GAME2	macrocarpon_branch	L296V	UGT_family1	2.99	0.764	12.1	23.4	UDP_sugar	acceptor	0.00	bur	99	Y	away(>10A)	
+GAME2	macrocarpon_branch	P324S	UGT_family1	2.99	0.764	15.9	28.6	UDP_sugar	acceptor	0.13	bur	97	Y	away(>10A)	
+GAME2	macrocarpon_branch	G339D	UGT_family1	2.99	0.764	27.9	24.8	UDP_sugar	acceptor	0.82	surf	44	N	excluded(pLDDT<50) [24.8A]	
+GAME2	macrocarpon_branch	N499D	UGT_family1	2.99	0.764	31.6	32.2	UDP_sugar	acceptor	0.51	surf	75	Y	away(>10A)	
+GAME18	macrocarpon_branch	I110L	UGT_family1	3.01	0.772	10.7	5.1	UDP_sugar	acceptor	0.63	surf	82	Y	in-core(<6A)	
+GAME18	macrocarpon_branch	A188D	UGT_family1	3.01	0.772	15.7	14.9	UDP_sugar	acceptor	0.26	surf	97	Y	away(>10A)	
+GAME18	macrocarpon_branch	K423T	UGT_family1	3.01	0.772	24.5	30.2	UDP_sugar	acceptor	0.77	surf	92	Y	away(>10A)	
+SGT1	macrocarpon_branch	L154F	UGT80_sterol_GT	4.28	0.520	25.7	19.1	UDP_sugar	acceptor	0.34	surf	39	N	not_interpretable(wrong-family template)	
+SGT3	macrocarpon_branch	M59T	UGT80_sterol_GT	4.19	0.490	24.9	18.1	UDP_sugar	acceptor	0.79	surf	26	N	not_interpretable(wrong-family template)	
+SGT3	macrocarpon_branch	M133V	UGT80_sterol_GT	4.19	0.490	43.4	43.6	UDP_sugar	acceptor	0.79	surf	22	N	not_interpretable(wrong-family template)	
+SGT3	macrocarpon_branch	V195A	UGT80_sterol_GT	4.19	0.490	34.3	28.6	UDP_sugar	acceptor	0.70	surf	41	N	not_interpretable(wrong-family template)	

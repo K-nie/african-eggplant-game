@@ -30,7 +30,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 TAB = ROOT / "results/tables/Table_P1_organ_contrast.tsv"
 SNP = ROOT / "results/source_data/organ_contrast_per_snp.tsv"
 BGNPY = ROOT / "results/source_data/_bg_win_fst.npy"
@@ -45,13 +45,16 @@ C_SHUM = "#2e7d4f"
 C_WILD = "#8a8a8a"
 C_BG = "#b9c4d0"
 
+# Paper 1 font override (Benjamin, 2026-10-12): Times New Roman 10 pt, serif.
 plt.rcParams.update({
-    "font.size": 9, "axes.titlesize": 10, "axes.labelsize": 9,
-    "xtick.labelsize": 8, "ytick.labelsize": 8, "legend.fontsize": 8,
+    "font.size": 10, "axes.titlesize": 10, "axes.labelsize": 10,
+    "xtick.labelsize": 10, "ytick.labelsize": 10, "legend.fontsize": 10,
     "axes.spines.top": False, "axes.spines.right": False, "figure.dpi": 150,
+    "font.family": "serif", "font.serif": ["Times New Roman", "DejaVu Serif"],
+    "mathtext.fontset": "stix",
 })
 
-# panel-letter styling (global rule: bold, uppercase, 11 pt)
+# panel-letter styling (global rule: lowercase bold, top-left, 11 pt)
 PANEL_KW = dict(fontsize=11, fontweight="bold", va="top", ha="right")
 
 
@@ -93,7 +96,7 @@ def load_snps():
 
 def savefig(fig, stem):
     for ext in ("pdf", "png"):
-        fig.savefig(FIGDIR / f"{stem}.{ext}", bbox_inches="tight")
+        fig.savefig(FIGDIR / f"{stem}.{ext}", dpi=300, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -112,12 +115,14 @@ def panel_genefst(ax, genes, bg):
     cols = [C_GILO if r["pbs_gilo"] > r["pbs_shum"] else C_SHUM for r in g]
     ax.barh(y, vals, color=cols, edgecolor="black", lw=0.4, zorder=2)
     for yi, r in zip(y, g):
-        star = "*" if r["emp_p"] < 0.1 else ""
+        # reviewer pass (2026-11-03): significance star keyed to BH-FDR, not raw emp_p.
+        # No locus survives correction, so no star is drawn (removes the SGT2 asterisk
+        # that the raw emp_p<0.1 rule used to print).
+        star = "*" if r["bh_p"] < 0.05 else ""
         ax.text(r["gene_fst_gs"] + 0.006, yi,
                 f"p={r['emp_p']:.3f}{star}", va="center", fontsize=6)
     ax.set_yticks(y); ax.set_yticklabels(names)
     ax.set_xlabel(r"gene-level $F_{ST}$ (Gilo vs Shum)")
-    ax.set_title("Pathway loci vs genome background")
     ax.set_xlim(0, max(vals) * 1.25)
     ax.legend(loc="lower right", frameon=False, fontsize=6)
 
@@ -136,7 +141,6 @@ def panel_pbs(ax, genes):
     ax.axvline(0, color="black", lw=0.6)
     ax.set_yticks(y); ax.set_yticklabels(names)
     ax.set_xlabel("population-branch statistic (PBS) vs wild anguivi")
-    ax.set_title("Which organ's branch carries the divergence")
     ax.legend(loc="lower right", frameon=False)
 
 
@@ -164,7 +168,6 @@ def panel_delta(ax, snps, genes):
     ax.set_xticks(x); ax.set_xticklabels(order, rotation=45, ha="right")
     ax.set_ylabel(r"per-SNP $\delta = |p_{Gilo}-p_{Shum}|$")
     ax.set_ylim(0, 1.0)
-    ax.set_title("Allele-frequency divergence per SNP (count above floor)")
     ax.legend(loc="upper right", frameon=False)
 
 
@@ -194,7 +197,6 @@ def panel_chr7(ax, snps, genes):
     ax.set_xlabel("chr7 position (Mb)")
     ax.set_ylabel(r"per-SNP $F_{ST}$")
     ax.set_ylim(0, 1.0)
-    ax.set_title("chr7 GAME cluster (per-SNP zoom)")
     ax.legend(loc="upper left", frameon=False)
 
 
@@ -202,7 +204,12 @@ def panel_freqtraj(ax, snps, genes):
     # top Gilo-biased and top Shum-biased genes: wild -> organ allele-freq shift
     g = [r for r in genes if r["n_snp"] > 0]
     gilo_top = max(g, key=lambda r: r["pbs_gilo"] - r["pbs_shum"])
-    shum_top = max(g, key=lambda r: r["pbs_shum"] - r["pbs_gilo"])
+    # reviewer pass (2026-11-03): the Shum/leaf exemplar is drawn from the chr7 GAME
+    # cluster (the leaf-branch block) EXCLUDING GAME7, which is an isolated chr7 locus
+    # at ~116 Mb rather than part of the 97 Mb leaf cluster and was an incidental pick.
+    chr7_cluster = [r for r in g if r["chrom"] == "chr7" and r["gene"] != "GAME7"]
+    shum_pool = chr7_cluster if chr7_cluster else g
+    shum_top = max(shum_pool, key=lambda r: r["pbs_shum"] - r["pbs_gilo"])
     picks = [(gilo_top, C_GILO, "Gilo-biased"), (shum_top, C_SHUM, "Shum-biased")]
     xlab = ["wild\n(anguivi)", "Gilo\n(fruit)", "Shum\n(leaf)"]
     for r, col, tag in picks:
@@ -221,24 +228,25 @@ def panel_freqtraj(ax, snps, genes):
     ax.set_xticks([0, 1, 2]); ax.set_xticklabels(xlab)
     ax.set_ylabel("alt-allele frequency (top-quartile δ SNPs)")
     ax.set_ylim(-0.02, 1.02)
-    ax.set_title("Frequency shift from wild into each organ")
     ax.legend(loc="upper right", frameon=False)
 
 
 def panel_null(ax, genes, bg):
+    # reviewer pass (2026-11-03): plot the SAME ratio-of-sums gene F_ST the empirical p
+    # is taken on (gene_fst_gs), against the ratio-of-sums background-window null (bg),
+    # not the window-mean statistic used before.
     ax.hist(bg, bins=40, color=C_BG, edgecolor="white", lw=0.3)
     g = [r for r in genes if r["n_snp"] > 0]
     for r in g:
         col = C_GILO if r["pbs_gilo"] > r["pbs_shum"] else C_SHUM
-        ax.axvline(r["mean_snp_fst"], color=col, lw=1.0, alpha=0.85)
-    top = max(g, key=lambda r: r["mean_snp_fst"])
-    ax.axvline(top["mean_snp_fst"], color="black", lw=1.4)
-    ax.annotate(top["gene"], xy=(top["mean_snp_fst"], ax.get_ylim()[1] * 0.9),
-                xytext=(top["mean_snp_fst"] + 0.03, ax.get_ylim()[1] * 0.9),
+        ax.axvline(r["gene_fst_gs"], color=col, lw=1.0, alpha=0.85)
+    top = max(g, key=lambda r: r["gene_fst_gs"])
+    ax.axvline(top["gene_fst_gs"], color="black", lw=1.4)
+    ax.annotate(top["gene"], xy=(top["gene_fst_gs"], ax.get_ylim()[1] * 0.9),
+                xytext=(top["gene_fst_gs"] + 0.03, ax.get_ylim()[1] * 0.9),
                 fontsize=6, arrowprops=dict(arrowstyle="->", lw=0.6))
-    ax.set_xlabel(r"window-mean $F_{ST}$")
+    ax.set_xlabel(r"gene-level ratio-of-sums $F_{ST}$")
     ax.set_ylabel("background windows")
-    ax.set_title("Genome background null (GAME loci overlaid)")
     handles = [Patch(color=C_GILO, label="Gilo-biased locus"),
                Patch(color=C_SHUM, label="Shum-biased locus")]
     ax.legend(handles=handles, loc="upper right", frameon=False)
@@ -281,11 +289,9 @@ def main():
     for ax, letter in zip(
             (axes[0, 0], axes[0, 1], axes[0, 2],
              axes[1, 0], axes[1, 1], axes[1, 2]),
-            ("A", "B", "C", "D", "E", "F")):
+            ("a", "b", "c", "d", "e", "f")):
         panel_letter(ax, letter)
-    fig.suptitle("Gilo-vs-Shum organ-partitioned allele-frequency contrast at "
-                 "GAME steroidal-glycoalkaloid loci", fontsize=12,
-                 fontweight="bold", y=1.005)
+    # No suptitle (global rule): the caption carries the descriptive title.
     fig.tight_layout(rect=(0, 0, 1, 0.98))
     savefig(fig, "Fig_P1_organ_contrast_composite")
 

@@ -36,7 +36,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 SELDIR = ROOT / "results/game_selection/_pathway"
 OUTDIR = ROOT / "results/source_data/leadenz"
 TAB = ROOT / "results/tables/Table_P1_lead_enzyme_variants.tsv"
@@ -61,10 +61,13 @@ _A, _B, _G, _K = 1.833, 0.1018, 0.000399, 50.723
 C_CONS = "#b3402a"
 C_VAR = "#8a97a4"
 
+# Paper 1 font override (Benjamin, 2026-10-12): Times New Roman 10 pt, serif.
 plt.rcParams.update({
-    "font.size": 8, "axes.titlesize": 9, "axes.labelsize": 8,
-    "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 7,
+    "font.size": 10, "axes.titlesize": 10, "axes.labelsize": 10,
+    "xtick.labelsize": 10, "ytick.labelsize": 10, "legend.fontsize": 10,
     "axes.spines.top": False, "axes.spines.right": False, "figure.dpi": 150,
+    "font.family": "serif", "font.serif": ["Times New Roman", "DejaVu Serif"],
+    "mathtext.fontset": "stix",
 })
 
 
@@ -172,8 +175,8 @@ def main():
             label="wild-variable site")
     ax1.set_xticks(x); ax1.set_xticklabels(fams, rotation=45, ha="right")
     ax1.set_ylabel("macrocarpon-branch substitutions")
-    ax1.set_title("Macrocarpon coding substitutions per lead enzyme")
-    ax1.text(-0.09, 1.12, "A", transform=ax1.transAxes,
+    # Panel title dropped -> caption; y-label + legend already describe the bars.
+    ax1.text(-0.09, 1.12, "a", transform=ax1.transAxes,
              fontsize=11, fontweight="bold", va="top", ha="right")
     # mark the enzymes carried forward to AlphaFold ΔΔG (top-N by burden)
     for xi, f in enumerate(fams):
@@ -198,13 +201,11 @@ def main():
                 label="Grantham 100 (radical)")
     ax2.set_xticks(x); ax2.set_xticklabels(fams, rotation=45, ha="right")
     ax2.set_ylabel("Grantham distance (WT → macrocarpon)")
-    ax2.set_title("Physicochemical severity of each substitution")
-    ax2.text(-0.09, 1.12, "B", transform=ax2.transAxes,
+    # Panel title dropped -> caption; y-label + the Grantham-100 reference line
+    # carry the meaning. Figure suptitle likewise moves to the caption.
+    ax2.text(-0.09, 1.12, "b", transform=ax2.transAxes,
              fontsize=11, fontweight="bold", va="top", ha="right")
     ax2.legend(frameon=False, loc="upper right")
-    fig.suptitle("Lead GAME enzyme domestication substitutions (macrocarpon route) "
-                 "— structural-consequence targets", fontsize=11, fontweight="bold",
-                 y=1.03)
     fig.tight_layout()
     for ext in ("pdf", "png"):
         fig.savefig(f"{FIG}.{ext}", bbox_inches="tight")

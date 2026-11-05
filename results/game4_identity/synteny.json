@@ -1,0 +1,47 @@
+{
+  "Solaet3_06g020090": {
+    "chrom": "chr6",
+    "self_sollyc_chr": null,
+    "self_solmel_chr": 6,
+    "window_sollyc_dom": "chr6 (25/25)",
+    "window_solmel_dom": "chr6 (23/24)",
+    "tomato_chr12_syntenic": false,
+    "melon_chr12_syntenic": false
+  },
+  "Solaet3_08g005700": {
+    "chrom": "chr8",
+    "self_sollyc_chr": 12,
+    "self_solmel_chr": 8,
+    "window_sollyc_dom": "chr8 (13/21)",
+    "window_solmel_dom": "chr8 (24/26)",
+    "tomato_chr12_syntenic": false,
+    "melon_chr12_syntenic": false
+  },
+  "Solaet3_08g021040": {
+    "chrom": "chr8",
+    "self_sollyc_chr": 10,
+    "self_solmel_chr": 1,
+    "window_sollyc_dom": "chr8 (18/25)",
+    "window_solmel_dom": "chr8 (22/28)",
+    "tomato_chr12_syntenic": false,
+    "melon_chr12_syntenic": false
+  },
+  "Solaet3_08g021050": {
+    "chrom": "chr8",
+    "self_sollyc_chr": 10,
+    "self_solmel_chr": 1,
+    "window_sollyc_dom": "chr8 (19/25)",
+    "window_solmel_dom": "chr8 (22/28)",
+    "tomato_chr12_syntenic": false,
+    "melon_chr12_syntenic": false
+  },
+  "Solaet3_10g021600": {
+    "chrom": "chr10",
+    "self_sollyc_chr": 12,
+    "self_solmel_chr": 12,
+    "window_sollyc_dom": "chr12 (23/25)",
+    "window_solmel_dom": "chr12 (21/29)",
+    "tomato_chr12_syntenic": true,
+    "melon_chr12_syntenic": true
+  }
+}

@@ -1,9 +1,10 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Paper 1 structural-consequence Stage 1: fold the aethiopicum WT scaffold for one
 # lead GAME enzyme (localColabFold / AlphaFold2). This WT monomer structure is the
 # fixed background onto which the macrocarpon-branch substitutions are scored (ddG).
 #
-# ColabFold install confirmed on GLBRC (localcolabfold, 2026-09-12):
+# ColabFold install confirmed on the HTCondor cluster (localcolabfold, 2026-09-12):
 #   binary  : $HOME/localcolabfold/colabfold-conda/bin/colabfold_batch
 #   MSA      : remote MMseqs2 server (api.colabfold.com) -- no local databases,
 #              so the GPU exec node needs outbound HTTPS.
@@ -17,8 +18,8 @@
 #         pLDDT and PAE JSON. The ddG step reads the rank-001 relaxed PDB.
 set -euo pipefail
 FAM=${1:?usage: game_alphafold.sh FAM}
-B=/home/glbrc.org/narhmadey/projects/eggplant
-CB=/home/glbrc.org/narhmadey/localcolabfold/colabfold-conda
+B=$PROJECT_DIR
+CB=$HOME/localcolabfold/colabfold-conda
 export LD_LIBRARY_PATH=$CB/lib:${LD_LIBRARY_PATH:-}
 COLABFOLD=$CB/bin/colabfold_batch
 

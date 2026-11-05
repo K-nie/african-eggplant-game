@@ -1,10 +1,11 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Aggregate per-locus gene trees -> ASTRAL coalescent species tree, concatenate
 # the per-locus alignments into a species-labeled supermatrix, and map gene- and
 # site-concordance factors (gCF/sCF) onto the tree. Rooted on torvum.
 set -euo pipefail
-B=/home/glbrc.org/narhmadey/projects/eggplant
-E=/home/glbrc.org/narhmadey/.conda/envs/phylo_env/bin
+B=$PROJECT_DIR
+E=$HOME/.conda/envs/phylo_env/bin
 GT=$B/phylo/genetrees
 OUT=$B/phylo/concord; mkdir -p "$OUT"
 

@@ -1,0 +1,74 @@
+{
+  "salmon_version": "2.7.0",
+  "samp_type": "none",
+  "opt_type": "vb",
+  "quant_errors": [],
+  "num_libraries": 1,
+  "library_types": [
+    "ISR"
+  ],
+  "frag_dist_length": 1001,
+  "frag_length_mean": 112.78142194212306,
+  "frag_length_sd": 52.058683230523755,
+  "frag_length_source": "reads",
+  "seq_bias_correct": false,
+  "gc_bias_correct": false,
+  "pos_bias_correct": false,
+  "num_bias_bins": 0,
+  "mapping_type": "mapping",
+  "keep_duplicates": false,
+  "index_seq_hash": "9ae8f52aeb12d6717fe797d187399bb4b376fa7a1ceb1f7e9e361a4df3404bf0",
+  "index_name_hash": "2f85ab5d646b8810a118a8fe5afc856d971b8fe5455e4ad4f4a3b996b8b5c590",
+  "index_seq_hash512": "d82148293b403f0ecdc27c6baccfe6a34c56e3d645f2def55adbbdea626e2305f14e63b863e8166b45b9d0b44f78e710892f8f5e37d92c0b289a7069edb53f4e",
+  "index_name_hash512": "80f2c187fea4cdea6b9f90004d9f1a9b14767a41255e4d9a9da902152db14fed3c6fb21da66ec41467f36dc3dd7f7b9573d71c915b213083835514f0eb16dd7f",
+  "index_decoy_seq_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "index_decoy_name_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "num_valid_targets": 38088,
+  "num_decoy_targets": 0,
+  "num_eq_classes": 16225,
+  "serialized_eq_classes": false,
+  "eq_class_properties": [
+    "range_factorized",
+    "gzipped"
+  ],
+  "length_classes": [
+    285,
+    546,
+    960,
+    1524,
+    14277
+  ],
+  "num_processed": 1577416,
+  "num_mapped": 417429,
+  "num_dovetail_fragments": 40632,
+  "num_fragments_filtered_vm": 446532,
+  "num_alignments_below_threshold_for_mapped_fragments_vm": 2848225,
+  "percent_mapped": 26.462835421981264,
+  "num_decoy_fragments": 0,
+  "inference_truncated_mass": 0.0,
+  "num_bootstraps": 0,
+  "num_orphan": 38017,
+  "range_factorization_bins": 4,
+  "meta_info_complete": true,
+  "num_em_iterations": 113,
+  "em_converged": true,
+  "detected_library_type": "ISR",
+  "inference_path": "deterministic",
+  "total_time_seconds": 19.003384958,
+  "peak_rss_kb": 0,
+  "diagnostics": [
+    {
+      "code": "low_mapping_rate",
+      "severity": "warning",
+      "message": "low mapping rate (26.5%): verify the reference matches the sample and that adapter/quality trimming was applied"
+    },
+    {
+      "code": "high_incompatible_fraction",
+      "severity": "warning",
+      "message": "greater than 5% of the fragments disagreed with the expected library type (ISR); see lib_format_counts.json for details"
+    }
+  ],
+  "call": "quant",
+  "start_time": "Tue Sep 22 19:31:10 2026",
+  "end_time": "Tue Sep 22 19:31:29 2026"
+}

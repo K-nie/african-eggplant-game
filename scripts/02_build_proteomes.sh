@@ -7,13 +7,13 @@
 # parsing in the downstream tree steps (GeneRax/ASTRAL).
 set -euo pipefail
 
-ROOT="/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis"
+ROOT="<repo>"
 GEN="$ROOT/data/genomes"
 OUT="$ROOT/data/proteomes"
 LOG="$ROOT/logs"
 mkdir -p "$OUT" "$LOG"
 
-source /Users/black_einstein/miniconda3/etc/profile.d/conda.sh
+source $HOME/miniconda3/etc/profile.d/conda.sh
 set +u
 conda activate eggplant-phase1
 set -u

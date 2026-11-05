@@ -1,4 +1,5 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Fetch GAME/SGT reference proteins from S. lycopersicum by EXACT NCBI accession
 # (eutils free-text search is unreliable for numbered gene symbols). Each accession
 # was confirmed by its observed RefSeq defline. Every record is re-verified against
@@ -6,7 +7,7 @@
 # core GAME biosynthesis + sterol glucosyltransferases) is presented for sign-off;
 # GAME8/9/12/15/17/18/25/31 remain gaps pending literature accessions.
 set -u
-B=/home/glbrc.org/narhmadey/projects/eggplant
+B=$PROJECT_DIR
 E=https://eutils.ncbi.nlm.nih.gov/entrez/eutils
 OUT=$B/game/ref; mkdir -p "$OUT"
 FAA=$OUT/game_refs.faa; : > "$FAA"

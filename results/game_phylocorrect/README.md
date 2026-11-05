@@ -36,9 +36,9 @@ states that predate domestication.
 ## Reproduce
 
 ```bash
-cd /Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis
+cd <repo>
 /usr/local/bin/Rscript scripts/46_game_phylocorrect.R
-/Users/black_einstein/miniconda3/envs/eggplant-phase1/bin/python scripts/47_game_phylocorrect_figure.py
+$HOME/miniconda3/envs/eggplant-phase1/bin/python scripts/47_game_phylocorrect_figure.py
 ```
 
 ## Inputs

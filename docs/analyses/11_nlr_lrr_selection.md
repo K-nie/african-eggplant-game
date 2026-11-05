@@ -155,9 +155,9 @@ member's selected columns project onto the rep via the clade alignment.
 ### Folding job — `cluster/nlr_alphafold.sh` + `.sub`
 ColabFold monomer fold per rep; keep top PDB + per-residue pLDDT + PAE. Stage C
 keeps residues at **pLDDT ≥ 70** (and low PAE) for the surface mapping.
-**Install confirmed on GLBRC (2026-09-12).** localColabFold at
+**Install confirmed on the HTCondor cluster (2026-09-12).** localColabFold at
 `$HOME/localcolabfold/colabfold-conda`; AF2 weights present (5.3 GB,
-`download_finished.txt`); GPU nodes available (scarcity-10/11/20). Two
+`download_finished.txt`); GPU nodes available (the GPU nodes). Two
 environment facts baked into `nlr_alphafold.sh`:
 - **libstdc++ fix (required):** the conda numpy extension needs
   `GLIBCXX_3.4.29`, newer than the node's `/lib64/libstdc++.so.6`, so the job
@@ -167,7 +167,7 @@ environment facts baked into `nlr_alphafold.sh`:
 - **Remote MSA:** localColabFold uses the MMseqs2 server (`api.colabfold.com`),
   not a local database — the GPU exec node needs outbound HTTPS.
 **Validation fold — passed (NLRclade_046, 648-aa torvum rep, 2026-09-12).**
-ColabFold 1.6.2 on a scarcity-20 GPU: log confirms "Running on GPU" (jax sees the
+ColabFold 1.6.2 on a the GPU nodes GPU: log confirms "Running on GPU" (jax sees the
 device), the remote MMseqs2 MSA query ran SUBMIT→RUNNING→COMPLETE (exec node has
 outbound reachability), and both the unrelaxed and amber-relaxed `rank_001` PDBs
 were written (so `--amber --use-gpu-relax` also works). ~4.5 min wall. Pulled to
@@ -177,7 +177,7 @@ were written (so `--amber --use-gpu-relax` also works). ~4.5 min wall. Pulled to
 log parents). The fold call is `colabfold_batch --num-models 3 --num-recycle 3
 --rank plddt --amber --use-gpu-relax`. Throughput was set by cluster-wide GPU
 contention, not by our jobs — the batch drained over several hours as slots on
-scarcity-10/11/20 freed up (typically 1 of our jobs running at a time under
+the GPU nodes freed up (typically 1 of our jobs running at a time under
 ~500 idle jobs cluster-wide), with **no held or failed folds and no
 resubmissions needed**. The default MSA server is fair-use rate-limited (~few
 thousand MSAs/day); 51 monomer queries sat well within it.

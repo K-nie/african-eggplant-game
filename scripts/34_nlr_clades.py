@@ -32,7 +32,7 @@ from pathlib import Path
 from collections import Counter
 import dendropy
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 TREE = ROOT / "results/cluster_pull/nlr/tree/nlr_nbarc.treefile"
 META = ROOT / "results/cluster_pull/nlr/tree/nlr_tip_meta.tsv"
 OUT = ROOT / "config/nlr_clades.tsv"

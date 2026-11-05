@@ -1,12 +1,13 @@
 #!/bin/bash
+PROJECT_DIR="${PROJECT_DIR:-$HOME/african-eggplant-game}"
 # Per-locus gene trees for a batch of single-copy orthogroups: mafft-auto align
 # -> IQ-TREE (LG+G, fast) -> relabel gene-ID tips to species. Saves alignment
 # (for later concatenation/sCF) and the gene tree. Tips: Sol{aet3,ang8,mac3,tor1}_ .
 set -euo pipefail
 BATCH="${1:?usage: genetree_batch.sh <batch_name>}"
-B=/home/glbrc.org/narhmadey/projects/eggplant
-MAFFT=/home/glbrc.org/narhmadey/.conda/envs/phylo_env/bin/mafft
-IQ=/home/glbrc.org/narhmadey/.conda/envs/phylo_env/bin/iqtree
+B=$PROJECT_DIR
+MAFFT=$HOME/.conda/envs/phylo_env/bin/mafft
+IQ=$HOME/.conda/envs/phylo_env/bin/iqtree
 SEQ=$B/phylo/genetrees/seq
 LIST=$B/phylo/genetrees/batches/$BATCH
 ALNDIR=$B/phylo/genetrees/aln; mkdir -p "$ALNDIR"

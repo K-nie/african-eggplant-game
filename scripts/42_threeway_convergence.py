@@ -49,7 +49,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 SELDIR = ROOT / "results/game_selection/_pathway"
 ORGAN = ROOT / "results/tables/Table_P1_organ_contrast.tsv"
 SELCSV = ROOT / "results/source_data/Fig10_selection_summary.csv"
@@ -67,10 +67,13 @@ C_AETH = "#c1442e"
 C_MAC = "#3f5fa8"
 C_SEL = "#5a8f3c"
 
+# Paper 1 font override (Benjamin, 2026-10-12): Times New Roman 10 pt, serif.
 plt.rcParams.update({
-    "font.size": 8, "axes.titlesize": 9, "axes.labelsize": 8,
-    "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 7,
+    "font.size": 10, "axes.titlesize": 10, "axes.labelsize": 10,
+    "xtick.labelsize": 10, "ytick.labelsize": 10, "legend.fontsize": 10,
     "axes.spines.top": False, "axes.spines.right": False, "figure.dpi": 150,
+    "font.family": "serif", "font.serif": ["Times New Roman", "DejaVu Serif"],
+    "mathtext.fontset": "stix",
 })
 
 
@@ -240,7 +243,7 @@ def main():
            label="macrocarpon branch (independent domestication)")
     ax.set_xticks(x); ax.set_xticklabels(FAMILIES, rotation=45, ha="right")
     ax.set_ylabel("amino-acid substitutions on branch")
-    ax.set_title("A  Independent domestications took different molecular routes")
+    # No baked-in title (global rule): the caption carries the descriptive title.
     ax.legend(frameon=False, loc="upper right")
     ax.text(0.02, 0.95, "aethiopicum ≈ progenitor at protein level\n"
             "(domestication signal is allele-frequency, not coding)",
@@ -270,7 +273,7 @@ def main():
            label="BUSTED diversifying selection (1 − q)")
     ax.set_xticks(x); ax.set_xticklabels(FAMILIES, rotation=45, ha="right")
     ax.set_ylabel("signal (scaled to pathway max)")
-    ax.set_title("B  Which loci are implicated across independent axes")
+    # No baked-in title (global rule): the caption carries the descriptive title.
     ax.legend(frameon=False, loc="upper right", fontsize=6.5)
     # highlight GAME4 (lit by all three)
     gi = FAMILIES.index("GAME4")
@@ -286,8 +289,7 @@ def main():
            label="macrocarpon branch")
     ax.set_xticks(x); ax.set_xticklabels(FAMILIES, rotation=45, ha="right")
     ax.set_ylabel("branch substitutions")
-    ax.set_title("Branch substitution burden")
-    ax.text(-0.10, 1.12, "A", transform=ax.transAxes,
+    ax.text(-0.10, 1.12, "a", transform=ax.transAxes,
             fontsize=11, fontweight="bold", va="top", ha="right")
     ax.legend(frameon=False, loc="upper right")
     ax = axes[1]
@@ -300,13 +302,10 @@ def main():
     ax.axvspan(gi - 0.45, gi + 0.45, color="#fff2b0", alpha=0.5, zorder=0)
     ax.set_xticks(x); ax.set_xticklabels(FAMILIES, rotation=45, ha="right")
     ax.set_ylabel("scaled signal")
-    ax.set_title("Locus-level triangulation (GAME4 lit by all three)")
-    ax.text(-0.10, 1.12, "B", transform=ax.transAxes,
+    ax.text(-0.10, 1.12, "b", transform=ax.transAxes,
             fontsize=11, fontweight="bold", va="top", ha="right")
     ax.legend(frameon=False, loc="upper right", fontsize=6.5)
-    fig.suptitle("Independent Solanum domestications converge on GAME loci through "
-                 "different molecular routes", fontsize=11, fontweight="bold",
-                 y=1.04)
+    # No suptitle (global rule): the caption carries the descriptive title.
     fig.tight_layout()
     savefig(fig, "Fig_P1_convergence_composite")
 

@@ -1,0 +1,13 @@
+universe      = vanilla
+executable    = cluster/rna_genotype.sh
+environment   = "OMP_NUM_THREADS=8"
+output        = logs/rna_genotype.out
+error         = logs/rna_genotype.err
+log           = logs/rna_genotype.log
+should_transfer_files = NO
+getenv        = false
+request_cpus  = 8
+request_memory = 24GB
+request_disk  = 40GB
+max_retries   = 2
+queue

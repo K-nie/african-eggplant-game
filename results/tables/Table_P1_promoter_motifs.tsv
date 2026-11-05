@@ -1,0 +1,32 @@
+# Targeted promoter motif scan (2 kb upstream of start codon, strand-aware, truncated at nearest upstream gene).
+# Motifs (exact core, both strands): GCC-box AGCCGCC (GAME9/ERF), G-box CACGTG (MYC2). Background: 1000 dinucleotide shuffles.
+# start reference = start codon (5' UTR not separately annotated). FIMO/JASPAR not run (MEME not installed locally).
+label	species	gene_id	chrom	promoter	prom_len	trunc	motif	observed	expected	emp_p
+GAME4_chr10	aethiopicum	Solaet3_10g021600	chr10	77050248-77052247	2000	full2kb	GCC-box	0	0.00	1.000
+GAME4_chr10	aethiopicum	Solaet3_10g021600	chr10	77050248-77052247	2000	full2kb	G-box	0	0.04	1.000
+GAME4_chr10	anguivi	Solang8_10g021550	chr10	76952506-76954505	2000	full2kb	GCC-box	0	0.01	1.000
+GAME4_chr10	anguivi	Solang8_10g021550	chr10	76952506-76954505	2000	full2kb	G-box	0	0.03	1.000
+GAME4_chr10	macrocarpon	Solmac3_10g020950	chr10	86554938-86556937	2000	full2kb	GCC-box	0	0.00	1.000
+GAME4_chr10	macrocarpon	Solmac3_10g020950	chr10	86554938-86556937	2000	full2kb	G-box	0	0.03	1.000
+GAME4_chr8	aethiopicum	Solaet3_08g005700	chr8	9904982-9906981	2000	full2kb	GCC-box	0	0.00	1.000
+GAME4_chr8	aethiopicum	Solaet3_08g005700	chr8	9904982-9906981	2000	full2kb	G-box	0	0.03	1.000
+GAME4_chr8	anguivi	Solang8_08g006260	chr8	10217402-10219401	2000	full2kb	GCC-box	0	0.00	1.000
+GAME4_chr8	anguivi	Solang8_08g006260	chr8	10217402-10219401	2000	full2kb	G-box	0	0.04	1.000
+GAME4_chr8	macrocarpon	Solmac3_08g005930	chr8	11050536-11052535	2000	full2kb	GCC-box	0	0.01	1.000
+GAME4_chr8	macrocarpon	Solmac3_08g005930	chr8	11050536-11052535	2000	full2kb	G-box	0	0.03	1.000
+GAME4_chr8	torvum	Soltor1_08g005850	chr8	13528787-13530786	2000	full2kb	GCC-box	0	0.00	1.000
+GAME4_chr8	torvum	Soltor1_08g005850	chr8	13528787-13530786	2000	full2kb	G-box	0	0.02	1.000
+GAME1_ref	aethiopicum	Solaet3_07g025830	chr7	97951507-97953506	2000	full2kb	GCC-box	0	0.01	1.000
+GAME1_ref	aethiopicum	Solaet3_07g025830	chr7	97951507-97953506	2000	full2kb	G-box	1	0.08	0.081
+GAME2_ref	aethiopicum	Solaet3_07g025770	chr7	97447805-97449804	2000	full2kb	GCC-box	0	0.01	1.000
+GAME2_ref	aethiopicum	Solaet3_07g025770	chr7	97447805-97449804	2000	full2kb	G-box	0	0.09	1.000
+GAME6_ref	aethiopicum	Solaet3_07g025820	chr7	97935493-97937492	2000	full2kb	GCC-box	0	0.00	1.000
+GAME6_ref	aethiopicum	Solaet3_07g025820	chr7	97935493-97937492	2000	full2kb	G-box	0	0.04	1.000
+GAME7_ref	aethiopicum	Solaet3_07g036450	chr7	116427297-116428376	1080	truncated	GCC-box	0	0.00	1.000
+GAME7_ref	aethiopicum	Solaet3_07g036450	chr7	116427297-116428376	1080	truncated	G-box	0	0.04	1.000
+GAME11_ref	aethiopicum	Solaet3_07g025790	chr7	97515777-97517776	2000	full2kb	GCC-box	0	0.00	1.000
+GAME11_ref	aethiopicum	Solaet3_07g025790	chr7	97515777-97517776	2000	full2kb	G-box	0	0.06	1.000
+GAME17_ref	aethiopicum	Solaet3_07g008740	chr7	9334563-9336562	2000	full2kb	GCC-box	0	0.02	1.000
+GAME17_ref	aethiopicum	Solaet3_07g008740	chr7	9334563-9336562	2000	full2kb	G-box	0	0.13	1.000
+GAME18_ref	aethiopicum	Solaet3_12g007260	chr12	7509482-7511008	1527	truncated	GCC-box	0	0.00	1.000
+GAME18_ref	aethiopicum	Solaet3_12g007260	chr12	7509482-7511008	1527	truncated	G-box	1	0.42	0.425

@@ -3,17 +3,17 @@
 # selection tests run on single-copy ortholog sets, not a paralog mixture.
 # A clade is "ortholog-clean" if it has >=3 tips and no species appears twice.
 # We keep the MAXIMAL such clades (largest clean clade at each locus). For each,
-# emit a pruned Newick, a RELAX-tagged Newick (aeth+ang branches -> {Test}), and
+# emit a pruned Newick, a RELAX-tagged Newick (aeth+mac domesticated tips -> {Test}), and
 # a tip list; scripts/21_game_subtree_seqs.py then builds the codon inputs.
 suppressMessages(library(ape))
 
 args <- commandArgs(trailingOnly = TRUE)
 FAM  <- if (length(args) >= 1) args[1] else "GAME4"
-ROOT <- "/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis"
+ROOT <- { a <- commandArgs(trailingOnly=FALSE); normalizePath(file.path(dirname(sub("^--file=","",a[grep("^--file=",a)])), "..")) }
 IN   <- file.path(ROOT, "results/game_selection", FAM, paste0(FAM, ".ingroup.nwk"))
 OUT  <- file.path(ROOT, "results/game_selection", FAM, "subtrees")
 dir.create(OUT, showWarnings = FALSE, recursive = TRUE)
-TEST_SPP <- c("aethiopicum", "anguivi")
+TEST_SPP <- c("aethiopicum", "macrocarpon")   # CORRECTED 2026-10-09: domesticated tips
 
 t   <- read.tree(IN)
 sp  <- sub("__.*", "", t$tip.label); names(sp) <- t$tip.label

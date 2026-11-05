@@ -2,7 +2,7 @@
 """Paper 1 — combine the cluster ΔΔG scores for the lead GAME enzymes with the local
 substitution characterization, and render the ΔΔG summary figure.
 
-Reads the per-family two-predictor ΔΔG tables pulled back from GLBRC
+Reads the per-family two-predictor ΔΔG tables pulled back from the HTCondor cluster
 (results/source_data/leadenz/ddg/<FAM>.ddg.tsv), joins the Grantham severity +
 wild-site conservation from Table_P1_lead_enzyme_variants.tsv, computes mean pLDDT of
 each folded WT scaffold (ColabFold stores per-residue pLDDT in the PDB B-factor), and
@@ -23,7 +23,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 DDGDIR = ROOT / "results/source_data/leadenz/ddg"
 FOLDDIR = ROOT / "results/source_data/leadenz/fold"
 VARTAB = ROOT / "results/tables/Table_P1_lead_enzyme_variants.tsv"
@@ -36,10 +36,13 @@ C_BOTH = "#b3402a"
 C_ONE = "#e0a458"
 C_NONE = "#8a97a4"
 
+# Paper 1 font override (Benjamin, 2026-10-12): Times New Roman 10 pt, serif.
 plt.rcParams.update({
-    "font.size": 8, "axes.titlesize": 9, "axes.labelsize": 8,
-    "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 7,
+    "font.size": 10, "axes.titlesize": 10, "axes.labelsize": 10,
+    "xtick.labelsize": 10, "ytick.labelsize": 10, "legend.fontsize": 10,
     "axes.spines.top": False, "axes.spines.right": False, "figure.dpi": 150,
+    "font.family": "serif", "font.serif": ["Times New Roman", "DejaVu Serif"],
+    "mathtext.fontset": "stix",
 })
 
 
@@ -127,8 +130,9 @@ def main():
     ax1.axvline(0, color="#ccc", lw=0.6); ax1.axhline(0, color="#ccc", lw=0.6)
     ax1.set_xlabel("ThermoMPNN ΔΔG (kcal/mol, >0 destabilising)")
     ax1.set_ylabel("ProteinMPNN zero-shot (−LLR, >0 disfavoured)")
-    ax1.set_title("Two-predictor agreement on macrocarpon substitutions")
-    ax1.text(-0.10, 1.06, "A", transform=ax1.transAxes, **PANEL_KW)
+    # Panel title dropped -> caption; both axis labels and the threshold lines say
+    # what the scatter means.
+    ax1.text(-0.10, 1.06, "a", transform=ax1.transAxes, **PANEL_KW)
     fam_handles = [plt.Line2D([], [], marker=markers[f], color="w",
                               markerfacecolor="#555", markeredgecolor="black",
                               markersize=6, label=f) for f in fams]
@@ -150,11 +154,10 @@ def main():
     ax2.set_xticks(x); ax2.set_xticklabels(fams, rotation=45, ha="right")
     ax2.set_ylabel("mean CA pLDDT")
     ax2.set_ylim(0, 100)
-    ax2.set_title("WT scaffold fold confidence")
-    ax2.text(-0.18, 1.06, "B", transform=ax2.transAxes, **PANEL_KW)
+    # Panel title dropped -> caption; y-label + the pLDDT-70 line carry the meaning.
+    # Figure suptitle likewise moves to the caption.
+    ax2.text(-0.18, 1.06, "b", transform=ax2.transAxes, **PANEL_KW)
     ax2.legend(frameon=False, loc="lower right")
-    fig.suptitle("Structural ΔΔG of macrocarpon-route lead-enzyme substitutions "
-                 "(AlphaFold WT scaffold, two predictors)", fontsize=10, y=1.02)
     fig.tight_layout()
     for ext in ("pdf", "png"):
         fig.savefig(f"{FIG}.{ext}", bbox_inches="tight")

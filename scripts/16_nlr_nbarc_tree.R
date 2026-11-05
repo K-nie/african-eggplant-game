@@ -16,7 +16,7 @@ suppressMessages({
   library(ape); library(ggnewscale)
 })
 
-ROOT <- "/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis"
+ROOT <- { a <- commandArgs(trailingOnly=FALSE); normalizePath(file.path(dirname(sub("^--file=","",a[grep("^--file=",a)])), "..")) }
 TREE <- file.path(ROOT, "results/cluster_pull/nlr/tree/nlr_nbarc.treefile")
 META <- file.path(ROOT, "results/cluster_pull/nlr/tree/nlr_tip_meta.tsv")
 OUT  <- file.path(ROOT, "results/figures")

@@ -34,7 +34,7 @@ from pathlib import Path
 from Bio import SeqIO
 from Bio.Seq import Seq
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 CLADES = ROOT / "config/nlr_clades.tsv"
 META = ROOT / "results/cluster_pull/nlr/tree/nlr_tip_meta.tsv"
 OUTDIR = ROOT / "results/nlr_selection"

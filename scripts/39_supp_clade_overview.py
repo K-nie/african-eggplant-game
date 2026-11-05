@@ -27,7 +27,7 @@ import csv, json, glob, statistics
 from pathlib import Path
 from collections import defaultdict
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 SELDIR = ROOT / "results/nlr_selection"
 AFDIR = SELDIR / "alphafold"
 SITES = SELDIR / "lrr_surface_sites.tsv"

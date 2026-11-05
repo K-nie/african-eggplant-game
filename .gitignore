@@ -12,6 +12,21 @@ results/cluster_pull/
 results/nlr_selection/
 results/game_cophylo/
 results/game_selection/
+results/rnaseq_gilo/salmon_index/
+results/game4_identity/*.sorted.bam
+results/game4_identity/*.sorted.bam.bai
+results/game4_identity/checks/
+*.err
+
+# Internal planning / strategy / journal-target docs — Benjamin-only, never public
+docs/paper1_journal_targets.md
+docs/paper1_plan_shared.txt
+docs/paper1_research_plan.md
+docs/paper1_research_plan.txt
+docs/paper2_plan_shared.txt
+docs/paper2_research_plan.md
+docs/paper2_research_plan.txt
+config/reference.docx
 
 # Manuscript drafts stay out of the public code archive until submission
 docs/manuscript/
@@ -26,3 +41,12 @@ __pycache__/
 *.pyc
 *.pyo
 .ipynb_checkpoints/
+
+# Uncompressed working TIFFs — PNG + PDF kept; final LZW TIFFs live under docs/manuscript/plos_figures/
+*.tiff
+*.tif
+
+# Dropped structural / ThermoMPNN (ddg) analysis — superseded, not in Paper 1 (see docs/analyses/14)
+results/source_data/leadenz/ddg/
+results/source_data/leadenz/fold/
+results/source_data/leadenz/struct/

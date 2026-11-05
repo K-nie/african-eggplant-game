@@ -30,7 +30,7 @@ import subprocess, csv
 from pathlib import Path
 import numpy as np
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 BCFTOOLS = Path.home() / "miniconda3/envs/eggplant-phase1/bin/bcftools"
 VCF = ROOT / "results/cluster_pull/variants/reseq.snps.filtered.vcf.gz"
 GROUPS = ROOT / "config/reseq_sample_groups.tsv"
@@ -140,6 +140,18 @@ def main():
     # same per-SNP call filter as script 40 (2N called >= MIN_CALLED in both organs)
     ok = (ng >= 2 * len(idx["gilo"]) * MIN_CALLED) & \
          (ns >= 2 * len(idx["shum"]) * MIN_CALLED)
+    # QC exclusion (reviewer pass, 2026-11-03): drop locus SNPs failing per-SNP QC
+    # (scripts/60) so the bootstrap CIs match the QC'd point estimates (scripts 40/53/56).
+    _qcf = ROOT / "results/source_data/organ_qc_fail_positions.tsv"
+    if _qcf.exists():
+        _fail = set()
+        for _ln in _qcf.read_text().splitlines():
+            if _ln.strip():
+                _c, _p = _ln.split("\t"); _fail.add((_c, int(_p)))
+        _qc_ok = np.array([(chroms[i], int(poss[i])) not in _fail
+                           for i in range(len(poss))])
+        print(f"QC: excluded {int((ok & ~_qc_ok).sum())} locus SNPs failing per-SNP QC")
+        ok = ok & _qc_ok
 
     # per-site num/den for the three population pairs; anguivi pairs are nan where
     # anguivi frequency is missing so nansum drops them (matches script 40 gene_fst).
@@ -179,7 +191,8 @@ def main():
         pbs_gilo_p = (T(fgs_p) + T(fga_p) - T(fsa_p)) / 2
         pbs_shum_p = (T(fgs_p) + T(fsa_p) - T(fga_p)) / 2
 
-        # block bootstrap: resample the gene's SNP indices with replacement
+        # SNP bootstrap: resample individual SNP indices i.i.d. with replacement
+        # (not a contiguous LD block; intervals are therefore not LD-corrected)
         samp = gidx[rng.integers(0, k, size=(N_BOOT, k))]
         fgs_b = np.clip(ros_matrix(num_gs, den_gs, samp), 0, None)
         fga_b = np.clip(ros_matrix(num_ga, den_ga, samp), 0, None)
@@ -247,7 +260,7 @@ def make_figure(rows):
     style = ROOT / "config/eggplant_pub.mplstyle"
     if style.exists():
         plt.style.use(str(style))
-    plt.rcParams["font.family"] = "sans-serif"
+    plt.rcParams["font.family"] = "serif"  # Paper 1: Times New Roman (set by the shared mplstyle)
 
     tested = [r for r in rows if r.get("n_snp", 0) > 0]
     tested = sorted(tested, key=lambda r: r["partition"], reverse=True)
@@ -272,10 +285,10 @@ def make_figure(rows):
     axA.set_yticks(y); axA.set_yticklabels(labels)
     axA.set_xlabel("PBS branch length (95% CI)")
     axA.legend(fontsize=7, loc="lower right", frameon=False)
-    axA.text(-0.02, 1.02, "A", transform=axA.transAxes,
+    axA.text(-0.02, 1.02, "a", transform=axA.transAxes,
              fontweight="bold", fontsize=11, va="bottom", ha="right")
 
-    # panel B: organ-partition sign stability
+    # panel b: organ-partition sign stability
     stab = [100 * r["partition_sign_stability"] if
             r["partition_sign_stability"] == r["partition_sign_stability"] else 0
             for r in tested]
@@ -284,7 +297,7 @@ def make_figure(rows):
     axB.axvline(95, color="0.4", lw=0.8, ls=":")
     axB.set_xlim(0, 100)
     axB.set_xlabel("Organ-partition sign stability (% of 10,000 reps)")
-    axB.text(-0.02, 1.02, "B", transform=axB.transAxes,
+    axB.text(-0.02, 1.02, "b", transform=axB.transAxes,
              fontweight="bold", fontsize=11, va="bottom", ha="right")
 
     fig.tight_layout()

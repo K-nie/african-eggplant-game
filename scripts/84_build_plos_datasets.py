@@ -10,7 +10,7 @@ Output: docs/manuscript/PLOS_supporting_datasets/S<n>_Dataset.tsv  (+ zip, listi
 from pathlib import Path
 import csv
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 SUP = ROOT / "results/supplementary/paper1"
 TAB = ROOT / "results/tables"
 OUT = ROOT / "docs/manuscript/PLOS_supporting_datasets"

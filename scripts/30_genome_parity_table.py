@@ -13,7 +13,7 @@ reviewer asked for, in one place, computed from source.
 from pathlib import Path
 import csv, glob, re
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 TAB = ROOT / "results/tables"
 BUSCO = ROOT / "results/busco"
 

@@ -1,0 +1,22 @@
+# S1 Dataset. Genome assembly and BUSCO completeness parity across the four Solanum genomes.
+# Source analysis: Genome/annotation QC (Benoit et al. 2025 assemblies; BUSCO solanales_odb10).
+# Columns:
+#   species — Solanum species
+#   role — role in the study (reference / ingroup / outgroup)
+#   source — assembly source/citation
+#   assembly_size_Mb — assembly length (Mb)
+#   scaffolds — scaffold count (n)
+#   scaffold_N50_Mb — scaffold N50 (Mb)
+#   genes — annotated gene count (n)
+#   proteins_OrthoFinder — proteins submitted to OrthoFinder (n)
+#   BUSCO_complete_pct — BUSCO complete (%)
+#   BUSCO_single_pct — BUSCO complete single-copy (%)
+#   BUSCO_dup_pct — BUSCO complete duplicated (%)
+#   BUSCO_frag_pct — BUSCO fragmented (%)
+#   BUSCO_missing_pct — BUSCO missing (%)
+#   BUSCO_n — BUSCO ortholog set size (n)
+species	role	source	assembly_size_Mb	scaffolds	scaffold_N50_Mb	genes	proteins_OrthoFinder	BUSCO_complete_pct	BUSCO_single_pct	BUSCO_dup_pct	BUSCO_frag_pct	BUSCO_missing_pct	BUSCO_n
+aethiopicum	Annotation backbone	SolGenomics (Benoit et al. 2025)	1102.2	167	92.3	39435.0	38872.0	97.1	90.9	6.2	0.5	2.4	5950
+anguivi	Wild progenitor (polarization)	SolGenomics (Benoit et al. 2025)	1107.8	218	93.6	40474.0	39937.0	97.3	91.4	5.9	0.6	2.1	5950
+macrocarpon	Independent-domestication comparator	SolGenomics (Benoit et al. 2025)	1256.8	543	107.5	38271.0	37669.0	97.1	91.3	5.8	0.6	2.3	5950
+torvum	Outgroup (rooting)	SolGenomics (Benoit et al. 2025)	1260.0	212	103.9	40050.0	39547.0	97.3	91.8	5.5	0.5	2.2	5950

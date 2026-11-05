@@ -1,9 +1,9 @@
 # Index Y11 reference (bwa + samtools faidx) — one job, runs alongside downloads.
 universe                = vanilla
-executable              = /home/glbrc.org/narhmadey/projects/eggplant/scripts/index_ref.sh
-output                  = /home/glbrc.org/narhmadey/projects/eggplant/logs/index_ref.out
-error                   = /home/glbrc.org/narhmadey/projects/eggplant/logs/index_ref.err
-log                     = /home/glbrc.org/narhmadey/projects/eggplant/logs/index_ref.log
+executable              = scripts/index_ref.sh
+output                  = logs/index_ref.out
+error                   = logs/index_ref.err
+log                     = logs/index_ref.log
 request_cpus            = 1
 request_memory          = 6GB
 request_disk            = 8GB

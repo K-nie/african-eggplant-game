@@ -15,7 +15,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
 SRC = ROOT / "results" / "source_data"
 FIG = ROOT / "results" / "figures"
@@ -57,7 +57,9 @@ for ax, ch in zip(axes, CHROMS):
             else:
                 ax.scatter(mid, y, s=34, marker="o", facecolor="white",
                            edgecolor=OKABE[sp], linewidth=1.2, zorder=3)
-    ax.set_title(ch, fontsize=8, fontweight="bold")
+    # Chromosome used to be a per-panel set_title; it's a data identifier, not a
+    # figure title, so fold it into the x-axis label (chrN (Mb)) where it can't be
+    # mistaken for a baked-in heading.
     ax.set_ylim(-0.6, len(ORDER) - 0.4)
     ax.set_yticks(list(YPOS.values()))
     if ax is axes[0]:
@@ -65,7 +67,7 @@ for ax, ch in zip(axes, CHROMS):
     else:
         ax.set_yticklabels([])
     ax.tick_params(axis="y", length=0)
-    ax.set_xlabel("Mb", fontsize=6, labelpad=1)
+    ax.set_xlabel(f"{ch} (Mb)", fontsize=6.5, labelpad=1)
     ax.tick_params(axis="x", labelsize=6, length=2, pad=1)
     for s in ("right", "top"):
         ax.spines[s].set_visible(False)
@@ -73,8 +75,8 @@ for ax, ch in zip(axes, CHROMS):
 # shade the true-ortholog window on the chr8 panel
 axes[1].axvspan(9, 14, color="#FFF3D6", zorder=-1)
 
-fig.suptitle("GAME4 orthogroup (OG0000319): true chr8 ortholog vs dispersed P450 paralogs",
-             fontsize=9, fontweight="bold", y=0.96)
+# Figure title stripped -> caption. The three chromosome x-axis labels, the shaded
+# chr8 window and the marker legend carry the panel's meaning.
 
 legend = [
     Line2D([0], [0], marker="*", color="none", markerfacecolor="#555555",

@@ -1,0 +1,66 @@
+{
+  "leaf_SRR8640119": {
+    "Solaet3_06g020090": {
+      "reads_all": 0,
+      "reads_q20": 0,
+      "mean_depth_all": 0.0,
+      "mean_depth_q20": 0.0
+    },
+    "Solaet3_08g005700": {
+      "reads_all": 0,
+      "reads_q20": 0,
+      "mean_depth_all": 0.0,
+      "mean_depth_q20": 0.0
+    },
+    "Solaet3_08g021040": {
+      "reads_all": 2,
+      "reads_q20": 2,
+      "mean_depth_all": 0.052,
+      "mean_depth_q20": 0.052
+    },
+    "Solaet3_08g021050": {
+      "reads_all": 0,
+      "reads_q20": 0,
+      "mean_depth_all": 0.0,
+      "mean_depth_q20": 0.0
+    },
+    "Solaet3_10g021600": {
+      "reads_all": 0,
+      "reads_q20": 0,
+      "mean_depth_all": 0.0,
+      "mean_depth_q20": 0.0
+    }
+  },
+  "fruit_SRR8640171": {
+    "Solaet3_06g020090": {
+      "reads_all": 2,
+      "reads_q20": 2,
+      "mean_depth_all": 0.052,
+      "mean_depth_q20": 0.052
+    },
+    "Solaet3_08g005700": {
+      "reads_all": 0,
+      "reads_q20": 0,
+      "mean_depth_all": 0.0,
+      "mean_depth_q20": 0.0
+    },
+    "Solaet3_08g021040": {
+      "reads_all": 0,
+      "reads_q20": 0,
+      "mean_depth_all": 0.0,
+      "mean_depth_q20": 0.0
+    },
+    "Solaet3_08g021050": {
+      "reads_all": 0,
+      "reads_q20": 0,
+      "mean_depth_all": 0.0,
+      "mean_depth_q20": 0.0
+    },
+    "Solaet3_10g021600": {
+      "reads_all": 798,
+      "reads_q20": 713,
+      "mean_depth_all": 12.372,
+      "mean_depth_q20": 11.761
+    }
+  }
+}

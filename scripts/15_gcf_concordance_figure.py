@@ -17,7 +17,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from Bio import Phylo
 
-ROOT = Path("/Users/black_einstein/Desktop/Other_Projects/AFRICAN_EGGPLANT/analysis")
+ROOT = Path(__file__).resolve().parents[1]
 plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
 PULL = ROOT / "results" / "cluster_pull"
 FIG = ROOT / "results" / "figures"
@@ -80,7 +80,7 @@ fig = plt.figure(figsize=(7.4, 3.0))
 axT = fig.add_axes([0.02, 0.10, 0.42, 0.78])
 axB = fig.add_axes([0.56, 0.24, 0.40, 0.52])
 
-# panel-letter styling (global rule: bold, uppercase, 11 pt)
+# panel-letter styling (global rule: bold, lowercase, 11 pt)
 PANEL_KW = dict(fontsize=11, fontweight="bold", va="top", ha="left")
 
 # --- Panel A: species cladogram (tor,(mac,(aeth,ang))) ---
@@ -129,9 +129,9 @@ axT.annotate(f"{c['concordant']:,}/{n:,} loci", xy=(x_branch, y_ae_ang),
 axT.set_xlim(-0.2, 5.2)
 axT.set_ylim(-0.6, 3.6)
 axT.axis("off")
-fig.text(0.02, 0.97, "A", **PANEL_KW)
-fig.text(0.07, 0.965, "Species tree", fontsize=9, fontweight="bold", va="top",
-         ha="left")
+# Panel letter only — the "Species tree" heading was a baked-in panel title, so it
+# moves to the caption; the cladogram plus its gCF annotation identify the panel.
+fig.text(0.02, 0.97, "a", **PANEL_KW)
 
 # --- Panel B: horizontal 100% stacked bar ---
 segs = [("concordant\n(aeth,ang)|(mac,tor)", gcf, C_CONC),
@@ -159,9 +159,9 @@ axB.set_xlabel("percent of 2,000 single-copy gene trees", fontsize=7)
 axB.tick_params(axis="x", labelsize=6.5)
 for s in ("left", "right", "top"):
     axB.spines[s].set_visible(False)
-axB.set_title("Gene-tree concordance decomposition", fontsize=9, fontweight="bold",
-              loc="left")
-fig.text(0.50, 0.83, "B", **PANEL_KW)
+# "Gene-tree concordance decomposition" was a panel title -> caption. The x-axis
+# label and the per-segment legend already say what the bar shows.
+fig.text(0.50, 0.83, "b", **PANEL_KW)
 
 # legend for the bar
 from matplotlib.patches import Patch

@@ -1,0 +1,19 @@
+# MCScanX collinearity vs tomato ITAG4.0 (DIAMOND aeth+tomato all-vs-all --more-sensitive -e 1e-10 --max-target-seqs 5; MCScanX -s 5 -m 25).
+# Confirms the flanking-window synteny calls (Table_P1_synteny_duplication part A). flank_tom_chr = dominant tomato chr of the +/-15 window.
+# focal_anchor = whether the focal gene is itself a collinearity anchor. For transposed (GAME4 chr8), non-syntenic (GAME17) and tandem-array (SGT1)
+#   loci the focal gene is not an individual anchor, but its REGION is in the tomato block shown (same tomato chr as the flanking-window call).
+# RESULT: all 12 loci AGREE between methods. GAME4 chr10 is in the tomato-chr12 block (191 anchors); the GAME4 chr8 copy is in a tomato-chr8 region
+#   (NOT the chr12 block) -> confirms it is the transposed/displaced paralog.
+locus	gene_id	focal_anchor	block_id	n_anchors	mcscanx_tomato_chr	flank_tom_chr	agreement
+GAME4 (chr10)	Solaet3_10g021600	yes	795	191	12	12	AGREE
+GAME4 chr8 copy	Solaet3_08g005700	no (transposed; region anchored)	659	10	08	08	AGREE (tom8 region, NOT the tom12 block of true GAME4)
+GAME1	Solaet3_07g025830	yes	598	259	07	07	AGREE
+GAME2	Solaet3_07g025770	yes	598	259	07	07	AGREE
+GAME6	Solaet3_07g025820	yes	598	259	07	07	AGREE
+GAME11	Solaet3_07g025790	yes	598	259	07	07	AGREE
+GAME7	Solaet3_07g036450	yes	597	406	07	07	AGREE
+GAME17	Solaet3_07g008740	no (region anchored)	13	29	04	04	AGREE (tom4 region; named ortholog tom7 = similarity not synteny)
+GAME18	Solaet3_12g007260	yes	879	482	05	05	AGREE
+SGT1	Solaet3_06g003210	no (tandem array; region anchored)	527	~20	06	06	AGREE (tom6 region; array copies not individual anchors)
+SGT2	Solaet3_09g014820	yes	716	700	09	09	AGREE
+SGT3	Solaet3_11g011340	yes	821	155	04	04	AGREE

@@ -1,12 +1,12 @@
 universe                = vanilla
-executable              = /home/glbrc.org/narhmadey/projects/eggplant/scripts/nlr_tree.sh
+executable              = scripts/nlr_tree.sh
 should_transfer_files   = NO
 getenv                  = True
 environment             = "OMP_NUM_THREADS=8"
 request_cpus            = 8
 request_memory          = 24GB
 request_disk            = 8GB
-log                     = /home/glbrc.org/narhmadey/projects/eggplant/logs/nlr_tree.log
-output                  = /home/glbrc.org/narhmadey/projects/eggplant/logs/nlr_tree.out
-error                   = /home/glbrc.org/narhmadey/projects/eggplant/logs/nlr_tree.err
+log                     = logs/nlr_tree.log
+output                  = logs/nlr_tree.out
+error                   = logs/nlr_tree.err
 queue 1

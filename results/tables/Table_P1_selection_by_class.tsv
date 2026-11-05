@@ -1,0 +1,10 @@
+# BUSTED/RELAX combined across families by class. HMP = unweighted harmonic-mean p (Wilson 2019).
+# Stouffer Z one-sided (small p=evidence); p clamped to (1e-6,1-1e-6) so p=1 (GAME18 RELAX) is finite.
+# Per-family p-values are from perfamily_selection_summary.tsv (unchanged). GAME17 has no 4-taxon set.
+set	test	n_families	harmonic_mean_p	stouffer_Z	stouffer_combined_p	families
+GAME_only	BUSTED	7	0.2651	1.000	0.1587	GAME1,GAME11,GAME18,GAME2,GAME4,GAME6,GAME7
+GAME_only	RELAX	7	0.4958	-2.240	0.9874	GAME1,GAME11,GAME18,GAME2,GAME4,GAME6,GAME7
+sterol_GT	BUSTED	3	0.4915	0.037	0.4854	SGT1,SGT2,SGT3
+sterol_GT	RELAX	3	0.3306	0.254	0.3996	SGT1,SGT2,SGT3
+all_10_old	BUSTED	10	0.3076	0.856	0.1959	GAME1,GAME11,GAME18,GAME2,GAME4,GAME6,GAME7,SGT1,SGT2,SGT3
+all_10_old	RELAX	10	0.4312	-1.735	0.9586	GAME1,GAME11,GAME18,GAME2,GAME4,GAME6,GAME7,SGT1,SGT2,SGT3
