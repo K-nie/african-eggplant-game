@@ -46,7 +46,7 @@ __pycache__/
 *.tiff
 *.tif
 
-# Dropped structural / ThermoMPNN (ddg) analysis — superseded, not in Paper 1 (see docs/analyses/14)
-results/source_data/leadenz/ddg/
-results/source_data/leadenz/fold/
-results/source_data/leadenz/struct/
+# Raw ΔΔG predictor logs (superseded ThermoMPNN/ProteinMPNN analysis; see docs/analyses/14).
+# The score tables (ddg/*.tsv), AlphaFold folds (fold/) and substructure renders (struct/)
+# are retained — downstream structural scripts (72 variant map, 46-48 mechanism) still read them.
+results/source_data/leadenz/ddg/*.log

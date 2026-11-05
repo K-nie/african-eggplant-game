@@ -1,12 +1,14 @@
 # Structural consequences of lead-enzyme substitutions (macrocarpon route)
 
-> **SUPERSEDED — not part of the final Paper 1.** The structural ΔΔG / ThermoMPNN
-> analysis described below was dropped from the final manuscript. Its raw predictor
-> logs (`results/source_data/leadenz/ddg/*.{pmpnn,thermompnn}.log`) and the
-> AlphaFold / fold outputs (`results/source_data/leadenz/{fold,struct}/`) are **not
-> archived** in this release. Scripts `44_lead_enzyme_ddg_combine.py`,
-> `47_substitution_composite.py` and `57_figure_renumber.py` keep references to these
-> paths for provenance only; the record below is retained for the same reason.
+> **SUPERSEDED — the ΔΔG stability claim was dropped from the final Paper 1.** The
+> two-predictor ΔΔG / ThermoMPNN stability result described below is not reported in the
+> manuscript. Only the raw predictor **logs**
+> (`results/source_data/leadenz/ddg/*.{pmpnn,thermompnn}.log`) are excluded from this
+> archive. The ΔΔG **score tables** (`ddg/*.tsv`), the AlphaFold **folds** (`fold/`) and
+> the substructure renders (`struct/`) are retained, because downstream structural
+> scripts that **are** part of Paper 1 reuse them — `72_structural_variant_mapping_v2.py`
+> (heavy-atom distance mapping) reads `fold/`, and `46_substitution_structure.py` /
+> `47_substitution_composite.py` / `48_struct_pdf_export.py` read `struct/`.
 
 **Status: complete (2026-09-13). All three parts done — focal-species ΔΔG documented
 as empty (part 1), local characterization run (part 2), cluster AlphaFold + two-
