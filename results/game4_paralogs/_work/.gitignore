@@ -1,0 +1,14 @@
+# regenerable BLAST databases and scratch renders
+*.psq
+*.phr
+*.pot
+*.pin
+*.pto
+*.pdb.n*
+*.ptf
+g4db.*
+game4db.*
+tomdb.*
+pymol_test.png
+fig_preview.png
+panelA_check.png

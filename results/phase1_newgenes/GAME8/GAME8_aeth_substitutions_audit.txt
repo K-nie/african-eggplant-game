@@ -1,0 +1,17 @@
+# GAME8 aeth-branch substitutions (ortholog 020000), states across all sequences
+# cols where aeth(020000) != reconstructed (aeth,ang) ancestor
+resAA	anc>aeth	anguivi	mac	tor	PARALOG	SmGAME8_25R	SlGAME8_25S	acc_derived/9	acc_states	call
+56	E>D	E	E	E	D	E	E	1/9	EEEEEDEEE	aeth-terminal; segregating 1/9
+78	L>I	L	L	I	I	I	V	1/9	LLLLLILLL	aeth-terminal; segregating 1/9
+83	G>V	G	G	V	V	V	L	1/9	GGGGGVGGG	aeth-terminal; segregating 1/9
+114	L>V	L	L	V	V	V	V	9/9	VVVVVVVVV	aeth-terminal; FIXED/9
+126	T>A	T	T	A	A	A	A	1/9	TTTTTATTT	aeth-terminal; segregating 1/9
+131	N>H	N	N	H	H	H	D	1/9	NNNNNHNNN	aeth-terminal; segregating 1/9
+168	M>I	M	M	I	I	I	F	1/9	MMMMMIMMM	aeth-terminal; segregating 1/9
+175	L>M	L	L	M	M	M	M	1/9	LLLLLMLLL	aeth-terminal; segregating 1/9
+305	G>V	G	G	G	G	G	G	9/9	VVVVVVVVV	aeth-terminal; FIXED/9
+493	F>L	F	F	L	L	L	A	8/9	LLFLLLLLL	aeth-terminal; segregating 8/9
+498	K>R	K	K	R	R	R	K	8/9	RRKRRRRRR	aeth-terminal; segregating 8/9
+
+# total aeth-branch substitutions = 11
+# accession order: ['Saet_804750136', 'Saet_804750187', 'Saet_PI247828', 'Saet_PI374695', 'Saet_PI441895', 'Saet_PI441899', 'Saet_PI666075', 'Saet_PI666076', 'Saet_PI666078']

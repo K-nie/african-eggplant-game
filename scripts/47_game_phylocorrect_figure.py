@@ -126,7 +126,7 @@ axA.text(-0.10, 1.10, "a", transform=axA.transAxes, **PANEL_KW)
 
 # ---------- Panel B: copy-number heatmap (departure families) ----------
 axB = fig.add_subplot(gs[0, 1])
-DEP = ["GAME2", "GAME6", "GAME17", "GAME18", "GAME4", "SGT1"]
+DEP = ["GAME2", "GAME6", "GAME17", "GAME18", "GAME7", "GAME4", "SGT1"]
 TIPS_ORD = ["torvum", "macrocarpon", "anguivi", "aethiopicum"]  # top->bottom
 mat = anc.set_index("gene").loc[DEP, TIPS_ORD].astype(int)
 M = mat.values.T  # rows=tips, cols=genes
@@ -158,8 +158,9 @@ cb.set_label("copies", fontsize=6.5); cb.ax.tick_params(labelsize=6)
 # rotated gene labels (which the tight_layout rect lifts into the reserved bottom band).
 fig.text(0.01, 0.012,
          "* branch assignment ambiguous under parsimony (root state unresolved).\n"
-         "   GAME4 = 1:1:1:0 (true chr10 ortholog in S. aethiopicum/anguivi/macrocarpon,\n"
-         "   absent in S. torvum); as with GAME18, the torvum-branch gain/loss is ambiguous.",
+         "   GAME4 = 1:1:1:0 (true chr10 ortholog in S. aethiopicum/anguivi/macrocarpon, absent in S. torvum).\n"
+         "   GAME7 = 1:1:1:0 (true ortholog Solyc07g062510; S. torvum has no full-length GAME7, only a CYP72\n"
+         "   fragment array). As with GAME18, the torvum-branch gain/loss is ambiguous for GAME4 and GAME7.",
          fontsize=5.2, color="#555555", ha="left", va="bottom", linespacing=1.35)
 
 fig.tight_layout(rect=(0, 0.14, 1, 1))

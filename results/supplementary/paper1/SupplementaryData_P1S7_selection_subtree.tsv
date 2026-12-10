@@ -7,6 +7,6 @@ GAME4_sub01	chr6 paralog	0.5	1	1	3	1	1.5e-06	macrocarpon(1.5e-06)
 GAME4_sub02	chr8 paralog	0.4953	0.5008	0.553	5	0	1	-
 GAME4_sub03	GAME4 (chr10 ortholog)	0.1773	0.5376	0.624	3	0	0.413	-
 GAME6_sub01	GAME6 (single-copy ortholog)	0.5	1.046e-05	50	5	1	6.85e-07	macrocarpon(6.85e-07)
-GAME7_sub01	GAME7 (single-copy ortholog)	0.1025	0.7372	1.3	5	0	1	-
+GAME7_sub01	GAME7 (single-copy ortholog, 3-taxon; torvum paralog removed)	0.297	1	1	3	0	1	-
 SGT2_sub01	SGT2 (single-copy ortholog)	0.4148	0.8074	1.25	5	0	1	-
 SGT3_sub01	SGT3 (single-copy ortholog)	0.5	0.9951	1	5	0	1	-

@@ -1,0 +1,18 @@
+# Genome-wide-baseline-standardized PBS at the 11 GAME/SGT loci
+# baseline = per-window PBS over 1002 background windows (5 kb/1 Mb, >=10 SNPs; same windows as _bg_win_fst.npy) | Gilo n=21 Shum n=29 anguivi n=4
+# PBS baseline median: Gilo=0.0454 (IQR 0.0096-0.1242), Shum=0.0473 (IQR 0.0023-0.1008) | elevated = locus PBS exceeds >= 90% of baseline windows (p90 Gilo=0.4132, Shum=0.1558)
+# baseline tilt (Gilo>Shum, the confound corrected): per-window mean Gilo=0.1100 vs Shum=0.0559 (1.97:1); genome-wide aggregate (pooled ros) PBS Gilo=0.1407 vs Shum=0.0479 (2.94:1); aggregate F_ST Gilo-anguivi=0.1463 > Shum-anguivi=0.0633; distribution is right-skewed so the median does not carry the tilt
+# pctl = fraction of baseline windows the locus PBS exceeds; dev = locus PBS - baseline median; call vs each branch's OWN baseline
+gene	gene_id	chrom	n_snp	pbs_gilo	pbs_shum	base_med_gilo	base_med_shum	pctl_gilo	dev_gilo	pctl_shum	dev_shum	gilo_elev	shum_elev	call
+SGT2	Solaet3_09g014820	chr9	53	0.5258	-0.0723	0.0454	0.0473	0.9461	0.4804	0.0409	-0.1196	yes	no	fruit
+GAME1	Solaet3_07g025830	chr7	38	0.1448	0.2377	0.0454	0.0473	0.7774	0.0994	0.9661	0.1904	no	yes	leaf
+GAME11	Solaet3_07g025790	chr7	51	0.0919	0.2236	0.0454	0.0473	0.6796	0.0465	0.9581	0.1763	no	yes	leaf
+GAME2	Solaet3_07g025770	chr7	47	0.1169	0.1966	0.0454	0.0473	0.7395	0.0715	0.9451	0.1493	no	yes	leaf
+GAME7	Solaet3_07g036450	chr7	90	-0.0181	0.1743	0.0454	0.0473	0.0709	-0.0635	0.9162	0.1270	no	yes	leaf
+GAME4	Solaet3_10g021600	chr10	339	0.0539	0.0971	0.0454	0.0473	0.5459	0.0085	0.7325	0.0498	no	no	baseline-level
+GAME6	Solaet3_07g025820	chr7	77	0.0882	0.0950	0.0454	0.0473	0.6667	0.0428	0.7246	0.0477	no	no	baseline-level
+GAME17	Solaet3_07g008740	chr7	44	0.2641	0.0705	0.0454	0.0473	0.8603	0.2187	0.6178	0.0232	no	no	baseline-level
+GAME18	Solaet3_12g007260	chr12	34	-0.0190	0.0289	0.0454	0.0473	0.0669	-0.0644	0.4032	-0.0184	no	no	baseline-level
+SGT3	Solaet3_11g011340	chr11	118	0.1016	0.0086	0.0454	0.0473	0.7056	0.0562	0.2954	-0.0387	no	no	baseline-level
+GAME9	Solaet3_01g025970	chr1	105	0.0183	0.0029	0.0454	0.0473	0.3293	-0.0271	0.2555	-0.0444	no	no	baseline-level
+SGT1	Solaet3_06g003210	chr6	122	0.0007	0.0007	0.0454	0.0473	0.1717	-0.0447	0.2415	-0.0466	no	no	baseline-level

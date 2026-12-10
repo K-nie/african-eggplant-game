@@ -25,7 +25,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-# Paper 1 font override (Benjamin, 2026-10-12): Times New Roman 10 pt, serif, for all
+# Paper 1 font override: Times New Roman 10 pt, serif, for all
 # matplotlib text. The structure panels are PyMOL-rendered PNGs pasted in as images;
 # any text baked into those raster inputs is external and untouched here.
 plt.rcParams.update({

@@ -50,7 +50,7 @@ C_NODE = "#f4f1ea"
 C_EDGE = "#5b5648"
 C_CROSS = "#d9a441"  # GAME4 crossover highlight
 
-# Paper 1 font override (Benjamin, 2026-10-12): Times New Roman 10 pt, serif.
+# Paper 1 font override: Times New Roman 10 pt, serif.
 plt.rcParams.update({
     "font.size": 10, "axes.titlesize": 10, "axes.labelsize": 10,
     "xtick.labelsize": 10, "ytick.labelsize": 10, "legend.fontsize": 10,

@@ -1,0 +1,4 @@
+SRR36193567: 843 reads (MAPQ>=20) on GAME4; at the 36 mac-vs-aeth CDS differences, reads carry the genome base 1638 times and another base 0 times; sites with <5 reads: 0; sites where another base exceeds 10% of reads: 0
+  junction-spanning unclipped reads, exon k|k+1: 1|2: 66, 2|3: 43, 3|4: 38, 4|5: 52, 5|6: 48, 6|7: 68, 7|8: 53
+SRR36193570: 2297 reads (MAPQ>=20) on GAME4; at the 36 mac-vs-aeth CDS differences, reads carry the genome base 5067 times and another base 0 times; sites with <5 reads: 0; sites where another base exceeds 10% of reads: 0
+  junction-spanning unclipped reads, exon k|k+1: 1|2: 171, 2|3: 154, 3|4: 108, 4|5: 120, 5|6: 114, 6|7: 139, 7|8: 108

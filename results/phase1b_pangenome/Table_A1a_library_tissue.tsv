@@ -1,0 +1,30 @@
+# A1 tissue labels — metadata-augmented (Gate A1 follow-up, deviation D1; doc 35/36). Script pg_a1_metadata_labels.py; outputs PRJNA1073673_runinfo.csv + Table_A1a_library_perlibrary.tsv.
+# label_source per library: metadata (SRA LibraryName organ, PRJNA1073673) / inferred (no metadata, confident A1a marker call) / none.
+# n_union = metadata OR confident inference = Gate A1 coverage numerator (threshold 70%). meta_organs: apex/coty/hypo/flower/leaf — NO fruit, NO root tissue exists in the atlas.
+# AvrRps4/EV/MgCl2/pool (S. americanum, effector-infiltration) are label_source=none by rule (treatment=infiltration; excluded from organ-specificity tests).
+species	n_libraries	status	n_metadata	n_inferred	n_none	n_union	union_cov_pct	meta_organs	silhouette	ARI
+Sprinophyllum	31	ok	0	15	16	15	48%	-	0.918	1.0
+Saethiopicum	21	ok	21	0	0	21	100%	apex:6,cotyledon:4,flower:4,hypocotyl:4,leaf:3	None	None
+Scitrullifolium	17	ok	17	0	0	17	100%	apex:5,cotyledon:4,flower:4,hypocotyl:4	0.7	0.767
+Squitoense	17	ok	17	0	0	17	100%	cotyledon:4,flower:4,hypocotyl:4,leaf:3,apex:2	0.783	0.851
+Scandidum	16	ok	16	0	0	16	100%	cotyledon:4,flower:4,hypocotyl:4,leaf:3,apex:1	0.71	0.962
+Samericanum	15	ok	11	0	4	11	73%	cotyledon:4,hypocotyl:4,apex:3	0.938	0.0
+Smacrocarpon	15	ok	15	0	0	15	100%	cotyledon:4,hypocotyl:4,flower:3,leaf:3,apex:1	0.752	1.0
+Smammosum	14	ok	14	0	0	14	100%	cotyledon:4,flower:4,hypocotyl:4,apex:2	0.596	1.0
+Sanguivi	13	ok	13	0	0	13	100%	cotyledon:4,flower:4,leaf:3,hypocotyl:2	0.894	0.0
+Sinsanum	13	ok	13	0	0	13	100%	cotyledon:4,flower:3,hypocotyl:3,apex:3	0.937	1.0
+Storvum	13	ok	13	0	0	13	100%	cotyledon:4,flower:4,hypocotyl:3,apex:2	0.741	1.0
+Scleistogamum	12	ok	12	0	0	12	100%	flower:4,cotyledon:4,leaf:3,apex:1	None	None
+Sstramoniifolium	12	ok	12	0	0	12	100%	cotyledon:4,flower:4,hypocotyl:3,apex:1	0.731	1.0
+Setuberosum	7	ok	7	0	0	7	100%	flower:4,apex:3	None	None
+Sgiganteum	3	too_few_libs	0	0	0	0	0%	-	None	None
+Shavanense	3	too_few_libs	0	0	0	0	0%	-	None	None
+Spseudolulo	3	too_few_libs	0	0	0	0	0%	-	None	None
+Srobustum	3	too_few_libs	0	0	0	0	0%	-	None	None
+Sviolaceum	3	DROPPED	0	0	0	0	0%	species unconfirmed: Svio1_TPM cols are Sang7-named (S. anguivi acc.7), no S. violaceum RNA in PRJNA1073673 -> dropped	None	None
+Sabutiloides	2	too_few_libs	0	0	0	0	0%	-	None	None
+SmuricatumHap1	2	too_few_libs	0	0	0	0	0%	-	None	None
+SmuricatumHap2	2	too_few_libs	0	0	0	0	0%	-	None	None
+Slinearifolium	1	too_few_libs	0	0	1	0	0%	resolved: Slin1 = S. linearifolium (SRA genome+RNA); 1 apices lib (Slin1-3_S21); <4-lib, not gated	None	None
+# GATE A1 (metadata-augmented): >=4-lib species union coverage 196/216 = 90.7% -> PASS (>=70%). Metadata-labelled 181/216 = 83.8%.
+# Agreement metadata<->inference (prereg-comparable leaf/flower/stem): 30/33 = 90.9%. The 3 disagreements are inference calling root/fruit where metadata is hypocotyl/flower -> false positives (no root/fruit tissue).

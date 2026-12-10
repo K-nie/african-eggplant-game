@@ -1,0 +1,10 @@
+accession	gene	enzyme_class	best_hit	pident	aln_len	ref_len	mismatch	gaps
+Saet_804750136	GAME9	transcription_factor(AP2/ERF)	mRNA:SolaetSID104440_01g029130.1	100	214	214	0	0
+Saet_804750187	GAME9	transcription_factor(AP2/ERF)	mRNA:SolaetSC103_01g028530.1	100	214	214	0	0
+Saet_PI247828	GAME9	transcription_factor(AP2/ERF)	mRNA:Solaetbc2066_01g028580.1	98.1	216	214	2	1
+Saet_PI374695	GAME9	transcription_factor(AP2/ERF)	mRNA:Solaetbc2060_01g029160.1	100	214	214	0	0
+Saet_PI441895	GAME9	transcription_factor(AP2/ERF)	mRNA:Solaetbc2072_01g028750.1	99.1	216	214	0	1
+Saet_PI441899	GAME9	transcription_factor(AP2/ERF)	mRNA:Solaet1371_01g028900.1	99.1	216	214	0	1
+Saet_PI666075	GAME9	transcription_factor(AP2/ERF)	mRNA:SolaetSID104435_01g029350.1	100	214	214	0	0
+Saet_PI666076	GAME9	transcription_factor(AP2/ERF)	mRNA:Solaetbc2063_01g027410.1	100	214	214	0	0
+Saet_PI666078	GAME9	transcription_factor(AP2/ERF)	mRNA:Solaetbc2073_01g029170.1	100	214	214	0	0

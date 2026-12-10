@@ -1,0 +1,5 @@
+# y, xstart, xend, rotation, color, label, va, bed
+ .72, .08, .96, 0, #bdbdbd, , top, aeth.bed
+ .28, .08, .96, 0, #bdbdbd, , bottom, tomato.bed
+# edges
+e, 0, 1, aeth.tomato.hl.simple

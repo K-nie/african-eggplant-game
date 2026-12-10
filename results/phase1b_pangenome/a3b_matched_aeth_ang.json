@@ -1,0 +1,104 @@
+{
+  "common_organs": [
+    "cotyledon",
+    "flower",
+    "hypocotyl",
+    "leaf"
+  ],
+  "divergence_aeth": 0.837,
+  "divergence_ang": 0.359,
+  "observed_diff": 0.478,
+  "boot_diff_mean": 0.374,
+  "boot_diff_95CI": [
+    -0.095,
+    0.773
+  ],
+  "boot_crosses_zero": true,
+  "orthologous_pairs": [
+    {
+      "aeth": "06g003140",
+      "ang": "06g003170",
+      "spearman": 0.0,
+      "aeth_profile": [
+        2.03,
+        2.11,
+        2.55,
+        2.64
+      ],
+      "ang_profile": [
+        2.8,
+        2.09,
+        3.42,
+        2.48
+      ]
+    },
+    {
+      "aeth": "06g003160",
+      "ang": "06g003190",
+      "spearman": -0.105,
+      "aeth_profile": [
+        0.01,
+        0.0,
+        0.0,
+        0.02
+      ],
+      "ang_profile": [
+        0.59,
+        0.5,
+        0.8,
+        0.52
+      ]
+    },
+    {
+      "aeth": "06g003180",
+      "ang": "06g003200",
+      "spearman": -0.105,
+      "aeth_profile": [
+        0.31,
+        0.48,
+        0.41,
+        0.45
+      ],
+      "ang_profile": [
+        0.0,
+        0.0,
+        0.02,
+        0.01
+      ]
+    },
+    {
+      "aeth": "06g003190",
+      "ang": "06g003210",
+      "spearman": 0.2,
+      "aeth_profile": [
+        1.16,
+        1.84,
+        1.97,
+        1.58
+      ],
+      "ang_profile": [
+        1.78,
+        1.2,
+        2.45,
+        1.46
+      ]
+    },
+    {
+      "aeth": "06g003210",
+      "ang": "06g003230",
+      "spearman": 0.8,
+      "aeth_profile": [
+        2.66,
+        3.43,
+        3.68,
+        2.9
+      ],
+      "ang_profile": [
+        3.03,
+        3.07,
+        4.02,
+        2.7
+      ]
+    }
+  ]
+}

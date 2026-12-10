@@ -36,7 +36,7 @@ C_BOTH = "#b3402a"
 C_ONE = "#e0a458"
 C_NONE = "#8a97a4"
 
-# Paper 1 font override (Benjamin, 2026-10-12): Times New Roman 10 pt, serif.
+# Paper 1 font override: Times New Roman 10 pt, serif.
 plt.rcParams.update({
     "font.size": 10, "axes.titlesize": 10, "axes.labelsize": 10,
     "xtick.labelsize": 10, "ytick.labelsize": 10, "legend.fontsize": 10,

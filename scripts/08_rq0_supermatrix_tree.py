@@ -113,6 +113,6 @@ ax.text(sb_x0 + sb / 2, 0.70, f"{sb} subs/site", ha="center", va="bottom",
 
 fig.tight_layout()
 for ext in ("pdf", "png", "tiff"):
-    fig.savefig(FIG / f"Fig3_species_tree.{ext}", dpi=600)
+    fig.savefig(FIG / f"Fig2_supermatrix_species_tree.{ext}", dpi=600)
 print(f"wrote Fig3 (supermatrix RQ0). gCF={gcf:.1f}% over {n_loci} loci")
 print("topology counts:", dict(topos))

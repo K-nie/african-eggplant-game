@@ -1,0 +1,28 @@
+# MCL orthogroups split into two root HOGs by OrthoFinder 3.1.2 (Results_Aug19). Counts: aethiopicum, anguivi, macrocarpon, torvum.
+MCL_orthogroup	MCL_counts	MCL_class	HOG	HOG_counts	HOG_class
+OG0000171	[4, 4, 4, 7]	4 species	HOG0000044	[3, 3, 2, 4]	4 species
+OG0000171	[4, 4, 4, 7]	4 species	HOG0000045	[1, 1, 2, 3]	4 species
+OG0000596	[2, 3, 1, 5]	4 species	HOG0000149	[1, 2, 0, 1]	3 species
+OG0000596	[2, 3, 1, 5]	4 species	HOG0000150	[1, 1, 1, 4]	4 species
+OG0000694	[2, 3, 2, 3]	4 species	HOG0000174	[1, 1, 0, 1]	3 species
+OG0000694	[2, 3, 2, 3]	4 species	HOG0000175	[1, 2, 2, 2]	4 species
+OG0000894	[2, 2, 2, 3]	4 species	HOG0000220	[0, 1, 1, 1]	3 species
+OG0000894	[2, 2, 2, 3]	4 species	HOG0000221	[2, 1, 1, 2]	4 species
+OG0000928	[2, 3, 2, 2]	4 species	HOG0000232	[1, 2, 0, 1]	3 species
+OG0000928	[2, 3, 2, 2]	4 species	HOG0000233	[1, 1, 2, 1]	4 species
+OG0000970	[3, 2, 2, 2]	4 species	HOG0000243	[1, 1, 0, 1]	3 species
+OG0000970	[3, 2, 2, 2]	4 species	HOG0000244	[2, 1, 2, 1]	4 species
+OG0001064	[2, 2, 2, 3]	4 species	HOG0000264	[1, 1, 0, 2]	3 species
+OG0001064	[2, 2, 2, 3]	4 species	HOG0000265	[1, 1, 2, 1]	4 species
+OG0001128	[2, 1, 2, 4]	4 species	HOG0000287	[1, 0, 0, 1]	2 species
+OG0001128	[2, 1, 2, 4]	4 species	HOG0000288	[1, 1, 2, 3]	4 species
+OG0001234	[3, 1, 2, 2]	4 species	HOG0000307	[2, 0, 1, 1]	3 species
+OG0001234	[3, 1, 2, 2]	4 species	HOG0000308	[1, 1, 1, 1]	single-copy core
+OG0001303	[2, 1, 3, 2]	4 species	HOG0000325	[1, 0, 0, 1]	2 species
+OG0001303	[2, 1, 3, 2]	4 species	HOG0000326	[1, 1, 3, 1]	4 species
+OG0001710	[2, 2, 0, 3]	3 species	HOG0000430	[1, 0, 0, 2]	2 species
+OG0001710	[2, 2, 0, 3]	3 species	HOG0000431	[1, 2, 0, 1]	3 species
+OG0001758	[2, 1, 2, 2]	4 species	HOG0000439	[0, 0, 1, 1]	2 species
+OG0001758	[2, 1, 2, 2]	4 species	HOG0000440	[2, 1, 1, 1]	4 species
+OG0002129	[1, 2, 2, 2]	4 species	HOG0000544	[0, 1, 0, 1]	2 species
+OG0002129	[1, 2, 2, 2]	4 species	HOG0000545	[1, 1, 2, 1]	4 species

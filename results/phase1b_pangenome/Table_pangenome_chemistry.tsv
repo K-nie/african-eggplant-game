@@ -1,0 +1,43 @@
+# Published steroidal-glycoalkaloid (SGA) chemistry per pangenome species vs the two molecular markers.
+# Compilation of PUBLISHED chemistry only (no new chemistry). Confidence is now split by property:
+#   sat_conf  = evidence for Delta5 saturation state;  chir_conf = evidence for C-25 chirality.
+#   [V] = verified primary citation; [G] = genus-level default inference (spiny Solanum -> Delta5 solasodine
+#   25R), no species-specific primary citation located; [NR]/n.a. = not reported / not applicable.
+# ONLY species with [V] for BOTH saturation AND chirality are to be USED for the marker-vs-chemistry claim.
+#   [V]-for-both: SlycopersicumM82 (tomato; SATURATED, 25S), Sinsanum/S. melongena, Saethiopicum,
+#   Smacrocarpon, Storvum (all Delta5-UNSATURATED solasodine, 25R).  Potato = [V] saturation only
+#   (solanidane skeleton has no 25R/25S spirosolane descriptor).  All others are [G]/[NR] -> NOT used.
+# POTATO Delta5 retention despite GAME25 presence (source): Sonawane et al. 2018 PNAS 115(23):E5419-E5428
+#   (doi 10.1073/pnas.1804835115), section "The Absence of GAME25 Activity in Cultivated Potato and Eggplant
+#   Underlies the Lack of Saturated SGAs in These Plants". The paper's PRIMARY interpretation is LOSS OF
+#   GAME25 ACTIVITY during domestication: "The presence of a GAME25 homolog but the absence of saturated SGAs
+#   in cultivated potato tubers suggests that these SGAs were lost during domestication" (recombinant potato
+#   GAME25 is active IN VITRO). A STATED ALTERNATIVE: "even if GAME25 is considered active in potato (in vivo),
+#   additional enzymes required for the formation of saturated SA aglycone might be absent." => the
+#   "active-but-downstream-missing" reading is the paper's ALTERNATIVE, not its main claim; either way GAME25
+#   presence is necessary-not-sufficient for a saturated aglycone.
+species	common_name	major_SGA_aglycone	Delta5_saturation	sat_conf	C25	chir_conf	citation
+SlycopersicumM82	tomato	alpha-tomatine / tomatidine	SATURATED	[V]	25S	[V]	Itkin 2013 Science 341:175; Sonawane 2018 PNAS 115:E5419
+Setuberosum	potato	alpha-solanine/alpha-chaconine / solanidine	UNSATURATED (Delta5 solanidane)	[V]	n.a.(solanidane)	n.a.	Sonawane 2018 PNAS 115:E5419; Friedman 2006 JAFC 54:8655
+Sinsanum	wild eggplant (S. melongena lineage)	solasodine / alpha-solamargine, alpha-solasonine	UNSATURATED (Delta5)	[V]	25R	[V]	Sanchez-Mata 2010 JAFC 58:5502; Itkin 2013 Science (solasodine = 22R,25R)
+Saethiopicum	African (scarlet) eggplant	alpha-solasonine, alpha-solamargine (solasodine)	UNSATURATED (Delta5)	[V]	25R	[V]	Sanchez-Mata 2010 JAFC 58:5502; Halinski 2019 GRCE 66:89
+Smacrocarpon	Gboma eggplant	solasodine-type	UNSATURATED (Delta5)	[V]	25R	[V]	Halinski 2019 GRCE 66:89
+Storvum	turkey berry / susumber	solasonine, solamargine (+ torvoside saponins)	UNSATURATED (Delta5) SGAs	[V]	25R	[V]	Smith 2008 (S. torvum susumber glycoalkaloids; solasonine/solamargine)
+Sanguivi	wild (aethiopicum progenitor)	solasodine-type	UNSATURATED (Delta5)	[G]	25R	[G]	genus default; species primary citation to verify
+Smammosum	nipplefruit	solamargine, solasonine (solasodine)	UNSATURATED (Delta5)	[G]	25R	[G]	genus default; species primary citation to verify
+Squitoense	naranjilla / lulo	solasodine-type glycoalkaloids	UNSATURATED (Delta5)	[V]	25R	[G]	Plants 2022 11(3):269 (MDPI; profiled, aglycone not C-25-assigned)
+Smuricatum	pepino	low SGA; not characterised to aglycone	not reported	[NR]	not reported	[NR]	no primary source assigns pepino SGA saturation/chirality (kept PRESENT in the GAME25 tree: chr1 translocated ortholog)
+Sstramoniifolium	-	solasodine-type	UNSATURATED (Delta5)	[G]	25R	[G]	genus default; species primary citation to verify
+Slinnaeanum	Dead Sea apple	solasodine	UNSATURATED (Delta5)	[G]	25R	[G]	genus default; species primary citation to verify
+Samericanum	American black nightshade	solasodine-type	UNSATURATED (Delta5)	[G]	25R	[G]	Morelloid SGAs; species primary citation to verify
+Phygri1.3.fixed	groundcherry (Physalis grisea)	NO SGAs - withanolides/physalins	n.a. (not SGA chemistry)	[V]	n.a.	n.a.	Physalis makes withanolides, not SGAs (outgroup); Cardenas 2024 Mol Plant
+Sabutiloides	-	not reported	not reported	[NR]	-	[NR]	-
+Scandidum	-	solasodine-type (Lasiocarpa, presumed)	UNSATURATED (presumed)	[G]	25R	[G]	genus default; no species citation located
+Scitrullifolium	-	not reported	not reported	[NR]	-	[NR]	-
+Scleistogamum	-	not reported	not reported	[NR]	-	[NR]	-
+Sgiganteum	-	not reported	not reported	[NR]	-	[NR]	-
+Shavanense	-	not reported	not reported	[NR]	-	[NR]	-
+Sprinophyllum	forest nightshade	not reported	not reported	[NR]	-	[NR]	-
+Spseudolulo	-	solasodine-type (Lasiocarpa, presumed)	UNSATURATED (presumed)	[G]	25R	[G]	genus default; no species citation located
+Srobustum	-	not reported	not reported	[NR]	-	[NR]	-
+Sviolaceum	-	solasodine-type (presumed)	UNSATURATED (presumed)	[G]	25R	[G]	genus default; no species citation located

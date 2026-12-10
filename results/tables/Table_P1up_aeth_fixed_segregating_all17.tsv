@@ -1,0 +1,55 @@
+# Aethiopicum-branch amino-acid substitutions, all 17 GAME/SGT families: fixed vs segregating vs ancestral
+# CORRECTED 2026-11-14 (v2, outgroup-polarised). Supersedes the v1 table (commit 72d90a9), which over-counted
+#   aeth-branch substitutions because its Fitch reconstruction broke ambiguous (aeth,ang)-ancestor ties
+#   ALPHABETICALLY (sorted(up)[0]) instead of by the torvum outgroup. See the two corrections below.
+# Method: aeth-terminal substitutions on the synteny-anchored 4(or 3)-taxon orthoset (aeth,ang,mac,tor).
+#   Polarity: when aeth != ang, the state matching the OUTGROUP (S. torvum ortholog if in the orthoset, else
+#   S. macrocarpon) is ancestral. aeth == outgroup => ancestral retention (the change sits on the ang/mac
+#   side, NOT the aeth branch). ang == outgroup => aeth carries the derived state (a genuine aeth-branch sub).
+#   Neither matches the outgroup => ambiguous, not counted. Each surviving sub is then classified against the
+#   aeth reference + 9 extra S. aethiopicum genomes (DIAMOND best-hit ortholog, read at the aligned residue):
+#   fixed = derived in all 10 (ref+9); segregating = derived in 2-9/10; ancestral = derived only in the reference (1/10, ref-private).
+# GAME25 omitted (absent in the clade, no protein).
+#
+# CORRECTION 1 -- GAME8 114 L>V RETRACTED (was 'fixed'). At aeth residue 114 the S. aethiopicum residue is V,
+#   which is the ANCESTRAL 25R state: V in S. torvum (outgroup), in the 061023 paralog, in SlGAME8 (25S) and
+#   SmGAME8 (25R), and in all 10 S. aethiopicum genomes; S. anguivi and S. macrocarpon carry the derived L.
+#   So 114 is ancestral retention, not an aeth-branch substitution. The same alphabetical-tie bug mis-called
+#   7 more GAME8 positions (78,83,126,131,168,175,493,498) as 'segregating' aeth subs -- all are ancestral
+#   retentions (aeth == torvum). GAME8 drops from 11 subs (2 fixed/9 seg) to 2 (1 fixed/1 seg). Only two GAME8
+#   positions are genuine aeth-terminal substitutions: 56 E>D (segregating 2/10; paralog shows homoplastic D)
+#   and 305 G>V (fixed 10/10; clean -- aeth V vs G in ang/mac/tor/paralog/both refs). Per-taxon evidence:
+#   results/tables/Table_P1up_GAME8_per_taxon_polarity.tsv.
+# CORRECTION 2 -- GAME31 66 I>M RETRACTED (was 'fixed'). aeth=M == torvum=M (ancestral); ang/mac carry derived I.
+#   Ancestral retention, not an aeth sub. GAME31 drops from 2 fixed to 1: only 310 P>S is genuine (ang=P=tor
+#   ancestral, aeth=S derived, mac independently Y; fixed 10/10).
+# E8 -- NOT ASSIGNABLE. No clean 1:1 ortholog (aeth 09g023180 multi-tag; chr9 2-ODD array; best-hit trap, doc 29);
+#   the v1 '201 I>V:fixed' sat on an ambiguous ortholog and is withdrawn (counted as NA, not as a substitution).
+# GAME31 subs are on the array main copy (co-orthology caveat).
+# Script: scripts/phase1_newgenes/aeth_fixed_segregating_all17_v2.py (v1: aeth_fixed_segregating_all17.py).
+#   MAFFT v7.526 --localpair --maxiterate 1000; DIAMOND 2.1.10; env eggplant-phase1 (Biopython 1.88). Run 2026-11-14.
+gene	status	n_aeth_subs	fixed	segregating	ancestral	detail
+GAME1	OK	0	0	0	0
+GAME2	OK	0	0	0	0
+GAME4	OK	0	0	0	0
+GAME6	OK	0	0	0	0
+GAME7	OK	0	0	0	0
+GAME11	OK	0	0	0	0
+GAME12	OK	0	0	0	0
+GAME8	OK	2	1	1	0	56E>D:seg2/10; 305G>V:fixed  [retracted ancestral-retentions: 78,83,114,126,131,168,175,493,498]
+GAME31	OK	1	1	0	0	310P>S:fixed  [retracted ancestral-retention: 66I>M]
+GAME17	OK	0	0	0	0
+GAME18	OK	0	0	0	0
+E8	NOT_ASSIGNABLE	NA	NA	NA	NA	no clean 1:1 ortholog (aeth 09g023180 multi-tag; chr9 2-ODD array; best-hit trap) -- v1 201I>V withdrawn
+GAME9_ERF	OK	0	0	0	0
+GAME15	OK	0	0	0	0
+SGT1	OK	0	0	0	0
+SGT2	OK	1	0	0	1	306E>K:ancestral(ref-private)
+SGT3	OK	0	0	0	0
+# TOTALS (16 assignable families; E8 not assignable): 4 aeth-branch subs; fixed=2 (GAME8 305G>V, GAME31 310P>S);
+#   segregating=1 (GAME8 56E>D, 2/10); ancestral/ref-private=1 (SGT2 306E>K, 1/10).
+# HEADLINE: across the whole 17-family GAME/SGT pathway, only TWO amino-acid changes are fixed on the
+#   S. aethiopicum lineage (GAME8 305G>V and GAME31 310P>S) -- one each in two genes. 13 families are completely
+#   coding-frozen (0 aeth subs): GAME1/2/4/6/7/11/12/17/18/GAME9_ERF/15/SGT1/SGT3. GAME8 and GAME31 each carry a
+#   single fixed change; SGT2 carries one ref-private change; E8 is not assignable. This STRENGTHENS the
+#   conserved-pathway reading relative to v1 (5 fixed across 3 genes -> 2 fixed across 2 genes).

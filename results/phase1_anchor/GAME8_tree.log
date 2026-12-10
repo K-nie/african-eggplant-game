@@ -1,0 +1,428 @@
+IQ-TREE version 3.0.1 for MacOS ARM 64-bit built May  5 2025
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Benjamins-MacBook-Pro.local (SSE4.2, 32 GB RAM)
+Command: /usr/local/bin/iqtree3 -s results/phase1_anchor/GAME8_tree.aln.faa -m MFP -B 1000 -T 4 -o REF_Sl_GAME6_chr7_OUT_Solyc07g043460.3.1 -pre results/phase1_anchor/GAME8_tree -redo
+Seed:    479949 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Nov  8 00:11:53 2026
+Kernel:  SSE2 - 4 threads (12 CPU cores detected)
+
+Reading alignment file results/phase1_anchor/GAME8_tree.aln.faa ... Fasta format detected
+Reading fasta file: done in 0.00012207 secs using 84.38% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.000277042 secs using 54.14% CPU
+Alignment has 15 sequences with 516 columns, 251 distinct patterns
+108 parsimony-informative, 162 singleton sites, 246 constant sites
+                                          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 2.31266e-05 secs using 60.54% CPU
+   1  aeth__Solaet3_06g020000.1                   1.16%    passed    100.00%
+   2  aeth__Solaet3_06g020010.1                   1.16%    passed    100.00%
+   3  ang__Solang8_06g020190.1                    1.16%    passed    100.00%
+   4  ang__Solang8_06g020200.1                    1.16%    passed    100.00%
+   5  ang__Solang8_06g020210.1                    1.16%    passed    100.00%
+   6  ang__Solang8_06g020220.1                    1.16%    passed    100.00%
+   7  mac__Solmac3_06g018390.1                    1.16%    passed    100.00%
+   8  mac__Solmac3_06g018400.1                    1.16%    passed    100.00%
+   9  tor__Soltor1_06g019240.3                    1.16%    passed    100.00%
+  10  tor__Soltor1_06g019390.2                    1.16%    passed    100.00%
+  11  tor__Soltor1_06g019410.1                    1.16%    passed    100.00%
+  12  tor__Soltor1_06g019490.1                    1.16%    passed    100.00%
+  13  REF_SlGAME8_Solyc06g061027.1.1              3.49%    passed    100.00%
+  14  REF_Sl_GAME6_chr7_OUT_Solyc07g043460.3.1    0.00%    passed     88.18%
+  15  REF_SmGAME8_25R                             1.16%    passed    100.00%
+****  TOTAL                                       1.24%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+NOTE: tor__Soltor1_06g019410.1 is identical to tor__Soltor1_06g019240.3 but kept for subsequent analysis
+Checking for duplicate sequences: done in 3.98159e-05 secs using 62.79% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.001 seconds
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Optimizing NNI: done in 0.018924 secs using 180.6% CPU
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -3517.351
+Optimal log-likelihood: -3517.216
+Proportion of invariable sites: 0.217
+Gamma shape alpha: 3.082
+Parameters optimization took 1 rounds (0.015 sec)
+Time for fast ML tree search: 0.067 seconds
+
+NOTE: ModelFinder requires 7 MB RAM!
+ModelFinder will test up to 1232 protein models (sample size: 516 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  LG            3538.287     27  7130.573     7133.671     7245.218
+  2  LG+I          3520.493     28  7096.986     7100.320     7215.877
+  3  LG+G4         3515.483     28  7086.966     7090.300     7205.857
+  4  LG+I+G4       3516.907     29  7091.814     7095.394     7214.951
+  5  LG+R2         3515.758     29  7089.516     7093.096     7212.653
+  6  LG+R3         3515.023     31  7092.046     7096.145     7223.675
+ 14  LG+I+R2       3516.529     30  7093.058     7096.893     7220.441
+ 15  LG+I+R3       3515.522     32  7095.045     7099.417     7230.920
+ 25  LG+F+G4       3496.097     47  7086.194     7095.835     7285.761
+ 26  LG+F+I+G4     3497.349     48  7090.699     7100.772     7294.512
+ 27  LG+F+R2       3496.251     48  7088.502     7098.574     7292.315
+ 47  WAG+G4        3545.204     28  7146.408     7149.743     7265.299
+ 48  WAG+I+G4      3546.690     29  7151.380     7154.960     7274.517
+ 49  WAG+R2        3545.271     29  7148.541     7152.121     7271.678
+ 69  WAG+F+G4      3506.731     47  7107.462     7117.103     7307.029
+ 70  WAG+F+I+G4    3507.968     48  7111.936     7122.009     7315.749
+ 71  WAG+F+R2      3506.751     48  7109.502     7119.575     7313.315
+ 91  JTT+G4        3512.134     28  7080.268     7083.603     7199.159
+ 92  JTT+I+G4      3513.107     29  7084.214     7087.794     7207.351
+ 93  JTT+R2        3511.935     29  7081.870     7085.450     7205.007
+113  JTT+F+G4      3480.648     47  7055.296     7064.937     7254.863
+114  JTT+F+I+G4    3481.542     48  7059.085     7069.157     7262.898
+115  JTT+F+R2      3480.494     48  7056.989     7067.062     7260.802
+135  Q.PFAM+G4     3521.157     28  7098.314     7101.649     7217.205
+136  Q.PFAM+I+G4   3522.027     29  7102.054     7105.634     7225.191
+137  Q.PFAM+R2     3521.057     29  7100.113     7103.694     7223.250
+157  Q.PFAM+F+G4   3496.525     47  7087.049     7096.691     7286.617
+158  Q.PFAM+F+I+G4 3497.287     48  7090.573     7100.646     7294.387
+159  Q.PFAM+F+R2   3496.393     48  7088.785     7098.858     7292.598
+179  Q.BIRD+G4     3519.892     28  7095.785     7099.119     7214.676
+180  Q.BIRD+I+G4   3520.251     29  7098.502     7102.083     7221.640
+181  Q.BIRD+R2     3519.482     29  7096.963     7100.543     7220.100
+201  Q.BIRD+F+G4   3484.205     47  7062.409     7072.050     7261.976
+202  Q.BIRD+F+I+G4 3484.635     48  7065.271     7075.344     7269.084
+203  Q.BIRD+F+R2   3483.971     48  7063.942     7074.014     7267.755
+223  Q.MAMMAL+G4   3524.471     28  7104.943     7108.277     7223.834
+224  Q.MAMMAL+I+G4 3524.994     29  7107.989     7111.569     7231.126
+225  Q.MAMMAL+R2   3524.030     29  7106.060     7109.640     7229.197
+245  Q.MAMMAL+F+G4 3482.686     47  7059.373     7069.014     7258.940
+246  Q.MAMMAL+F+I+G4 3483.229     48  7062.458     7072.531     7266.271
+247  Q.MAMMAL+F+R2 3482.431     48  7060.861     7070.934     7264.674
+267  Q.INSECT+G4   3516.857     28  7089.715     7093.049     7208.606
+268  Q.INSECT+I+G4 3517.541     29  7093.082     7096.662     7216.219
+269  Q.INSECT+R2   3516.601     29  7091.201     7094.781     7214.338
+289  Q.INSECT+F+G4 3491.693     47  7077.387     7087.028     7276.954
+290  Q.INSECT+F+I+G4 3492.321     48  7080.643     7090.716     7284.456
+291  Q.INSECT+F+R2 3491.452     48  7078.905     7088.978     7282.718
+311  Q.PLANT+G4    3489.184     28  7034.367     7037.702     7153.258
+312  Q.PLANT+I+G4  3489.711     29  7037.423     7041.003     7160.560
+313  Q.PLANT+R2    3488.748     29  7035.496     7039.076     7158.633
+333  Q.PLANT+F+G4  3464.632     47  7023.264     7032.905     7222.831
+334  Q.PLANT+F+I+G4 3465.097     48  7026.193     7036.266     7230.007
+335  Q.PLANT+F+R2  3464.280     48  7024.560     7034.633     7228.373
+355  Q.YEAST+G4    3525.256     28  7106.512     7109.847     7225.403
+356  Q.YEAST+I+G4  3525.829     29  7109.658     7113.238     7232.795
+357  Q.YEAST+R2    3525.145     29  7108.290     7111.870     7231.427
+377  Q.YEAST+F+G4  3496.222     47  7086.444     7096.085     7286.011
+378  Q.YEAST+F+I+G4 3496.755     48  7089.510     7099.583     7293.324
+379  Q.YEAST+F+R2  3496.089     48  7088.177     7098.250     7291.990
+399  JTTDCMUT+G4   3513.300     28  7082.600     7085.934     7201.491
+400  JTTDCMUT+I+G4 3513.966     29  7085.933     7089.513     7209.070
+401  JTTDCMUT+R2   3512.944     29  7083.887     7087.468     7207.024
+421  JTTDCMUT+F+G4 3481.011     47  7056.022     7065.663     7255.589
+422  JTTDCMUT+F+I+G4 3481.617     48  7059.233     7069.306     7263.046
+423  JTTDCMUT+F+R2 3480.729     48  7057.457     7067.530     7261.271
+443  DCMUT+G4      3576.897     28  7209.795     7213.130     7328.686
+444  DCMUT+I+G4    3578.021     29  7214.042     7217.622     7337.179
+445  DCMUT+R2      3575.648     29  7209.296     7212.876     7332.433
+465  DCMUT+F+G4    3513.685     47  7121.369     7131.010     7320.936
+466  DCMUT+F+I+G4  3514.613     48  7125.227     7135.300     7329.040
+467  DCMUT+F+R2    3512.693     48  7121.385     7131.458     7325.198
+487  VT+G4         3540.987     28  7137.974     7141.308     7256.865
+488  VT+I+G4       3541.533     29  7141.066     7144.647     7264.203
+489  VT+R2         3540.579     29  7139.158     7142.738     7262.295
+509  VT+F+G4       3518.450     47  7130.901     7140.542     7330.468
+510  VT+F+I+G4     3518.948     48  7133.896     7143.969     7337.709
+511  VT+F+R2       3518.094     48  7132.188     7142.261     7336.002
+531  PMB+G4        3570.759     28  7197.517     7200.852     7316.408
+532  PMB+I+G4      3571.308     29  7200.616     7204.196     7323.753
+533  PMB+R2        3570.311     29  7198.623     7202.203     7321.760
+553  PMB+F+G4      3546.826     47  7187.652     7197.293     7387.219
+554  PMB+F+I+G4    3547.333     48  7190.667     7200.740     7394.480
+555  PMB+F+R2      3546.392     48  7188.784     7198.857     7392.597
+575  BLOSUM62+G4   3567.301     28  7190.603     7193.937     7309.494
+576  BLOSUM62+I+G4 3567.788     29  7193.576     7197.157     7316.713
+577  BLOSUM62+R2   3566.881     29  7191.761     7195.342     7314.899
+597  BLOSUM62+F+G4 3550.269     47  7194.538     7204.179     7394.105
+598  BLOSUM62+F+I+G4 3550.706     48  7197.412     7207.484     7401.225
+599  BLOSUM62+F+R2 3549.892     48  7195.784     7205.857     7399.598
+619  DAYHOFF+G4    3576.497     28  7208.994     7212.328     7327.885
+620  DAYHOFF+I+G4  3577.378     29  7212.756     7216.337     7335.893
+621  DAYHOFF+R2    3574.915     29  7207.831     7211.411     7330.968
+641  DAYHOFF+F+G4  3513.288     47  7120.576     7130.217     7320.143
+642  DAYHOFF+F+I+G4 3514.018     48  7124.036     7134.109     7327.849
+643  DAYHOFF+F+R2  3512.069     48  7120.138     7130.211     7323.952
+663  MTREV+G4      3628.677     28  7313.354     7316.688     7432.245
+664  MTREV+I+G4    3629.342     29  7316.684     7320.264     7439.821
+665  MTREV+R2      3627.865     29  7313.729     7317.310     7436.866
+685  MTREV+F+G4    3510.268     47  7114.536     7124.177     7314.103
+686  MTREV+F+I+G4  3510.994     48  7117.988     7128.061     7321.802
+687  MTREV+F+R2    3509.040     48  7114.080     7124.152     7317.893
+707  MTART+G4      3676.230     28  7408.460     7411.795     7527.351
+708  MTART+I+G4    3676.705     29  7411.409     7414.990     7534.547
+709  MTART+R2      3676.723     29  7411.446     7415.026     7534.583
+729  MTART+F+G4    3542.903     47  7179.806     7189.447     7379.373
+730  MTART+F+I+G4  3543.495     48  7182.991     7193.064     7386.804
+731  MTART+F+R2    3541.862     48  7179.725     7189.797     7383.538
+751  MTZOA+G4      3610.249     28  7276.497     7279.832     7395.388
+752  MTZOA+I+G4    3610.726     29  7279.452     7283.033     7402.589
+753  MTZOA+R2      3609.885     29  7277.770     7281.350     7400.907
+773  MTZOA+F+G4    3500.092     47  7094.183     7103.824     7293.750
+774  MTZOA+F+I+G4  3500.587     48  7097.173     7107.246     7300.986
+775  MTZOA+F+R2    3499.148     48  7094.296     7104.369     7298.109
+795  MTMET+G4      3613.192     28  7282.383     7285.718     7401.274
+796  MTMET+I+G4    3613.592     29  7285.184     7288.764     7408.321
+797  MTMET+R2      3612.798     29  7283.596     7287.176     7406.733
+817  MTMET+F+G4    3490.232     47  7074.464     7084.105     7274.031
+818  MTMET+F+I+G4  3490.653     48  7077.305     7087.378     7281.118
+819  MTMET+F+R2    3489.592     48  7075.185     7085.258     7278.998
+839  MTVER+G4      3645.124     28  7346.249     7349.583     7465.140
+840  MTVER+I+G4    3645.439     29  7348.878     7352.458     7472.015
+841  MTVER+R2      3644.984     29  7347.969     7351.549     7471.106
+861  MTVER+F+G4    3515.966     47  7125.932     7135.573     7325.499
+862  MTVER+F+I+G4  3516.246     48  7128.492     7138.565     7332.305
+863  MTVER+F+R2    3515.618     48  7127.236     7137.309     7331.049
+883  MTINV+G4      3649.318     28  7354.636     7357.971     7473.527
+884  MTINV+I+G4    3649.622     29  7357.244     7360.824     7480.381
+885  MTINV+R2      3648.936     29  7355.873     7359.453     7479.010
+905  MTINV+F+G4    3487.933     47  7069.866     7079.507     7269.433
+906  MTINV+F+I+G4  3488.315     48  7072.630     7082.703     7276.443
+907  MTINV+F+R2    3487.254     48  7070.508     7080.581     7274.321
+927  MTMAM+G4      3664.693     28  7385.385     7388.720     7504.276
+928  MTMAM+I+G4    3665.140     29  7388.281     7391.861     7511.418
+929  MTMAM+R2      3664.533     29  7387.065     7390.646     7510.202
+949  MTMAM+F+G4    3537.887     47  7169.773     7179.414     7369.340
+950  MTMAM+F+I+G4  3538.260     48  7172.520     7182.593     7376.333
+951  MTMAM+F+R2    3537.301     48  7170.601     7180.674     7374.415
+971  FLAVI+G4      3540.294     28  7136.588     7139.922     7255.479
+972  FLAVI+I+G4    3540.423     29  7138.846     7142.426     7261.983
+973  FLAVI+R2      3540.298     29  7138.597     7142.177     7261.734
+993  FLAVI+F+G4    3515.855     47  7125.711     7135.352     7325.278
+994  FLAVI+F+I+G4  3515.936     48  7127.872     7137.945     7331.686
+995  FLAVI+F+R2    3516.052     48  7128.103     7138.176     7331.916
+1015  HIVB+G4       3525.212     28  7106.425     7109.760     7225.316
+1016  HIVB+I+G4     3525.383     29  7108.767     7112.347     7231.904
+1017  HIVB+R2       3524.696     29  7107.392     7110.973     7230.529
+1037  HIVB+F+G4     3495.140     47  7084.281     7093.922     7283.848
+1038  HIVB+F+I+G4   3495.342     48  7086.684     7096.756     7290.497
+1039  HIVB+F+R2     3494.536     48  7085.072     7095.145     7288.886
+1059  HIVW+G4       3622.359     28  7300.717     7304.052     7419.608
+1060  HIVW+I+G4     3622.416     29  7302.832     7306.412     7425.969
+1061  HIVW+R2       3622.505     29  7303.010     7306.590     7426.147
+1081  HIVW+F+G4     3552.968     47  7199.936     7209.577     7399.503
+1082  HIVW+F+I+G4   3553.016     48  7202.032     7212.105     7405.845
+1083  HIVW+F+R2     3553.093     48  7202.186     7212.259     7406.000
+1103  FLU+G4        3548.541     28  7153.081     7156.416     7271.972
+1104  FLU+I+G4      3548.733     29  7155.467     7159.047     7278.604
+1105  FLU+R2        3548.232     29  7154.464     7158.044     7277.601
+1125  FLU+F+G4      3501.372     47  7096.744     7106.385     7296.311
+1126  FLU+F+I+G4    3501.529     48  7099.057     7109.130     7302.870
+1127  FLU+F+R2      3501.241     48  7098.481     7108.554     7302.294
+1147  RTREV+G4      3568.571     28  7193.142     7196.476     7312.033
+1148  RTREV+I+G4    3568.789     29  7195.578     7199.158     7318.715
+1149  RTREV+R2      3568.270     29  7194.541     7198.121     7317.678
+1169  RTREV+F+G4    3535.460     47  7164.919     7174.560     7364.486
+1170  RTREV+F+I+G4  3535.646     48  7167.292     7177.365     7371.105
+1171  RTREV+F+R2    3535.181     48  7166.361     7176.434     7370.174
+1191  CPREV+G4      3528.645     28  7113.291     7116.626     7232.182
+1192  CPREV+I+G4    3528.890     29  7115.780     7119.360     7238.917
+1193  CPREV+R2      3528.208     29  7114.415     7117.996     7237.553
+1213  CPREV+F+G4    3515.223     47  7124.446     7134.087     7324.013
+1214  CPREV+F+I+G4  3515.480     48  7126.959     7137.032     7330.772
+1215  CPREV+F+R2    3514.699     48  7125.397     7135.470     7329.210
+Akaike Information Criterion:           Q.PLANT+F+G4
+Corrected Akaike Information Criterion: Q.PLANT+F+G4
+Bayesian Information Criterion:         Q.PLANT+G4
+Best-fit model: Q.PLANT+G4 chosen according to BIC
+
+All model information printed to results/phase1_anchor/GAME8_tree.model.gz
+CPU time for ModelFinder: 8.124 seconds (0h:0m:8s)
+Wall-clock time for ModelFinder: 3.380 seconds (0h:0m:3s)
+Generating 1000 samples for ultrafast bootstrap (seed: 479949)...
+
+NOTE: 3 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -3489.659
+2. Current log-likelihood: -3489.189
+Optimal log-likelihood: -3489.184
+Gamma shape alpha: 0.980
+Parameters optimization took 2 rounds (0.024 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.0181901 secs using 361.4% CPU
+Computing ML distances took 0.018273 sec (of wall-clock time) 0.065780 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 6.29425e-05 secs using 111.2% CPU
+Constructing RapidNJ tree: done in 0.000588894 secs using 37.53% CPU
+Computing RapidNJ tree took 0.000684 sec (of wall-clock time) 0.000307 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -3489.186
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.056 second
+Computing log-likelihood of 96 initial trees ... 0.322 seconds
+Current best score: -3489.184
+
+Do NNI search on 20 best initial trees
+Optimizing NNI: done in 0.0196269 secs using 183.8% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -3489.184
+Optimizing NNI: done in 0.0172169 secs using 176.3% CPU
+Optimizing NNI: done in 0.0368822 secs using 189.7% CPU
+UPDATE BEST LOG-LIKELIHOOD: -3489.183
+Optimizing NNI: done in 0.047756 secs using 181.7% CPU
+Optimizing NNI: done in 0.066005 secs using 186.9% CPU
+Optimizing NNI: done in 0.0774379 secs using 180.3% CPU
+Optimizing NNI: done in 0.0847981 secs using 168.1% CPU
+Optimizing NNI: done in 0.0469079 secs using 179.4% CPU
+Optimizing NNI: done in 0.0622029 secs using 179.7% CPU
+Optimizing NNI: done in 0.0646839 secs using 182.6% CPU
+Iteration 10 / LogL: -3489.185 / Time: 0h:0m:4s
+Optimizing NNI: done in 0.0635111 secs using 186.7% CPU
+Optimizing NNI: done in 0.066139 secs using 184.7% CPU
+Optimizing NNI: done in 0.0611551 secs using 183.5% CPU
+Optimizing NNI: done in 0.044796 secs using 176.9% CPU
+Optimizing NNI: done in 0.0665281 secs using 177.2% CPU
+Optimizing NNI: done in 0.068814 secs using 179.9% CPU
+Optimizing NNI: done in 0.0465281 secs using 181.9% CPU
+Optimizing NNI: done in 0.059845 secs using 183.7% CPU
+Optimizing NNI: done in 0.0789199 secs using 177.3% CPU
+Optimizing NNI: done in 0.0502079 secs using 180.1% CPU
+Iteration 20 / LogL: -3489.184 / Time: 0h:0m:4s
+Finish initializing candidate tree set (2)
+Current best tree score: -3489.183 / CPU time: 1.530
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Optimizing NNI: done in 0.093019 secs using 178.2% CPU
+Optimizing NNI: done in 0.0296021 secs using 177.9% CPU
+UPDATE BEST LOG-LIKELIHOOD: -3489.183
+Optimizing NNI: done in 0.0641811 secs using 186.4% CPU
+UPDATE BEST LOG-LIKELIHOOD: -3489.183
+Optimizing NNI: done in 0.050683 secs using 177.4% CPU
+Optimizing NNI: done in 0.08605 secs using 185.4% CPU
+Optimizing NNI: done in 0.0802341 secs using 184.2% CPU
+Optimizing NNI: done in 0.064172 secs using 181% CPU
+Optimizing NNI: done in 0.0510671 secs using 171.4% CPU
+Optimizing NNI: done in 0.0500169 secs using 183.9% CPU
+Optimizing NNI: done in 0.0596831 secs using 176.9% CPU
+Iteration 30 / LogL: -3489.184 / Time: 0h:0m:5s (0h:0m:5s left)
+Optimizing NNI: done in 0.0576849 secs using 176% CPU
+Optimizing NNI: done in 0.062427 secs using 180.1% CPU
+Optimizing NNI: done in 0.0570631 secs using 183% CPU
+Optimizing NNI: done in 0.06639 secs using 180.5% CPU
+Optimizing NNI: done in 0.0461299 secs using 179% CPU
+Optimizing NNI: done in 0.0630879 secs using 177.5% CPU
+Optimizing NNI: done in 0.099663 secs using 185.9% CPU
+Optimizing NNI: done in 0.055481 secs using 180% CPU
+UPDATE BEST LOG-LIKELIHOOD: -3489.183
+Optimizing NNI: done in 0.0718288 secs using 179.5% CPU
+Optimizing NNI: done in 0.0489328 secs using 177.7% CPU
+Iteration 40 / LogL: -3489.184 / Time: 0h:0m:6s (0h:0m:4s left)
+Optimizing NNI: done in 0.106271 secs using 181.8% CPU
+Optimizing NNI: done in 0.030894 secs using 185.6% CPU
+Optimizing NNI: done in 0.0824921 secs using 182.6% CPU
+Optimizing NNI: done in 0.090811 secs using 174.2% CPU
+Optimizing NNI: done in 0.0642931 secs using 180.8% CPU
+Optimizing NNI: done in 0.0572569 secs using 177.4% CPU
+Optimizing NNI: done in 0.062289 secs using 182.4% CPU
+Optimizing NNI: done in 0.0867581 secs using 178.5% CPU
+Optimizing NNI: done in 0.0570872 secs using 184.8% CPU
+Optimizing NNI: done in 0.0438478 secs using 184.8% CPU
+Iteration 50 / LogL: -3489.190 / Time: 0h:0m:6s (0h:0m:3s left)
+Log-likelihood cutoff on original alignment: -3523.426
+Optimizing NNI: done in 0.0654631 secs using 180.1% CPU
+Optimizing NNI: done in 0.0655632 secs using 186.8% CPU
+Optimizing NNI: done in 0.0771251 secs using 181.1% CPU
+Optimizing NNI: done in 0.0750299 secs using 181.9% CPU
+Optimizing NNI: done in 0.089123 secs using 182.2% CPU
+Optimizing NNI: done in 0.0571449 secs using 183.6% CPU
+Optimizing NNI: done in 0.083185 secs using 174.3% CPU
+Optimizing NNI: done in 0.034776 secs using 175.7% CPU
+Optimizing NNI: done in 0.063807 secs using 182% CPU
+Optimizing NNI: done in 0.089741 secs using 182.7% CPU
+Iteration 60 / LogL: -3489.184 / Time: 0h:0m:7s (0h:0m:3s left)
+Optimizing NNI: done in 0.0732989 secs using 180.2% CPU
+Optimizing NNI: done in 0.065876 secs using 174.8% CPU
+Optimizing NNI: done in 0.094348 secs using 180.8% CPU
+Optimizing NNI: done in 0.0719969 secs using 175.2% CPU
+Optimizing NNI: done in 0.0582871 secs using 184.7% CPU
+Optimizing NNI: done in 0.0663102 secs using 173.9% CPU
+Optimizing NNI: done in 0.068028 secs using 181.5% CPU
+Optimizing NNI: done in 0.0636799 secs using 176.6% CPU
+Optimizing NNI: done in 0.0658989 secs using 178.6% CPU
+Optimizing NNI: done in 0.0660861 secs using 181.1% CPU
+Iteration 70 / LogL: -3494.660 / Time: 0h:0m:8s (0h:0m:2s left)
+Optimizing NNI: done in 0.0825078 secs using 175.9% CPU
+Optimizing NNI: done in 0.0681448 secs using 182.4% CPU
+Optimizing NNI: done in 0.0832059 secs using 174.7% CPU
+Optimizing NNI: done in 0.0876701 secs using 178.6% CPU
+Optimizing NNI: done in 0.078999 secs using 177.5% CPU
+Optimizing NNI: done in 0.111743 secs using 182.5% CPU
+Optimizing NNI: done in 0.038692 secs using 178.4% CPU
+Optimizing NNI: done in 0.068845 secs using 176.6% CPU
+Optimizing NNI: done in 0.070672 secs using 182.1% CPU
+Optimizing NNI: done in 0.0634091 secs using 178.1% CPU
+Iteration 80 / LogL: -3494.660 / Time: 0h:0m:9s (0h:0m:1s left)
+Optimizing NNI: done in 0.112049 secs using 181.6% CPU
+Optimizing NNI: done in 0.0747499 secs using 180.7% CPU
+Optimizing NNI: done in 0.122869 secs using 179.8% CPU
+Optimizing NNI: done in 0.0775509 secs using 182.8% CPU
+Optimizing NNI: done in 0.0627589 secs using 178.1% CPU
+Optimizing NNI: done in 0.0699668 secs using 176.2% CPU
+Optimizing NNI: done in 0.0723319 secs using 182.3% CPU
+Optimizing NNI: done in 0.073236 secs using 178.5% CPU
+Optimizing NNI: done in 0.0517468 secs using 178.8% CPU
+Optimizing NNI: done in 0.0674031 secs using 175.7% CPU
+Iteration 90 / LogL: -3494.661 / Time: 0h:0m:10s (0h:0m:0s left)
+Optimizing NNI: done in 0.057281 secs using 178.7% CPU
+Optimizing NNI: done in 0.093333 secs using 174.4% CPU
+Optimizing NNI: done in 0.037802 secs using 173.6% CPU
+Optimizing NNI: done in 0.0339222 secs using 171.8% CPU
+Optimizing NNI: done in 0.0783548 secs using 175.5% CPU
+Optimizing NNI: done in 0.059582 secs using 179.1% CPU
+Optimizing NNI: done in 0.0645349 secs using 176.4% CPU
+Optimizing NNI: done in 0.0701468 secs using 179% CPU
+Optimizing NNI: done in 0.0602269 secs using 182% CPU
+Optimizing NNI: done in 0.0383272 secs using 183.1% CPU
+Iteration 100 / LogL: -3489.183 / Time: 0h:0m:10s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -3523.250
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.999
+Optimizing NNI: done in 0.0521111 secs using 173.8% CPU
+Optimizing NNI: done in 0.118285 secs using 180.3% CPU
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:0m:10s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -3489.183
+Optimal log-likelihood: -3489.183
+Gamma shape alpha: 0.980
+Parameters optimization took 1 rounds (0.007 sec)
+BEST SCORE FOUND : -3489.183
+Creating bootstrap support values...
+Split supports printed to NEXUS file results/phase1_anchor/GAME8_tree.splits.nex
+Total tree length: 1.268
+
+Total number of iterations: 102
+CPU time used for tree search: 13.173 sec (0h:0m:13s)
+Wall-clock time used for tree search: 7.375 sec (0h:0m:7s)
+Total CPU time used: 21.495 sec (0h:0m:21s)
+Total wall-clock time used: 10.848 sec (0h:0m:10s)
+
+Computing bootstrap consensus tree...
+Reading input file results/phase1_anchor/GAME8_tree.splits.nex...
+15 taxa and 86 splits.
+Consensus tree written to results/phase1_anchor/GAME8_tree.contree
+Reading input trees file results/phase1_anchor/GAME8_tree.contree
+Log-likelihood of consensus tree: -3489.188
+
+Analysis results written to: 
+  IQ-TREE report:                results/phase1_anchor/GAME8_tree.iqtree
+  Maximum-likelihood tree:       results/phase1_anchor/GAME8_tree.treefile
+  Likelihood distances:          results/phase1_anchor/GAME8_tree.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          results/phase1_anchor/GAME8_tree.splits.nex
+  Consensus tree:                results/phase1_anchor/GAME8_tree.contree
+  Screen log file:               results/phase1_anchor/GAME8_tree.log
+
+Date and Time: Sun Nov  8 00:12:04 2026

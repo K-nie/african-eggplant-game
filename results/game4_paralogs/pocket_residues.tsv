@@ -1,0 +1,36 @@
+# Pocket = tomato GAME4 (AF-A0A3Q7J325 v6) residues with any atom <=5.0 A of heme,
+# heme placed by superposing plant P450 crystal 6A15 (CYP90B1, A. thaliana, 1.79 A). superposition CA-RMSD=3.15 A over 420 residues.
+game4_resnum	game4_aa	min_dist_to_heme	alignment_column	chr10_aa(Saet_10g021600)	chr8_aa(Saet_08g005700)
+115	R	1.1	114	R	R
+134	D	2.84	137	D	D
+137	F	2.26	140	I	I
+138	R	1.36	141	R	R
+141	T	3.59	145	T	T
+144	V	4.84	148	V	V
+189	F	2.87	194	F	F
+265	I	4.53	274	I	I
+294	F	2.77	304	F	F
+297	A	3.98	307	A	A
+298	G	2.86	308	G	G
+299	F	4.69	309	F	F
+301	P	3.36	311	P	P
+302	V	3.31	312	V	V
+305	M	3.36	315	M	M
+360	L	2.69	371	L	L
+369	F	1.67	380	F	F
+370	L	4.19	381	L	L
+371	R	3.17	382	R	R
+427	P	2.13	439	T	P
+428	F	2.6	440	F	F
+429	S	2.74	441	S	S
+432	P	3.31	444	P	P
+433	K	2.16	445	K	K
+434	S	2.57	446	A	A
+435	C	1.46	447	C	C
+436	P	1.43	448	P	P
+437	G	3.04	449	G	G
+438	S	4.71	450	S	S
+440	L	3.51	452	F	L
+441	A	2.88	453	A	A
+444	Q	4.27	456	Q	Q
+445	I	3.85	457	I	I

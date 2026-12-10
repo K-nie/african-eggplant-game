@@ -1,0 +1,220 @@
+# Gate A1 follow-up: per-library organ labels from SRA metadata (PRJNA1073673 LibraryName) + A1a inference.
+# label_source: metadata (SRA LibraryName organ) / inferred (no metadata, confident A1a label) / none.
+# metadata_cat buckets apex->apex, cotyledon->cotyledon, hypocotyl->stem_vasc (prereg categories), leaf->leaf_green.
+species	library	metadata_organ	metadata_cat	match_how	inferred	label_source
+Saethiopicum	Saet-1_S1	cotyledon	cotyledon	full	leaf_green	metadata
+Saethiopicum	Saet-1_S3	flower	flower	full	ambiguous	metadata
+Saethiopicum	Saet-1_S53	hypocotyl	stem_vasc	full	ambiguous	metadata
+Saethiopicum	Saet-1_S56	leaf	leaf_green	full	leaf_green	metadata
+Saethiopicum	Saet-2_S2	cotyledon	cotyledon	full	leaf_green	metadata
+Saethiopicum	Saet-2_S4	flower	flower	full	ambiguous	metadata
+Saethiopicum	Saet-2_S54	hypocotyl	stem_vasc	full	ambiguous	metadata
+Saethiopicum	Saet-2_S57	leaf	leaf_green	full	leaf_green	metadata
+Saethiopicum	Saet-3_S3	cotyledon	cotyledon	full	leaf_green	metadata
+Saethiopicum	Saet-3_S5	flower	flower	full	ambiguous	metadata
+Saethiopicum	Saet-3_S55	hypocotyl	stem_vasc	full	ambiguous	metadata
+Saethiopicum	Saet-3_S58	leaf	leaf_green	full	leaf_green	metadata
+Saethiopicum	Saet-4_S4	cotyledon	cotyledon	full	leaf_green	metadata
+Saethiopicum	Saet-4_S56	hypocotyl	stem_vasc	full	ambiguous	metadata
+Saethiopicum	Saet-4_S6	flower	flower	full	ambiguous	metadata
+Saethiopicum	Saet3-1_S1	apex	apex	full	ambiguous	metadata
+Saethiopicum	Saet3-2_S2	apex	apex	full	ambiguous	metadata
+Saethiopicum	Saet3-3_S3	apex	apex	full	ambiguous	metadata
+Saethiopicum	Saet3-4_S4	apex	apex	full	ambiguous	metadata
+Saethiopicum	Saet3-5_S5	apex	apex	full	ambiguous	metadata
+Saethiopicum	Saet3-6_S6	apex	apex	full	ambiguous	metadata
+Samericanum	AvrRps4_S196_L003			nomatch	ambiguous	none
+Samericanum	EV_S195_L003			nomatch	ambiguous	none
+Samericanum	MgCl2_S194_L003			nomatch	ambiguous	none
+Samericanum	SP2273_RNA_pool			unparsed	ambiguous	none
+Samericanum	Same-1_S5	cotyledon	cotyledon	full	leaf_green	metadata
+Samericanum	Same-1_S57	hypocotyl	stem_vasc	full	ambiguous	metadata
+Samericanum	Same-2_S58	hypocotyl	stem_vasc	full	ambiguous	metadata
+Samericanum	Same-2_S6	cotyledon	cotyledon	full	leaf_green	metadata
+Samericanum	Same-3_S59	hypocotyl	stem_vasc	full	ambiguous	metadata
+Samericanum	Same-3_S7	cotyledon	cotyledon	full	leaf_green	metadata
+Samericanum	Same-4_S60	hypocotyl	stem_vasc	full	ambiguous	metadata
+Samericanum	Same-4_S8	cotyledon	cotyledon	full	leaf_green	metadata
+Samericanum	Same3-1_S13	apex	apex	full	flower	metadata
+Samericanum	Same3-2_S14	apex	apex	full	ambiguous	metadata
+Samericanum	Same3-3_S18	apex	apex	full	flower	metadata
+Sanguivi	Sang-1_S49	cotyledon	cotyledon	full	ambiguous	metadata
+Sanguivi	Sang-1_S52	flower	flower	full	ambiguous	metadata
+Sanguivi	Sang-1_S71	leaf	leaf_green	full	leaf_green	metadata
+Sanguivi	Sang-1_S95	hypocotyl	stem_vasc	full	stem_vasc	metadata
+Sanguivi	Sang-2_S50	cotyledon	cotyledon	full	ambiguous	metadata
+Sanguivi	Sang-2_S53	flower	flower	full	ambiguous	metadata
+Sanguivi	Sang-2_S72	leaf	leaf_green	full	leaf_green	metadata
+Sanguivi	Sang-2_S96	hypocotyl	stem_vasc	full	stem_vasc	metadata
+Sanguivi	Sang-3_S51	cotyledon	cotyledon	full	ambiguous	metadata
+Sanguivi	Sang-3_S54	flower	flower	full	ambiguous	metadata
+Sanguivi	Sang-3_S73	leaf	leaf_green	full	leaf_green	metadata
+Sanguivi	Sang-4_S52	cotyledon	cotyledon	full	ambiguous	metadata
+Sanguivi	Sang-4_S55	flower	flower	full	ambiguous	metadata
+Scandidum	Scan-1_S25	cotyledon	cotyledon	full	leaf_green	metadata
+Scandidum	Scan-1_S29	flower	flower	full	flower	metadata
+Scandidum	Scan-1_S68	leaf	leaf_green	full	leaf_green	metadata
+Scandidum	Scan-1_S73	hypocotyl	stem_vasc	full	ambiguous	metadata
+Scandidum	Scan-2_S26	cotyledon	cotyledon	full	leaf_green	metadata
+Scandidum	Scan-2_S30	flower	flower	full	flower	metadata
+Scandidum	Scan-2_S69	leaf	leaf_green	full	leaf_green	metadata
+Scandidum	Scan-2_S74	hypocotyl	stem_vasc	full	root	metadata
+Scandidum	Scan-3_S27	cotyledon	cotyledon	full	leaf_green	metadata
+Scandidum	Scan-3_S31	flower	flower	full	ambiguous	metadata
+Scandidum	Scan-3_S70	leaf	leaf_green	full	leaf_green	metadata
+Scandidum	Scan-3_S75	hypocotyl	stem_vasc	full	stem_vasc	metadata
+Scandidum	Scan-4_S28	cotyledon	cotyledon	full	leaf_green	metadata
+Scandidum	Scan-4_S32	flower	flower	full	ambiguous	metadata
+Scandidum	Scan-4_S76	hypocotyl	stem_vasc	full	ambiguous	metadata
+Scandidum	Scan1-1_S2	apex	apex	full	ambiguous	metadata
+Scitrullifolium	Scit-1_S37	cotyledon	cotyledon	full	leaf_green	metadata
+Scitrullifolium	Scit-1_S41	flower	flower	full	ambiguous	metadata
+Scitrullifolium	Scit-1_S85	hypocotyl	stem_vasc	full	ambiguous	metadata
+Scitrullifolium	Scit-2_S38	cotyledon	cotyledon	full	leaf_green	metadata
+Scitrullifolium	Scit-2_S42	flower	flower	full	flower	metadata
+Scitrullifolium	Scit-2_S86	hypocotyl	stem_vasc	full	ambiguous	metadata
+Scitrullifolium	Scit-3_S39	cotyledon	cotyledon	full	leaf_green	metadata
+Scitrullifolium	Scit-3_S43	flower	flower	full	ambiguous	metadata
+Scitrullifolium	Scit-3_S87	hypocotyl	stem_vasc	full	stem_vasc	metadata
+Scitrullifolium	Scit-4_S40	cotyledon	cotyledon	full	leaf_green	metadata
+Scitrullifolium	Scit-4_S44	flower	flower	full	flower	metadata
+Scitrullifolium	Scit-4_S88	hypocotyl	stem_vasc	full	stem_vasc	metadata
+Scitrullifolium	Scit1-1_S4	apex	apex	full	flower	metadata
+Scitrullifolium	Scit1-3_S26	apex	apex	full	ambiguous	metadata
+Scitrullifolium	Scit1_1_S1	apex	apex	full	root	metadata
+Scitrullifolium	Scit1_2_S2	apex	apex	full	root	metadata
+Scitrullifolium	Scit1_3_S3	apex	apex	full	root	metadata
+Scleistogamum	Scle-1_S11	flower	flower	full	ambiguous	metadata
+Scleistogamum	Scle-1_S59	leaf	leaf_green	full	ambiguous	metadata
+Scleistogamum	Scle-1_S9	cotyledon	cotyledon	full	ambiguous	metadata
+Scleistogamum	Scle-2_S10	cotyledon	cotyledon	full	ambiguous	metadata
+Scleistogamum	Scle-2_S12	flower	flower	full	ambiguous	metadata
+Scleistogamum	Scle-2_S60	leaf	leaf_green	full	ambiguous	metadata
+Scleistogamum	Scle-3_S11	cotyledon	cotyledon	full	ambiguous	metadata
+Scleistogamum	Scle-3_S13	flower	flower	full	ambiguous	metadata
+Scleistogamum	Scle-3_S61	leaf	leaf_green	full	ambiguous	metadata
+Scleistogamum	Scle-4_S12	cotyledon	cotyledon	full	ambiguous	metadata
+Scleistogamum	Scle-4_S14	flower	flower	full	root	metadata
+Scleistogamum	Scle2-3_S20	apex	apex	full	ambiguous	metadata
+Setuberosum	Setu-1_S15	flower	flower	full	ambiguous	metadata
+Setuberosum	Setu-2_S16	flower	flower	full	ambiguous	metadata
+Setuberosum	Setu-3_S17	flower	flower	full	ambiguous	metadata
+Setuberosum	Setu-4_S18	flower	flower	full	ambiguous	metadata
+Setuberosum	Setu1_1_S7	apex	apex	full	fruit	metadata
+Setuberosum	Setu1_2_S8	apex	apex	full	ambiguous	metadata
+Setuberosum	Setu1_3_S9	apex	apex	full	leaf_green	metadata
+Sinsanum	Sins-1_S45	cotyledon	cotyledon	full	leaf_green	metadata
+Sinsanum	Sins-1_S49	flower	flower	full	ambiguous	metadata
+Sinsanum	Sins-1_S92	hypocotyl	stem_vasc	full	stem_vasc	metadata
+Sinsanum	Sins-2_S46	cotyledon	cotyledon	full	leaf_green	metadata
+Sinsanum	Sins-2_S50	flower	flower	full	ambiguous	metadata
+Sinsanum	Sins-2_S93	hypocotyl	stem_vasc	full	stem_vasc	metadata
+Sinsanum	Sins-3_S47	cotyledon	cotyledon	full	leaf_green	metadata
+Sinsanum	Sins-3_S51	flower	flower	full	ambiguous	metadata
+Sinsanum	Sins-3_S94	hypocotyl	stem_vasc	full	stem_vasc	metadata
+Sinsanum	Sins-4_S48	cotyledon	cotyledon	full	leaf_green	metadata
+Sinsanum	Sins1_1_S4	apex	apex	full	root	metadata
+Sinsanum	Sins1_2_S5	apex	apex	full	root	metadata
+Sinsanum	Sins1_3_S6	apex	apex	full	root	metadata
+Smacrocarpon	Smac-1_S13	cotyledon	cotyledon	full	leaf_green	metadata
+Smacrocarpon	Smac-1_S19	flower	flower	full	ambiguous	metadata
+Smacrocarpon	Smac-1_S61	hypocotyl	stem_vasc	full	ambiguous	metadata
+Smacrocarpon	Smac-1_S62	leaf	leaf_green	full	ambiguous	metadata
+Smacrocarpon	Smac-2_S14	cotyledon	cotyledon	full	leaf_green	metadata
+Smacrocarpon	Smac-2_S20	flower	flower	full	ambiguous	metadata
+Smacrocarpon	Smac-2_S62	hypocotyl	stem_vasc	full	ambiguous	metadata
+Smacrocarpon	Smac-2_S63	leaf	leaf_green	full	ambiguous	metadata
+Smacrocarpon	Smac-3_S15	cotyledon	cotyledon	full	leaf_green	metadata
+Smacrocarpon	Smac-3_S21	flower	flower	full	ambiguous	metadata
+Smacrocarpon	Smac-3_S63	hypocotyl	stem_vasc	full	ambiguous	metadata
+Smacrocarpon	Smac-3_S64	leaf	leaf_green	full	ambiguous	metadata
+Smacrocarpon	Smac-4_S16	cotyledon	cotyledon	full	leaf_green	metadata
+Smacrocarpon	Smac-4_S64	hypocotyl	stem_vasc	full	ambiguous	metadata
+Smacrocarpon	Smac3-2_S15	apex	apex	full	root	metadata
+Smammosum	Smam-1_S29	cotyledon	cotyledon	full	leaf_green	metadata
+Smammosum	Smam-1_S33	flower	flower	full	ambiguous	metadata
+Smammosum	Smam-1_S77	hypocotyl	stem_vasc	full	ambiguous	metadata
+Smammosum	Smam-2_S30	cotyledon	cotyledon	full	leaf_green	metadata
+Smammosum	Smam-2_S34	flower	flower	full	flower	metadata
+Smammosum	Smam-2_S78	hypocotyl	stem_vasc	full	ambiguous	metadata
+Smammosum	Smam-3_S31	cotyledon	cotyledon	full	leaf_green	metadata
+Smammosum	Smam-3_S35	flower	flower	full	ambiguous	metadata
+Smammosum	Smam-3_S79	hypocotyl	stem_vasc	full	ambiguous	metadata
+Smammosum	Smam-4_S32	cotyledon	cotyledon	full	leaf_green	metadata
+Smammosum	Smam-4_S36	flower	flower	full	ambiguous	metadata
+Smammosum	Smam-4_S80	hypocotyl	stem_vasc	full	stem_vasc	metadata
+Smammosum	Smam1-1_S38	apex	apex	full	ambiguous	metadata
+Smammosum	Smam1-3_S39	apex	apex	full	ambiguous	metadata
+Sprinophyllum	Spri-1_S17			nomatch	leaf_green	inferred
+Sprinophyllum	Spri-1_S22			nomatch	ambiguous	none
+Sprinophyllum	Spri-1_S65			nomatch	ambiguous	none
+Sprinophyllum	Spri-1_S74			nomatch	leaf_green	inferred
+Sprinophyllum	Spri-1_S78			nomatch	flower	inferred
+Sprinophyllum	Spri-1_S82			nomatch	ambiguous	none
+Sprinophyllum	Spri-1_S86			nomatch	ambiguous	none
+Sprinophyllum	Spri-1_S90			nomatch	stem_vasc	inferred
+Sprinophyllum	Spri-2_S18			nomatch	leaf_green	inferred
+Sprinophyllum	Spri-2_S23			nomatch	ambiguous	none
+Sprinophyllum	Spri-2_S66			nomatch	ambiguous	none
+Sprinophyllum	Spri-2_S75			nomatch	leaf_green	inferred
+Sprinophyllum	Spri-2_S79			nomatch	flower	inferred
+Sprinophyllum	Spri-2_S83			nomatch	ambiguous	none
+Sprinophyllum	Spri-2_S87			nomatch	ambiguous	none
+Sprinophyllum	Spri-2_S91			nomatch	ambiguous	none
+Sprinophyllum	Spri-3_S19			nomatch	leaf_green	inferred
+Sprinophyllum	Spri-3_S24			nomatch	ambiguous	none
+Sprinophyllum	Spri-3_S67			nomatch	ambiguous	none
+Sprinophyllum	Spri-3_S76			nomatch	leaf_green	inferred
+Sprinophyllum	Spri-3_S80			nomatch	flower	inferred
+Sprinophyllum	Spri-3_S84			nomatch	ambiguous	none
+Sprinophyllum	Spri-3_S88			nomatch	ambiguous	none
+Sprinophyllum	Spri-3_S92			nomatch	stem_vasc	inferred
+Sprinophyllum	Spri-4_S20			nomatch	leaf_green	inferred
+Sprinophyllum	Spri-4_S68			nomatch	ambiguous	none
+Sprinophyllum	Spri-4_S77			nomatch	leaf_green	inferred
+Sprinophyllum	Spri-4_S81			nomatch	flower	inferred
+Sprinophyllum	Spri-4_S85			nomatch	ambiguous	none
+Sprinophyllum	Spri-4_S89			nomatch	ambiguous	none
+Sprinophyllum	Spri-4_S93			nomatch	stem_vasc	inferred
+Squitoense	Squi-1_S21	cotyledon	cotyledon	full	leaf_green	metadata
+Squitoense	Squi-1_S25	flower	flower	full	flower	metadata
+Squitoense	Squi-1_S65	leaf	leaf_green	full	ambiguous	metadata
+Squitoense	Squi-1_S69	hypocotyl	stem_vasc	full	ambiguous	metadata
+Squitoense	Squi-2_S22	cotyledon	cotyledon	full	leaf_green	metadata
+Squitoense	Squi-2_S26	flower	flower	full	flower	metadata
+Squitoense	Squi-2_S66	leaf	leaf_green	full	leaf_green	metadata
+Squitoense	Squi-2_S70	hypocotyl	stem_vasc	full	ambiguous	metadata
+Squitoense	Squi-3_S23	cotyledon	cotyledon	full	leaf_green	metadata
+Squitoense	Squi-3_S27	flower	flower	full	flower	metadata
+Squitoense	Squi-3_S67	leaf	leaf_green	full	leaf_green	metadata
+Squitoense	Squi-3_S71	hypocotyl	stem_vasc	full	ambiguous	metadata
+Squitoense	Squi-4_S24	cotyledon	cotyledon	full	leaf_green	metadata
+Squitoense	Squi-4_S28	flower	flower	full	flower	metadata
+Squitoense	Squi-4_S72	hypocotyl	stem_vasc	full	ambiguous	metadata
+Squitoense	Squi2-2_S7	apex	apex	full	root	metadata
+Squitoense	Squi2-3_S24	apex	apex	full	ambiguous	metadata
+Sstramoniifolium	Sstr-1_S41	cotyledon	cotyledon	full	leaf_green	metadata
+Sstramoniifolium	Sstr-1_S45	flower	flower	full	ambiguous	metadata
+Sstramoniifolium	Sstr-1_S89	hypocotyl	stem_vasc	full	ambiguous	metadata
+Sstramoniifolium	Sstr-2_S42	cotyledon	cotyledon	full	leaf_green	metadata
+Sstramoniifolium	Sstr-2_S46	flower	flower	full	ambiguous	metadata
+Sstramoniifolium	Sstr-2_S90	hypocotyl	stem_vasc	full	ambiguous	metadata
+Sstramoniifolium	Sstr-3_S43	cotyledon	cotyledon	full	leaf_green	metadata
+Sstramoniifolium	Sstr-3_S47	flower	flower	full	ambiguous	metadata
+Sstramoniifolium	Sstr-3_S91	hypocotyl	stem_vasc	full	ambiguous	metadata
+Sstramoniifolium	Sstr-4_S44	cotyledon	cotyledon	full	leaf_green	metadata
+Sstramoniifolium	Sstr-4_S48	flower	flower	full	flower	metadata
+Sstramoniifolium	Sstr1-1_S40	apex	apex	full	ambiguous	metadata
+Storvum	Stor-1_S33	cotyledon	cotyledon	full	leaf_green	metadata
+Storvum	Stor-1_S37	flower	flower	full	ambiguous	metadata
+Storvum	Stor-1_S81	hypocotyl	stem_vasc	full	ambiguous	metadata
+Storvum	Stor-2_S34	cotyledon	cotyledon	full	leaf_green	metadata
+Storvum	Stor-2_S38	flower	flower	full	fruit	metadata
+Storvum	Stor-2_S82	hypocotyl	stem_vasc	full	ambiguous	metadata
+Storvum	Stor-3_S35	cotyledon	cotyledon	full	leaf_green	metadata
+Storvum	Stor-3_S39	flower	flower	full	ambiguous	metadata
+Storvum	Stor-4_S36	cotyledon	cotyledon	full	leaf_green	metadata
+Storvum	Stor-4_S40	flower	flower	full	ambiguous	metadata
+Storvum	Stor-4_S84	hypocotyl	stem_vasc	full	ambiguous	metadata
+Storvum	Stor1-1_S37	apex	apex	full	ambiguous	metadata
+Storvum	Stor1-3_S36	apex	apex	full	ambiguous	metadata

@@ -1,0 +1,13 @@
+copy	read_len	errors	reads	true_locus_q20	true_locus_any	other_copy_any	other_copy_q20	elsewhere_any	elsewhere_q20	unmapped
+chr8 Solaet3_08g005700	100	errorfree	294	0.9966	1.0	0.0	0.0	0.0	0.0	0.0
+chr10 Solaet3_10g021600	100	errorfree	388	1.0	1.0	0.0	0.0	0.0	0.0	0.0
+chr8 Solaet3_08g005700	100	sub0.3pct	294	0.9932	1.0	0.0	0.0	0.0	0.0	0.0
+chr10 Solaet3_10g021600	100	sub0.3pct	388	0.9948	0.9974	0.0	0.0	0.0	0.0	0.0026
+chr8 Solaet3_08g005700	150	errorfree	196	0.9949	1.0	0.0	0.0	0.0	0.0	0.0
+chr10 Solaet3_10g021600	150	errorfree	258	1.0	1.0	0.0	0.0	0.0	0.0	0.0
+chr8 Solaet3_08g005700	150	sub0.3pct	196	1.0	1.0	0.0	0.0	0.0	0.0	0.0
+chr10 Solaet3_10g021600	150	sub0.3pct	258	1.0	1.0	0.0	0.0	0.0	0.0	0.0
+chr8 Solaet3_08g005700	251	errorfree	116	0.9828	1.0	0.0	0.0	0.0	0.0	0.0
+chr10 Solaet3_10g021600	251	errorfree	154	0.9935	1.0	0.0	0.0	0.0	0.0	0.0
+chr8 Solaet3_08g005700	251	sub0.3pct	116	0.9828	1.0	0.0	0.0	0.0	0.0	0.0
+chr10 Solaet3_10g021600	251	sub0.3pct	154	0.987	1.0	0.0	0.0	0.0	0.0	0.0

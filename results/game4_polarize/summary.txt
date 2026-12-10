@@ -1,0 +1,11 @@
+GAME4 chr10-copy alignment: 482 codon columns; exons (CDS order, CDS-nt ranges):
+  aethiopicum Solaet3_10g021600.1 [(1, 1, 233), (2, 234, 702), (3, 703, 969), (4, 970, 1059), (5, 1060, 1138), (6, 1139, 1245), (7, 1246, 1367), (8, 1368, 1449)]
+  macrocarpon Solmac3_10g020950.1 [(1, 1, 233), (2, 234, 702), (3, 703, 969), (4, 970, 1059), (5, 1060, 1138), (6, 1139, 1245), (7, 1246, 1367), (8, 1368, 1449)]
+mac vs aeth {'nonsyn': 29, 'syn': 5}
+mac vs anguivi {'nonsyn': 31, 'syn': 5}
+nonsyn: n=31 by branch {'S. aethiopicum vs S. anguivi differ': 2, 'unresolved (outgroups share a third state)': 6, 'aethiopicum+anguivi stem': 12, 'S. macrocarpon branch': 11} | by macrocarpon exon {1: 7, 2: 17, 3: 2, 4: 1, 6: 2, 7: 1, 8: 1}
+syn: n=5 by branch {'unresolved (outgroups share a third state)': 3, 'unresolved (tomato and potato differ)': 1, 'aethiopicum+anguivi stem': 1} | by macrocarpon exon {2: 4, 5: 1}
+non-syn positions (macrocarpon codon no.): [2, 13, 18, 19, 52, 67, 76, 94, 112, 117, 125, 136, 143, 149, 152, 171, 182, 187, 188, 194, 196, 198, 209, 220, 286, 302, 337, 388, 393, 426, 481]
+KS vs uniform over 482 codons: D=0.318 p=0.00278
+per exon observed [7, 17, 2, 1, 0, 2, 1, 1] expected [5.0, 10.0, 5.7, 1.9, 1.7, 2.3, 2.6, 1.8] chi-square p=0.116
+max non-syn differences in any 50-codon window: 9; uniform permutation p = 0.1057

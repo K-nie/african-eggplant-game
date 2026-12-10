@@ -2,14 +2,21 @@
 # tree (((aeth,anguivi),macrocarpon),torvum); Fitch-parsimony ancestors; 2.5-way DESCRIPTIVE design (melongena not in ortholog set)
 # SITE-LEVEL CONVERGENCE: both-changed K=0 across 4-taxon families; convergent(same residue)=0; perm_p=NA (K=0, no coding change on the aethiopicum branch -> convergence structurally absent)
 # organ_fst = aethiopicum Gilo-vs-Shum gene F_ST (README 12); relax_k, busted_q = pathway selection (Fig10)
+# GAME18 re-polarised vs full-length tomato ortholog UniProt A0A3Q7EZV4 (=Solyc02g065670, 384 cols): was a
+#   3-taxon unpolarised reconstruction (has_outgroup 0, aeth 3 / mac 3); now has_outgroup 1, aeth 0, mac 5
+#   (110 I>L,151 V>I,188 A>D,305 V>I,423 K>T; first ~30 res unpolarised, ITAG4.0 model N-terminally truncated; doc 35).
+# GAME4 = 13 on the TRUE chr10 ortholog (Solaet3_10g021600, tomato+potato-polarised; no S. torvum chr10 copy).
+#   Secondary (superseded): the chr8 paralog gave 14 under the old torvum polarisation (GAME4_chr8paralog row below).
+#   With GAME4=13 and GAME18=5 the GAME mac total is 36 (+ 4 sterol-GT = 40).
 family	n_cols	has_outgroup	aeth_branch_sub	mac_branch_sub	both_changed	convergent	divergent	organ_fst	relax_k	busted_q
 GAME1	471	1	0	6	0	0	0	0.3295	1.770	0.5000
 GAME2	502	1	0	4	0	0	0	0.2768	0.000	0.5000
-GAME4	478	1	0	14	0	0	0	0.3590	2.820	0.1248
+GAME4	478	1	0	13	0	0	0	0.3590	2.820	0.1248
+# GAME4_chr8paralog	secondary/superseded	-	0	14	-	-	-	-	-	-	(old chr8 paralog, torvum-polarised; NOT the ortholog value)
 GAME6	516	1	0	3	0	0	0	0.1368	0.409	0.5000
-GAME7	512	1	0	5	0	0	0	0.1263	1.320	0.5000
+GAME7	512	1	0	4	0	0	0	0.1263	1.00	0.5000
 GAME11	341	1	0	1	0	0	0	0.2631	0.000	0.5000
-GAME18	444	0	3	3	0	0	0	0.0094	1.000	0.5000
+GAME18	384	1	0	5	0	0	0	0.0094	1.000	0.5000
 SGT1	624	1	0	1	0	0	0	-0.0007	19.800	0.5000
 SGT2	601	1	1	0	0	0	0	0.3727	1.250	0.5000
 SGT3	670	1	0	3	0	0	0	0.1059	2.040	0.5000

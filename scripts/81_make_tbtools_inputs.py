@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Paper 1 — prepare TBtools-II input files so Benjamin can draw S13 Fig (chromosome map) and S9 Fig
+"""Paper 1 — prepare TBtools-II input files to draw S13 Fig (chromosome map) and S9 Fig
 (aeth-vs-tomato dual synteny) in the TBtools-II GUI. This script only PREPARES files; it draws nothing.
 
 Outputs under docs/manuscript/tbtools_inputs/:
@@ -18,8 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 GEN = ROOT / "data/genomes"
 OUT = ROOT / "docs/manuscript/tbtools_inputs"
-SCR = Path("/private/tmp/claude-501/-Users-black-einstein-Desktop-Other-Projects-AFRICAN-EGGPLANT/"
-           "a334bdc4-187c-4173-820a-b8a8f92c1526/scratchpad/mcscanx/aeth_tomato")
+SCR = Path("scratch/mcscanx/aeth_tomato")
 LOCI = ROOT / "results/tables/Table_P1_locus_coordinates.tsv"
 CMAP = OUT / "chromosome_map"; SYN = OUT / "synteny"
 for d in (CMAP, SYN):

@@ -7,7 +7,7 @@
 # parsing in the downstream tree steps (GeneRax/ASTRAL).
 set -euo pipefail
 
-ROOT="<repo>"
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 GEN="$ROOT/data/genomes"
 OUT="$ROOT/data/proteomes"
 LOG="$ROOT/logs"

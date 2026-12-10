@@ -1,0 +1,65 @@
+{
+  "cutoff_Ks": 0.3665,
+  "mixture_means_log10": [
+    -0.674,
+    -0.1
+  ],
+  "n_blocks": 591,
+  "n_orthologous": 234,
+  "control_GAME4_chr10": {
+    "block": "795",
+    "median_Ks": 0.217,
+    "is_orthologous": true
+  },
+  "c_P_best_ne_syntenic_orthologonly": {
+    "aethiopicum": {
+      "n_labels": 1960,
+      "n_mismatch": 471,
+      "P": 0.2403,
+      "CI": [
+        0.2219,
+        0.2597
+      ],
+      "cutoff_Ks": 0.367
+    },
+    "anguivi": {
+      "n_labels": 1872,
+      "n_mismatch": 458,
+      "P": 0.2447,
+      "CI": [
+        0.2257,
+        0.2646
+      ]
+    },
+    "macrocarpon": {
+      "n_labels": 1931,
+      "n_mismatch": 441,
+      "P": 0.2284,
+      "CI": [
+        0.2102,
+        0.2476
+      ]
+    },
+    "torvum": {
+      "n_labels": 1976,
+      "n_mismatch": 508,
+      "P": 0.2571,
+      "CI": [
+        0.2383,
+        0.2768
+      ]
+    }
+  },
+  "d_mcnemar_orthologonly": {
+    "best_silent": 42,
+    "syn_silent": 88,
+    "p": 6.738406993240589e-05,
+    "direction": "syntenic more silent"
+  },
+  "e_ortholog_mismatches": {
+    "n": 471,
+    "ks_best_vs_syntenic_median": 0.139,
+    "frac_ks_lt_0_5": 0.885,
+    "best_complete_frac": 0.924
+  }
+}

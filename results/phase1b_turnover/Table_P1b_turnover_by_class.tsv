@@ -1,0 +1,21 @@
+# Phase 1b FIRST PASS: lineage-specific duplication/loss turnover per pathway gene, by class.
+# Ordered Sankoff (cost |i-j|) on rooted ((aeth,ang),mac,torvum); turnover = sum of per-branch |copy-number delta|.
+# TRUE-ortholog counts (GAME4/GAME7 corrected). E8 + GAME8 EXCLUDED (provisional array counts). GAME25=0/0/0/0 (absent in clade; loss is on the pre-clade stem, 0 within-clade turnover).
+# Descriptive only (n=17 genes, 4 taxa); the powered test is the pangenome extension (not run; see README).
+gene	class	counts_aeth_ang_mac_tor	turnover_events
+GAME2	core	1/1/1/2	1
+GAME4	core	1/1/1/0	1
+GAME6	core	1/1/2/1	1
+GAME7	core	1/1/1/0	1
+GAME1	core	1/1/1/1	0
+GAME11	core	1/1/1/1	0
+GAME12	core	1/1/1/1	0
+GAME31	detox	2/2/4/4	2
+GAME17	detox	1/1/0/0	1
+GAME18	detox	1/1/1/0	1
+GAME25	detox	0/0/0/0	0
+GAME9_ERF	regulator	1/1/1/2	1
+GAME15	scaffold	1/1/1/1	0
+SGT1	sterolGT	5/5/1/1	4
+SGT2	sterolGT	1/1/1/1	0
+SGT3	sterolGT	1/1/1/1	0

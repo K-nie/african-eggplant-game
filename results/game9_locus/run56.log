@@ -1,0 +1,28 @@
+populations: {'gilo': 21, 'shum': 29, 'anguivi': 4}
+background SNPs extracted: 73935
+windows reproduced: 1002  (mean-F_ST median = 0.0782)
+GENOME-WIDE AGGREGATE F_ST (pooled ros over background SNPs): Gilo-Shum=0.1719  Gilo-anguivi=0.1463  Shum-anguivi=0.0633
+GENOME-WIDE AGGREGATE PBS: Gilo=0.1407  Shum=0.0479 (ratio 2.94:1)
+VALIDATION OK: reproduced 1002 ratio-of-sums windows match _bg_win_fst.npy (median 0.1168)
+baseline windows with all 3 F_ST finite: 1002 / 1002
+PBS baseline Gilo: median=0.0454 mean=0.1100 IQR=[0.0096,0.1242] p90=0.4132
+PBS baseline Shum: median=0.0473 mean=0.0559 IQR=[0.0023,0.1008] p90=0.1558
+per-window mean tilt Gilo:Shum = 1.97:1 ; p90 tilt = 2.65:1
+wrote <repo>/results/game9_locus/_bg_win_pbs_baseline_12.npz
+wrote <repo>/results/game9_locus/Table_pbs_standardized_12.tsv
+
+per-locus standardized PBS (baseline-referenced call):
+gene       PBSg    PBSs  pctlG    devG  pctlS    devS  call
+SGT2      0.526  -0.072  0.946   0.480  0.041  -0.120  fruit
+GAME1     0.145   0.238  0.777   0.099  0.966   0.190  leaf
+GAME11    0.092   0.224  0.680   0.046  0.958   0.176  leaf
+GAME2     0.117   0.197  0.740   0.071  0.945   0.149  leaf
+GAME7    -0.018   0.174  0.071  -0.064  0.916   0.127  leaf
+GAME4     0.054   0.097  0.546   0.008  0.733   0.050  baseline-level
+GAME6     0.088   0.095  0.667   0.043  0.725   0.048  baseline-level
+GAME17    0.264   0.070  0.860   0.219  0.618   0.023  baseline-level
+GAME18   -0.019   0.029  0.067  -0.064  0.403  -0.018  baseline-level
+SGT3      0.102   0.009  0.706   0.056  0.295  -0.039  baseline-level
+GAME9     0.018   0.003  0.329  -0.027  0.255  -0.044  baseline-level
+SGT1      0.001   0.001  0.172  -0.045  0.242  -0.047  baseline-level
+wrote <repo>/results/game9_locus/Fig_pbs_standardized_12.pdf / .png

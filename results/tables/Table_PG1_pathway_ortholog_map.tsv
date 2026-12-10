@@ -1,0 +1,81 @@
+# Table_PG1_pathway_ortholog_map — PLOS Genetics upgrade, Phase 1
+# Contents: synteny-anchored (sollyc4.0_ID tag) orthologs of the VERIFIED pathway genes
+#   across the four study genomes, with copy number and GAME4-GAME12 cluster adjacency.
+# Source: */genes.gff3 gene features (sollyc4.0_ID tags); scripts/87. Tomato IDs cross-checked
+#   vs local ITAG4.0 proteome. Genes with unverified tomato IDs are added as they resolve.
+# Columns: genome, gene, class, tomato_id, copy_number, ortholog_id, chrom, coords
+genome	gene	class	tomato_id	copy_number	ortholog_id	chrom	coords
+aethiopicum	GAME1	core	Solyc07g043490	1	Solaet3_07g025830	chr7	97953507-97956046
+aethiopicum	GAME2	core	Solyc07g043410	1	Solaet3_07g025770	chr7	97445851-97447804
+aethiopicum	GAME4	core	Solyc12g006460	2	Solaet3_08g005700	chr8	9906982-9915887
+aethiopicum	GAME4	core	Solyc12g006460	2	Solaet3_10g021600	chr10	77052248-77058843
+aethiopicum	GAME6	core	Solyc07g043460	1	Solaet3_07g025820	chr7	97937493-97940298
+aethiopicum	GAME7	core	Solyc07g062510	1	Solaet3_07g036450	chr7	116428377-116432181
+aethiopicum	GAME17	decorating_GT	Solyc07g043450/Solyc07g043480	1	Solaet3_07g008740	chr7	9333162-9334562
+aethiopicum	GAME18	decorating_GT	Solyc02g065670	1	Solaet3_12g007260	chr12	7507886-7509481
+aethiopicum	SGT1	sterol_GT	Solyc06g007980	5	Solaet3_06g003140	chr6	4066318-4077836
+aethiopicum	SGT1	sterol_GT	Solyc06g007980	5	Solaet3_06g003160	chr6	4093909-4105622
+aethiopicum	SGT1	sterol_GT	Solyc06g007980	5	Solaet3_06g003180	chr6	4121786-4133470
+aethiopicum	SGT1	sterol_GT	Solyc06g007980	5	Solaet3_06g003190	chr6	4149606-4161752
+aethiopicum	SGT1	sterol_GT	Solyc06g007980	5	Solaet3_06g003210	chr6	4181759-4194031
+aethiopicum	SGT2	sterol_GT	Solyc09g061860	1	Solaet3_09g014820	chr9	71911755-71923082
+aethiopicum	SGT3	sterol_GT	Solyc04g071540	1	Solaet3_11g011340	chr11	11960954-11973734
+aethiopicum	GAME12	core	Solyc12g006450	1	Solaet3_10g021610	chr10	77063094-77067522
+aethiopicum	GAME9_ERF	regulator	Solyc01g090340	1	Solaet3_01g025970	chr1	93691866-93693595
+aethiopicum	GAME15	scaffold	Solyc07g043390	1	Solaet3_07g025750	chr7	97439411-97442907
+anguivi	GAME1	core	Solyc07g043490	1	Solang8_07g023950	chr7	86246506-86249045
+anguivi	GAME2	core	Solyc07g043410	1	Solang8_07g023880	chr7	85738685-85740577
+anguivi	GAME4	core	Solyc12g006460	2	Solang8_08g006260	chr8	10219402-10228308
+anguivi	GAME4	core	Solyc12g006460	2	Solang8_10g021550	chr10	76954506-76961035
+anguivi	GAME6	core	Solyc07g043460	1	Solang8_07g023940	chr7	86230517-86233366
+anguivi	GAME7	core	Solyc07g062510	1	Solang8_07g033970	chr7	104211393-104215396
+anguivi	GAME17	decorating_GT	Solyc07g043450/Solyc07g043480	1	Solang8_07g008430	chr7	8576411-8577811
+anguivi	GAME18	decorating_GT	Solyc02g065670	1	Solang8_12g006750	chr12	6724407-6725804
+anguivi	SGT1	sterol_GT	Solyc06g007980	5	Solang8_06g003170	chr6	3541813-3553291
+anguivi	SGT1	sterol_GT	Solyc06g007980	5	Solang8_06g003190	chr6	3569474-3581141
+anguivi	SGT1	sterol_GT	Solyc06g007980	5	Solang8_06g003200	chr6	3597275-3608994
+anguivi	SGT1	sterol_GT	Solyc06g007980	5	Solang8_06g003210	chr6	3625121-3637272
+anguivi	SGT1	sterol_GT	Solyc06g007980	5	Solang8_06g003230	chr6	3657267-3669713
+anguivi	SGT2	sterol_GT	Solyc09g061860	1	Solang8_09g015760	chr9	71841441-71852736
+anguivi	SGT3	sterol_GT	Solyc04g071540	1	Solang8_11g011030	chr11	12042797-12055481
+anguivi	GAME12	core	Solyc12g006450	1	Solang8_10g021560	chr10	76965336-76969660
+anguivi	GAME9_ERF	regulator	Solyc01g090340	1	Solang8_01g026960	chr1	93665690-93666989
+anguivi	GAME15	scaffold	Solyc07g043390	1	Solang8_07g023860	chr7	85732267-85735739
+macrocarpon	GAME1	core	Solyc07g043490	1	Solmac3_07g016130	chr7	87386699-87388994
+macrocarpon	GAME2	core	Solyc07g043410	1	Solmac3_07g016090	chr7	87029476-87031369
+macrocarpon	GAME4	core	Solyc12g006460	2	Solmac3_08g005930	chr8	11052536-11061530
+macrocarpon	GAME4	core	Solyc12g006460	2	Solmac3_10g020950	chr10	86556938-86562903
+macrocarpon	GAME6	core	Solyc07g043460	1	Solmac3_07g016120	chr7	87360105-87362712
+macrocarpon	GAME7	core	Solyc07g062510	1	Solmac3_07g026310	chr7	107486396-107490495
+macrocarpon	GAME17	decorating_GT	Solyc07g043450/Solyc07g043480	1	Solmac3_04g007630	chr4	7927874-7929251
+macrocarpon	GAME18	decorating_GT	Solyc02g065670	1	Solmac3_12g006910	chr12	8364609-8365943
+macrocarpon	SGT1	sterol_GT	Solyc06g007980	1	Solmac3_06g002520	chr6	3276789-3289157
+macrocarpon	SGT2	sterol_GT	Solyc09g061860	1	Solmac3_09g015590	chr9	81723517-81734816
+macrocarpon	SGT3	sterol_GT	Solyc04g071540	1	Solmac3_11g010490	chr11	12843365-12856102
+macrocarpon	GAME12	core	Solyc12g006450	1	Solmac3_10g020960	chr10	86570962-86575486
+macrocarpon	GAME9_ERF	regulator	Solyc01g090340	1	Solmac3_01g025120	chr1	107748994-107750125
+macrocarpon	GAME15	scaffold	Solyc07g043390	1	Solmac3_07g016070	chr7	87022465-87026482
+torvum	GAME1	core	Solyc07g043490	1	Soltor1_07g014640	chr7	81342824-81344284
+torvum	GAME2	core	Solyc07g043410	1	Soltor1_10g021360	chr10	91352688-91354362
+torvum	GAME4	core	Solyc12g006460	1	Soltor1_08g005850	chr8	13530787-13539961
+torvum	GAME6	core	Solyc07g043460	1	Soltor1_07g014630	chr7	81293626-81296431
+torvum	GAME7	core	Solyc07g062510	0	ABSENT (no tag)	-	-
+torvum	GAME17	decorating_GT	Solyc07g043450/Solyc07g043480	0	ABSENT (no tag)	-	-
+torvum	GAME18	decorating_GT	Solyc02g065670	0	ABSENT (no tag)	-	-
+torvum	SGT1	sterol_GT	Solyc06g007980	1	Soltor1_06g002360	chr6	3700910-3718589
+torvum	SGT2	sterol_GT	Solyc09g061860	1	Soltor1_09g015120	chr9	74046175-74056785
+torvum	SGT3	sterol_GT	Solyc04g071540	1	Soltor1_11g011990	chr11	15728394-15740950
+torvum	GAME12	core	Solyc12g006450	1	Soltor1_03g000420	chr3	594785-599972
+torvum	GAME9_ERF	regulator	Solyc01g090340	2	Soltor1_01g025890	chr1	102051578-102052262
+torvum	GAME9_ERF	regulator	Solyc01g090340	2	Soltor1_01g025910	chr1	102140775-102142348
+torvum	GAME15	scaffold	Solyc07g043390	1	Soltor1_07g014560	chr7	80646004-80650247
+#
+# --- GAME4-GAME12 cluster adjacency (within 5 gene ranks) ---
+# genome	chrom	GAME4_id	GAME12_id	rank_gap	call
+#CLUSTER	aethiopicum	chr8	Solaet3_08g005700	-	-	GAME4 alone (no GAME12 within window)
+#CLUSTER	aethiopicum	chr10	Solaet3_10g021600	Solaet3_10g021610	1	CLUSTERED
+#CLUSTER	anguivi	chr8	Solang8_08g006260	-	-	GAME4 alone (no GAME12 within window)
+#CLUSTER	anguivi	chr10	Solang8_10g021550	Solang8_10g021560	1	CLUSTERED
+#CLUSTER	macrocarpon	chr8	Solmac3_08g005930	-	-	GAME4 alone (no GAME12 within window)
+#CLUSTER	macrocarpon	chr10	Solmac3_10g020950	Solmac3_10g020960	1	CLUSTERED
+#CLUSTER	torvum	chr8	Soltor1_08g005850	-	-	GAME4 alone (no GAME12 within window)

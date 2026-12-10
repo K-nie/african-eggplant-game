@@ -1,0 +1,81 @@
+{
+  "a_LOCAL_DISTANT": {
+    "DISCORDANT_total": 1219,
+    "LOCAL": 710,
+    "DISTANT": 509
+  },
+  "b_label_choice_aethiopicum": {
+    "genome": "aethiopicum",
+    "n_labels": 2265,
+    "n_mismatch": 509,
+    "P_best_ne_syntenic": 0.2247,
+    "CI95": [
+      0.208,
+      0.2424
+    ],
+    "mcnemar": {
+      "best_silent_syn_not": 46,
+      "syn_silent_best_not": 94,
+      "p": 6.106032145217525e-05
+    },
+    "control_GAME4": {
+      "label": "Solyc12g006460",
+      "copies": "Solaet3_08g005700;Solaet3_10g021600",
+      "syntenic": "Solaet3_10g021600",
+      "best_hit": "Solaet3_08g005700",
+      "bit_syn": 696.0,
+      "bit_best": 698.0,
+      "mismatch": true,
+      "best_silent": 0.0454532406091779,
+      "syn_silent": 250.308275649018,
+      "best_fulllen": false,
+      "syn_fulllen": false
+    }
+  },
+  "c_H2_fulllength": {
+    "table": [
+      75,
+      228,
+      347,
+      2581
+    ],
+    "OR": 2.447,
+    "p": 5.383771020194812e-09
+  },
+  "c_H2_CMH": {
+    "strata_fulllen_then_not": [
+      [
+        75,
+        228,
+        347,
+        2581
+      ],
+      [
+        224,
+        692,
+        1596,
+        13376
+      ]
+    ],
+    "CMH_OR": 2.644,
+    "CMH_chi2": 199.707,
+    "p": 0.0
+  },
+  "d_other_genomes": {
+    "anguivi": {
+      "n_multi_labels": 4552,
+      "ambiguous_multi_hit": 2979,
+      "note": "no MCScanX synteny for this genome in-repo; reported as ambiguous-transfer rate, not best!=syntenic"
+    },
+    "macrocarpon": {
+      "n_multi_labels": 4533,
+      "ambiguous_multi_hit": 2896,
+      "note": "no MCScanX synteny for this genome in-repo; reported as ambiguous-transfer rate, not best!=syntenic"
+    },
+    "torvum": {
+      "n_multi_labels": 4747,
+      "ambiguous_multi_hit": 3191,
+      "note": "no MCScanX synteny for this genome in-repo; reported as ambiguous-transfer rate, not best!=syntenic"
+    }
+  }
+}

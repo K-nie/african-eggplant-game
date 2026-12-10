@@ -1,0 +1,6 @@
+{"query":{"type":"group","logical_operator":"and","nodes":[
+ {"type":"terminal","service":"full_text","parameters":{"value":"cytochrome P450"}},
+ {"type":"terminal","service":"text","parameters":{"attribute":"rcsb_entity_source_organism.taxonomy_lineage.id","operator":"exact_match","value":"33090"}},
+ {"type":"terminal","service":"text","parameters":{"attribute":"rcsb_nonpolymer_instance_annotation.comp_id","operator":"exact_match","value":"HEM"}},
+ {"type":"terminal","service":"text","parameters":{"attribute":"exptl.method","operator":"exact_match","value":"X-RAY DIFFRACTION"}}
+]},"return_type":"entry","request_options":{"paginate":{"start":0,"rows":25},"results_content_type":["experimental"]}}

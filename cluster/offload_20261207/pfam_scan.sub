@@ -1,0 +1,18 @@
+# Pfam-A hmmsearch (--cut_ga) of all S. aethiopicum longest proteins, 16 chunks (full-length criterion, S24, OR 2.58).
+universe                = vanilla
+executable              = $ENV(HOME)/projects/eggplant/offload_20261207/pfam_scan.sh
+arguments               = $(chunk)
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files    = $ENV(HOME)/projects/eggplant/offload_20261207/inputs/hmmchunks/$(chunk).faa
+transfer_output_files   = $(chunk).domtbl
+transfer_output_remaps  = "$(chunk).domtbl=$ENV(HOME)/projects/eggplant/offload_20261207/out/pfam/$(chunk).domtbl"
+requirements            = (has_avx2 == true)
+# 4 at submit; reduced with condor_qedit (only 2-CPU gaps free; --cpu 4 kept)
+request_cpus            = 2
+request_memory          = 8GB
+request_disk            = 2GB
+output                  = $ENV(HOME)/projects/eggplant/offload_20261207/logs/pfam_$(chunk).out
+error                   = $ENV(HOME)/projects/eggplant/offload_20261207/logs/pfam_$(chunk).err
+log                     = $ENV(HOME)/projects/eggplant/offload_20261207/logs/pfam.log
+queue chunk from $ENV(HOME)/projects/eggplant/offload_20261207/hmm_chunks.txt

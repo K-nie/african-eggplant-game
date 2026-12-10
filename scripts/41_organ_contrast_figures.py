@@ -45,7 +45,7 @@ C_SHUM = "#2e7d4f"
 C_WILD = "#8a8a8a"
 C_BG = "#b9c4d0"
 
-# Paper 1 font override (Benjamin, 2026-10-12): Times New Roman 10 pt, serif.
+# Paper 1 font override: Times New Roman 10 pt, serif.
 plt.rcParams.update({
     "font.size": 10, "axes.titlesize": 10, "axes.labelsize": 10,
     "xtick.labelsize": 10, "ytick.labelsize": 10, "legend.fontsize": 10,
@@ -144,31 +144,136 @@ def panel_pbs(ax, genes):
     ax.legend(loc="lower right", frameon=False)
 
 
+def _aa_lookup():
+    """(chrom,pos) -> amino-acid change, from the verified within-species variant table."""
+    import csv as _csv, re as _re, pathlib as _pl
+    f = _pl.Path(__file__).resolve().parents[1] / "results/tables/Table_P1_within_species_variants.tsv"
+    aa = {}
+    if f.exists():
+        for ln in f.open():
+            if ln.startswith("#"):
+                continue
+            c = ln.rstrip("\n").split("\t")
+            m = next((x for x in c if _re.fullmatch(r"[A-Z]\d+[A-Z]", x.strip())), None)
+            loc = next((x for x in c if _re.fullmatch(r"chr\w+:\d+", x.strip())), None)
+            if m and loc:
+                ch, p = loc.split(":"); aa[(ch, int(p))] = m.strip()
+    return aa
+
+
 def panel_delta(ax, snps, genes):
+    from adjustText import adjust_text
     order = [r["gene"] for r in sorted(
         (r for r in genes if r["n_snp"] > 0),
         key=lambda r: -r["max_delta"])]
+    chrom_of = {r["gene"]: r["chrom"] for r in genes}
+    aa = _aa_lookup()
     x = np.arange(len(order))
     ax.axhline(DELTA_FLOOR, color="#b3402a", ls="--", lw=0.9,
                label=f"detection floor δ={DELTA_FLOOR}")
+    texts, pts_x, pts_y, all_x, all_y, specs, count_texts = [], [], [], [], [], [], []
     for xi, gname in enumerate(order):
         arr = snps.get(gname)
         if arr is None:
             continue
-        d = arr[:, 4]
+        pos = arr[:, 0]; d = arr[:, 4]
         jit = (np.random.RandomState(xi).rand(len(d)) - 0.5) * 0.55
         above = d >= DELTA_FLOOR
-        ax.scatter(np.full(d.sum() if False else len(d), xi) + jit, d,
-                   s=6, c=np.where(above, C_GILO, "#9aa7b4"),
+        xs = np.full(len(d), xi) + jit
+        ax.scatter(xs, d, s=6, c=np.where(above, C_GILO, "#9aa7b4"),
                    alpha=0.6, edgecolors="none")
+        all_x.extend(xs.tolist()); all_y.extend(d.tolist())
         nfl = int(above.sum())
         if nfl:
-            ax.text(xi, 0.96, f"{nfl}", ha="center", fontsize=6,
-                    color=C_GILO)
+            count_texts.append(ax.text(xi, 0.96, f"{nfl}", ha="center", fontsize=6, color=C_GILO))
+        # label rule: the single highest-delta SNP per locus, plus the SGT2 missense
+        # variant Q499R (discussed in Results). Labelled SNPs at one locus within 5 kb
+        # of each other are labelled once as a block (locus + position range).
+        ch = chrom_of.get(gname, "")
+        idx = set()
+        if len(d):
+            idx.add(int(np.argmax(d)))
+        idx.update(i for i in range(len(d)) if aa.get((ch, int(pos[i]))) == "Q499R")
+        idx = sorted(idx, key=lambda i: pos[i])
+        blocks, cur = [], [idx[0]] if idx else []
+        for i in idx[1:]:
+            if pos[i] - pos[cur[-1]] <= 5000:
+                cur.append(i)
+            else:
+                blocks.append(cur); cur = [i]
+        if cur:
+            blocks.append(cur)
+        for b in blocks:
+            if len(b) > 1:
+                lab = f"{gname} {ch}:{pos[b[0]]/1000:.0f}\u2013{pos[b[-1]]/1000:.0f} kb"
+                i = max(b, key=lambda k: d[k])
+            else:
+                i = b[0]
+                lab = (f"{gname} {aa[(ch, int(pos[i]))]}" if (ch, int(pos[i])) in aa
+                       else f"{ch}:{pos[i]/1000:.0f} kb")
+            specs.append((xi, xs[i], d[i], lab))
+    # deterministic placement: axes limits and legend fixed first so every obstacle is
+    # known; each label starts just above its SNP and takes the first candidate (rising
+    # rows x small horizontal offsets) whose box clears all data points, the red counts,
+    # the legend and every label already placed. Leaders run behind white-backed text.
+    ax.set_xlim(-0.6, len(order) - 0.4); ax.set_ylim(0, 1.0)
+    leg = ax.legend(loc="upper right", frameon=False)
+    r = ax.figure.canvas.get_renderer()
+    pts_disp = ax.transData.transform(np.column_stack([all_x, all_y]))
+    ax_box = ax.get_window_extent(r)
+    fixed = [t.get_window_extent(r).expanded(1.1, 1.3) for t in count_texts]
+    fixed.append(leg.get_window_extent(r))
+    placed = []
+    def clear(raw):
+        bb = raw.expanded(1.12, 1.15)            # clearance from other labels/obstacles
+        # the real box (+3 px; the white backing pads ~1 px) must stay inside the axes; it may
+        # overhang the right axis end slightly into the gap before panel d (as before)
+        if not (raw.x0 >= ax_box.x0 + 3 and raw.x1 <= ax_box.x1 + 25 and raw.y1 <= ax_box.y1):
+            return False
+        if any(bb.overlaps(o) for o in fixed + placed):
+            return False
+        inside = ((pts_disp[:, 0] >= bb.x0) & (pts_disp[:, 0] <= bb.x1) &
+                  (pts_disp[:, 1] >= bb.y0) & (pts_disp[:, 1] <= bb.y1))
+        return not inside.any()
+    # rows cycle by column so neighbouring columns use different heights; a locus's
+    # second label sits one row higher (labels stacked in the order of their SNPs, so
+    # leaders do not cross); sub-floor loci are labelled low, below the floor line.
+    tiers = [0.74, 0.66, 0.58]
+    seen = {}
+    for xi, xp, yp, lab in sorted(specs, key=lambda t: (t[0], t[2])):
+        k = seen.get(xi, 0); seen[xi] = k + 1
+        t = ax.text(xi, yp, lab, fontsize=5.5, color="#333333", ha="center", va="bottom",
+                    zorder=3, bbox=dict(fc="white", ec="none", pad=0.15, alpha=0.9))
+        if yp < DELTA_FLOOR:
+            seed = 0.24 if xi % 2 == 1 else 0.17
+            ys = [seed + dy for dy in (0, 0.03, -0.03, 0.06, -0.06, 0.09, -0.09)
+                  if 0.04 <= seed + dy <= DELTA_FLOOR - 0.06]
+            dxs = (0.2, -0.2, 0.6, -0.6, -1.0, 1.0, -1.4)
+        else:
+            seed = max(tiers[xi % 3] + 0.10 * k, yp + 0.05)
+            ys = list(np.arange(seed, 0.94, 0.02))
+            dxs = (0.6, 0.75, 0.9, 1.05) if xi == 0 else (0.0, 0.4, -0.4, 0.8, -0.8)
+        ok = False
+        for ty in ys:
+            for dx in dxs:
+                t.set_position((xi + dx, ty))
+                if clear(t.get_window_extent(r)):
+                    ok = True; break
+            if ok:
+                break
+        assert ok, f"Fig 8c: no clear position for label {lab!r}"
+        placed.append(t.get_window_extent(r).expanded(1.28, 1.15))   # wider label-label gap
+        texts.append(t); pts_x.append(xp); pts_y.append(yp)
+    boxes = [t.get_window_extent(r) for t in texts]
+    assert not any(boxes[a].overlaps(boxes[b]) for a in range(len(boxes))
+                   for b in range(a + 1, len(boxes))), "Fig 8c labels overlap"
+    for sp in ax.spines.values():                          # axis lines above label backing
+        sp.set_zorder(5)
+    for t, xp, yp in zip(texts, pts_x, pts_y):              # thin grey leader, no head
+        tx, ty = t.get_position()
+        ax.plot([xp, tx], [yp, ty], color="#7f8c99", lw=0.4, zorder=1)
     ax.set_xticks(x); ax.set_xticklabels(order, rotation=45, ha="right")
     ax.set_ylabel(r"per-SNP $\delta = |p_{Gilo}-p_{Shum}|$")
-    ax.set_ylim(0, 1.0)
-    ax.legend(loc="upper right", frameon=False)
 
 
 def panel_chr7(ax, snps, genes):
@@ -242,9 +347,8 @@ def panel_null(ax, genes, bg):
         ax.axvline(r["gene_fst_gs"], color=col, lw=1.0, alpha=0.85)
     top = max(g, key=lambda r: r["gene_fst_gs"])
     ax.axvline(top["gene_fst_gs"], color="black", lw=1.4)
-    ax.annotate(top["gene"], xy=(top["gene_fst_gs"], ax.get_ylim()[1] * 0.9),
-                xytext=(top["gene_fst_gs"] + 0.03, ax.get_ylim()[1] * 0.9),
-                fontsize=6, arrowprops=dict(arrowstyle="->", lw=0.6))
+    ax.text(top["gene_fst_gs"] + 0.01, ax.get_ylim()[1] * 0.9, top["gene"],
+            fontsize=6, ha="left", va="center")
     ax.set_xlabel(r"gene-level ratio-of-sums $F_{ST}$")
     ax.set_ylabel("background windows")
     handles = [Patch(color=C_GILO, label="Gilo-biased locus"),

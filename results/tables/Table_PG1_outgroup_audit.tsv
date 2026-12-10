@@ -1,0 +1,66 @@
+# Table_PG1_outgroup_audit — ortholog/outgroup audit of the 11 Paper-1 families
+# For each family member in <FAM>.aln.faa: species, gene ID, chromosome, its tomato tag vs
+# the family's expected tomato ortholog, and a syntenic-ortholog call. *** = misanchoring flag.
+# Source: scripts/89; family alignments + genome GFF sollyc4.0_ID tags. Change-nothing audit.
+family	species	gene_id	chrom	tag_vs_expected	call
+GAME1	aethiopicum	Solaet3_07g025830	chr7	tag=Solyc07g043490; expect=Solyc07g043490	OK (syntenic tag matches)
+GAME1	anguivi	Solang8_07g023950	chr7	tag=Solyc07g043490; expect=Solyc07g043490	OK (syntenic tag matches)
+GAME1	macrocarpon	Solmac3_07g016130	chr7	tag=Solyc07g043490; expect=Solyc07g043490	OK (syntenic tag matches)
+GAME1	torvum	Soltor1_07g014640	chr7	tag=Solyc07g043490; expect=Solyc07g043490	OK (syntenic tag matches) [outgroup]
+GAME11	aethiopicum	Solaet3_07g025790	chr7	tag=(none); expect=NA	family has no single tomato tag (GAME11)
+GAME11	anguivi	Solang8_07g023890	chr7	tag=(none); expect=NA	family has no single tomato tag (GAME11)
+GAME11	macrocarpon	Solmac3_07g016110	chr7	tag=(none); expect=NA	family has no single tomato tag (GAME11)
+GAME11	torvum	Soltor1_07g014620	chr7	tag=(none); expect=NA	family has no single tomato tag (GAME11) [outgroup]
+GAME17	-	ALIGNMENT MISSING	-	-	-
+GAME18	aethiopicum	Solaet3_12g007260	chr12	tag=Solyc02g065670; expect=Solyc02g065670	OK (syntenic tag matches)
+GAME18	anguivi	Solang8_12g006750	chr12	tag=Solyc02g065670; expect=Solyc02g065670	OK (syntenic tag matches)
+GAME18	macrocarpon	Solmac3_12g006910	chr12	tag=Solyc02g065670; expect=Solyc02g065670	OK (syntenic tag matches)
+GAME2	aethiopicum	Solaet3_07g025770	chr7	tag=Solyc07g043410; expect=Solyc07g043410	OK (syntenic tag matches)
+GAME2	anguivi	Solang8_07g023880	chr7	tag=Solyc07g043410; expect=Solyc07g043410	OK (syntenic tag matches)
+GAME2	macrocarpon	Solmac3_07g016090	chr7	tag=Solyc07g043410; expect=Solyc07g043410	OK (syntenic tag matches)
+GAME2	torvum	Soltor1_07g014590	chr7	tag=(none); expect=Solyc07g043410	no tag — check by synteny/tree [outgroup]
+GAME2	torvum	Soltor1_10g021360	chr10	tag=Solyc07g043410; expect=Solyc07g043410	OK (syntenic tag matches) [outgroup]
+GAME4	aethiopicum	Solaet3_06g020090	chr6	tag=(none); expect=Solyc12g006460	no tag — check by synteny/tree
+GAME4	aethiopicum	Solaet3_08g005700	chr8	tag=Solyc12g006460; expect=Solyc12g006460	OK (syntenic tag matches)
+GAME4	aethiopicum	Solaet3_08g021040	chr8	tag=Solyc10g007860; expect=Solyc12g006460	*** MISMATCH: tag Solyc10g007860 != expected Solyc12g006460 [FLAG]
+GAME4	aethiopicum	Solaet3_08g021050	chr8	tag=Solyc10g007860; expect=Solyc12g006460	*** MISMATCH: tag Solyc10g007860 != expected Solyc12g006460 [FLAG]
+GAME4	aethiopicum	Solaet3_10g021600	chr10	tag=Solyc12g006460; expect=Solyc12g006460	OK (syntenic tag matches)
+GAME4	anguivi	Solang8_06g020290	chr6	tag=(none); expect=Solyc12g006460	no tag — check by synteny/tree
+GAME4	anguivi	Solang8_08g006260	chr8	tag=Solyc12g006460; expect=Solyc12g006460	OK (syntenic tag matches)
+GAME4	anguivi	Solang8_08g022140	chr8	tag=Solyc10g007860; expect=Solyc12g006460	*** MISMATCH: tag Solyc10g007860 != expected Solyc12g006460 [FLAG]
+GAME4	anguivi	Solang8_10g021550	chr10	tag=Solyc12g006460; expect=Solyc12g006460	OK (syntenic tag matches)
+GAME4	macrocarpon	Solmac3_06g018450	chr6	tag=(none); expect=Solyc12g006460	no tag — check by synteny/tree
+GAME4	macrocarpon	Solmac3_08g005930	chr8	tag=Solyc12g006460; expect=Solyc12g006460	OK (syntenic tag matches)
+GAME4	macrocarpon	Solmac3_08g019900	chr8	tag=Solyc10g007860; expect=Solyc12g006460	*** MISMATCH: tag Solyc10g007860 != expected Solyc12g006460 [FLAG]
+GAME4	macrocarpon	Solmac3_08g019910	chr8	tag=Solyc10g007860; expect=Solyc12g006460	*** MISMATCH: tag Solyc10g007860 != expected Solyc12g006460 [FLAG]
+GAME4	macrocarpon	Solmac3_10g020950	chr10	tag=Solyc12g006460; expect=Solyc12g006460	OK (syntenic tag matches)
+GAME4	torvum	Soltor1_08g005850	chr8	tag=Solyc12g006460; expect=Solyc12g006460	OK (syntenic tag matches) [outgroup]
+GAME6	aethiopicum	Solaet3_07g025820	chr7	tag=Solyc07g043460; expect=Solyc07g043460	OK (syntenic tag matches)
+GAME6	anguivi	Solang8_07g023940	chr7	tag=Solyc07g043460; expect=Solyc07g043460	OK (syntenic tag matches)
+GAME6	macrocarpon	Solmac3_04g017210	chr4	tag=(none); expect=Solyc07g043460	no tag — check by synteny/tree
+GAME6	macrocarpon	Solmac3_07g016120	chr7	tag=Solyc07g043460; expect=Solyc07g043460	OK (syntenic tag matches)
+GAME6	torvum	Soltor1_07g014630	chr7	tag=Solyc07g043460; expect=Solyc07g043460	OK (syntenic tag matches) [outgroup]
+GAME7	aethiopicum	Solaet3_07g036450	chr7	tag= Solyc07g062520,Solyc07g062510; expect=Solyc07g062510	OK (syntenic tag matches)
+GAME7	anguivi	Solang8_07g033970	chr7	tag= Solyc07g062520,Solyc07g062510; expect=Solyc07g062510	OK (syntenic tag matches)
+GAME7	macrocarpon	Solmac3_07g026310	chr7	tag= Solyc07g062520,Solyc07g062510; expect=Solyc07g062510	OK (syntenic tag matches)
+GAME7	torvum	Soltor1_07g022970	chr7	tag=Solyc07g055350; expect=Solyc07g062510	*** MISMATCH: tag Solyc07g055350 != expected Solyc07g062510 [FLAG]
+SGT1	aethiopicum	Solaet3_06g003140	chr6	tag=Solyc06g007980; expect=Solyc06g007980	OK (syntenic tag matches)
+SGT1	aethiopicum	Solaet3_06g003160	chr6	tag=Solyc06g007980; expect=Solyc06g007980	OK (syntenic tag matches)
+SGT1	aethiopicum	Solaet3_06g003180	chr6	tag=Solyc06g007980; expect=Solyc06g007980	OK (syntenic tag matches)
+SGT1	aethiopicum	Solaet3_06g003190	chr6	tag=Solyc06g007980; expect=Solyc06g007980	OK (syntenic tag matches)
+SGT1	aethiopicum	Solaet3_06g003210	chr6	tag=Solyc06g007980; expect=Solyc06g007980	OK (syntenic tag matches)
+SGT1	anguivi	Solang8_06g003170	chr6	tag=Solyc06g007980; expect=Solyc06g007980	OK (syntenic tag matches)
+SGT1	anguivi	Solang8_06g003190	chr6	tag=Solyc06g007980; expect=Solyc06g007980	OK (syntenic tag matches)
+SGT1	anguivi	Solang8_06g003200	chr6	tag=Solyc06g007980; expect=Solyc06g007980	OK (syntenic tag matches)
+SGT1	anguivi	Solang8_06g003210	chr6	tag=Solyc06g007980; expect=Solyc06g007980	OK (syntenic tag matches)
+SGT1	anguivi	Solang8_06g003230	chr6	tag=Solyc06g007980; expect=Solyc06g007980	OK (syntenic tag matches)
+SGT1	macrocarpon	Solmac3_06g002520	chr6	tag=Solyc06g007980; expect=Solyc06g007980	OK (syntenic tag matches)
+SGT1	torvum	Soltor1_06g002360	chr6	tag=Solyc06g007980; expect=Solyc06g007980	OK (syntenic tag matches) [outgroup]
+SGT2	aethiopicum	Solaet3_09g014820	chr9	tag=Solyc09g061860; expect=Solyc09g061860	OK (syntenic tag matches)
+SGT2	anguivi	Solang8_09g015760	chr9	tag=Solyc09g061860; expect=Solyc09g061860	OK (syntenic tag matches)
+SGT2	macrocarpon	Solmac3_09g015590	chr9	tag=Solyc09g061860; expect=Solyc09g061860	OK (syntenic tag matches)
+SGT2	torvum	Soltor1_09g015120	chr9	tag=Solyc09g061860; expect=Solyc09g061860	OK (syntenic tag matches) [outgroup]
+SGT3	aethiopicum	Solaet3_11g011340	chr11	tag=Solyc04g071540; expect=Solyc04g071540	OK (syntenic tag matches)
+SGT3	anguivi	Solang8_11g011030	chr11	tag=Solyc04g071540; expect=Solyc04g071540	OK (syntenic tag matches)
+SGT3	macrocarpon	Solmac3_11g010490	chr11	tag=Solyc04g071540; expect=Solyc04g071540	OK (syntenic tag matches)
+SGT3	torvum	Soltor1_11g011990	chr11	tag=Solyc04g071540; expect=Solyc04g071540	OK (syntenic tag matches) [outgroup]

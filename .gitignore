@@ -1,52 +1,35 @@
-# Large raw data — the four Solanum assemblies + comparators are the published
-# Benoit et al. 2025 SolGenomics set; cite by accession (Supplementary Data P1S4).
-# Root-anchored so it excludes only the top-level raw-data tree, not the small
-# curated data/ folders inside submission packages.
+# Raw data and downloads
 /data/
 busco_downloads/
 logs/
+scratch/
 
-# Heavy regenerable intermediates (too large for version control)
+# Large intermediates that can be regenerated
 results/busco/
 results/cluster_pull/
 results/nlr_selection/
 results/game_cophylo/
 results/game_selection/
 results/rnaseq_gilo/salmon_index/
-results/game4_identity/*.sorted.bam
-results/game4_identity/*.sorted.bam.bai
-results/game4_identity/checks/
+*.bam
+*.bai
+*.dmnd
 *.err
 
-# Internal planning / strategy / journal-target docs — Benjamin-only, never public
-docs/paper1_journal_targets.md
-docs/paper1_plan_shared.txt
-docs/paper1_research_plan.md
-docs/paper1_research_plan.txt
-docs/paper2_plan_shared.txt
-docs/paper2_research_plan.md
-docs/paper2_research_plan.txt
-config/reference.docx
-
-# Manuscript drafts stay out of the public code archive until submission
-docs/manuscript/
-
-# Submission packages (manuscript + SI) stay out of the public repo until the
-# paper is published.
+# Manuscript and figure files are not part of this repository
+docs/
 submission/
+figures_G3/
+*.pdf
+*.png
+*.tif
+*.tiff
+*.svg
+*.docx
 
-# OS / editor / Python cruft
+# OS, editor and Python files
 .DS_Store
 __pycache__/
 *.pyc
-*.pyo
 .ipynb_checkpoints/
-
-# Uncompressed working TIFFs — PNG + PDF kept; final LZW TIFFs live under docs/manuscript/plos_figures/
-*.tiff
-*.tif
-
-# Raw ΔΔG predictor logs (superseded ThermoMPNN/ProteinMPNN analysis; see docs/analyses/14).
-# The score tables (ddg/*.tsv), AlphaFold folds (fold/) and substructure renders (struct/)
-# are retained — downstream structural scripts (72 variant map, 46-48 mechanism) still read them.
-results/source_data/leadenz/ddg/*.log
+Rplots.pdf

@@ -94,6 +94,7 @@ ax.axis("off")
 # ---------- interpretation call-outs ----------
 notes = {"SGT1": ("tandem expansion shared by\naeth + anguivi (predates domestication)", "#238B45"),
          "GAME17": ("present in aeth + anguivi,\nabsent in macrocarpon + torvum", "#B22222"),
+         "GAME7": ("absent in S. torvum\n(no full-length ortholog; CYP72 fragment array)", "#B22222"),
          "GAME18": ("absent in S. torvum", "#B22222"),
          "GAME4": ("* orthogroup count inflated by\ndispersed P450 paralogs; true ortholog 1:1:1:0 (chr10, torvum absent)",
                    "#555555")}

@@ -1,3 +1,4 @@
+# SUPERSEDED (GAME7 outgroup correction, 2026-11-07): GAME7 macrocarpon count 5 -> 4 (V393I dropped; former S. torvum outgroup Soltor1_07g022970 is a Solyc07g055350 paralog), so the polarised total is 36 (was 37). This concentration-null was dropped from the manuscript (see Table_P1_macrocarpon_substitutions.tsv header) and is NOT re-run here; values below are pre-correction. If revived, re-run with GAME7=4 / total=36. README 30.
 # Coding-burden null: macrocarpon-branch substitutions distributed multinomially with P(family) proportional to ungapped aethiopicum protein length
 # total substitutions = 37 across 9 polarised families (GAME18 excluded: no torvum outgroup) | sims=100000 | seed=20260921
 # overall: max-concentration P(any family >= 14) = 0.00064 ; chi-square goodness-of-fit P = 0.00003 (obs chisq = 39.66)

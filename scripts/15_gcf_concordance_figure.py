@@ -19,6 +19,7 @@ from Bio import Phylo
 
 ROOT = Path(__file__).resolve().parents[1]
 plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
+plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Arial"]})
 PULL = ROOT / "results" / "cluster_pull"
 FIG = ROOT / "results" / "figures"
 SRC = ROOT / "results" / "source_data"
@@ -76,62 +77,20 @@ C_CONC = "#238B45"
 C_D1 = "#969696"
 C_D2 = "#CFCFCF"
 
-fig = plt.figure(figsize=(7.4, 3.0))
-axT = fig.add_axes([0.02, 0.10, 0.42, 0.78])
-axB = fig.add_axes([0.56, 0.24, 0.40, 0.52])
+W, H = 7.0, 2.75
+fig = plt.figure(figsize=(W, H))
+axT = fig.add_axes([0.05 / W, 0.15 / H, 3.30 / W, 2.40 / H])
+axB = fig.add_axes([3.75 / W, 0.95 / H, 3.05 / W, 1.15 / H])
 
 # panel-letter styling (global rule: bold, lowercase, 11 pt)
 PANEL_KW = dict(fontsize=11, fontweight="bold", va="top", ha="left")
 
-# --- Panel A: species cladogram (tor,(mac,(aeth,ang))) ---
-# tip y positions
-y = {"aethiopicum": 3, "anguivi": 2, "macrocarpon": 1, "torvum": 0}
-x_tip = 3.0
-# node x positions (cladogram depths)
-x_ae_ang = 2.0   # (aeth,ang) node
-x_mac = 1.0      # (mac,(aeth,ang)) node
-x_root = 0.0
-lw = 1.8
-# aeth, ang tips
-for sp in ("aethiopicum", "anguivi"):
-    axT.plot([x_ae_ang, x_tip], [y[sp], y[sp]], color="grey25" if False else "#333333", lw=lw)
-    axT.scatter(x_tip, y[sp], color=OKABE[sp], s=42, zorder=5)
-    axT.text(x_tip + 0.12, y[sp], f"S. {sp}", va="center", ha="left",
-             style="italic", fontsize=8)
-# (aeth,ang) clade vertical + the INFORMATIVE branch (highlighted)
-axT.plot([x_ae_ang, x_ae_ang], [y["anguivi"], y["aethiopicum"]], color="#333333", lw=lw)
-y_ae_ang = (y["aethiopicum"] + y["anguivi"]) / 2
-axT.plot([x_mac, x_ae_ang], [y_ae_ang, y_ae_ang], color=C_CONC, lw=3.4, zorder=4,
-         solid_capstyle="round")
-# mac tip
-axT.plot([x_mac, x_tip], [y["macrocarpon"], y["macrocarpon"]], color="#333333", lw=lw)
-axT.scatter(x_tip, y["macrocarpon"], color=OKABE["macrocarpon"], s=42, zorder=5)
-axT.text(x_tip + 0.12, y["macrocarpon"], "S. macrocarpon", va="center", ha="left",
-         style="italic", fontsize=8)
-# node mac vertical
-axT.plot([x_mac, x_mac], [y["macrocarpon"], y_ae_ang], color="#333333", lw=lw)
-y_mac_node = (y["macrocarpon"] + y_ae_ang) / 2
-# torvum tip (root)
-axT.plot([x_root, x_tip], [y["torvum"], y["torvum"]], color="#333333", lw=lw)
-axT.scatter(x_tip, y["torvum"], color=OKABE["torvum"], s=42, zorder=5)
-axT.text(x_tip + 0.12, y["torvum"], "S. torvum", va="center", ha="left",
-         style="italic", fontsize=8)
-axT.plot([x_root, x_mac], [y_mac_node, y_mac_node], color="#333333", lw=lw)
-axT.plot([x_root, x_root], [y["torvum"], y_mac_node], color="#333333", lw=lw)
-
-x_branch = (x_mac + x_ae_ang) / 2
-axT.annotate(f"gCF = {gcf:.1f}%", xy=(x_branch, y_ae_ang), xytext=(0, 10),
-             textcoords="offset points", ha="center", va="bottom",
-             fontsize=9, fontweight="bold", color=C_CONC)
-axT.annotate(f"{c['concordant']:,}/{n:,} loci", xy=(x_branch, y_ae_ang),
-             xytext=(0, -20), textcoords="offset points", ha="center", va="top",
-             fontsize=6.5, color=C_CONC)
-axT.set_xlim(-0.2, 5.2)
-axT.set_ylim(-0.6, 3.6)
+# --- Panel a: ggtree 4-taxon species cladogram with the gCF on the informative branch
+# (scripts/95_maintext_figs_rebuild.R; placed at 1:1 print scale)
+import matplotlib.image as _mpimg
+axT.imshow(_mpimg.imread(str(ROOT / "results/figures/rebuild/FigS6a_gcf_tree.png")))
 axT.axis("off")
-# Panel letter only — the "Species tree" heading was a baked-in panel title, so it
-# moves to the caption; the cladogram plus its gCF annotation identify the panel.
-fig.text(0.02, 0.97, "a", **PANEL_KW)
+fig.text(0.05 / W, 2.70 / H, "a", **PANEL_KW)
 
 # --- Panel B: horizontal 100% stacked bar ---
 segs = [("concordant\n(aeth,ang)|(mac,tor)", gcf, C_CONC),
@@ -153,7 +112,7 @@ for lab, val, col in segs:
                      arrowprops=dict(arrowstyle="-", lw=0.5, color="#999999"))
     left += val
 axB.set_xlim(0, 100)
-axB.set_ylim(-0.7, 0.5)
+axB.set_ylim(-0.9, 0.5)
 axB.set_yticks([])
 axB.set_xlabel("percent of 2,000 single-copy gene trees", fontsize=7)
 axB.tick_params(axis="x", labelsize=6.5)
@@ -161,7 +120,7 @@ for s in ("left", "right", "top"):
     axB.spines[s].set_visible(False)
 # "Gene-tree concordance decomposition" was a panel title -> caption. The x-axis
 # label and the per-segment legend already say what the bar shows.
-fig.text(0.50, 0.83, "b", **PANEL_KW)
+fig.text(3.55 / W, 2.70 / H, "b", **PANEL_KW)
 
 # legend for the bar
 from matplotlib.patches import Patch
@@ -171,7 +130,8 @@ handles = [Patch(facecolor=C_CONC, label="concordant (gCF)"),
 axB.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, -0.35),
            ncol=3, fontsize=6.3, frameon=False, handlelength=1.2)
 
-for ext, kw in (("pdf", {}), ("png", {"dpi": 300}), ("tiff", {"dpi": 300})):
-    fig.savefig(FIG / f"Fig8_gcf_concordance.{ext}", **kw)
+fig.savefig(FIG / "Fig8_gcf_concordance.pdf")
+fig.savefig(FIG / "Fig8_gcf_concordance.png", dpi=600)
+fig.savefig(FIG / "Fig8_gcf_concordance.tiff", dpi=600, pil_kwargs={"compression": "tiff_lzw"})
 print(f"gCF={gcf:.1f}% gDF1={gdf1:.1f}% gDF2={gdf2:.1f}% n={n}")
 print("wrote Fig8_gcf_concordance.{pdf,png,tiff}")

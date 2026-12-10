@@ -1,0 +1,17 @@
+gene	class	turnover	total_copies_25sp
+GAME1	core	1	24
+GAME2	core	4	30
+GAME4	core	9	42
+GAME6	core	0	25
+GAME7	core	4	21
+GAME11	core	7	34
+GAME12	core	4	29
+GAME9_ERF	regulator	1	26
+GAME15	scaffold	0	25
+SGT1	sterolGT	4	33
+SGT2	sterolGT	1	24
+SGT3	sterolGT	0	25
+
+CLASS MEANS: {'core': 4.143, 'periphery': 0.5, 'sterolGT': 1.667} {'core': 7, 'periphery': 2, 'sterolGT': 3}
+PERM periphery vs core: diff=-3.643 events/gene, p=0.2500 (exact, 36 label assignments)
+PERM sterolGT vs core: diff=-2.476 events/gene, p=0.3167 (exact, 120 label assignments)

@@ -1,0 +1,30 @@
+25R loop columns (n=12); occupancy>=6 => 25R-like (has loop), <=3 => 25S-like
+
+REF SmGAME8_25R occ=12/12 ; REF SlGAME8_25S occ=1/12
+
+species	n_GAME8_copies	max_loop_occ/12	call
+Phygri1.3.fixed	2	12	25R(has loop)
+Sabutiloides	2	12	25R(has loop)
+Saethiopicum	1	12	25R(has loop)
+Samericanum	2	12	25R(has loop)
+Sanguivi	2	12	25R(has loop)
+Scandidum	4	12	25R(has loop)
+Scitrullifolium	1	12	25R(has loop)
+Scleistogamum	1	12	25R(has loop)
+Sgiganteum	1	12	25R(has loop)
+Sinsanum	2	12	25R(has loop)
+Slinnaeanum	2	12	25R(has loop)
+Smacrocarpon	1	12	25R(has loop)
+Smammosum	1	12	25R(has loop)
+SmuricatumHap1	3	12	25R(has loop)
+SmuricatumHap2	2	12	25R(has loop)
+Sprinophyllum	2	12	25R(has loop)
+Spseudolulo	3	12	25R(has loop)
+Squitoense	2	12	25R(has loop)
+Srobustum	2	12	25R(has loop)
+Sstramoniifolium	3	12	25R(has loop)
+Storvum	4	12	25R(has loop)
+Sviolaceum	2	12	25R(has loop)
+Setuberosum	2	1	25S(no loop)
+Shavanense	4	1	25S(no loop)
+SlycopersicumM82	2	1	25S(no loop)

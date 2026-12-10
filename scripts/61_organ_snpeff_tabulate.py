@@ -25,8 +25,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SC = Path(os.environ["SC"]) if "SC" in os.environ else Path(
-    "/private/tmp/claude-501/-Users-black-einstein-Desktop-Other-Projects-"
-    "AFRICAN-EGGPLANT/a334bdc4-187c-4173-820a-b8a8f92c1526/scratchpad")
+    "scratch")
 ANN_VCF = SC / "loci.qcpass.ann.vcf"
 PERSNP = ROOT / "results/source_data/organ_contrast_per_snp.tsv"
 OUT_LOCUS = ROOT / "results/tables/Table_P1_organ_snpeff_perlocus.tsv"

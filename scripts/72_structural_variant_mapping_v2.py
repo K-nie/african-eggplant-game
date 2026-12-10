@@ -33,8 +33,7 @@ from tmtools import tm_align
 
 ROOT = Path(__file__).resolve().parents[1]
 FOLD = ROOT / "results/source_data/leadenz/fold"
-SP   = Path("/private/tmp/claude-501/-Users-black-einstein-Desktop-Other-Projects-AFRICAN-EGGPLANT/"
-            "a334bdc4-187c-4173-820a-b8a8f92c1526/scratchpad/struct")
+SP   = ROOT / "results/source_data/leadenz/struct/templates"   # tracked templates (RCSB 6A15, 2C1Z), 2026-11-14
 T_P450 = SP / "6A15.pdb"   # CYP90B1 + HEM + cholesterol (CLR)
 T_UGT  = SP / "2C1Z.pdb"   # UGT71G1 + UDP-2F-Glc (U2F) + kaempferol acceptor (KMP)
 OUT  = ROOT / "results/tables/Table_P1_structural_variant_map.tsv"
@@ -75,10 +74,11 @@ add("GAME18","within_species",["R19H","E21D","I23N"])
 add("GAME4","segregating_organ",["Q209K","N337D"])
 add("GAME4","macrocarpon_branch",["C13F","A76S","T94S","Y112S","H136R","P143S","L149F",
                                    "T171M","H182Y","D196G","V198I","L220F","N337D"])  # was N336D
-add("GAME7","macrocarpon_branch",["K66R","S69Y","A136E","M187T","V393I"])
+add("GAME7","macrocarpon_branch",["K66R","S69Y","A136E","M187T"])  # V393I dropped: paralog artifact (old torvum outgroup Soltor1_07g022970 was a distant CYP72 paralog); GAME7 polarised with tomato (Solyc07g062510), 3-taxon ingroup, torvum has no GAME7 ortholog
 add("GAME1","macrocarpon_branch",["P44T","T125S","A204G","P283R","E514S","C515H"])
 add("GAME2","macrocarpon_branch",["L296V","P324S","G339D","N499D"])
-add("GAME18","macrocarpon_branch",["I110L","A188D","K423T"])
+add("GAME6","macrocarpon_branch",["G186D","M258I","N262D"])  # added: 3 mac-branch subs (aeth-ref; P450, 6A15 template) — matches Table 6 GAME6 mac=3
+add("GAME18","macrocarpon_branch",["I110L","V151I","A188D","V305I","K423T"])  # V151I, V305I added for the settled 5-variant set (doc 35/37)
 add("SGT1","macrocarpon_branch",["L154F"])
 add("SGT3","macrocarpon_branch",["M59T","M133V","V195A"])
 

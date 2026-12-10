@@ -1,0 +1,32 @@
+# GAME25 syntenic scan (flanker interval Solyc03g095960..095973; tblastn of ITAG Solyc03g095970 260aa; N-content)
+# vs published Delta5-saturation. syntenic_GAME25 present_fulllength/absent. dispersed = GAME25-tagged gene on another chr.
+# Only [V] sat_conf rows should be used for the chemistry claim (see Table_pangenome_chemistry.tsv).
+species	syntenic_GAME25	syn_chr	interval_bp	N_frac	tblastn_pid	tblastn_len/260	dispersed_paralog	published_Delta5	sat_conf	citation
+Phygri1.3.fixed	absent	chr7	14399	0.0	-	-	chr8:Phygri_08g018520	n.a. (not SGA chemistry)	[V]	Physalis makes withanolides, not SGAs (outgroup); Cardenas 2024 Mol Plant
+Sabutiloides	absent	chr3	785750	0.0	-	-	-	not reported	[NR]	-
+Saethiopicum	absent	chr5	263872	0.0	-	-	-	UNSATURATED (Delta5)	[V]	Sanchez-Mata 2010 JAFC 58:5502; Halinski 2019 GRCE 66:89
+Samericanum	absent	chr3	5341761	0.0	-	-	-	UNSATURATED (Delta5)	[G]	Morelloid SGAs; species primary citation to verify
+Sanguivi	absent	chr5	277133	0.0	-	-	-	UNSATURATED (Delta5)	[G]	genus default; species primary citation to verify
+Scandidum	absent	chr3	1134099	0.0	-	-	-	UNSATURATED (presumed)	[G]	genus default; no species citation located
+Scitrullifolium	absent	chr3	531426	0.0	-	-	-	not reported	[NR]	-
+Scleistogamum	absent	chr5	321709	0.0	-	-	-	not reported	[NR]	-
+Setuberosum	present_fulllength	chr3	52542	0.0	92.308	260	-	UNSATURATED (Delta5 solanidane)	[V]	Sonawane 2018 PNAS 115:E5419; Friedman 2006 JAFC 54:8655
+Sgiganteum	absent	chr5	291662	0.0	-	-	-	not reported	[NR]	-
+Shavanense	absent	chr3	891419	0.0	-	-	-	not reported	[NR]	-
+Sinsanum	absent	chr5	233624	0.0	-	-	-	UNSATURATED (Delta5)	[V]	Sanchez-Mata 2010 JAFC 58:5502; Itkin 2013 Science (solasodine = 22R,25R)
+Slinnaeanum	absent	chr5	73402	0.0	-	-	-	UNSATURATED (Delta5)	[G]	genus default; species primary citation to verify
+SlycopersicumM82	present_fulllength	chr3	103545	0.0	100.000	255	-	SATURATED	[V]	Itkin 2013 Science 341:175; Sonawane 2018 PNAS 115:E5419
+Smacrocarpon	absent	chr5	291550	0.0	-	-	-	UNSATURATED (Delta5)	[V]	Halinski 2019 GRCE 66:89
+Smammosum	absent	chr3	901930	0.0	-	-	-	UNSATURATED (Delta5)	[G]	genus default; species primary citation to verify
+SmuricatumHap1	absent	chr3	35852	0.0	-	-	chr1:Solmur2hap1_01g022030	UNSATURATED (Delta5)	[V]	Plants 2022 11(3):269 (MDPI)
+SmuricatumHap2	absent	chr3	35852	0.0	-	-	chr1:Solmur2hap2_01g021010	UNSATURATED (Delta5)	[V]	Plants 2022 11(3):269 (MDPI)
+Sprinophyllum	absent	chr5	192976	0.0	-	-	-	not reported	[NR]	-
+Spseudolulo	absent	chr3	1166007	0.0	-	-	-	UNSATURATED (presumed)	[G]	genus default; no species citation located
+Squitoense	absent	chr3	1171130	0.0	-	-	-	UNSATURATED (Delta5)	[V]	Plants 2022 11(3):269 (MDPI; profiled, aglycone not C-25-assigned)
+Srobustum	absent	chr3	1301158	0.0	-	-	-	not reported	[NR]	-
+Sstramoniifolium	absent	chr3	1273423	0.0	-	-	chr12:Solstr1_12g015260	UNSATURATED (Delta5)	[G]	genus default; species primary citation to verify
+Storvum	absent	chr3	864055	0.0	-	-	-	UNSATURATED (Delta5) SGAs	[V]	Smith 2008 (S. torvum susumber glycoalkaloids; solasonine/solamargine)
+Sviolaceum	absent	chr5	263098	0.0	-	-	-	UNSATURATED (presumed)	[G]	genus default; no species citation located
+# present(full-length,syntenic) = 2 (tomato, potato). GAME25 ortholog also present TRANSLOCATED (chr1, tree-verified) in S. muricatum.
+# CONCORDANCE (used = [V]-both species): GAME25 present=tomato (saturated tomatine, 25S); GAME25 absent=Delta5 solasodine (25R)
+#   across melongena/aethiopicum/macrocarpon/torvum. EXCEPTION potato: full-length GAME25 present yet Delta5 solanidine (Sonawane 2018).

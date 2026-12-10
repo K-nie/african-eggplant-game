@@ -88,7 +88,7 @@ def recompute_selection(perfam):
         return len(ps), hmp, Z, cp
     sets = {"GAME_only": sorted(GAME & set(perfam)),
             "sterol_GT": sorted(STEROL & set(perfam)),
-            "all_10_old": sorted(perfam)}
+            "all_10": sorted(perfam)}
     out = {}
     for lab, fams in sets.items():
         for key, name in (("busted_p","BUSTED"), ("relax_p","RELAX")):
@@ -179,7 +179,7 @@ def main():
         ON.append((metric, str(old), str(new)))
     # selection combined
     for name in ("BUSTED","RELAX"):
-        ko,hmo,Zo,cpo,_ = sel[("all_10_old",name)]
+        ko,hmo,Zo,cpo,_ = sel[("all_10",name)]
         kg,hmg,Zg,cpg,_ = sel[("GAME_only",name)]
         ks,hms,Zs,cps,_ = sel[("sterol_GT",name)]
         add(f"{name} harmonic-mean p (combined)", f"{hmo:.4f} (all {ko})", f"{hmg:.4f} (GAME {kg}); sterol {hms:.4f}")

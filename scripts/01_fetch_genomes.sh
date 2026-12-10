@@ -5,7 +5,7 @@
 # for the SolGenomics pangenome bundles.
 set -euo pipefail
 
-ROOT="<repo>"
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 GEN="$ROOT/data/genomes"
 LOG="$ROOT/logs"
 mkdir -p "$GEN" "$LOG"

@@ -1,0 +1,81 @@
+{
+  "query_id" : "848297ed-13c8-4a96-8ecf-4b3acca2e74c",
+  "result_type" : "entry",
+  "total_count" : 170,
+  "result_set" : [ {
+    "identifier" : "6J94",
+    "score" : 0.8043822701850691
+  }, {
+    "identifier" : "6L8I",
+    "score" : 0.8033497547562132
+  }, {
+    "identifier" : "6L8H",
+    "score" : 0.8030434089114763
+  }, {
+    "identifier" : "5YLW",
+    "score" : 0.8024308963351245
+  }, {
+    "identifier" : "6J95",
+    "score" : 0.8013969771130404
+  }, {
+    "identifier" : "7X2Q",
+    "score" : 0.8009750961781078
+  }, {
+    "identifier" : "6VBY",
+    "score" : 0.8000030610447794
+  }, {
+    "identifier" : "6A18",
+    "score" : 0.7977782008820752
+  }, {
+    "identifier" : "6A15",
+    "score" : 0.7974334025550435
+  }, {
+    "identifier" : "5YM3",
+    "score" : 0.7969277837343182
+  }, {
+    "identifier" : "6L8J",
+    "score" : 0.7965949421908515
+  }, {
+    "identifier" : "7CB9",
+    "score" : 0.7962864953833723
+  }, {
+    "identifier" : "6A16",
+    "score" : 0.7960935694278821
+  }, {
+    "identifier" : "6A17",
+    "score" : 0.7958875856909869
+  }, {
+    "identifier" : "8E83",
+    "score" : 0.7958296886317912
+  }, {
+    "identifier" : "3DAN",
+    "score" : 0.7957308861029723
+  }, {
+    "identifier" : "3DSK",
+    "score" : 0.7949731422469234
+  }, {
+    "identifier" : "3DAM",
+    "score" : 0.794198333140045
+  }, {
+    "identifier" : "3DBM",
+    "score" : 0.7929041940287139
+  }, {
+    "identifier" : "8X1W",
+    "score" : 0.7919859364665542
+  }, {
+    "identifier" : "8X3E",
+    "score" : 0.7910041370911408
+  }, {
+    "identifier" : "2RCL",
+    "score" : 0.7877507689690053
+  }, {
+    "identifier" : "2RCM",
+    "score" : 0.7874358820924791
+  }, {
+    "identifier" : "3DSI",
+    "score" : 0.7874358820924791
+  }, {
+    "identifier" : "3CLI",
+    "score" : 0.7867704711672163
+  } ]
+}

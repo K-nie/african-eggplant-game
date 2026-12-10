@@ -1,0 +1,13 @@
+# Coding-burden null: macrocarpon-branch substitutions distributed multinomially with P(family) proportional to ungapped aethiopicum protein length
+# total substitutions = 36 across 9 polarised families (GAME18 excluded: no torvum outgroup) | sims=100000 | seed=20260921
+# overall: max-concentration P(any family >= 14) = 0.00057 ; chi-square goodness-of-fit P = 0.00001 (obs chisq = 40.46)
+family	aeth_len	obs_subs	exp_subs	p_length_share	sim_p_ge_obs	binom_p_ge_obs
+GAME1	554	6	4.13	0.1147	0.22757	0.22621
+GAME2	502	4	3.74	0.1039	0.52378	0.52277
+GAME4	482	14	3.59	0.0998	0.00000	0.00000
+GAME6	516	3	3.85	0.1068	0.75341	0.75468
+GAME7	518	4	3.86	0.1072	0.54799	0.54862
+GAME11	341	1	2.54	0.0706	0.92919	0.92830
+SGT1	624	1	4.65	0.1292	0.99295	0.99312
+SGT2	624	0	4.65	0.1292	1.00000	1.00000
+SGT3	670	3	4.99	0.1387	0.89409	0.89285

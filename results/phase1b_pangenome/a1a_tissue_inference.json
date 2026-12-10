@@ -1,0 +1,748 @@
+[
+ {
+  "species": "Sprinophyllum",
+  "tpref": "Spri1",
+  "n_lib": 31,
+  "marker_set_sizes": {
+   "leaf_green": 178,
+   "flower": 36,
+   "fruit": 69,
+   "root": 19,
+   "stem_vasc": 30
+  },
+  "valid_organs": [
+   "leaf_green",
+   "flower",
+   "fruit",
+   "root",
+   "stem_vasc"
+  ],
+  "labels": {
+   "Spri-1_S17": "leaf_green",
+   "Spri-1_S22": "ambiguous",
+   "Spri-1_S65": "ambiguous",
+   "Spri-1_S74": "leaf_green",
+   "Spri-1_S78": "flower",
+   "Spri-1_S82": "ambiguous",
+   "Spri-1_S86": "ambiguous",
+   "Spri-1_S90": "stem_vasc",
+   "Spri-2_S18": "leaf_green",
+   "Spri-2_S23": "ambiguous",
+   "Spri-2_S66": "ambiguous",
+   "Spri-2_S75": "leaf_green",
+   "Spri-2_S79": "flower",
+   "Spri-2_S83": "ambiguous",
+   "Spri-2_S87": "ambiguous",
+   "Spri-2_S91": "ambiguous",
+   "Spri-3_S19": "leaf_green",
+   "Spri-3_S24": "ambiguous",
+   "Spri-3_S67": "ambiguous",
+   "Spri-3_S76": "leaf_green",
+   "Spri-3_S80": "flower",
+   "Spri-3_S84": "ambiguous",
+   "Spri-3_S88": "ambiguous",
+   "Spri-3_S92": "stem_vasc",
+   "Spri-4_S20": "leaf_green",
+   "Spri-4_S68": "ambiguous",
+   "Spri-4_S77": "leaf_green",
+   "Spri-4_S81": "flower",
+   "Spri-4_S85": "ambiguous",
+   "Spri-4_S89": "ambiguous",
+   "Spri-4_S93": "stem_vasc"
+  },
+  "n_ambiguous": 16,
+  "organ_counts": {
+   "leaf_green": 8,
+   "ambiguous": 16,
+   "flower": 4,
+   "stem_vasc": 3
+  },
+  "sil": 0.918,
+  "ari": 1.0,
+  "marker_specificity_p": {
+   "leaf_green": 0.0002,
+   "flower": 0.0007,
+   "stem_vasc": 0.0022
+  },
+  "status": "ok"
+ },
+ {
+  "species": "Saethiopicum",
+  "tpref": "Saet3",
+  "n_lib": 21,
+  "marker_set_sizes": {
+   "leaf_green": 186,
+   "flower": 36,
+   "fruit": 61,
+   "root": 23,
+   "stem_vasc": 34
+  },
+  "valid_organs": [
+   "leaf_green",
+   "flower",
+   "fruit",
+   "root",
+   "stem_vasc"
+  ],
+  "labels": {
+   "Saet-1_S1": "leaf_green",
+   "Saet-1_S3": "ambiguous",
+   "Saet-1_S53": "ambiguous",
+   "Saet-1_S56": "leaf_green",
+   "Saet-2_S2": "leaf_green",
+   "Saet-2_S4": "ambiguous",
+   "Saet-2_S54": "ambiguous",
+   "Saet-2_S57": "leaf_green",
+   "Saet-3_S3": "leaf_green",
+   "Saet-3_S55": "ambiguous",
+   "Saet-3_S58": "leaf_green",
+   "Saet-3_S5": "ambiguous",
+   "Saet-4_S4": "leaf_green",
+   "Saet-4_S56": "ambiguous",
+   "Saet-4_S6": "ambiguous",
+   "Saet3-1_S1": "ambiguous",
+   "Saet3-2_S2": "ambiguous",
+   "Saet3-3_S3": "ambiguous",
+   "Saet3-4_S4": "ambiguous",
+   "Saet3-5_S5": "ambiguous",
+   "Saet3-6_S6": "ambiguous"
+  },
+  "n_ambiguous": 14,
+  "organ_counts": {
+   "leaf_green": 7,
+   "ambiguous": 14
+  },
+  "sil": null,
+  "ari": null,
+  "marker_specificity_p": {},
+  "status": "ok"
+ },
+ {
+  "species": "Scitrullifolium",
+  "tpref": "Scit1",
+  "n_lib": 17,
+  "marker_set_sizes": {
+   "leaf_green": 180,
+   "flower": 38,
+   "fruit": 57,
+   "root": 17,
+   "stem_vasc": 28
+  },
+  "valid_organs": [
+   "leaf_green",
+   "flower",
+   "fruit",
+   "root",
+   "stem_vasc"
+  ],
+  "labels": {
+   "Scit-1_S37": "leaf_green",
+   "Scit-1_S41": "ambiguous",
+   "Scit-1_S85": "ambiguous",
+   "Scit-2_S38": "leaf_green",
+   "Scit-2_S42": "flower",
+   "Scit-2_S86": "ambiguous",
+   "Scit-3_S39": "leaf_green",
+   "Scit-3_S43": "ambiguous",
+   "Scit-3_S87": "stem_vasc",
+   "Scit-4_S40": "leaf_green",
+   "Scit-4_S44": "flower",
+   "Scit-4_S88": "stem_vasc",
+   "Scit1_1_S1": "root",
+   "Scit1_2_S2": "root",
+   "Scit1_3_S3": "root",
+   "Scit1-1_S4": "flower",
+   "Scit1-3_S26": "ambiguous"
+  },
+  "n_ambiguous": 5,
+  "organ_counts": {
+   "leaf_green": 4,
+   "ambiguous": 5,
+   "flower": 3,
+   "stem_vasc": 2,
+   "root": 3
+  },
+  "sil": 0.7,
+  "ari": 0.767,
+  "marker_specificity_p": {
+   "leaf_green": 0.002,
+   "flower": 0.0045,
+   "root": 0.0045,
+   "stem_vasc": 0.0152
+  },
+  "status": "ok"
+ },
+ {
+  "species": "Squitoense",
+  "tpref": "Squi2",
+  "n_lib": 17,
+  "marker_set_sizes": {
+   "leaf_green": 180,
+   "flower": 31,
+   "fruit": 52,
+   "root": 19,
+   "stem_vasc": 27
+  },
+  "valid_organs": [
+   "leaf_green",
+   "flower",
+   "fruit",
+   "root",
+   "stem_vasc"
+  ],
+  "labels": {
+   "Squi-1_S21": "leaf_green",
+   "Squi-1_S25": "flower",
+   "Squi-1_S65": "ambiguous",
+   "Squi-1_S69": "ambiguous",
+   "Squi-2_S22": "leaf_green",
+   "Squi-2_S26": "flower",
+   "Squi-2_S66": "leaf_green",
+   "Squi-2_S70": "ambiguous",
+   "Squi-3_S23": "leaf_green",
+   "Squi-3_S27": "flower",
+   "Squi-3_S67": "leaf_green",
+   "Squi-3_S71": "ambiguous",
+   "Squi-4_S24": "leaf_green",
+   "Squi-4_S28": "flower",
+   "Squi-4_S72": "ambiguous",
+   "Squi2-2_S7": "root",
+   "Squi2-3_S24": "ambiguous"
+  },
+  "n_ambiguous": 6,
+  "organ_counts": {
+   "leaf_green": 6,
+   "flower": 4,
+   "ambiguous": 6,
+   "root": 1
+  },
+  "sil": 0.783,
+  "ari": 0.851,
+  "marker_specificity_p": {
+   "leaf_green": 0.0022,
+   "flower": 0.003
+  },
+  "status": "ok"
+ },
+ {
+  "species": "Scandidum",
+  "tpref": "Scan1",
+  "n_lib": 16,
+  "marker_set_sizes": {
+   "leaf_green": 165,
+   "flower": 29,
+   "fruit": 54,
+   "root": 24,
+   "stem_vasc": 27
+  },
+  "valid_organs": [
+   "leaf_green",
+   "flower",
+   "fruit",
+   "root",
+   "stem_vasc"
+  ],
+  "labels": {
+   "Scan-1_S25": "leaf_green",
+   "Scan-1_S29": "flower",
+   "Scan-1_S68": "leaf_green",
+   "Scan-1_S73": "ambiguous",
+   "Scan-2_S26": "leaf_green",
+   "Scan-2_S30": "flower",
+   "Scan-2_S69": "leaf_green",
+   "Scan-2_S74": "root",
+   "Scan-3_S27": "leaf_green",
+   "Scan-3_S31": "ambiguous",
+   "Scan-3_S70": "leaf_green",
+   "Scan-3_S75": "stem_vasc",
+   "Scan-4_S28": "leaf_green",
+   "Scan-4_S32": "ambiguous",
+   "Scan-4_S76": "ambiguous",
+   "Scan1-1_S2": "ambiguous"
+  },
+  "n_ambiguous": 5,
+  "organ_counts": {
+   "leaf_green": 7,
+   "flower": 2,
+   "ambiguous": 5,
+   "root": 1,
+   "stem_vasc": 1
+  },
+  "sil": 0.71,
+  "ari": 0.962,
+  "marker_specificity_p": {
+   "leaf_green": 0.003,
+   "flower": 0.0182
+  },
+  "status": "ok"
+ },
+ {
+  "species": "Samericanum",
+  "tpref": "Same3",
+  "n_lib": 15,
+  "marker_set_sizes": {
+   "leaf_green": 127,
+   "flower": 42,
+   "fruit": 58,
+   "root": 21,
+   "stem_vasc": 32
+  },
+  "valid_organs": [
+   "leaf_green",
+   "flower",
+   "fruit",
+   "root",
+   "stem_vasc"
+  ],
+  "labels": {
+   "AvrRps4_S196_L003": "ambiguous",
+   "EV_S195_L003": "ambiguous",
+   "MgCl2_S194_L003": "ambiguous",
+   "Same-1_S57": "ambiguous",
+   "Same-1_S5": "leaf_green",
+   "Same-2_S58": "ambiguous",
+   "Same-2_S6": "leaf_green",
+   "Same-3_S59": "ambiguous",
+   "Same-3_S7": "leaf_green",
+   "Same-4_S60": "ambiguous",
+   "Same-4_S8": "leaf_green",
+   "Same3-1_S13": "flower",
+   "Same3-2_S14": "ambiguous",
+   "Same3-3_S18": "flower",
+   "SP2273_RNA_pool": "ambiguous"
+  },
+  "n_ambiguous": 9,
+  "organ_counts": {
+   "ambiguous": 9,
+   "leaf_green": 4,
+   "flower": 2
+  },
+  "sil": 0.938,
+  "ari": 0.0,
+  "marker_specificity_p": {
+   "leaf_green": 0.0667,
+   "flower": 0.0667
+  },
+  "status": "ok"
+ },
+ {
+  "species": "Smacrocarpon",
+  "tpref": "Smac3",
+  "n_lib": 15,
+  "marker_set_sizes": {
+   "leaf_green": 193,
+   "flower": 32,
+   "fruit": 60,
+   "root": 22,
+   "stem_vasc": 39
+  },
+  "valid_organs": [
+   "leaf_green",
+   "flower",
+   "fruit",
+   "root",
+   "stem_vasc"
+  ],
+  "labels": {
+   "Smac-1_S13": "leaf_green",
+   "Smac-1_S19": "ambiguous",
+   "Smac-1_S61": "ambiguous",
+   "Smac-1_S62": "ambiguous",
+   "Smac-2_S14": "leaf_green",
+   "Smac-2_S20": "ambiguous",
+   "Smac-2_S62": "ambiguous",
+   "Smac-2_S63": "ambiguous",
+   "Smac-3_S15": "leaf_green",
+   "Smac-3_S21": "ambiguous",
+   "Smac-3_S63": "ambiguous",
+   "Smac-3_S64": "ambiguous",
+   "Smac-4_S16": "leaf_green",
+   "Smac-4_S64": "ambiguous",
+   "Smac3-2_S15": "root"
+  },
+  "n_ambiguous": 10,
+  "organ_counts": {
+   "leaf_green": 4,
+   "ambiguous": 10,
+   "root": 1
+  },
+  "sil": 0.752,
+  "ari": 1.0,
+  "marker_specificity_p": {},
+  "status": "ok"
+ },
+ {
+  "species": "Smammosum",
+  "tpref": "Smam1",
+  "n_lib": 14,
+  "marker_set_sizes": {
+   "leaf_green": 168,
+   "flower": 33,
+   "fruit": 47,
+   "root": 23,
+   "stem_vasc": 32
+  },
+  "valid_organs": [
+   "leaf_green",
+   "flower",
+   "fruit",
+   "root",
+   "stem_vasc"
+  ],
+  "labels": {
+   "Smam-1_S29": "leaf_green",
+   "Smam-1_S33": "ambiguous",
+   "Smam-1_S77": "ambiguous",
+   "Smam-2_S30": "leaf_green",
+   "Smam-2_S34": "flower",
+   "Smam-2_S78": "ambiguous",
+   "Smam-3_S31": "leaf_green",
+   "Smam-3_S35": "ambiguous",
+   "Smam-3_S79": "ambiguous",
+   "Smam-4_S32": "leaf_green",
+   "Smam-4_S36": "ambiguous",
+   "Smam-4_S80": "stem_vasc",
+   "Smam1-1_S38": "ambiguous",
+   "Smam1-3_S39": "ambiguous"
+  },
+  "n_ambiguous": 8,
+  "organ_counts": {
+   "leaf_green": 4,
+   "ambiguous": 8,
+   "flower": 1,
+   "stem_vasc": 1
+  },
+  "sil": 0.596,
+  "ari": 1.0,
+  "marker_specificity_p": {
+   "leaf_green": 0.0667
+  },
+  "status": "ok"
+ },
+ {
+  "species": "Sanguivi",
+  "tpref": "Sang8",
+  "n_lib": 13,
+  "marker_set_sizes": {
+   "leaf_green": 180,
+   "flower": 36,
+   "fruit": 53,
+   "root": 28,
+   "stem_vasc": 39
+  },
+  "valid_organs": [
+   "leaf_green",
+   "flower",
+   "fruit",
+   "root",
+   "stem_vasc"
+  ],
+  "labels": {
+   "Sang-1_S49": "ambiguous",
+   "Sang-1_S52": "ambiguous",
+   "Sang-1_S71": "leaf_green",
+   "Sang-1_S95": "stem_vasc",
+   "Sang-2_S50": "ambiguous",
+   "Sang-2_S53": "ambiguous",
+   "Sang-2_S72": "leaf_green",
+   "Sang-2_S96": "stem_vasc",
+   "Sang-3_S51": "ambiguous",
+   "Sang-3_S54": "ambiguous",
+   "Sang-3_S73": "leaf_green",
+   "Sang-4_S52": "ambiguous",
+   "Sang-4_S55": "ambiguous"
+  },
+  "n_ambiguous": 8,
+  "organ_counts": {
+   "ambiguous": 8,
+   "leaf_green": 3,
+   "stem_vasc": 2
+  },
+  "sil": 0.894,
+  "ari": 0.0,
+  "marker_specificity_p": {
+   "leaf_green": 0.1,
+   "stem_vasc": 0.1
+  },
+  "status": "ok"
+ },
+ {
+  "species": "Sinsanum",
+  "tpref": "Sins1",
+  "n_lib": 13,
+  "marker_set_sizes": {
+   "leaf_green": 199,
+   "flower": 41,
+   "fruit": 61,
+   "root": 16,
+   "stem_vasc": 32
+  },
+  "valid_organs": [
+   "leaf_green",
+   "flower",
+   "fruit",
+   "root",
+   "stem_vasc"
+  ],
+  "labels": {
+   "Sins-1_S45": "leaf_green",
+   "Sins-1_S49": "ambiguous",
+   "Sins-1_S92": "stem_vasc",
+   "Sins-2_S46": "leaf_green",
+   "Sins-2_S50": "ambiguous",
+   "Sins-2_S93": "stem_vasc",
+   "Sins-3_S47": "leaf_green",
+   "Sins-3_S51": "ambiguous",
+   "Sins-3_S94": "stem_vasc",
+   "Sins-4_S48": "leaf_green",
+   "Sins1_1_S4": "root",
+   "Sins1_2_S5": "root",
+   "Sins1_3_S6": "root"
+  },
+  "n_ambiguous": 3,
+  "organ_counts": {
+   "leaf_green": 4,
+   "ambiguous": 3,
+   "stem_vasc": 3,
+   "root": 3
+  },
+  "sil": 0.937,
+  "ari": 1.0,
+  "marker_specificity_p": {
+   "leaf_green": 0.0048,
+   "root": 0.0083,
+   "stem_vasc": 0.0083
+  },
+  "status": "ok"
+ },
+ {
+  "species": "Storvum",
+  "tpref": "Stor1",
+  "n_lib": 13,
+  "marker_set_sizes": {
+   "leaf_green": 172,
+   "flower": 34,
+   "fruit": 59,
+   "root": 17,
+   "stem_vasc": 32
+  },
+  "valid_organs": [
+   "leaf_green",
+   "flower",
+   "fruit",
+   "root",
+   "stem_vasc"
+  ],
+  "labels": {
+   "Stor-1_S33": "leaf_green",
+   "Stor-1_S37": "ambiguous",
+   "Stor-1_S81": "ambiguous",
+   "Stor-2_S34": "leaf_green",
+   "Stor-2_S38": "fruit",
+   "Stor-2_S82": "ambiguous",
+   "Stor-3_S35": "leaf_green",
+   "Stor-3_S39": "ambiguous",
+   "Stor-4_S36": "leaf_green",
+   "Stor-4_S40": "ambiguous",
+   "Stor-4_S84": "ambiguous",
+   "Stor1-1_S37": "ambiguous",
+   "Stor1-3_S36": "ambiguous"
+  },
+  "n_ambiguous": 8,
+  "organ_counts": {
+   "leaf_green": 4,
+   "ambiguous": 8,
+   "fruit": 1
+  },
+  "sil": 0.741,
+  "ari": 1.0,
+  "marker_specificity_p": {},
+  "status": "ok"
+ },
+ {
+  "species": "Scleistogamum",
+  "tpref": "Scle2",
+  "n_lib": 12,
+  "marker_set_sizes": {
+   "leaf_green": 210,
+   "flower": 34,
+   "fruit": 60,
+   "root": 17,
+   "stem_vasc": 33
+  },
+  "valid_organs": [
+   "leaf_green",
+   "flower",
+   "fruit",
+   "root",
+   "stem_vasc"
+  ],
+  "labels": {
+   "Scle-1_S11": "ambiguous",
+   "Scle-1_S59": "ambiguous",
+   "Scle-1_S9": "ambiguous",
+   "Scle-2_S10": "ambiguous",
+   "Scle-2_S12": "ambiguous",
+   "Scle-2_S60": "ambiguous",
+   "Scle-3_S11": "ambiguous",
+   "Scle-3_S13": "ambiguous",
+   "Scle-3_S61": "ambiguous",
+   "Scle-4_S12": "ambiguous",
+   "Scle-4_S14": "root",
+   "Scle2-3_S20": "ambiguous"
+  },
+  "n_ambiguous": 11,
+  "organ_counts": {
+   "ambiguous": 11,
+   "root": 1
+  },
+  "sil": null,
+  "ari": null,
+  "marker_specificity_p": {},
+  "status": "ok"
+ },
+ {
+  "species": "Sstramoniifolium",
+  "tpref": "Sstr1",
+  "n_lib": 12,
+  "marker_set_sizes": {
+   "leaf_green": 165,
+   "flower": 36,
+   "fruit": 52,
+   "root": 27,
+   "stem_vasc": 30
+  },
+  "valid_organs": [
+   "leaf_green",
+   "flower",
+   "fruit",
+   "root",
+   "stem_vasc"
+  ],
+  "labels": {
+   "Sstr-1_S41": "leaf_green",
+   "Sstr-1_S45": "ambiguous",
+   "Sstr-1_S89": "ambiguous",
+   "Sstr-2_S42": "leaf_green",
+   "Sstr-2_S46": "ambiguous",
+   "Sstr-2_S90": "ambiguous",
+   "Sstr-3_S43": "leaf_green",
+   "Sstr-3_S47": "ambiguous",
+   "Sstr-3_S91": "ambiguous",
+   "Sstr-4_S44": "leaf_green",
+   "Sstr-4_S48": "flower",
+   "Sstr1-1_S40": "ambiguous"
+  },
+  "n_ambiguous": 7,
+  "organ_counts": {
+   "leaf_green": 4,
+   "ambiguous": 7,
+   "flower": 1
+  },
+  "sil": 0.731,
+  "ari": 1.0,
+  "marker_specificity_p": {},
+  "status": "ok"
+ },
+ {
+  "species": "Setuberosum",
+  "tpref": "Setu1",
+  "n_lib": 7,
+  "marker_set_sizes": {
+   "leaf_green": 108,
+   "flower": 31,
+   "fruit": 52,
+   "root": 14,
+   "stem_vasc": 33
+  },
+  "valid_organs": [
+   "leaf_green",
+   "flower",
+   "fruit",
+   "root",
+   "stem_vasc"
+  ],
+  "labels": {
+   "Setu-1_S15": "ambiguous",
+   "Setu-2_S16": "ambiguous",
+   "Setu-3_S17": "ambiguous",
+   "Setu-4_S18": "ambiguous",
+   "Setu1_1_S7": "fruit",
+   "Setu1_2_S8": "ambiguous",
+   "Setu1_3_S9": "leaf_green"
+  },
+  "n_ambiguous": 5,
+  "organ_counts": {
+   "ambiguous": 5,
+   "fruit": 1,
+   "leaf_green": 1
+  },
+  "sil": null,
+  "ari": null,
+  "marker_specificity_p": {},
+  "status": "ok"
+ },
+ {
+  "species": "Sgiganteum",
+  "tpref": "Sgig1",
+  "n_lib": 3,
+  "status": "too_few_libs",
+  "labels": null
+ },
+ {
+  "species": "Shavanense",
+  "tpref": "Shav1",
+  "n_lib": 3,
+  "status": "too_few_libs",
+  "labels": null
+ },
+ {
+  "species": "Spseudolulo",
+  "tpref": "Spse1",
+  "n_lib": 3,
+  "status": "too_few_libs",
+  "labels": null
+ },
+ {
+  "species": "Srobustum",
+  "tpref": "Srob1",
+  "n_lib": 3,
+  "status": "too_few_libs",
+  "labels": null
+ },
+ {
+  "species": "Sviolaceum",
+  "tpref": "Svio1",
+  "n_lib": 3,
+  "status": "too_few_libs",
+  "labels": null
+ },
+ {
+  "species": "Sabutiloides",
+  "tpref": "Sabu2",
+  "n_lib": 2,
+  "status": "too_few_libs",
+  "labels": null
+ },
+ {
+  "species": "SmuricatumHap1",
+  "tpref": "Smur2hap1",
+  "n_lib": 2,
+  "status": "too_few_libs",
+  "labels": null
+ },
+ {
+  "species": "SmuricatumHap2",
+  "tpref": "Smur2hap2",
+  "n_lib": 2,
+  "status": "too_few_libs",
+  "labels": null
+ },
+ {
+  "species": "Slinnaeanum",
+  "tpref": "Slin1",
+  "n_lib": 1,
+  "status": "too_few_libs",
+  "labels": null
+ }
+]

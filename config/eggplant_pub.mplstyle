@@ -9,7 +9,7 @@ pdf.fonttype          : 42
 ps.fonttype           : 42
 svg.fonttype          : none
 
-# Paper 1 override (per Benjamin, 2026-10-12): Times New Roman 10 pt throughout.
+# Paper 1 override: Times New Roman 10 pt throughout.
 # This supersedes the standing Nature sans-serif default for THIS paper only -- the
 # figure-labelling rule lets a per-document font choice win. DejaVu Serif is the
 # last-resort fallback so a missing TNR never silently drops to a sans face.

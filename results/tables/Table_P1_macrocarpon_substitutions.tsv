@@ -5,10 +5,10 @@
 family	enzyme_class	gene_note	outgroup	aeth_branch_sub	mac_branch_sub	note
 GAME4	GAME	Solaet3_10g021600 (chr10)	tomato+potato	0	13	re-anchored; was chr8/torvum aeth0 mac14
 GAME1	GAME		S. torvum	0	6	
-GAME7	GAME		S. torvum	0	5	
+GAME7	GAME		tomato (Solyc07g062510)	0	4	outgroup corrected: former S. torvum Soltor1_07g022970 is a Solyc07g055350 paralog; V393I dropped (README 30)
 GAME2	GAME		S. torvum	0	4	
 GAME6	GAME		S. torvum	0	3	
-GAME18	GAME		none(3-taxon)	3	3	
+GAME18	GAME	Solaet3_12g007260 (chr12); torvum lost GAME18	tomato (UniProt A0A3Q7EZV4 = Solyc02g065670)	0	5	re-polarised vs full-length tomato ortholog (384 cols): 110 I>L,151 V>I,188 A>D,305 V>I,423 K>T; was 3-taxon unpolarised aeth3 mac3; aeth 3->0; first ~30 res unpolarised, ITAG4.0 model N-terminally truncated (doc 35)
 SGT3	sterol_GT(UGT80)		S. torvum	0	3	
 GAME11	GAME		S. torvum	0	1	
 SGT1	sterol_GT(UGT80)		S. torvum	0	1	

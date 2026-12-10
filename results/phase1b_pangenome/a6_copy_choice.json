@@ -1,0 +1,339 @@
+{
+  "n_pairs": 471,
+  "fst": {
+    "flip": 17,
+    "n": 460,
+    "flip_rate": 0.037,
+    "CI": [
+      0.0232,
+      0.0584
+    ],
+    "baseline_analytic": 0.095,
+    "baseline_empirical": 0.0939,
+    "median_abs_dFST": 0.0269
+  },
+  "omega": {
+    "vs_tomato": {
+      "n": 252,
+      "two_fold": 25,
+      "exactly_one_gt1": 3,
+      "flip_rate": 0.0119,
+      "CI": [
+        0.0041,
+        0.0344
+      ]
+    },
+    "vs_anguivi": {
+      "n": 19,
+      "two_fold": 6,
+      "exactly_one_gt1": 3
+    }
+  },
+  "expression": {
+    "flip": 130,
+    "n": 471,
+    "flip_rate": 0.276,
+    "CI": [
+      0.2376,
+      0.3181
+    ],
+    "both_expr_median_tpm_fold": 3.02
+  },
+  "recent_structure": {
+    "n": 196,
+    "syn_departs_tomato": 18,
+    "best_departs_tomato": 3,
+    "both": 4
+  },
+  "control_GAME4": {
+    "best": "Solaet3_08g005700",
+    "syn": "Solaet3_10g021600",
+    "fst_best": 0.359,
+    "fst_syn": 0.1365,
+    "fst_flip": true,
+    "om_best": 0.3545318608094048,
+    "om_syn": 0.35220199418764253,
+    "silent_best": true,
+    "silent_syn": false
+  },
+  "named_examples": [
+    [
+      "Solyc01g005230",
+      "S-adenosyl-L-methionine-dependent methyltransferases superfa",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc01g010490",
+      "Cytochrome P450 (AHRD V3.3 *** A0A2U1NH79_ARTAN)",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc07g052120",
+      "Sesquiterpene synthase (AHRD V3.3 *** A0A2G3AYX6_CAPCH)",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc07g052150",
+      "Sesquiterpene synthase (AHRD V3.3 *** A0A2G3AYX6_CAPCH)",
+      "no",
+      "no",
+      "silent_flip"
+    ],
+    [
+      "Solyc01g094100",
+      "Cytochrome P450 (AHRD V3.3 *** A0A200PMP8_9MAGN)",
+      "no",
+      "no",
+      "silent_flip"
+    ],
+    [
+      "Solyc01g101180",
+      "Terpene synthase (AHRD V3.3 *** G5CV44_SOLLC)",
+      "FSToutlier_flip",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc01g107810",
+      "Glycosyltransferase (AHRD V3.3 *** P93364_TOBAC)",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc01g107900",
+      "O-acyltransferase WSD1-like protein (AHRD V3.3 *** A0A2K3ND4",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc02g067690",
+      "Glycosyltransferase (AHRD V3.3 *** A0A2U1M9M1_ARTAN)",
+      "no",
+      "no",
+      "silent_flip"
+    ],
+    [
+      "Solyc10g018150",
+      "Cytochrome P450 (AHRD V3.3 *** A0A200Q2X8_9MAGN)",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc04g008860",
+      "Protein arginine N-methyltransferase (AHRD V3.3 *** A0A2U1N6",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc05g006200",
+      "tRNA (guanine(37)-N1)-methyltransferase (AHRD V3.3 *** A0A2G",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc03g111950",
+      "Cytochrome P450 71A6 (AHRD V3.3 *** A0A2G2ZZF2_CAPAN)",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc07g041500",
+      "Cytochrome P450 (AHRD V3.3 *** A0A200QD39_9MAGN)",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc04g054260",
+      "Cytochrome p450 (AHRD V3.3 *** A0A2K3NDQ9_TRIPR)",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc10g080840",
+      "Cytochrome P450 (AHRD V3.3 *** A2PZD4_IPONI)",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc06g064500",
+      "Myricetin O-methyltransferase 2 (AHRD V3.3 *** F2YTN5_SOLHA)",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc10g005060",
+      "O-methyltransferase-like protein (AHRD V3.3 *** D3JZ18_PRUMU",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc06g008130",
+      "SET-domain containing protein lysine methyltransferase famil",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc06g059960",
+      "Histone-lysine N-methyltransferase ASHH2 (AHRD V3.3 *** A0A2",
+      "no",
+      "no",
+      "silent_flip"
+    ],
+    [
+      "Solyc06g060010",
+      "Terpene synthase (AHRD V3.3 *** G5CV42_SOLLC)",
+      "no",
+      "no",
+      "silent_flip"
+    ],
+    [
+      "Solyc06g072250",
+      "Methyltransferase (AHRD V3.3 *** A0A1Y1IC86_KLENI)",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc04g011920",
+      "Cytochrome P450 (AHRD V3.3 *** A0A2U1QH19_ARTAN)",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc04g011940",
+      "Cytochrome P450 (AHRD V3.3 *** A0A2U1MQD4_ARTAN)",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc04g012030",
+      "S-acyltransferase (AHRD V3.3 *** A0A2G3CDU9_CAPCH)",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc04g040180",
+      "S-adenosyl-L-methionine-dependent methyltransferases superfa",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc07g064450",
+      "Cytochrome P450 (AHRD V3.3 *** A0A200Q6V0_9MAGN)",
+      "no",
+      "no",
+      "silent_flip"
+    ],
+    [
+      "Solyc12g006460",
+      "Cytochrome P450 (AHRD V3.3 *** A0A200PPF3_9MAGN)",
+      "FSToutlier_flip",
+      "no",
+      "silent_flip"
+    ],
+    [
+      "Solyc08g079310",
+      "Cytochrome P450 (AHRD V3.3 *** A0A1U9X605_THAGA)",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc08g080390",
+      "Cytochrome P450 (AHRD V3.3 *** A0A2U1KE50_ARTAN)",
+      "FSToutlier_flip",
+      "no",
+      "silent_flip"
+    ],
+    [
+      "Solyc09g098620",
+      "Cytochrome P450 (AHRD V3.3 *** A0A2U1PRB3_ARTAN)",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc10g051020",
+      "Cytochrome P450 (AHRD V3.3 *** A0A2U1MAN7_ARTAN)",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc04g080800",
+      "Ribosomal RNA small subunit methyltransferase I (AHRD V3.3 *",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc04g071780",
+      "Cytochrome P450 (AHRD V3.3 *-* A0A200Q069_9MAGN)",
+      "no",
+      "no",
+      "silent_flip"
+    ],
+    [
+      "Solyc10g008860",
+      "Glycosyltransferase (AHRD V3.3 *** A0A2K3PNX3_TRIPR)",
+      "no",
+      "no",
+      "no"
+    ],
+    [
+      "Solyc05g052870",
+      "Glycosyltransferase (AHRD V3.3 *** A0A2U1NU39_ARTAN)",
+      "no",
+      "no",
+      "no"
+    ]
+  ],
+  "summary": {
+    "FST_outlier": {
+      "flip": 0.037,
+      "CI": [
+        0.0232,
+        0.0584
+      ],
+      "baseline": 0.0939
+    },
+    "omega_gt1": {
+      "flip": 0.0119,
+      "CI": [
+        0.0041,
+        0.0344
+      ],
+      "baseline": 0.095
+    },
+    "silent": {
+      "flip": 0.276,
+      "CI": [
+        0.2376,
+        0.3181
+      ],
+      "baseline": 0.095
+    }
+  }
+}

@@ -1,0 +1,29 @@
+# GAME8 25R/25S loop (12-aa SRNEQNPSKTGR; max occupancy/12 across GAME8-type genes) vs published C-25 chirality.
+# Only [V] chir_conf rows used. tomato 25S=tomatidine; melongena/aethiopicum/macrocarpon/torvum 25R=solasodine.
+species	n_GAME8_copies	loop_occ/12	GAME8_call	published_C25	chir_conf	citation
+Phygri1.3.fixed	2	12	25R(has loop)	n.a.	n.a.	Physalis makes withanolides, not SGAs (outgroup); Cardenas 2024 Mol Plant
+Sabutiloides	2	12	25R(has loop)	-	[NR]	-
+Saethiopicum	1	12	25R(has loop)	25R	[V]	Sanchez-Mata 2010 JAFC 58:5502; Halinski 2019 GRCE 66:89
+Samericanum	2	12	25R(has loop)	25R	[G]	Morelloid SGAs; species primary citation to verify
+Sanguivi	2	12	25R(has loop)	25R	[G]	genus default; species primary citation to verify
+Scandidum	4	12	25R(has loop)	25R	[G]	genus default; no species citation located
+Scitrullifolium	1	12	25R(has loop)	-	[NR]	-
+Scleistogamum	1	12	25R(has loop)	-	[NR]	-
+Setuberosum	2	1	25S(no loop)	n.a.(solanidane)	n.a.	Sonawane 2018 PNAS 115:E5419; Friedman 2006 JAFC 54:8655
+Sgiganteum	1	12	25R(has loop)	-	[NR]	-
+Shavanense	4	1	25S(no loop)	-	[NR]	-
+Sinsanum	2	12	25R(has loop)	25R	[V]	Sanchez-Mata 2010 JAFC 58:5502; Itkin 2013 Science (solasodine = 22R,25R)
+Slinnaeanum	2	12	25R(has loop)	25R	[G]	genus default; species primary citation to verify
+SlycopersicumM82	2	1	25S(no loop)	25S	[V]	Itkin 2013 Science 341:175; Sonawane 2018 PNAS 115:E5419
+Smacrocarpon	1	12	25R(has loop)	25R	[V]	Halinski 2019 GRCE 66:89
+Smammosum	1	12	25R(has loop)	25R	[G]	genus default; species primary citation to verify
+SmuricatumHap1	3	12	25R(has loop)	25R	[G]	Plants 2022 11(3):269 (MDPI)
+SmuricatumHap2	2	12	25R(has loop)	25R	[G]	Plants 2022 11(3):269 (MDPI)
+Sprinophyllum	2	12	25R(has loop)	-	[NR]	-
+Spseudolulo	3	12	25R(has loop)	25R	[G]	genus default; no species citation located
+Squitoense	2	12	25R(has loop)	25R	[G]	Plants 2022 11(3):269 (MDPI; profiled, aglycone not C-25-assigned)
+Srobustum	2	12	25R(has loop)	-	[NR]	-
+Sstramoniifolium	3	12	25R(has loop)	25R	[G]	genus default; species primary citation to verify
+Storvum	4	12	25R(has loop)	25R	[V]	Smith 2008 (S. torvum susumber glycoalkaloids; solasonine/solamargine)
+Sviolaceum	2	12	25R(has loop)	25R	[G]	genus default; no species citation located
+# 25R(has loop)=22; 25S(no loop)=3. 25R ancestral (incl Physalis/abutiloides outgroups). tomato+potato=25S; S. havanense 25S tentative.

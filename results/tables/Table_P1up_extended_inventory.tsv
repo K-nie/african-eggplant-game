@@ -1,0 +1,15 @@
+# Table_P1up_extended_inventory — PLOS Genetics upgrade, Phase 1 extended pathway inventory (new genes)
+# Per-gene: class, copy number (aeth/ang/mac/tor), main expressed copy (pangenome max TPM), coding selection
+# (BUSTED p / RELAX p,K [test=aeth+mac] / aBSREL positive-of-tested), Fitch branch substitutions (aeth/mac),
+# within-species identity across 9 extra S. aethiopicum genomes, and status.
+# Validated codon alignments (mult-of-3, no internal stop, translation==protein, pal2nal clean); HyPhy 2.5.101.
+# Arrays tested on the main-expressed functional copy per genome (co-orthology caveat, README 29/GAME31).
+# Done 2026-11-08. E8/GAME8 downstream COMPLETED 2026-11-09 (see results/phase1_newgenes/{E8,GAME8}/README.md).
+gene	class	copy_number	main_copy_maxTPM	BUSTED_p	RELAX_p_K	aBSREL	fitch_aeth_mac	within_species_pid	status
+GAME12	core	1/1/1/1	mac 285.8 (aeth 174, ang 16, tor 25)	0.500	0.720 / K=0.65	0/5	0 / 1	99.8-100% (0-1 mm)	null; conserved single-copy core
+GAME15	scaffold	1/1/1/1	aeth 1510 (ang 1185, mac 1410, tor 981)	0.500	0.257 / K=0.36	0/5	0 / 4	100% (0 mm)	null; very highly expressed scaffold, perfectly conserved
+GAME9_ERF	regulator	1/1/1/2	mac 165 (aeth 38, ang 58, tor 025910=53.6; tor 025890 silent)	0.490	0.186 / K=0.58	1/5 (torvum, p=0.033)	0 / 5	98.1-100% (0-2 mm)	null on domesticated branches; aBSREL hit is on the WILD torvum branch (not domestication), torvum-specific duplication
+GAME31	detoxification	2/2/4/4 (array)	mac 1425.7 (aeth 01010=79.7, ang 01030=94, tor 01120=447)	0.198	0.101 / K=3.16	0/5	2 / 17*	99.7-100% (0-1 mm)	null (RELAX K intensification trend); *mac Fitch confounded by array co-orthology; atlas plant (cultivar group not recorded) organ RNA-seq=0 (fruit-peel gene)
+GAME25	detoxification	0/0/0/0 (ABSENT)	n/a	n/a	n/a	n/a	n/a	n/a	ABSENT at syntenic site (tblastn 0 hits all 4; no assembly gap N=0; re-verified matched BLAST+2.17). Eggplant-lineage-specific loss: retained in tomato + potato (Soletu1_01g019230 94%, _03g007040 91%), lost in aeth clade AND common eggplant S. melongena. delta-5 retained in solasodine-type alkaloids (but potato keeps GAME25 + is delta-5-unsaturated -> loss is one route, not universal)
+GAME8	core	1/2/1/1 (061027; +061023 paralog)	mac 018390=2538 (aeth 020000=6.4; paralog 020010=932; ang 020210=57; tor 019490=147)	0.437	0.819 / K=0	0/branches	11 / 7	97.8-100% (0-11 mm)	null; ALL eggplant copies 25R (12-aa loop present, tomato 25S lacks it) = lineage-level chirality split; adjacent 061023 paralog (GAME7 trap avoided by per-member tag audit); aeth expression sits on the paralog not the ortholog (flag)
+E8	detoxification	NO clean 1:1 (array; mac=0; tor 024470 cleanest)	low/scattered (E8-tag genes 0.6-10.5 TPM)	n/a	n/a	n/a	n/a	n/a	NO clean ortholog: best-hit trap (DIAMOND top hit tags neighbour 089730 not E8); embedded in ~20-gene chr9 2-ODD expansion (aeth 21/ang 20/mac 21/tor 19); E8 tag present aeth/ang(multi-tag)/tor(024470, near-silent), ABSENT in mac. No selection test (no orthoset). Phase 2 class comparison run WITH and WITHOUT E8 (pre-specified)

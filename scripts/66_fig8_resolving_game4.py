@@ -7,7 +7,7 @@
      chromosome of each neighbour (chr10 window = tomato chr12; chr8 window = tomato chr8).
   c  genome-mapped RNA-seq coverage (MAPQ>=20 unique reads) over the chr8 and chr10 copies in one
      leaf (SRR8640119) and one fruit (SRR8640171) library.
-  d  old (chr8 anchor) vs new (chr10 ortholog) value for every GAME4 statistic.
+  d  earlier (chromosome-8 lineage) vs chromosome-10 copy value for every GAME4 statistic.
 """
 from pathlib import Path
 import json, re
@@ -25,7 +25,9 @@ GFF = ROOT / "data/genomes/aethiopicum/Saethiopicum_genes.gff3"
 OUT = ROOT / "results/figures/Fig8_resolving_game4"
 plt.rcParams.update({"font.family": "sans-serif",
                      "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"],
-                     "font.size": 7, "axes.linewidth": 0.6})
+                     "font.size": 7, "axes.linewidth": 0.6,
+                     "mathtext.fontset": "custom", "mathtext.rm": "Arial",
+                     "mathtext.it": "Arial:italic", "mathtext.bf": "Arial:bold"})
 BLUE, VERM, GREY, LGREY, GREEN = "#0072B2", "#D55E00", "#999999", "#d9d9d9", "#009E73"
 FOCAL = {"chr10": "Solaet3_10g021600", "chr8": "Solaet3_08g005700"}
 KEEP = ["aet_Solaet3_08g005700.1", "ang_Solang8_08g006260.1", "mac_Solmac3_08g005930.1",
@@ -79,9 +81,7 @@ def panel_tree(ax):
     for s in ("top", "right", "left"):
         ax.spines[s].set_visible(False)
     ax.set_xlabel("substitutions / site", fontsize=6)
-    ax.text(0, len(tips) - 0.2, "chr10 = GAME4 (by synteny + expression); chr8 = transposed paralog; "
-            "tree does not separate them",
-            fontsize=6, style="italic")
+    # in-plot sentence removed (belongs in the legend)
 
 
 def load_window(chrom):
@@ -149,47 +149,58 @@ def panel_coverage(ax):
 
 
 def panel_oldnew(ax):
-    ax.set_xlim(0, 1); ax.set_ylim(-0.08, 1.0)
+    # left column: earlier GAME4 values (chromosome-8 lineage); right: chromosome-10 copy.
+    # dagger = codon-test values from the alignment that used the S. torvum chromosome-8 paralog as outgroup
+    # (results/table6_branch_subs/README.md); asterisk = aBSREL signal on the chromosome-6 paralog clade.
+    # Both symbols are explained in the legend. S. macrocarpon substitutions: resolved count under the stated rule
+    # (scripts/table6_branch_substitutions.py: chromosome-8 copies 3, chromosome-10 copy 11).
+    ax.set_xlim(0, 1); ax.set_ylim(0.0, 1.0)
     ax.axis("off")
-    rows = [("statistic", "old (chr8)", "new (chr10)"),
-            ("ortholog", "08g005700", "10g021600"),
-            ("BUSTED p", "0.012", "0.174"),
-            ("RELAX p (k)", "0.145 (2.82)", "0.520 (0.56)"),
-            ("aBSREL dom-tip", "1.5e-6*", "null (>=0.41)"),
-            ("organ F_ST", "0.36", "0.140"),
-            ("matched-null p", "0.085", "0.449"),
-            ("macrocarpon subs", "14", "13"),
+    P = r"$\it{P}$"
+    rows = [("statistic", "chromosome-8 lineage", "chromosome-10 copy"),
+            ("gene", "08g005700", "10g021600"),
+            (f"BUSTED {P}", "0.012\u2020", "0.176"),
+            (rf"RELAX {P} ($\it{{k}}$)", "0.145 (2.82)\u2020", "0.520 (0.56)"),
+            ("aBSREL (domesticated branches)", "1.5 \u00d7 10$^{-6}$*", f"none ({P} \u2265 0.41)"),
+            (r"organ $F_{\rm ST}$", "0.36", "0.140"),
+            (f"matched-null {P}", "0.085", "0.449"),
+            (r"$\it{S.\,macrocarpon}$ substitutions", "3", "11"),
             ("fruit TPM", "0 (silent)", "53"),
-            ("PBS branch", "fruit", "baseline")]
+            ("PBS vs genome baseline", "fruit", "background")]
     nr = len(rows)
     for i, (a, b, c) in enumerate(rows):
         y = 1 - (i + 0.6) / nr
         hd = (i == 0)
-        ax.text(0.00, y, a, fontsize=6.2, fontweight="bold" if hd else "normal", va="center")
-        ax.text(0.52, y, b, fontsize=6.2, fontweight="bold" if hd else "normal",
+        ax.text(0.00, y, a, fontsize=5.8, fontweight="bold" if hd else "normal", va="center")
+        ax.text(0.47, y, b, fontsize=5.8, fontweight="bold" if hd else "normal",
                 va="center", color="black" if hd else VERM)
-        ax.text(0.80, y, c, fontsize=6.2, fontweight="bold" if hd else "normal",
+        ax.text(0.76, y, c, fontsize=5.8, fontweight="bold" if hd else "normal",
                 va="center", color="black" if hd else BLUE)
         if hd:
             ax.plot([0, 1], [y - 0.55/nr, y - 0.55/nr], color="black", lw=0.6)
-    ax.text(0.0, -0.02, "*on the chr6 paralog clade, not GAME4", fontsize=5,
-            style="italic", va="center")
 
 
 def main():
-    fig = plt.figure(figsize=(7.4, 5.4))
-    gs = GridSpec(2, 2, figure=fig, height_ratios=[1, 1], width_ratios=[1.15, 1],
-                  hspace=0.32, wspace=0.30, left=0.095, right=0.985, top=0.93, bottom=0.08)
-    axA = fig.add_subplot(gs[0, 0]); axB = fig.add_subplot(gs[0, 1])
-    axC = fig.add_subplot(gs[1, 0]); axD = fig.add_subplot(gs[1, 1])
-    panel_tree(axA); panel_synteny(axB); panel_coverage(axC); panel_oldnew(axD)
-    for ax, lab in [(axA, "a"), (axB, "b"), (axC, "c"), (axD, "d")]:
-        ax.text(-0.04, 1.08, lab, transform=ax.transAxes, fontsize=11,
-                fontweight="bold", va="top")
-    for ext in ("pdf", "png", "tiff"):
-        fig.savefig(f"{OUT}.{ext}", dpi=300)
+    # printed size 7.0 in wide (G3 max 7.0 x 9.0), reading order a, b, c, d:
+    # a (tree) across the top, b (long horizontal gene map) full width directly under
+    # it, c (coverage) and d (statistics) side by side on the bottom row.
+    # a and b are rendered by scripts/95 at exactly these sizes and placed 1:1.
+    import matplotlib.image as _mpimg
+    RB = ROOT / "results/figures/rebuild"
+    W, H = 7.0, 7.82
+    fig = plt.figure(figsize=(W, H))
+    box = lambda x, y, w, h: fig.add_axes([x / W, y / H, w / W, h / H])
+    axA = box(0.05, 5.25, 6.90, 2.45); axA.imshow(_mpimg.imread(str(RB / "Fig6a_GAME4_9tip_tree.png"))); axA.axis("off")
+    axB = box(0.00, 2.80, 7.00, 2.25); axB.imshow(_mpimg.imread(str(RB / "Fig6b_GAME4_neighbourhoods.png"))); axB.axis("off")
+    axC = box(0.55, 0.55, 2.00, 1.90); panel_coverage(axC)
+    axD = box(2.95, 0.12, 3.95, 2.35); panel_oldnew(axD)
+    for (x, y), lab in [((0.05, 7.78), "a"), ((0.05, 5.15), "b"), ((0.05, 2.65), "c"), ((2.80, 2.65), "d")]:
+        fig.text(x / W, y / H, lab, fontsize=11, fontweight="bold", va="top", ha="left")
+    fig.savefig(f"{OUT}.pdf")
+    fig.savefig(f"{OUT}.png", dpi=600)
+    fig.savefig(f"{OUT}.tiff", dpi=600, pil_kwargs={"compression": "tiff_lzw"})
     plt.close(fig)
-    print(f"wrote {OUT.name}.{{pdf,png,tiff}}")
+    print(f"wrote {OUT.name}.{{pdf,png,tiff}} at {W} x {H} in")
 
 
 if __name__ == "__main__":

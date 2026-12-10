@@ -1,0 +1,14 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+NP_001352903.1       -            487 p450                 PF00067.28   462   6.8e-59  192.0   0.4   1   1   1.1e-60   8.7e-59  191.6   0.4     1   442    44   466    44   482 0.83 GLYCOALKALOID METABOLISM 4 [Solanum lycopersicum]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      results/game4_paralogs/_work/PF00067.hmm
+# Target file:     results/game4_paralogs/_work/screen.faa
+# Option settings: $HOME/miniconda3/bin/hmmsearch -o /dev/null --domtblout results/game4_paralogs/_work/p450_permissive.txt -E 1 results/game4_paralogs/_work/PF00067.hmm results/game4_paralogs/_work/screen.faa 
+# Current dir:     <repo>
+# Date:            Thu Dec  3 18:28:32 2026
+# [ok]

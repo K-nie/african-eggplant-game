@@ -5,12 +5,12 @@
 family	class	aeth_branch_sub	mac_branch_sub	note
 GAME4	GAME	0	13	re-anchored; was chr8/torvum aeth0 mac14 [of 13: 220,337 shared w/ PI441895; 76 recurrent]
 GAME1	GAME	0	6	
-GAME7	GAME	0	5	
+GAME7	GAME	0	4	GAME7 outgroup corrected (tomato-polarised); V393I dropped as paralog artifact (README 30)
 GAME2	GAME	0	4	
 GAME6	GAME	0	3	
-GAME18	GAME	3	3	
-GAME11	GAME	0	1	
-SGT3	sterol_GT	0	3	
-SGT1	sterol_GT	0	1	
-SGT2	sterol_GT	1	0	
-# TOTAL mac_branch_sub: GAME=35, sterol_GT=4, all=39
+GAME18	GAME	0	5	re-polarised vs full-length tomato ortholog UniProt A0A3Q7EZV4 (=Solyc02g065670, 384 cols): 110 I>L,151 V>I,188 A>D,305 V>I,423 K>T; aeth 3->0; first ~30 res unpolarised, ITAG4.0 model N-terminally truncated (doc 35)
+GAME11	GAME	0	1
+SGT3	sterol_GT	0	3
+SGT1	sterol_GT	0	1
+SGT2	sterol_GT	1	0
+# TOTAL mac_branch_sub: GAME=36, sterol_GT=4, all=40  (GAME7 5->4 README 30 2026-11-07; GAME18 3->5 tomato-polarised doc 35 2026-11-14)

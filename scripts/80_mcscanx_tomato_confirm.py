@@ -14,8 +14,7 @@ import re, subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-D = Path("/private/tmp/claude-501/-Users-black-einstein-Desktop-Other-Projects-AFRICAN-EGGPLANT/"
-         "a334bdc4-187c-4173-820a-b8a8f92c1526/scratchpad/mcscanx/aeth_tomato")
+D = Path("scratch/mcscanx/aeth_tomato")
 MCSX = "MCScanX"
 OUT = ROOT / "results/tables/Table_P1_mcscanx_tomato_confirm.tsv"
 SYN = ROOT / "results/tables/Table_P1_synteny_duplication.tsv"

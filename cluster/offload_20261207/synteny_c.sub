@@ -1,0 +1,18 @@
+# Chain C synteny, cluster check (all four genomes incl. aethiopicum vs the committed file); returns raw DIAMOND hits.
+universe                = vanilla
+executable              = $ENV(HOME)/projects/eggplant/offload_20261207/synteny_c.sh
+arguments               = $(genome) $(code)
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files    = $ENV(HOME)/projects/eggplant/offload_20261207/inputs/synteny_c/$(genome).pep.gz,$ENV(HOME)/projects/eggplant/offload_20261207/inputs/$(code)_sl.gff
+transfer_output_files   = $(genome).collinearity,$(genome).blast.gz,mcscanx_$(genome).log
+transfer_output_remaps  = "$(genome).collinearity=$ENV(HOME)/projects/eggplant/offload_20261207/out/synteny_c/$(genome).collinearity;$(genome).blast.gz=$ENV(HOME)/projects/eggplant/offload_20261207/out/synteny_c/$(genome).blast.gz;mcscanx_$(genome).log=$ENV(HOME)/projects/eggplant/offload_20261207/out/synteny_c/mcscanx_$(genome).log"
+requirements            = (has_avx2 == true)
+# only 2-CPU gaps are free in the pool; DIAMOND keeps -p 6 (threads as the Mac run)
+request_cpus            = 2
+request_memory          = 12GB
+request_disk            = 8GB
+output                  = $ENV(HOME)/projects/eggplant/offload_20261207/logs/synteny_c_$(genome).out
+error                   = $ENV(HOME)/projects/eggplant/offload_20261207/logs/synteny_c_$(genome).err
+log                     = $ENV(HOME)/projects/eggplant/offload_20261207/logs/synteny_c.log
+queue genome, code from $ENV(HOME)/projects/eggplant/offload_20261207/genomes_c.txt

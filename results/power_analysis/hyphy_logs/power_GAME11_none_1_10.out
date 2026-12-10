@@ -1,0 +1,5 @@
+host=scarcity-5.glbrc.org start=2026-12-07T02:11:28-06:00 cell=GAME11/none/x1 reps=10-14
+cpu_model=Intel(R) Xeon(R) Silver 4216 CPU @ 2.10GHz avx2=yes
+HYPHY 2.5.101(MP) for Linux on x86_64 x86 SSE4 SIMD zlib (v1.3.2)
+python 3.10.22 numpy 1.26.4
+end=2026-12-07T02:13:31-06:00

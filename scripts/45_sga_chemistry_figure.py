@@ -19,7 +19,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-# Paper 1 font override (Benjamin, 2026-10-12): Times New Roman 10 pt, serif, for
+# Paper 1 font override: Times New Roman 10 pt, serif, for
 # the matplotlib overlay text (step labels, captions, panel letters). The in-molecule
 # atom labels are drawn by RDKit's Cairo backend, which carries its own glyph set and
 # is not a matplotlib text path -- those stay as RDKit renders them.
@@ -41,7 +41,13 @@ FIGDIR = ROOT / "results/figures"
 
 C_EDGE = "#5b5648"
 STEP_BACK = "backbone oxidation +\ntransamination\n(GAME6/7/8/11/4/12)"
-STEP_GLY = "glycosylation\n(GAME1/17/18/2, SGTs)"
+STEP_GLY = "glycosylation\n(GAME1/17/18/2)"
+
+
+def formula_sub(f):
+    """Render a molecular formula with numeric subscripts as mathtext, e.g. C27H46O -> C_{27}H_{46}O."""
+    import re
+    return "$\\mathrm{" + re.sub(r"(\d+)", r"_{\1}", f) + "}$"
 
 
 def load():
@@ -57,8 +63,9 @@ def render_mol(smiles, w=700, h=700):
     d = rdMolDraw2D.MolDraw2DCairo(w, h)
     opts = d.drawOptions()
     opts.bondLineWidth = 3
-    opts.minFontSize = 16
-    opts.maxFontSize = 26
+    # larger in-structure atom labels so they print >=6 pt at the final figure size
+    opts.minFontSize = 34
+    opts.maxFontSize = 48
     opts.padding = 0.05
     opts.clearBackground = False
     rdMolDraw2D.PrepareAndDrawMolecule(d, mol)
@@ -83,8 +90,8 @@ def main():
     plan = {
         "Cholesterol":       (dict(pos=[0.03, 0.56, 0.30, 0.36]), 1500, 1500),
         "Solasodine":        (dict(pos=[0.40, 0.56, 0.30, 0.36]), 1500, 1500),
-        "alpha-Solasonine":  (dict(pos=[0.02, 0.05, 0.46, 0.40]), 2600, 1520),
-        "alpha-Solamargine": (dict(pos=[0.52, 0.05, 0.46, 0.40]), 2600, 1520),
+        "alpha-Solasonine":  (dict(pos=[0.02, 0.02, 0.46, 0.38]), 2600, 1520),
+        "alpha-Solamargine": (dict(pos=[0.52, 0.02, 0.46, 0.38]), 2600, 1520),
     }
     for name in order:
         r = by[name]
@@ -96,7 +103,7 @@ def main():
         # Metabolite identifier as an in-axes label, not a matplotlib title: the
         # structures are meaningless without their names, so the name+formula
         # stays on the art while the descriptive title lives in the caption.
-        ax.text(0.5, 1.0, f"{disp}   ({r['formula']} · {r['role']})",
+        ax.text(0.5, 1.0, f"{disp}   ({formula_sub(r['formula'])} · {r['role']})",
                 transform=ax.transAxes, ha="center", va="bottom", fontsize=8.4,
                 color="#274d2f" if "glycoalkaloid" in r["role"] else "#333",
                 fontweight="bold")
@@ -120,7 +127,7 @@ def main():
                  connectionstyle="arc3,rad=-0.22", **gly_kw))  # -> alpha-solamargine
     ov.text(0.545, 0.508, STEP_GLY, ha="center", va="center", fontsize=7.2,
             style="italic", color="#555")
-    ov.text(0.50, 0.015, "bitter / antinutritional end-products (glycoside isomers of the same aglycone)",
+    ov.text(0.50, 0.015, "bitter, antinutritional end products (glycosides of the same aglycone)",
             fontsize=7.4, color="#274d2f", ha="center", style="italic")
 
     FIGDIR.mkdir(parents=True, exist_ok=True)

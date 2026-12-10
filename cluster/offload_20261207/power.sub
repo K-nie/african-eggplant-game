@@ -1,0 +1,18 @@
+# Job 4a codon-test power: SimulateMG94 (HyPhy) alignments -> BUSTED + RELAX; one job per family x cell x 5-replicate batch.
+universe                = vanilla
+executable              = $ENV(HOME)/projects/eggplant/offload_20261207/power.sh
+arguments               = $(fam) $(fg) $(mult) $(r0) $(r1)
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files    = $ENV(HOME)/projects/eggplant/offload_20261207/inputs/power_bundle.tgz
+transfer_output_files   = power_$(fam)_$(fg)_$(mult)_$(r0).jsonl
+transfer_output_remaps  = "power_$(fam)_$(fg)_$(mult)_$(r0).jsonl=$ENV(HOME)/projects/eggplant/offload_20261207/out/power/power_$(fam)_$(fg)_$(mult)_$(r0).jsonl"
+# conda HyPhy/DIAMOND builds need AVX2: scarcity-7..10 (x86_64-v2) raise 'Illegal instruction'
+requirements            = (has_avx2 == true)
+request_cpus            = 1
+request_memory          = 2GB
+request_disk            = 1GB
+output                  = $ENV(HOME)/projects/eggplant/offload_20261207/logs/power_$(fam)_$(fg)_$(mult)_$(r0).out
+error                   = $ENV(HOME)/projects/eggplant/offload_20261207/logs/power_$(fam)_$(fg)_$(mult)_$(r0).err
+log                     = $ENV(HOME)/projects/eggplant/offload_20261207/logs/power.log
+queue fam, fg, mult, r0, r1 from $ENV(HOME)/projects/eggplant/offload_20261207/$(jobs_file)

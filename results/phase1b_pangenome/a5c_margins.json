@@ -1,0 +1,102 @@
+{
+  "a_margin_mismatches": {
+    "n": 509,
+    "min": 0.0,
+    "median": 0.1126,
+    "mean": 0.2584,
+    "max": 1.0,
+    "frac_lt1pct": 0.208,
+    "frac_lt5pct": 0.383
+  },
+  "b_crosstab_LD_x_marginbin": {
+    "UNRESOLVED|<1%": 92,
+    "UNRESOLVED|>5%": 275,
+    "UNRESOLVED|1-5%": 78,
+    "LOCAL|>5%": 15,
+    "DISTANT|>5%": 24,
+    "DISTANT|1-5%": 6,
+    "LOCAL|1-5%": 4,
+    "DISTANT|<1%": 9,
+    "LOCAL|<1%": 6
+  },
+  "c_mcnemar_by_LD": {
+    "LOCAL": {
+      "best_silent_only": 1,
+      "syn_silent_only": 8,
+      "p": 0.0390625,
+      "direction": "syntenic more silent"
+    },
+    "DISTANT": {
+      "best_silent_only": 5,
+      "syn_silent_only": 7,
+      "p": 0.7744140625,
+      "direction": "syntenic more silent"
+    },
+    "UNRESOLVED": {
+      "best_silent_only": 40,
+      "syn_silent_only": 79,
+      "p": 0.00044531067691715805,
+      "direction": "syntenic more silent"
+    }
+  },
+  "c_mcnemar_by_marginbin": {
+    "<1%": {
+      "best_silent_only": 14,
+      "syn_silent_only": 12,
+      "p": 0.8450189828872681,
+      "direction": "best-hit more silent"
+    },
+    "1-5%": {
+      "best_silent_only": 9,
+      "syn_silent_only": 11,
+      "p": 0.8238029479980469,
+      "direction": "syntenic more silent"
+    },
+    ">5%": {
+      "best_silent_only": 23,
+      "syn_silent_only": 71,
+      "p": 7.25436661612308e-07,
+      "direction": "syntenic more silent"
+    }
+  },
+  "d_same_orthogroup": {
+    "mismatches": 509,
+    "same_OG": 199,
+    "frac": 0.391
+  },
+  "e_per_genome": {
+    "anguivi": {
+      "n_labels": 2203,
+      "n_mismatch": 492,
+      "P_best_ne_syntenic": 0.2233,
+      "CI95": [
+        0.2064,
+        0.2412
+      ],
+      "margin_median": 0.1147,
+      "frac_margin_lt5pct": 0.386
+    },
+    "macrocarpon": {
+      "n_labels": 2311,
+      "n_mismatch": 493,
+      "P_best_ne_syntenic": 0.2133,
+      "CI95": [
+        0.1971,
+        0.2305
+      ],
+      "margin_median": 0.1543,
+      "frac_margin_lt5pct": 0.359
+    },
+    "torvum": {
+      "n_labels": 2294,
+      "n_mismatch": 558,
+      "P_best_ne_syntenic": 0.2432,
+      "CI95": [
+        0.2261,
+        0.2612
+      ],
+      "margin_median": 0.1256,
+      "frac_margin_lt5pct": 0.391
+    }
+  }
+}

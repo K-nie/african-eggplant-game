@@ -1,97 +1,91 @@
-# African eggplant comparative-genomics analysis
+# African eggplant GAME pathway analysis
 
-In-silico comparative and evolutionary genomics across four *Solanum* genomes —
-*S. aethiopicum* (cultivated African eggplant), its wild progenitor *S. anguivi*,
-*S. macrocarpon*, and the rootstock donor *S. torvum* — with tomato
-(*S. lycopersicum*) as the GAME reference and tree root. The work feeds two
-manuscripts:
+Analysis code and derived tables for the study "The wrong GAME4: a silent paralog mimics a domestication target in African eggplant (*Solanum aethiopicum*)".
 
-- **Paper 1** — organ-targeted domestication of the GAME steroidal-glycoalkaloid pathway.
-- **Paper 2** — *An expanded plant immune-receptor arsenal did not escape the cost of domestication but aims its diversity at the pathogen-recognition surface*
+The study compares four chromosome-scale *Solanum* genomes. These are *S. aethiopicum* (African eggplant), its wild progenitor *S. anguivi*, *S. macrocarpon* and *S. torvum*. Tomato (*S. lycopersicum*) is the reference for the steroidal glycoalkaloid (GAME) pathway genes and roots the trees. The repository also holds scripts and tables for a companion analysis of NLR immune-receptor genes in the same genomes.
 
-Analysis plans live in `docs/paper1_research_plan.md` and `docs/paper2_research_plan.md`.
+The manuscript and the figure files are not part of this repository. The supplementary tables are distributed with the article and with the Zenodo archive.
 
 ## Layout
 
 ```
-config/        data_sources.tsv (accessions/provenance), eggplant_pub.mplstyle (figure style)
-data/          downloaded genome assemblies + annotations (per-genome README with provenance)
-orthology/     primary-isoform proteomes + OrthoFinder inputs/outputs
-scripts/       local analysis + figure scripts (numbered; see table below)
-cluster/       HTCondor .sh/.sub pairs for the heavy steps (see table below)
-results/
-  figures/     Fig1–Fig9 (pdf/png/tiff) + genetrees/ (per-gene GAME trees)
-  tables/      Table1–Table7 + TableS1 (tsv + xlsx)
-  source_data/ per-figure source CSV/newick + curated anchor files
-  cluster_pull/ artifacts pulled back from the cluster (e.g. nlr/tree/)
+scripts/    analysis and figure scripts, run on a workstation
+cluster/    HTCondor job scripts (.sh and .sub pairs, .dag files) for the heavy steps
+config/     data sources and accessions, sample groups, plotting style
+envs/       conda environment file
+results/    derived tables, source data and run logs, one folder per analysis
 ```
 
-## Environments
+Most folders under `results/` contain a README that states the question, the method, the commands and the output files of that analysis. Some scripts and READMEs refer to a `docs/` folder. It holds working notes and manuscript files and is not distributed.
 
-The scripts call tools by name (on `PATH`), so create and activate the project
-environment before running anything:
+## Data
+
+No raw data are stored here. `config/data_sources.tsv` lists every assembly, annotation and sequencing run with its accession.
+
+- Genome assemblies, annotations and expression tables of the four species come from the Sol Genomics Network (https://solgenomics.net/ftp/genomes/Solanum_pangenomics/). The RNA-seq runs are in NCBI BioProject PRJNA1073673.
+- The *S. aethiopicum* cv Y11 and *S. melongena* cv Gui5 telomere-to-telomere assemblies are NCBI GenBank GCA_054833515.1 and GCA_054833465.1.
+- Resequencing and organ RNA-seq reads are in NCBI BioProject PRJNA523664.
+
+`scripts/01_fetch_genomes.sh` downloads the genomes into `data/genomes/`. `scripts/02_build_proteomes.sh` builds the primary-isoform proteomes.
+
+## Software
+
+Create the conda environment before running any script. The scripts call tools by name, so the tools must be on `PATH`.
 
 ```
-conda env create -f envs/phase1.yml   # creates env `eggplant-phase1`
+conda env create -f envs/phase1.yml
 conda activate eggplant-phase1
 ```
 
-- **Local plotting / analysis** — env `eggplant-phase1` (`envs/phase1.yml`): python 3.10,
-  matplotlib, biopython, pandas, openpyxl, mafft, samtools, MCScanX; figure style
-  `config/eggplant_pub.mplstyle` (Okabe-Ito, 600 dpi).
-- **Local trees / ggtree** — system `Rscript` (treeio, ggtree, ape, ggnewscale).
-- **Supplementary-figure renderers** — `scripts/82_rideogram_s13.R` needs R with
-  RIdeogram 0.2.2; `scripts/83_jcvi_s9.sh` needs JCVI 1.6.9 (env `jcvi3`, not bundled).
-- **Cluster (HTCondor)** — conda envs `phylo_env` (mafft, trimal, iqtree3, raxml-ng)
-  and `myconote` (hmmsearch, esl-sfetch). Cluster scripts default `PROJECT_DIR` to
-  `$HOME/african-eggplant-game`; set `CLUSTER_HOST` (or an ssh alias) to your submit node.
+Additional requirements:
 
-## Local pipeline (scripts → outputs)
+- R with ggtree, treeio, ape and ggnewscale for the tree figures.
+- R with RIdeogram 0.2.2 for the chromosome maps (`scripts/fig1_rideogram.R`, `scripts/82_rideogram_s13.R`).
+- JCVI in a separate environment for the synteny panels (`scripts/fig1_assemble.py`, `scripts/83_jcvi_s9.sh`).
+- HyPhy 2.5.101 for the codon tests and the power simulations. The simulator `SimulateMG94.bf` (hyphy-analyses, commit 21d0d5b) is vendored under `scripts/vendor/`.
+- DIAMOND, MCScanX 1.0.0 and OrthoFinder for homology, synteny and orthogroups.
 
-| script | purpose | key output |
+## Running
+
+Run every script from the repository root. Paths inside the scripts are relative to the root. Scripts that need a working directory for intermediate files write to `scratch/` under the root.
+
+The numbered scripts in `scripts/` follow the order in which the analyses were developed. The numbering has gaps, and the scripts are not one linear pipeline. Each script states its inputs and outputs in its header.
+
+The cluster scripts were written for an HTCondor pool. Paths in the `.sub` files start at the home directory of the submitting account (`$ENV(HOME)`). Adjust them to your own project directory before submitting.
+
+## Main-text figures
+
+`python scripts/g3_figures.py` rebuilds the figure set into `figures_G3/` as PDF and 600 dpi TIFF. A subset can be named, for example `python scripts/g3_figures.py fig6 fig8`.
+
+| Figure | Content | Script |
 |---|---|---|
-| `01_fetch_genomes.sh` | fetch the 5-genome assembly + annotation set (accessions in `config/data_sources.tsv`) | `data/genomes/*` |
-| `02_build_proteomes.sh` | primary-isoform proteomes (from GFF `primary_isoform=True`, not the `.1` suffix) | `orthology/proteomes/*.fa` |
-| `04_genome_summary.py` | assembly + annotation summary from seqkit | Table1, Fig1 |
-| `05_orthogroup_summary.py` | OrthoFinder partition + per-species assignment; UpSet | Table2, Table2b, Fig2, Fig2c |
-| `06_species_tree.py` | single-copy-ortholog species tree (STAG support) | Fig3 |
-| `08_rq0_supermatrix_tree.py` | RQ0 supermatrix/concordance tree over the SCO set | `source_data/Fig3_rq0_supermatrix.nwk` |
-| `09_game_inventory.py` | GAME/SGT copy-number matrix + confirmation trees | Table3, Fig4 |
-| `10_nlr_repertoire.py` | NLR class counts per species (TNL/RNL/CNL-other) | Table4, Fig5 |
-| `11_game_cophylo.py` | per-gene cophylo/tanglegram inputs + tree congruence | Table5 |
-| `12_ggtree_game_figures.R` | per-gene GAME ggtree figures, tanglegrams, composite | `figures/genetrees/*` |
-| `13_sgt1_array_figure.py` | SGT1 chr06 tandem-array synteny cartoon | Fig6 |
-| `14_game4_neighbourhood_figure.py` | GAME4 CYP88B1 neighbourhood map | Fig7 |
-| `15_gcf_concordance_figure.py` | RQ0 gene-/site-concordance decomposition | Fig8 |
-| `16_nlr_nbarc_tree.R` | NB-ARC backbone fan tree of the whole NLR repertoire (1,460 tips) | Fig9 |
-| `17_nlr_expansion_clades.R` | composition of the aeth+ang domestication-lineage expansion clades | Table6 |
-| `18_nlr_species_expansions.R` | per-species lineage-specific expansion burden | Table7 |
+| 1 | Chromosome maps of the pathway loci and synteny with tomato | `fig1_rideogram.R`, `fig1_assemble.py` |
+| 2 | Species tree | `06_species_tree.py` |
+| 3 | Pathway chemistry | `45_sga_chemistry_figure.py` |
+| 4 | Copy-number inventory | `09_game_inventory.py` |
+| 5 | SGT1 locus | `13_sgt1_array_figure.py` |
+| 6 | Identifying GAME4 | `66_fig8_resolving_game4.py` |
+| 7 | Codon-selection tests | `26_game_selection_figure.py` |
+| 8 | Gilo and Shum contrast | `g3_figures.py` (`fig8`) |
+| 9 | Genome-wide audit of annotation labels | `phase1b_pangenome/pg_fig9_label_audit.py` |
 
-There is no `03` or `07` — the numbering has gaps; the pipeline is not strictly sequential.
+## Analyses added for the article
 
-## Cluster jobs (heavy steps, HTCondor)
+| Analysis | Scripts | Results |
+|---|---|---|
+| Genome-wide audit of best-hit and syntenic copies | `scripts/phase1b_pangenome/`, `cluster/offload_20261207/` | `results/phase1b_pangenome/` |
+| Power of the codon tests and minimum detectable FST | `scripts/power_*.py`, `cluster/offload_20261207/power.*` | `results/power_analysis/` |
+| Polarized GAME4 differences and RNA-seq check of the gene model | `scripts/game4_polarize.py`, `scripts/game4_mac_rnaseq_check.py` | `results/game4_polarize/` |
+| Read mappability at the two GAME4 copies | `scripts/mappability_game4_simulate.py` | `results/mappability_game4/` |
+| GAME9 locus | `scripts/game9_*.py` | `results/game9_locus/` |
+| Branch substitution counts | `scripts/table6_branch_substitutions.py` | `results/table6_branch_subs/` |
+| GAME4 paralog residues | `scripts/game4_paralog_residues_*.py` | `results/game4_paralogs/` |
+| SNP counts at each filtering step | `cluster/snp_counts_20261208/` | `results/tables/Table_snp_counts.tsv` |
 
-| job (`cluster/`) | purpose |
-|---|---|
-| `index_ref`, `download_reseq`, `split_single`, `map_samples`, `merge_filter`, `call_regions`, `variants.dag` | resequencing variant-calling pipeline (reads → *anguivi* assembly). VCF not yet pulled locally |
-| `sco_genetrees.dag`, `sco_supermatrix`, `collect_sco_tree` | single-copy-ortholog gene trees + supermatrix/ASTRAL for the RQ0 frame (feeds Fig3, Fig8) |
-| `game_fetch_refs`, `game_homology`, `game_family_trees`, `genetree_batch` | GAME per-gene homology + IQ-TREE/RAxML-NG trees (feeds Fig4, Table5, `genetrees/`, Fig6/7) |
-| `nlr_scan` | NLR annotation + NB-ARC (PF00931) HMM scan (feeds Table4/Fig5) |
-| `nlr_tree` | NB-ARC backbone tree: best domain per NLR → MAFFT → trimAl → IQ-TREE (LG+F+R4, 1000 UFBoot). Pulled to `results/cluster_pull/nlr/tree/` (feeds Fig9, Table6, Table7) |
+## Citation
 
-## Figure and table index
+Cite the article and this archive. The archive DOI for all versions is 10.5281/zenodo.22758552. `CITATION.cff` holds the machine-readable record.
 
-**Shared / RQ0 frame:** Fig1 (genome summary), Fig2 (orthogroups), Fig3 (species tree),
-Fig8 (concordance); Table1, Table2, TableS1 (data provenance).
-**Paper 1 (GAME):** Fig4 (inventory), Fig6 (SGT1 array), Fig7 (GAME4 neighbourhood),
-`genetrees/`; Table3, Table5.
-**Paper 2 (NLR):** Fig5 (repertoire), Fig9 (NB-ARC tree); Table4, Table6, Table7.
+## License
 
-## Notes
-
-- `source_data/GAME_tomato_anchors.tsv` is curated: each GAME/SGT gene's tomato
-  ortholog was read from the aethiopicum best-hit member's GFF `sollyc4.0_ID`
-  field, not guessed. GAME11 has no assigned tomato ortholog (recorded as NA).
-- The resequencing variant pipeline (`variants.dag` chain) is staged on the cluster;
-  no resequencing VCF has been pulled locally, so any within-panel frequency
-  analysis is not yet available.
+MIT. See `LICENSE`. The vendored HyPhy analysis script keeps its own license.

@@ -57,6 +57,12 @@ TAB = ROOT / "results/tables/Table_P1_convergence.tsv"
 SITES = ROOT / "results/source_data/convergence_bothchanged_sites.tsv"
 FIGDIR = ROOT / "results/figures"
 
+# NOTE (2026-11-14): GAME18 has no S. torvum ortholog (torvum lost it), so the loop below computes it as a
+# 3-taxon unpolarised reconstruction (has_outgroup 0, aeth 3 / mac 3). That value is SUPERSEDED: GAME18 is
+# polarised separately against the full-length tomato ortholog UniProt A0A3Q7EZV4 (= Solyc02g065670, 391 aa;
+# root forced to tomato, MAFFT --auto, 384 scored columns) -> has_outgroup 1, aeth 0, mac 5 (doc 35). The
+# committed Table_P1_convergence.tsv / Table6 carry the tomato-polarised GAME18 (and the README-30 GAME7 = 4),
+# not the raw 3-taxon output of this script; re-apply those overrides if re-running.
 FAMILIES = ["GAME1", "GAME2", "GAME4", "GAME6", "GAME7", "GAME11", "GAME18",
             "SGT1", "SGT2", "SGT3"]
 AA = set("ACDEFGHIKLMNPQRSTVWY")
@@ -67,7 +73,7 @@ C_AETH = "#c1442e"
 C_MAC = "#3f5fa8"
 C_SEL = "#5a8f3c"
 
-# Paper 1 font override (Benjamin, 2026-10-12): Times New Roman 10 pt, serif.
+# Paper 1 font override: Times New Roman 10 pt, serif.
 plt.rcParams.update({
     "font.size": 10, "axes.titlesize": 10, "axes.labelsize": 10,
     "xtick.labelsize": 10, "ytick.labelsize": 10, "legend.fontsize": 10,

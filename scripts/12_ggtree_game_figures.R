@@ -96,7 +96,7 @@ one_tree <- function(gene) {
                                              list(size = 3))) +
     geom_treescale(width = signif(xmax / 3, 2), fontsize = 2.2,
                    linesize = 0.5, offset = 0.5) +
-    ggtitle(gene, subtitle = paste0(n - 1, " orthogroup copies + tomato reference")) +
+    ggtitle(gene) +   # per-panel subtitle removed: keep only the panel letter + gene name
     base_theme +
     coord_cartesian(clip = "off") +
     xlim(0, xmax * 1.95)

@@ -1,0 +1,19 @@
+# Table_P0_domestication_pairs — Phase 0 item 0.5
+# Contents: domesticate-wild pairs for the repeated-domestication comparison, with
+#   annotation/outgroup/expression availability and published SGA chemistry.
+# Source: crop-domain literature review (citations below, cross-check flagged items before use);
+#   local data availability from Table_P0_data_inventory.tsv.
+# Columns:
+#   domesticate / wild_progenitor — the pair
+#   edible_organ — organ under domestication
+#   status_citation — source for the domesticate/progenitor relationship
+#   annotation_available — annotated genome exists (local? / download)
+#   outgroup_for_polarising — species to polarise substitutions
+#   expression — pangenome TPM libraries available
+#   chemistry_citation — published fruit/leaf SGA chemistry (FLAG = needs DOI/year confirmation)
+domesticate	wild_progenitor	edible_organ	status_citation	annotation_available	outgroup_for_polarising	expression	chemistry_citation
+S. aethiopicum	S. anguivi	fruit (Gilo) + leaf (Shum)	Lester & Niakan 1986; Page et al. 2019 Am J Bot	YES local (both)	S. torvum / tomato	Saet3 20 libs; Sang8 12 libs	Sanchez-Mata et al. 2010 JAFC (fruit, VERIFIED); Halinski 2015/2019? (leaf, FLAG)
+S. melongena	S. insanum	fruit	Knapp et al. 2013 PLoS ONE; Ranil et al. 2017	melongena SMEL4.1 (download); insanum Benoit (download)	S. anguivi / tomato	Sins1 12 libs; melongena TPM not in set	melongena-insanum LC-MS 2026 (FLAG: unverified DOI); Plazas et al. 2014 JAFC
+S. macrocarpon	S. dasyphyllum	fruit + leaf	Bukenya & Carasco 1994; Plazas et al. 2014 Ann Appl Biol	macrocarpon YES local; dasyphyllum (check Benoit/assembly)	S. anguivi / tomato	Smac3 14 libs; dasyphyllum not confirmed in set	Sanchez-Mata et al. 2010 (fruit); Halinski 2015 (gboma leaf)
+S. lycopersicum	S. pimpinellifolium	fruit	Blanca et al. 2015; Razifard et al. 2020 MBE	tomato ITAG4.0 YES local; pimpinellifolium (download)	potato	Slyc4 37 libs	Itkin et al. 2013 Science (spirosolane: tomatine->esculeoside)
+S. tuberosum	S. candolleanum complex	tuber	Spooner et al. 2005 PNAS; Spooner et al. 2014	download	tomato	not in eggplant pangenome	Friedman 2006 JAFC (solanidane: solanine/chaconine)

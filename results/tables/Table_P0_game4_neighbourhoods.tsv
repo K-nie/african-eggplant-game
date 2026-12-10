@@ -1,0 +1,95 @@
+# Table_P0_game4_neighbourhoods — Phase 0 item 0.3
+# Contents: +/-20 genes flanking each GAME4 copy in S. aethiopicum Solaet3 v1.5.
+# Source: data/genomes/aethiopicum/Saethiopicum_genes.gff3 (gene features; sollyc4.0_ID / solmel4.1_ID attrs).
+# Columns:
+#   focus_copy — which GAME4 copy's neighbourhood (chrom:Solaet3_id)
+#   offset — gene rank relative to the GAME4 copy (0 = GAME4 itself)
+#   solaet3_id — S. aethiopicum gene ID
+#   sollyc4.0_ID — tomato ITAG4.0 ortholog tag from the annotation ('' if none)
+#   solmel4.1_ID — S. melongena SMEL4.1 ortholog tag from the annotation ('' if none)
+#   strand — gene strand
+#   note — AHRD functional annotation (truncated)
+#   flag — GAME4 itself, or neighbour in the tomato chr12 GAME4/GAME12 cluster region
+focus_copy	offset	solaet3_id	sollyc4.0_ID	solmel4.1_ID	strand	note	flag
+chr10:Solaet3_10g021600	-20	Solaet3_10g021400	Solyc12g006600.3	SMEL4.1_12g001480.1	-	Zinc finger protein (AHRD V3.3 *** A0A200PQI4_9MAGN)	
+chr10:Solaet3_10g021600	-19	Solaet3_10g021410	Solyc12g006600.3	SMEL4.1_12g001480.1	-	Zinc finger protein (AHRD V3.3 *** A0A200PQI4_9MAGN)	
+chr10:Solaet3_10g021600	-18	Solaet3_10g021420	Solyc12g006590.3		-	Zinc finger protein (AHRD V3.3 *** A0A200PQI4_9MAGN)	
+chr10:Solaet3_10g021600	-17	Solaet3_10g021430	Solyc12g006575.1	SMEL4.1_12g001490.1	+		
+chr10:Solaet3_10g021600	-16	Solaet3_10g021440	Solyc12g006560.3	SMEL4.1_12g001500.1	-		
+chr10:Solaet3_10g021600	-15	Solaet3_10g021450	Solyc12g006550.2	SMEL4.1_12g001510.1	-	Ribosome biogenesis regulatory protein (AHRD V3.3 *** A0A2G2	
+chr10:Solaet3_10g021600	-14	Solaet3_10g021460	Solyc12g006540.2	SMEL4.1_12g001520.1	-	Signal peptidase I (AHRD V3.3 *** A0A1U8ECQ1_CAPAN)	
+chr10:Solaet3_10g021600	-13	Solaet3_10g021470	Solyc12g006130.3		-	F-box protein (AHRD V3.3 *** A0A1J3HTG0_NOCCA)	
+chr10:Solaet3_10g021600	-12	Solaet3_10g021480	Solyc12g006530.2	SMEL4.1_12g001530.1, SMEL4.1_12g001550.1	-	Terpene cyclase/mutase family member (AHRD V3.3 *** A0A2G3BN	
+chr10:Solaet3_10g021600	-11	Solaet3_10g021490	Solyc12g006520.2	SMEL4.1_12g001560.1	-	Terpene cyclase/mutase family member (AHRD V3.3 *** A0A2G3BN	
+chr10:Solaet3_10g021600	-10	Solaet3_10g021500	Solyc12g006505.1	SMEL4.1_12g001570.1	-	Terpene cyclase/mutase family member (AHRD V3.3 *** A0A2G3BN	
+chr10:Solaet3_10g021600	-9	Solaet3_10g021510	Solyc12g006500.1	SMEL4.1_12g001580.1	-	Nucleotide-sugar transporter family protein (AHRD V3.3 *** A	
+chr10:Solaet3_10g021600	-8	Solaet3_10g021520	Solyc12g006490.2	SMEL4.1_12g001590.1	+	Core-2/I-branching beta-16-N-acetylglucosaminyltransferase f	chr12 cluster region (GAME4/GAME12?)
+chr10:Solaet3_10g021600	-7	Solaet3_10g021530	Solyc12g006480.2	SMEL4.1_12g001600.1	+	Nuclear pore complex protein (AHRD V3.3 *** A0A2G2X455_CAPBA	chr12 cluster region (GAME4/GAME12?)
+chr10:Solaet3_10g021600	-6	Solaet3_10g021540		SMEL4.1_08g022950.1	+	Similar to AtMg01250 Uncharacterized mitochondrial protein A	
+chr10:Solaet3_10g021600	-5	Solaet3_10g021550		SMEL4.1_01g020170.1,SMEL4.1_06g028200.1,SMEL4.1_07g013840.1	+	Reverse transcriptase zinc-binding domain (AHRD V3.3 *-* A0A	
+chr10:Solaet3_10g021600	-4	Solaet3_10g021560		SMEL4.1_01g020040.1	+		
+chr10:Solaet3_10g021600	-3	Solaet3_10g021570		SMEL4.1_12g001610.1	+		
+chr10:Solaet3_10g021600	-2	Solaet3_10g021580	Solyc12g006470.2	SMEL4.1_08g022020.1,SMEL4.1_12g001620.1	-	Similar to GABA-TP2: Gamma aminobutyrate transaminase 2 (Sol	chr12 cluster region (GAME4/GAME12?)
+chr10:Solaet3_10g021600	-1	Solaet3_10g021590		SMEL4.1_06g027800.1	-		
+chr10:Solaet3_10g021600	+0	Solaet3_10g021600	Solyc12g006460.2	SMEL4.1_12g001630.1	+	Cytochrome P450	<<< GAME4
+chr10:Solaet3_10g021600	+1	Solaet3_10g021610	Solyc12g006450.2	SMEL4.1_08g022020.1,SMEL4.1_12g001640.1	+	gamma-aminobutyrate transaminase subunit precursor isozyme 3	chr12 cluster region (GAME4/GAME12?)
+chr10:Solaet3_10g021600	+2	Solaet3_10g021620	Solyc12g006440.2	SMEL4.1_12g001650.1	-		chr12 cluster region (GAME4/GAME12?)
+chr10:Solaet3_10g021600	+3	Solaet3_10g021630	Solyc12g006430.3	SMEL4.1_12g001660.1	+		chr12 cluster region (GAME4/GAME12?)
+chr10:Solaet3_10g021600	+4	Solaet3_10g021640	Solyc12g006420.2	SMEL4.1_12g001670.1	+	protein PAT1 homolog 1-like (AHRD V3.3 *** A0A2I4EXG6_9ROSI)	chr12 cluster region (GAME4/GAME12?)
+chr10:Solaet3_10g021600	+5	Solaet3_10g021650	Solyc12g006410.3	SMEL4.1_07g013550.1,SMEL4.1_12g001680.1	+		chr12 cluster region (GAME4/GAME12?)
+chr10:Solaet3_10g021600	+6	Solaet3_10g021660	Solyc12g006400.2	SMEL4.1_12g001690.1	-	Unknown protein	chr12 cluster region (GAME4/GAME12?)
+chr10:Solaet3_10g021600	+7	Solaet3_10g021670	Solyc12g006380.2, Solyc09g089680.4	SMEL4.1_12g001710.1	+		
+chr10:Solaet3_10g021600	+8	Solaet3_10g021680	Solyc12g006370.3	SMEL4.1_12g001720.1	+	Polyamine oxidase-like protein (AHRD V3.3 *** A0A2K3NN16_TRI	
+chr10:Solaet3_10g021600	+9	Solaet3_10g021690	Solyc12g006350.3	SMEL4.1_07g013780.1	-	Auxin response factor (AHRD V3.3 *-* E0AD21_SOLLC)	
+chr10:Solaet3_10g021600	+10	Solaet3_10g021700	Solyc12g005430.1	SMEL4.1_12g018380.1	+		
+chr10:Solaet3_10g021600	+11	Solaet3_10g021710	Solyc04g009670.1,Solyc07g043670.1,Solyc07g043700.3,Solyc07g043710.4,Solyc12g088170.2,Solyc12g096770.1,Solyc12g096790.1	SMEL4.1_12g018370.1	+		
+chr10:Solaet3_10g021600	+12	Solaet3_10g021720	Solyc12g006320.3	SMEL4.1_12g018360.1	+	RNA helicase DEAD35	
+chr10:Solaet3_10g021600	+13	Solaet3_10g021730	Solyc12g006310.2	SMEL4.1_12g018350.1	-	Endoplasmic reticulum-Golgi intermediate compartment protein	
+chr10:Solaet3_10g021600	+14	Solaet3_10g021740	Solyc04g009360.3,Solyc07g044850.3,Solyc12g006300.2,Solyc12g088570.3	SMEL4.1_12g018340.1	+	WD repeat-containing protein 26-like (AHRD V3.3 *-* A0A2I4E3	
+chr10:Solaet3_10g021600	+15	Solaet3_10g021750			-	Similar to PG1: Polygalacturonase (Nicotiana tabacum OX	
+chr10:Solaet3_10g021600	+16	Solaet3_10g021760	Solyc12g006293.1, Solyc12g006313.1	SMEL4.1_12g018320.1	-	Pectin lyase-like superfamily protein (AHRD V3.3 *** Q9SFD2_	
+chr10:Solaet3_10g021600	+17	Solaet3_10g021770	Solyc12g006290.2	SMEL4.1_12g018310.1	+	Reticulon-like protein (AHRD V3.3 *** A0A2G2YU67_CAPAN)	
+chr10:Solaet3_10g021600	+18	Solaet3_10g021780	Solyc12g006280.3	SMEL4.1_12g018300.1	-	Homeodomain-like protein (AHRD V3.3 *-* A0A2U1MEU4_ARTAN)	
+chr10:Solaet3_10g021600	+19	Solaet3_10g021790	Solyc12g006270.2	SMEL4.1_12g018290.1	+	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit (AH	
+chr10:Solaet3_10g021600	+20	Solaet3_10g021800	Solyc07g045060.1	SMEL4.1_12g018280.1	+		
+chr8:Solaet3_08g005700	-20	Solaet3_08g005500	Solyc08g014480.4	SMEL4.1_08g005210.1	-	Beta-galactosidase (AHRD V3.3 *** A0A1J3H0Q0_NOCCA)	
+chr8:Solaet3_08g005700	-19	Solaet3_08g005510	Solyc08g014510.3	SMEL4.1_08g005220.1	-		
+chr8:Solaet3_08g005700	-18	Solaet3_08g005520	Solyc08g014510.3	SMEL4.1_08g005220.1	-		
+chr8:Solaet3_08g005700	-17	Solaet3_08g005530	Solyc08g014510.3	SMEL4.1_08g005220.1	-		
+chr8:Solaet3_08g005700	-16	Solaet3_08g005540		SMEL4.1_08g005230.1	+		
+chr8:Solaet3_08g005700	-15	Solaet3_08g005550	Solyc05g013610.1	SMEL4.1_08g004690.1	+		
+chr8:Solaet3_08g005700	-14	Solaet3_08g005560	Solyc05g013590.1	SMEL4.1_08g005580.1	+	Subtilisin-like protease SBT3.5 (AHRD V3.3 *** A0A1U8FZF7_CA	
+chr8:Solaet3_08g005700	-13	Solaet3_08g005570	Solyc08g014540.1	SMEL4.1_08g005240.1	-	Pectin lyase-like superfamily protein (AHRD V3.3 *** O80559_	
+chr8:Solaet3_08g005700	-12	Solaet3_08g005580	Solyc08g014550.3	SMEL4.1_08g005250.1	+	60S ribosomal protein L9 (AHRD V3.3 *** A0A2G3AX04_CAPCH)	
+chr8:Solaet3_08g005700	-11	Solaet3_08g005590	Solyc08g014560.3	SMEL4.1_08g005260.1	+	Pectin lyase-like superfamily protein (AHRD V3.3 *** Q9SLM8_	
+chr8:Solaet3_08g005700	-10	Solaet3_08g005600			-		
+chr8:Solaet3_08g005700	-9	Solaet3_08g005610	Solyc08g014570.3	SMEL4.1_08g005290.1	+	Ankyrin repeat-containing protein (AHRD V3.3 *** A0A1U8F3K5_	
+chr8:Solaet3_08g005700	-8	Solaet3_08g005620	Solyc12g019080.3, Solyc08g014580.4	SMEL4.1_08g005300.1	-	type I inositol polyphosphate 5-phosphatase 12-like (AHRD V3	
+chr8:Solaet3_08g005700	-7	Solaet3_08g005630	Solyc08g014600.4	SMEL4.1_08g005330.1, SMEL4.1_08g005310.1	-	Thiocyanate methyltransferase 1 (AHRD V3.3 *** A0A1U8EJ17_CA	
+chr8:Solaet3_08g005700	-6	Solaet3_08g005640	Solyc08g015690.4	SMEL4.1_08g005320.1	+	Late embryogenesis abundant protein (AHRD V3.3 *** A0A2K3L9G	
+chr8:Solaet3_08g005700	-5	Solaet3_08g005650	Solyc08g014600.4	SMEL4.1_08g005330.1, SMEL4.1_08g005310.1	-	Thiocyanate methyltransferase 1 (AHRD V3.3 *** A0A1U8EJ17_CA	
+chr8:Solaet3_08g005700	-4	Solaet3_08g005660	Solyc08g014610.4	SMEL4.1_08g005350.1	-		
+chr8:Solaet3_08g005700	-3	Solaet3_08g005670	Solyc09g047930.1		+		
+chr8:Solaet3_08g005700	-2	Solaet3_08g005680	Solyc08g014610.4	SMEL4.1_08g005370.1	-	Aminotransferase (AHRD V3.3 *** D2KZ08_WHEAT)	
+chr8:Solaet3_08g005700	-1	Solaet3_08g005690			-	Similar to OsI_010151 UPF0496 protein 1 (Oryza sativa subsp.	
+chr8:Solaet3_08g005700	+0	Solaet3_08g005700	Solyc12g006460.2	SMEL4.1_08g005380.1	+	Cytochrome P450 (AHRD V3.3 *** A0A200PPF3_9MAGN)	<<< GAME4
+chr8:Solaet3_08g005700	+1	Solaet3_08g005710		SMEL4.1_08g005390.1	+		
+chr8:Solaet3_08g005700	+2	Solaet3_08g005720	Solyc08g015620.3	SMEL4.1_08g005670.1	-	hypothetical protein (AHRD V3.3 *** AT2G43945.1)	
+chr8:Solaet3_08g005700	+3	Solaet3_08g005730		SMEL4.1_08g005660.1	-	Domain of unknown function DUF4283	
+chr8:Solaet3_08g005700	+4	Solaet3_08g005740	Solyc11g062290.3	SMEL4.1_08g005680.1	-	Unknown protein	
+chr8:Solaet3_08g005700	+5	Solaet3_08g005750	Solyc08g015630.3	SMEL4.1_08g005690.1	+		
+chr8:Solaet3_08g005700	+6	Solaet3_08g005760	Solyc08g015650.3	SMEL4.1_08g005700.1	+	la-related protein 6B-like (AHRD V3.3 *** A0A1S3YWP1_TOBAC)	
+chr8:Solaet3_08g005700	+7	Solaet3_08g005770		SMEL4.1_07g008710.1	+		
+chr8:Solaet3_08g005700	+8	Solaet3_08g005780		SMEL4.1_04g006580.1,SMEL4.1_05g014450.1	+		
+chr8:Solaet3_08g005700	+9	Solaet3_08g005790	Solyc07g016060.3, Solyc07g016090.1, Solyc07g016140.1, Solyc07g016130.1, Solyc07g016110.1, Solyc07g016070.1, Solyc07g016100.1	SMEL4.1_08g005710.1	+		
+chr8:Solaet3_08g005700	+10	Solaet3_08g005800		SMEL4.1_08g005720.1	+		
+chr8:Solaet3_08g005700	+11	Solaet3_08g005810		SMEL4.1_08g005730.1	-	Protein of unknown function	
+chr8:Solaet3_08g005700	+12	Solaet3_08g005820			-		
+chr8:Solaet3_08g005700	+13	Solaet3_08g005830	Solyc12g044540.3	SMEL4.1_08g008030.1	+	Zinc finger BED domain-containing protein RICESLEEPER 2 (AHR	
+chr8:Solaet3_08g005700	+14	Solaet3_08g005840			-		
+chr8:Solaet3_08g005700	+15	Solaet3_08g005850	Solyc08g015660.3	SMEL4.1_08g005440.1	+	Similar to At2g44050: 6	
+chr8:Solaet3_08g005700	+16	Solaet3_08g005860	Solyc08g015670.4	SMEL4.1_08g005430.1	+	Glucose-1-phosphate adenylyltransferase (AHRD V3.3 *** Q9M4W	
+chr8:Solaet3_08g005700	+17	Solaet3_08g005870	Solyc08g015680.1	SMEL4.1_08g005420.1	-	Potassium transporter (AHRD V3.3 *** A0A2G2W316_CAPBA)	
+chr8:Solaet3_08g005700	+18	Solaet3_08g005880		SMEL4.1_08g005410.1	-		
+chr8:Solaet3_08g005700	+19	Solaet3_08g005890			-		
+chr8:Solaet3_08g005700	+20	Solaet3_08g005900		SMEL4.1_03g005260.1	+	Pentatricopeptide repeat (AHRD V3.3 *** A0A200PTX1_9MAGN)	

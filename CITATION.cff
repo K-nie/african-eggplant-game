@@ -1,17 +1,19 @@
 cff-version: 1.2.0
 message: "If you use this software or its derived outputs, please cite it as below."
-title: "African eggplant GAME steroidal glycoalkaloid pathway domestication analysis"
+title: "African eggplant GAME pathway analysis: code and derived tables"
 abstract: >-
-  Analysis code, per-analysis READMEs, and derived outputs supporting the study of
-  parallel fruit and leaf domestication of African eggplant (Solanum aethiopicum),
-  testing where selection reshaped the GAME steroidal glycoalkaloid pathway across
-  four chromosome-scale Solanum genomes.
+  Analysis code and derived tables for a comparative study of the steroidal
+  glycoalkaloid (GAME) pathway in African eggplant (Solanum aethiopicum) and three
+  related Solanum genomes. The analyses cover gene inventory, synteny, expression,
+  codon-selection tests, the Gilo and Shum population contrast, and a genome-wide
+  audit of best-hit and syntenic gene copies.
 type: software
 authors:
   - family-names: "Narh-Madey"
     given-names: "Benjamin"
-version: 1.1.0
-date-released: 2026-09-15
+    orcid: "https://orcid.org/0000-0002-6422-2521"
+version: 2.0.0
+date-released: 2026-12-09
 doi: 10.5281/zenodo.22758552
 license: MIT
 repository-code: "https://github.com/K-nie/african-eggplant-game"
@@ -20,12 +22,6 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.22758552
     description: "Concept DOI (all versions)"
-  - type: doi
-    value: 10.5281/zenodo.22758553
-    description: "Version DOI (v1.0.0)"
-  - type: doi
-    value: 10.5281/zenodo.22784245
-    description: "Version DOI (v1.1.0)"
 keywords:
   - "Solanum aethiopicum"
   - "African eggplant"
@@ -33,3 +29,5 @@ keywords:
   - "GAME pathway"
   - "crop domestication"
   - "comparative genomics"
+  - "synteny"
+  - "paralogs"

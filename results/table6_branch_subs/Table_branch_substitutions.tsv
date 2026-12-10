@@ -1,0 +1,15 @@
+# Table 6 branch substitutions rebuilt (scripts/table6_branch_substitutions.py). mac_branch_resolved = outgroup carries the aeth+anguivi residue; mac_third_state = outgroup, aeth+anguivi and S. macrocarpon all differ (reported separately); fitch_alpha_* = the published rule (alphabetical tie-break).
+family	outgroup	scored_columns	mac_branch_resolved	mac_third_state	aeth_anguivi_stem	outgroups_disagree	aeth_terminal	anguivi_terminal	aeth_anguivi_unresolved	fitch_alpha_mac	fitch_alpha_aeth
+GAME1	torvum	471	3	8	3	0	0	0	0	6	0
+GAME2	torvum	502	4	0	7	0	0	0	0	4	0
+GAME4	tomato+potato	481	11	6	12	0	0	1	1	13	0
+GAME6	torvum	516	3	0	4	0	0	0	0	3	0
+GAME7	tomato	512	2	6	8	0	0	0	0	4	0
+GAME11	torvum	341	1	0	3	0	0	0	0	1	0
+GAME18	tomato	384	4	1	0	0	0	0	0	5	0
+SGT1	torvum	624	1	1	7	0	0	0	0	1	0
+SGT2	torvum	601	0	0	4	0	1	0	0	0	1
+SGT3	torvum	670	3	0	3	0	0	0	0	3	0
+GAME4_chr8	torvum	488	3	0	9	0	0	2	0	3	0
+GAME9	torvum	212	5	0	1	0	0	0	0	5	0
+GAME4_aug28	torvum	482	1	26	2	0	0	2	0	9	0

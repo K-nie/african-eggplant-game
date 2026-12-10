@@ -54,8 +54,8 @@ for ax, sp in zip(axes, ORDER):
             color=OKABE[sp], zorder=3, linewidth=0))
     n = len(genes)
     tag = f"{n} tandem copies" if n > 1 else "single copy"
-    ax.text(0.015, 0.5, SP_IT[sp], transform=ax.transAxes, style="italic",
-            ha="left", va="center", fontsize=8, fontweight="bold")
+    ax.text(0.015, 0.88, SP_IT[sp], transform=ax.transAxes, style="italic",
+            ha="left", va="top", fontsize=8, fontweight="bold")
     ax.text(0.985, 0.86, tag, transform=ax.transAxes, ha="right", va="top",
             fontsize=7, color=OKABE[sp])
     ax.set_xlim(x0, x1)

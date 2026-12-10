@@ -1,0 +1,72 @@
+{
+  "GAME1": {
+    "S": 0.3741481036547414,
+    "N": 1.1662393626031424,
+    "omega_bg": 0.3819767974828098,
+    "alignment": "results/game_selection/_pathway/GAME1/GAME1.codon.fasta",
+    "n_terms": 12
+  },
+  "GAME2": {
+    "S": 0.4070315926175736,
+    "N": 0.9851459596881189,
+    "omega_bg": 0.3902888116468635,
+    "alignment": "results/game_selection/_pathway/GAME2/GAME2.codon.fasta",
+    "n_terms": 12
+  },
+  "GAME4": {
+    "S": 0.3029948451453791,
+    "N": 0.858384535757614,
+    "omega_bg": 2.038714120749364,
+    "alignment": "results/game_selection/_pathway/GAME4/GAME4.codon.fasta",
+    "n_terms": 12
+  },
+  "GAME6": {
+    "S": 0.3182359238488441,
+    "N": 0.8044840976778534,
+    "omega_bg": 0.2515120795569448,
+    "alignment": "results/game_selection/_pathway/GAME6/GAME6.codon.fasta",
+    "n_terms": 12
+  },
+  "GAME7": {
+    "S": 0.2343823453076738,
+    "N": 0.6519597943376951,
+    "omega_bg": 0.5830438857580467,
+    "alignment": "results/game_selection/_pathway/GAME7_rerun_tomato3taxon/ingroup.codon.fasta",
+    "n_terms": 12
+  },
+  "GAME11": {
+    "S": 0.3377078211701062,
+    "N": 0.9185931025684451,
+    "omega_bg": 0.1501803741465608,
+    "alignment": "results/game_selection/_pathway/GAME11/GAME11.codon.fasta",
+    "n_terms": 12
+  },
+  "GAME18": {
+    "S": 0.2713961557510153,
+    "N": 0.7654932381212375,
+    "omega_bg": 0.1634485077451397,
+    "alignment": "results/game_selection/_pathway/GAME18/GAME18.codon.fasta",
+    "n_terms": 12
+  },
+  "SGT1": {
+    "S": 0.29360811145619287,
+    "N": 0.7708313715682308,
+    "omega_bg": 0.2893041859912316,
+    "alignment": "results/game_selection/_pathway/SGT1/SGT1.codon.fasta",
+    "n_terms": 12
+  },
+  "SGT2": {
+    "S": 0.40414405569052186,
+    "N": 1.1257905028060717,
+    "omega_bg": 0.440530506129497,
+    "alignment": "results/game_selection/_pathway/SGT2/SGT2.codon.fasta",
+    "n_terms": 12
+  },
+  "SGT3": {
+    "S": 0.2488113438941435,
+    "N": 0.6844360506616413,
+    "omega_bg": 0.3935732455493056,
+    "alignment": "results/game_selection/_pathway/SGT3/SGT3.codon.fasta",
+    "n_terms": 12
+  }
+}

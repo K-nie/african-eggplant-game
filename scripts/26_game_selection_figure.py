@@ -9,11 +9,12 @@ Panel B  the ortholog-clean per-subtree scan (11 subtrees) as -log10 p for RELAX
          all on S. macrocarpon -- which under the corrected 2026-10-09 foreground
          is a DOMESTICATED tip, so the per-branch episodic-selection localisation
          now falls on a domesticate (GAME1_sub01, GAME4_sub01, GAME6_sub01).
-Panel C  per-branch MG94xREV dN/dS (GAME families only), MLE + 95% likelihood-profile
-         CI: S. torvum (wild), S. macrocarpon, and S. macrocarpon with GAME4 excluded.
-         The S. aethiopicum and S. anguivi terminal branches carry ~0 substitutions, so
-         omega is not estimable (noted in-panel). All estimable branches sit well below
-         omega = 1. (Replaces the earlier pooled domesticated-vs-wild bars, 2026-11-03.)
+Panel C  per-branch MG94xREV dN/dS on the torvum-MATCHED supermatrix (the four families that
+         carry real S. torvum data: GAME1, GAME11, GAME2, GAME6), MLE + 95% likelihood-profile
+         CI: S. torvum (wild), S. macrocarpon, and Node1 (aeth+ang ancestor) — all estimated on
+         the SAME genes, so the branches are directly comparable (README 30). The S. aethiopicum
+         and S. anguivi terminal branches carry ~0 substitutions, so omega is not estimable
+         (noted in-panel). All estimable branches sit well below omega = 1.
 Values are read straight from perfamily_selection_summary.tsv,
 subtree_selection_summary.tsv and pathway.RELAX.json -- no hand-entered numbers.
 """
@@ -70,6 +71,9 @@ def _load_perbranch(path):
     return out
 pb_all = _load_perbranch(PWG / "GAMEonly.FitMG94.local.json")
 pb_no4 = _load_perbranch(PWG / "GAMEnoGAME4.FitMG94.local.json")
+# torvum-matched fit: the 4 families that carry real S. torvum data (GAME1/11/2/6), so S. torvum,
+# S. macrocarpon and Node1 are all estimated on the SAME genes (the comparable fit; README 30).
+pb_match = _load_perbranch(PWG / "torvum_matched.FitMG94.local.json")
 
 FAM_ORDER = ["GAME1", "GAME2", "GAME4", "GAME6", "GAME7",
              "GAME11", "GAME18", "SGT1", "SGT2", "SGT3"]
@@ -87,12 +91,12 @@ with open(SRC / "Fig10_selection_summary.csv", "w", newline="") as fh:
     for r in subt:
         w.writerow(["subtree", r["subtree"], r["relax_p"], r["relax_k"],
                     r["busted_p"], "", r["absrel_positive"], r["absrel_dom_hits"]])
-    w.writerow(["perbranch_dnds", "header: unit = mle (LB-UB)", "", "", "", "", "", ""])
-    for lab, d in (("torvum_GAMEonly", pb_all["torvum"]),
+    w.writerow(["perbranch_dnds", "header: unit = mle (LB-UB); torvum_matched = GAME1/11/2/6 (same gene set)", "", "", "", "", "", ""])
+    for lab, d in (("torvum_matched", pb_match["torvum"]),
+                   ("macrocarpon_matched", pb_match["macrocarpon"]),
+                   ("Node1_matched", pb_match["Node1"]),
                    ("macrocarpon_GAMEonly", pb_all["macrocarpon"]),
-                   ("macrocarpon_noGAME4", pb_no4["macrocarpon"]),
-                   ("aethiopicum_GAMEonly", pb_all["aethiopicum"]),
-                   ("anguivi_GAMEonly", pb_all["anguivi"])):
+                   ("macrocarpon_noGAME4", pb_no4["macrocarpon"])):
         m, lb, ub = d
         w.writerow(["perbranch_dnds", lab,
                     ("not_estimable" if (m is None or m == 0 or m > 50) else f"{m:.4f}"),
@@ -174,25 +178,30 @@ fig.text(0.05, 0.485, "b", **PANEL_KW)
 _g6 = next((r for r in subt if r["subtree"] == "GAME6_sub01"), None)
 if _g6 is not None and nlp(_g6["relax_p"]) > XMAX:
     yg6 = ysB[[r["subtree"] for r in subt].index("GAME6_sub01")]
+    # Place the callout in the empty top-right band (above GAME11 sub01) so it
+    # clears the GAME4 chr8-paralog / chr10 rows and their BUSTED points; the
+    # arrow runs down to the clamped off-scale marker on the GAME6 sub01 row.
     axB.annotate(f"GAME6 sub01 RELAX p = {float(_g6['relax_p']):.1e}\n"
-                 f"k = {float(_g6['relax_k']):.3g} (boundary blow-up, off-scale)",
-                 xy=(XMAX, yg6 + OFF), xytext=(1.02, yg6 + 1.7),
+                 f"k at upper bound (k = {float(_g6['relax_k']):.3g}), off-scale",
+                 xy=(XMAX, yg6 + OFF), xytext=(0.95, yg6 + 6.3),
                  fontsize=6.0, color="#333333", ha="left", va="center",
-                 arrowprops=dict(arrowstyle="->", lw=0.7, color="#888888"))
+                 arrowprops=dict(arrowstyle="->", lw=0.7, color="#888888",
+                                 connectionstyle="arc3,rad=-0.18"))
 
-# --- Panel C: per-branch dN/dS (GAME families only), MLE + 95% profile CI ---
-# torvum (wild) and macrocarpon, plus macrocarpon with GAME4 excluded; the aethiopicum
-# and anguivi terminal branches carry ~0 substitutions, so omega is not estimable.
-pc = [(r"$S.\ torvum$ (wild)",            pb_all["torvum"],      C_REF),
-      (r"$S.\ macrocarpon$",             pb_all["macrocarpon"], C_TEST),
-      (r"$S.\ macrocarpon$ $-$GAME4",    pb_no4["macrocarpon"], "#7FB3D5")]
+# --- Panel C: per-branch dN/dS on the torvum-MATCHED set (GAME1/11/2/6), MLE + 95% profile CI ---
+# S. torvum (wild) and S. macrocarpon are estimated on the SAME four families that carry real S. torvum
+# data, so the two branches are directly comparable (README 30). Node1 is omitted (per revision — only the
+# two terminal comparable branches shown). The aethiopicum and anguivi terminal branches carry ~0
+# substitutions, so omega is not estimable.
+pc = [(r"$S.\ torvum$ (wild)",            pb_match["torvum"],      C_REF),
+      (r"$S.\ macrocarpon$",             pb_match["macrocarpon"], C_TEST)]
 for i, (lab, (mle, lb, ub), col) in enumerate(pc):
     axC.errorbar(i, mle, yerr=[[mle - lb], [ub - mle]], fmt="o", ms=6, color=col,
                  ecolor=col, elinewidth=1.4, capsize=3, zorder=3)
     axC.text(i + 0.14, mle, f"{mle:.2f}", ha="left", va="center",
              fontsize=6.6, fontweight="bold", color="#333333")
 axC.axhline(1.0, color="#B22222", ls="--", lw=1.0)
-axC.text(1.0, 1.0, "neutrality  $\\omega=1$", color="#B22222", fontsize=5.8,
+axC.text(0.5, 1.0, "neutrality  $\\omega=1$", color="#B22222", fontsize=5.8,
          ha="center", va="top")
 axC.text(0.5, 0.70, r"$S.\ aethiopicum$, $S.\ anguivi$:" + "\nnot estimable\n($\\approx$0 substitutions)",
          transform=axC.transAxes, ha="center", va="center", fontsize=5.4,
@@ -202,7 +211,7 @@ axC.set_xticklabels([p[0] for p in pc], fontsize=5.8, rotation=30, ha="right",
                     rotation_mode="anchor")
 axC.set_xlim(-0.6, len(pc) - 0.4)
 axC.set_ylim(0, 1.12)
-axC.set_ylabel(r"per-branch dN/dS ($\omega$), GAME only", fontsize=7.2)
+axC.set_ylabel(r"per-branch dN/dS ($\omega$), matched set (GAME1/11/2/6)", fontsize=6.6)
 axC.tick_params(axis="y", labelsize=6.8)
 for s in ("right", "top"):
     axC.spines[s].set_visible(False)
@@ -217,8 +226,19 @@ handles = [Line2D([0], [0], marker="o", color="w", markerfacecolor=C_RELAX,
 axA.legend(handles=handles, loc="upper right", bbox_to_anchor=(1.0, 1.30),
            fontsize=6.5, frameon=False, ncol=1, handletextpad=0.2)
 
-for ext, kw in (("pdf", {}), ("png", {"dpi": 300}), ("tiff", {"dpi": 300})):
-    fig.savefig(FIG / f"Fig10_game_selection_summary.{ext}", **kw)
+fig.savefig(FIG / "Fig10_game_selection_summary.pdf")
+fig.savefig(FIG / "Fig10_game_selection_summary.png", dpi=300)
+# TIFF: RGB (flattened on white), LZW-compressed, 300 dpi (journal spec)
+_tif = FIG / "Fig10_game_selection_summary.tiff"
+fig.savefig(_tif, dpi=300, pil_kwargs={"compression": "tiff_lzw"})
+from PIL import Image as _PILImage
+_im = _PILImage.open(_tif)
+if _im.mode == "RGBA":
+    _bg = _PILImage.new("RGB", _im.size, (255, 255, 255))
+    _bg.paste(_im, mask=_im.split()[3]); _im = _bg
+else:
+    _im = _im.convert("RGB")
+_im.save(_tif, compression="tiff_lzw", dpi=(300, 300))
 
 print(f"dN/dS Test={dnds_test:.4f} Reference={dnds_ref:.4f}")
 _domhits = sum(1 for r in subt if r.get("absrel_dom_hits") not in ("", "-", None))

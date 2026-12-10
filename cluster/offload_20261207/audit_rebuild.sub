@@ -1,0 +1,20 @@
+# Chain C synteny (DIAMOND 2.1.24 all-vs-all + MCScanX), one job per genome: anguivi, macrocarpon, torvum.
+# anguivi and macrocarpon were also run locally with the same binary version: cluster-vs-local check.
+universe                = vanilla
+executable              = $ENV(HOME)/projects/eggplant/offload_20261207/audit_rebuild.sh
+arguments               = $(genome) $(code)
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files    = $ENV(HOME)/projects/eggplant/offload_20261207/inputs/$(genome).longest.faa,$ENV(HOME)/projects/eggplant/offload_20261207/inputs/tomato.longest.faa,$ENV(HOME)/projects/eggplant/offload_20261207/inputs/$(code)_sl.gff
+transfer_output_files   = $(genome).collinearity,mcscanx_$(genome).log
+transfer_output_remaps  = "$(genome).collinearity=$ENV(HOME)/projects/eggplant/offload_20261207/out/audit/$(genome).collinearity;mcscanx_$(genome).log=$ENV(HOME)/projects/eggplant/offload_20261207/out/audit/mcscanx_$(genome).log"
+# conda HyPhy/DIAMOND builds need AVX2: scarcity-7..10 (x86_64-v2) raise 'Illegal instruction'
+requirements            = (has_avx2 == true)
+# 8 at submit; reduced with condor_qedit (only 2-CPU gaps free; the job still ran DIAMOND with -p 8)
+request_cpus            = 2
+request_memory          = 12GB
+request_disk            = 12GB
+output                  = $ENV(HOME)/projects/eggplant/offload_20261207/logs/audit_$(genome).out
+error                   = $ENV(HOME)/projects/eggplant/offload_20261207/logs/audit_$(genome).err
+log                     = $ENV(HOME)/projects/eggplant/offload_20261207/logs/audit.log
+queue genome, code from $ENV(HOME)/projects/eggplant/offload_20261207/genomes.txt

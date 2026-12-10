@@ -1,0 +1,10 @@
+label	source_id	source_file	protein_length	role	source_description
+SlGAME4_Solyc12g006460	NP_001352903.1	results/game4_identity/refs/tomato_GAME4.faa	487	reference_GAME4	tomato GAME4 RefSeq (== ITAG Solyc12g006460.2.1, 487/487 id over overlap)
+StGAME4_XP006351981	XP_006351981.1	results/game4_identity/refs/potato_GAME4.faa	509	reference_GAME4	potato GAME4 (beta-amyrin 11-oxidase-like) RefSeq, from repo refs/
+Saet_chr10_Solaet3_10g021600	Solaet3_10g021600.1	data/proteomes/aethiopicum.fa	482	chr10_expressed	S. aethiopicum chr10 GAME4 (tomato-chr12 syntenic, fruit-expressed 11.8x)
+Saet_chr8_Solaet3_08g005700	Solaet3_08g005700.1	data/proteomes/aethiopicum.fa	488	chr8_silent	S. aethiopicum chr8 copy (silent paralog, 0 RNA-seq reads; MCScanX block 659)
+Sang_chr10_Solang8_10g021550	Solang8_10g021550.1	data/proteomes/anguivi.fa	482	chr10_expressed	S. anguivi chr10 GAME4 ortholog
+Sang_chr8_Solang8_08g006260	Solang8_08g006260.1	data/proteomes/anguivi.fa	488	chr8_silent	S. anguivi chr8 copy
+Smac_chr10_Solmac3_10g020950	Solmac3_10g020950.1	data/proteomes/macrocarpon.fa	482	chr10_expressed	S. macrocarpon chr10 GAME4 ortholog
+Smac_chr8_Solmac3_08g005930	Solmac3_08g005930.1	data/proteomes/macrocarpon.fa	488	chr8_silent	S. macrocarpon chr8 copy
+Sl_chr8CYP_Solyc08g007050	Solyc08g007050.2.1	results/game4_paralogs/_work/Solyc08g007050.faa	496	tomato_chr8_P450_outside_block	tomato chr8 nearest CYP72-like P450 (NOT in collinear block 659; block 659 has NO P450)

@@ -1,0 +1,15 @@
+# A3 SGT1 per-copy organ-mean expression profiles (mean log2(TPM+1)); organ labels from SRA metadata (D1).
+# tau = Yanai organ-specificity on linear organ-mean TPM. organ_of_max from the log2 profile.
+species	copy	n_libs	n_organs	tau	organ_of_max	profile_log2_by_organ...	organs
+Saethiopicum	Solaet3_06g003140	21	5	0.316	apex	2.811	2.029	2.111	2.546	2.64	apex;cotyledon;flower;hypocotyl;leaf
+Saethiopicum	Solaet3_06g003160	21	5	0.832	leaf	0.002	0.011	0.0	0.0	0.02	apex;cotyledon;flower;hypocotyl;leaf
+Saethiopicum	Solaet3_06g003180	21	5	0.481	apex	0.718	0.311	0.475	0.414	0.449	apex;cotyledon;flower;hypocotyl;leaf
+Saethiopicum	Solaet3_06g003190	21	5	0.411	apex	2.243	1.164	1.845	1.968	1.58	apex;cotyledon;flower;hypocotyl;leaf
+Saethiopicum	Solaet3_06g003210	21	5	0.541	apex	4.267	2.664	3.435	3.678	2.905	apex;cotyledon;flower;hypocotyl;leaf
+Sanguivi	Solang8_06g003170	13	4	0.524	hypocotyl	2.8	2.092	3.421	2.482	cotyledon;flower;hypocotyl;leaf
+Sanguivi	Solang8_06g003190	13	4	0.38	hypocotyl	0.586	0.497	0.798	0.522	cotyledon;flower;hypocotyl;leaf
+Sanguivi	Solang8_06g003200	13	4	0.716	hypocotyl	0.0	0.0	0.015	0.013	cotyledon;flower;hypocotyl;leaf
+Sanguivi	Solang8_06g003210	13	4	0.585	hypocotyl	1.779	1.199	2.449	1.46	cotyledon;flower;hypocotyl;leaf
+Sanguivi	Solang8_06g003230	13	4	0.556	hypocotyl	3.031	3.071	4.018	2.701	cotyledon;flower;hypocotyl;leaf
+Smacrocarpon	Solmac3_06g002520	15	5	0.298	flower	4.797	4.689	5.218	5.005	4.376	apex;cotyledon;flower;hypocotyl;leaf
+Storvum	Soltor1_06g002360	13	4	0.474	hypocotyl	3.125	2.285	3.119	3.73	apex;cotyledon;flower;hypocotyl

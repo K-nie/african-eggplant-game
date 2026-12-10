@@ -1,0 +1,45 @@
+# Phase 1b SECOND PASS (2026-11-09): tomato-rooted turnover recount, E8 + GAME8 included.
+# Ordered Sankoff (cost |i-j|) on the TOMATO-ROOTED 5-taxon tree ((((aeth,ang),mac),torvum),tomato).
+# Tomato = canonical single-copy ortholog (1) for every gene. Turnover = min total |copy-number delta| over all branches.
+# vs the FIRST PASS (ingroup-only 4-taxon): the tomato root makes clade-wide events (GAME25) and clade-stem
+#   expansions (GAME31 1->2) visible, which the ingroup-only tree could not see.
+# GAME25 UPDATE 2026-11-14 (25-species tree, Dollo + Sankoff; doc 34, pg_game25_history.py): with the full
+#   pangenome, GAME25's single event is a GAIN on the stem of the (tomato+potato+pepino) clade, NOT an
+#   eggplant-lineage loss -- see the GAME25 footnote. Count stays 1 event; the class means are unchanged.
+# Validation: ingroup-only re-run reproduces the first pass exactly (core 0.571, periphery 0.833, sterolGT 1.333).
+# Descriptive only (n=18 genes, 5 taxa); the powered test is the pangenome extension (not run; see README).
+gene	class	counts_aeth_ang_mac_tor	tomato	turnover_tomato_rooted	turnover_ingroup_only
+GAME1	core	1/1/1/1	1	0	0
+GAME2	core	1/1/1/2	1	1	1
+GAME4	core	1/1/1/0	1	1	1
+GAME6	core	1/1/2/1	1	1	1
+GAME7	core	1/1/1/0	1	1	1
+GAME11	core	1/1/1/1	1	0	0
+GAME12	core	1/1/1/1	1	0	0
+GAME8	core	1/2/1/1	1	1	1
+GAME31	detox	2/2/4/4	1	5	2
+GAME17	detox	1/1/0/0	1	2	1
+GAME18	detox	1/1/1/0	1	1	1
+GAME25	detox	0/0/0/0	1	1	0	# event = 1 GAIN on the tomato/potato/pepino stem (25-sp Dollo+Sankoff); eggplant absence is ANCESTRAL, not a loss
+E8	detox	1/1/0/1	1	1	1
+GAME9_ERF	regulator	1/1/1/2	1	1	1
+GAME15	scaffold	1/1/1/1	1	0	0
+SGT1	sterolGT	5/5/1/1	1	4	4
+SGT2	sterolGT	1/1/1/1	1	0	0
+SGT3	sterolGT	1/1/1/1	1	0	0
+# CLASS MEANS (tomato-rooted): core 0.625 (n=8) | periphery[detox+reg+scaffold] 1.571 (n=7) | sterolGT 1.333 (n=3)
+# CLASS MEANS (ingroup-only,  E8/GAME8 in): core 0.625 (n=8) | periphery 0.857 (n=7) | sterolGT 1.333 (n=3)
+# Direction UNCHANGED and STRENGTHENED: conserved core vs duplicating/turning-over periphery.
+#
+# GAME25 FOOTNOTE (25-species pangenome reconstruction, 2026-11-14).
+# Presence is ortholog-verified (syntenic full-length, or a translocated gene nesting in the GAME25 clade
+# not the Solyc01g091660 paralog clade): PRESENT in tomato, potato, and S. muricatum (pepino, chr1,
+# tree-verified 90% id); ABSENT (true ortholog) in the other 22 incl. the outgroup Physalis grisea (its
+# chr8 gene is a paralog, 82% to the paralog vs 75% to GAME25), S. abutiloides, S. americanum, and the
+# ENTIRE spiny Leptostemonum clade (aeth, ang, mac, tor + all eggplant/Lasiocarpa species). On the
+# Physalis-rooted 25-species tree BOTH Dollo and Fitch/Sankoff give root=ABSENT and a SINGLE GAIN on the
+# (tomato+potato+pepino) stem, with ZERO losses. So within this sampling GAME25 is a potato-clade innovation
+# and the eggplant-clade absence is the ANCESTRAL state -- the "eggplant-lineage-specific loss" reading is
+# NOT recovered here. CAVEAT: polarity depends on outgroup sampling; Physalis is the only true outgroup and
+# lacks GAME25, so a deeper GAME25-bearing outgroup (broader Solanaceae; Sonawane 2018 PNAS) would be needed
+# to test an ancestral-presence + spiny-stem-loss history. Turnover count = 1 event either way.

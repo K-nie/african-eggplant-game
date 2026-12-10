@@ -1,0 +1,18 @@
+# GAME8 per-taxon residue evidence for all 11 originally-called aeth-branch positions.
+# Purpose: audit the polarity of each call against the torvum outgroup + the 061023 paralog + both tomato/melongena reference copies + all 10 S. aethiopicum genomes.
+# Outgroup rule: when aeth != ang, the state matching S. torvum (the sister-clade outgroup) is ancestral. aeth==tor => ancestral retention (NOT an aeth-branch sub); ang==tor => aeth-derived.
+# RESULT: only 2 of 11 are genuine aeth-terminal substitutions -- 56 E>D (segregating 2/10) and 305 G>V (fixed 10/10). The other 9 (incl. 114) are ancestral retentions; ang/mac derived.
+# 114 correction: aeth=V is the ancestral 25R state (= tor = paralog = SlGAME8-25S = SmGAME8-25R = all 10 aeth genomes); ang/mac carry derived L. Original '114L>V:fixed' RETRACTED.
+# Reproduce: scripts/phase1_newgenes/game8_per_taxon_evidence.py (committed data + 9 accession proteomes). MAFFT v7.526 --localpair; DIAMOND 2.1.10; env eggplant-phase1. Run 2026-11-14.
+res	aeth	ang	mac	tor_OUT	paralog	SlGAME8_25S	SmGAME8_25R	acc_804750136	acc_804750187	acc_PI247828	acc_PI374695	acc_PI441895	acc_PI441899	acc_PI666075	acc_PI666076	acc_PI666078	n_derived/10	polarity_corrected
+56	D	E	E	E	D	E	E	E	E	E	E	E	D	E	E	E	2/10	AETH-DERIVED E>D; segregating 2/10
+78	I	L	L	I	I	V	I	L	L	L	L	L	I	L	L	L	2/10	ANCESTRAL-RETENTION(aeth==tor; NOT an aeth sub)
+83	V	G	G	V	V	L	V	G	G	G	G	G	V	G	G	G	2/10	ANCESTRAL-RETENTION(aeth==tor; NOT an aeth sub)
+114	V	L	L	V	V	V	V	V	V	V	V	V	V	V	V	V	10/10	ANCESTRAL-RETENTION(aeth==tor; NOT an aeth sub)
+126	A	T	T	A	A	A	A	T	T	T	T	T	A	T	T	T	2/10	ANCESTRAL-RETENTION(aeth==tor; NOT an aeth sub)
+131	H	N	N	H	H	D	H	N	N	N	N	N	H	N	N	N	2/10	ANCESTRAL-RETENTION(aeth==tor; NOT an aeth sub)
+168	I	M	M	I	I	F	I	M	M	M	M	M	I	M	M	M	2/10	ANCESTRAL-RETENTION(aeth==tor; NOT an aeth sub)
+175	M	L	L	M	M	M	M	L	L	L	L	L	M	L	L	L	2/10	ANCESTRAL-RETENTION(aeth==tor; NOT an aeth sub)
+305	V	G	G	G	G	G	G	V	V	V	V	V	V	V	V	V	10/10	AETH-DERIVED G>V; fixed
+493	L	F	F	L	L	A	L	L	L	F	L	L	L	L	L	L	9/10	ANCESTRAL-RETENTION(aeth==tor; NOT an aeth sub)
+498	R	K	K	R	R	K	R	R	R	K	R	R	R	R	R	R	9/10	ANCESTRAL-RETENTION(aeth==tor; NOT an aeth sub)

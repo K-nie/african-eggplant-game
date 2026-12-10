@@ -3,7 +3,7 @@ GAME1	GAME	core	UDP-galactosyltransferase	OG0019922	Solyc07g043490	1	1	1	1	singl
 GAME2	GAME	core	GAME2	OG0005623	Solyc07g043410	1	1	1	2
 GAME4	GAME	core	cytochrome P450 (CYP88B1)	OG0000319	Solyc12g006460	5	4	5	1	true ortholog = chr10 Solaet3_10g021600 (tomato-chr12-syntenic, Fig S11); the chr8 copy Solaet3_08g005700 is a transposed paralog carrying the same best-hit tag; S. torvum has only the chr8-lineage paralog, so true GAME4 is 1:1:1 in aeth/ang/mac and absent in torvum (README 26)
 GAME6	GAME	core	cytochrome P450	OG0005624	Solyc07g043460	1	1	2	1
-GAME7	GAME	core	cytochrome P450	OG0006618	Solyc07g062510/Solyc07g062520	1	1	1	1	single-copy family
+GAME7	GAME	core	cytochrome P450	OG0006618	Solyc07g062510	1	1	1	0	true ortholog = Solyc07g062510 (1:1:1 in aeth/ang/mac); S. torvum has NO full-length GAME7 ortholog — the GAME7 position is a tandem CYP72 array of fragments (Soltor1_07g025410 46 aa + Soltor1_07g025430 246 aa), and the gene used as the torvum outgroup in the pre-correction analyses (Soltor1_07g022970) is a distant Solyc07g055350 paralog, not GAME7. GAME7 is therefore torvum-absent like GAME4/GAME18 (README 30)
 GAME11	GAME	core	2-oxoglutarate dioxygenase	OG0009603	NA	1	1	1	1	single-copy family; no sollyc4.0_ID assigned in annotation
 GAME17	GAME	decorating GT	UDP-glucosyltransferase	OG0031951	Solyc07g043450/Solyc07g043480	1	1	0	0
 GAME18	GAME	decorating GT	UDP-glucosyltransferase	OG0029049	Solyc02g065670	1	1	1	0

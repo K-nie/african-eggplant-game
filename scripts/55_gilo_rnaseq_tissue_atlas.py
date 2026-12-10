@@ -130,7 +130,7 @@ def main():
     print("wrote", TABLE)
 
     # ---- Figure: families x tissues TPM heatmap (log colour) ----
-    # Paper 1 font override (Benjamin, 2026-10-12): Times New Roman 10 pt, serif.
+    # Paper 1 font override: Times New Roman 10 pt, serif.
     plt.rcParams.update({"font.family": "serif",
                          "font.serif": ["Times New Roman", "DejaVu Serif"],
                          "mathtext.fontset": "stix",

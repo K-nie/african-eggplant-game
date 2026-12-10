@@ -1,0 +1,2 @@
+aeth-branch substitutions: 11  ['56E>D', '78L>I', '83G>V', '114L>V', '126T>A', '131N>H', '168M>I', '175L>M', '305G>V', '493F>L', '498K>R']
+mac-branch  substitutions: 7  ['103V>L', '172C>S', '350K>T', '395D>E', '416V>I', '466L>M', '496I>V']

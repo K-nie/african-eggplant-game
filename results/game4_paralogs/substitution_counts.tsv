@@ -1,0 +1,12 @@
+# Differences vs tomato GAME4 over MAFFT columns where both have a residue. Pocket = <=5A of heme (step 4, 33 residues).
+comparison	pocket_positions	pocket_diff	pocket_pct	nonpocket_positions	nonpocket_diff	nonpocket_pct	total_positions	total_diff	fisher_OR	fisher_p_twosided	fisher_p_greater
+chr8_copy_vs_GAME4	33	2	6.1	451	153	33.9	484	155	0.126	0.000384	1
+chr10_copy_vs_GAME4 (control)	33	4	12.1	448	147	32.8	481	151	0.282	0.0115	0.998
+#
+# chr8 copy differences-from-GAME4 shared with tomato chr8 P450:
+# NOTE: MCScanX block 659 (tomato-chr8 collinear block) has NO P450; proxy used = Solyc08g007050 (nearest tomato chr8 CYP72-like, OUTSIDE block 659).
+# chr8_total_diffs_from_GAME4	155
+# proxy_covered_of_those	153
+# shared_with_proxy (chr8==proxy!=GAME4)	48
+# shared_and_in_pocket	0
+# tomato_chr8_BLOCK659_P450_count	0	(block-gene comparison not computable)

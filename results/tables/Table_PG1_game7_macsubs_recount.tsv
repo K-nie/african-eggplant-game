@@ -1,0 +1,11 @@
+# Table_PG1_game7_macsubs_recount — GAME7 macrocarpon-branch substitution recount (misanchoring correction)
+# The manuscript's 5 was polarised by S. torvum Soltor1_07g022970, which the gene tree shows is a
+# PARALOG (ortholog of tomato Solyc07g055350, bs 1.000), not the GAME7 ortholog. Recount mirrors the
+# GAME4 fix (scripts/64): protein MAFFT + Fitch on (((aeth,ang),mac),outgroup); macrocarpon-branch
+# amino-acid substitutions. Source: scripts/88. aeth=Solaet3_07g036450 ang=Solang8_07g033970
+# mac=Solmac3_07g026310; GAME7 tomato ortholog=Solyc07g062510.
+# Columns: outgroup | outgroup_identity | n_macrocarpon_subs | positions(anc->mac) | note
+outgroup	outgroup_identity	n_macrocarpon_subs	positions	note
+Soltor1_07g022970	PARALOG (= tomato Solyc07g055350 ortholog)	5	66K>R,69S>Y,137A>E,188M>T,394V>I	the manuscript's WRONG outgroup (reproduced)
+Soltor1_07g025410	46-aa FRAGMENT (CDS 141 nt) — NOT a usable ortholog	0(void)	none	RETRACTED: Fitch over 46/519 residues, meaningless; torvum GAME7 locus is a tandem array with no clean 1:1 ortholog (fragments at the GAME7 position; full-length 025390/025420 tag to the paralog 062500)
+Solyc07g062510	tomato GAME7 ortholog (GAME4-consistent polarisation, torvum lacks a usable ortholog)	4	66K>R,69S>Y,136A>E,187M>T	RECOMMENDED corrected count; old 5 included 394V>I (paralog artifact). Decision pending Benjamin (tomato-polarise=4 vs tandem-tree assignment)

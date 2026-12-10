@@ -1,0 +1,10 @@
+# motif reference (tomato GAME4, 1-based numbering = pocket_residues.tsv): heme=FSMGPKSCPG (res 428-437, Cys435, FxxGxRxCxG with CYP72 R->K); K-helix ExxR=ETLR (res 358-361); I-helix region=AGFE (res 297-300) (canonical (A/G)GxxT ABSENT in GAME4-clade/CYP72A).
+# heme_intact: F,G(+3),C(+7),G(+9) present. kh_intact: matches E..R. ihelix_same_as_GAME4: residues equal to GAME4.
+label	cds_nt	cds_mod3	prot_len	len_vs_GAME4	internal_stops	terminal_stop	heme_residues	heme_intact	khelix_residues	khelix_intact	ihelix_residues	ihelix_same_as_GAME4
+SlGAME4_Solyc12g006460	1464	0	487	0	0	True	FSMGPKSCPG	True	ETLR	True	FSFAGFEPVA	True
+Saet_chr10_Solaet3_10g021600	1449	0	482	-5	0	True	FSMGPKACPG	True	ETLR	True	FGFAGFEPVS	False
+Saet_chr8_Solaet3_08g005700	1467	0	488	1	0	True	FSMGPKACPG	True	ETLR	True	FAFAGFEPVA	False
+Sang_chr10_Solang8_10g021550	1449	0	482	-5	0	True	FSMGPKACPG	True	ETLR	True	FGFAGFEPVS	False
+Sang_chr8_Solang8_08g006260	1467	0	488	1	0	True	FSMGPKACPG	True	ETLR	True	FAFAGFEPVA	False
+Smac_chr10_Solmac3_10g020950	1449	0	482	-5	0	True	FSMGPKACPG	True	ETLR	True	FGFAGFEPVA	False
+Smac_chr8_Solmac3_08g005930	1467	0	488	1	0	True	FSMGPKACPG	True	ETLR	True	FAFAGFEPVA	False

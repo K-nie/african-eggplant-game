@@ -1,0 +1,24 @@
+# Table_PG1_game7_selection_recount — GAME7 selection re-run with the correct 3-taxon design
+# Design: 3 eggplant-clade taxa (aeth/ang/mac), test=aethiopicum+macrocarpon, ref=anguivi, as GAME4/GAME18
+#   (S. torvum lacks a GAME7 ortholog). Validated codon alignment (CDS x3, no internal stops,
+#   translation==protein, pal2nal clean). HyPhy 2.5.101. Source: scripts/90 / GAME7_rerun_tomato3taxon.
+# OLD = paralog-polarised (torvum Soltor1_07g022970, the misanchoring). NEW = corrected.
+metric	OLD(paralog outgroup)	NEW(3-taxon correct)	note
+GAME7_RELAX_p	0.7032	1.0000	K: 1.32 -> 1.00 (no relaxation/intensification)
+GAME7_BUSTED_p	0.1027	0.2970	no episodic selection
+GAME7_aBSREL_selected_branches	0 (of 4)	0 (of 3)	no selection
+GAME7_macrocarpon_substitutions	5	4	394 V>I dropped (paralog artifact)
+GAME7_torvum_copy_number	1	0	torvum GAME7 = fragments in a tandem CYP72 array
+GAMEonly_BUSTED_harmonic_mean_p	0.2651	0.3493	Stouffer p 0.1587 -> 0.2350
+GAMEonly_RELAX_harmonic_mean_p	0.4958	0.5111	(Stouffer needs p<1 cap; GAME7 RELAX=1.0)
+sterolGT_harmonic_means	unchanged	unchanged	GAME7 not in the SGT set
+# --- knock-on: the "lowest BUSTED p = 0.10 at GAME7" claim moves (manuscript cites it twice) ---
+family_level_lowest_BUSTED_p	0.10 (GAME7)	0.17 (GAME4)	GAME4 family p=0.1743; GAME7 now 0.2970
+subtree_level_lowest_BUSTED_p	0.1025 (GAME7_sub01)	0.1773 (GAME4_sub03)	GAME7_sub01 -> 0.2970 after 3-taxon re-run; next-lowest is GAME4_sub03
+GAME7_sub01_BUSTED_p	0.1025	0.2970	subtree used the same paralog torvum (Soltor1_07g022970); GAME7 single-copy so subtree==family under 3-taxon design
+GAME7_sub01_RELAX_p(k)	0.7372 (k 1.3)	1.0000 (k 1.0)	
+GAME7_sub01_aBSREL	0 of 5	0 of 3	
+# --- sensitivity: +tomato as unlabelled outgroup (4-taxon; test=aeth+mac, ref=ang, tomato untagged) ---
+GAME7_sensitivity_RELAX	(main K1 p1)	K=1.00 p=1.00	tomato CDS Solyc07g062510.2.1 (SGN ITAG4.0; validated, 0 aa diffs vs protein)
+GAME7_sensitivity_BUSTED	(main 0.2970)	0.5000	more null with tomato added
+GAME7_sensitivity_aBSREL	(main 0/3)	0 positive	

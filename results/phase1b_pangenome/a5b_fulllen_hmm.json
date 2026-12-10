@@ -1,0 +1,63 @@
+{
+  "domtbl_domains": 69595,
+  "genes_with_any_domain": 26656,
+  "n_DC_in_expr": 19119,
+  "full_gff_count": 3231,
+  "full_hmm_count": 15073,
+  "promote_gff_notfull_to_hmm_full": 12049,
+  "demote_gff_full_to_hmm_notfull": 207,
+  "H2_fulllength_restricted": {
+    "gff_pfam_tag": {
+      "n_full_D": 303,
+      "n_full_C": 2928,
+      "table_silent": [
+        75,
+        228,
+        347,
+        2581
+      ],
+      "fisher_OR": 2.447,
+      "fisher_p": 5.383771020194812e-09,
+      "cmh_OR": 2.644,
+      "cmh_chi2": 199.707,
+      "cmh_p": 0.0
+    },
+    "hmm_cov80": {
+      "n_full_D": 907,
+      "n_full_C": 14166,
+      "table_silent": [
+        185,
+        722,
+        1280,
+        12886
+      ],
+      "fisher_OR": 2.58,
+      "fisher_p": 1.3394319862747145e-23,
+      "cmh_OR": 2.61,
+      "cmh_chi2": 189.376,
+      "cmh_p": 0.0
+    }
+  },
+  "GAME4": {
+    "chr10_syntenic": {
+      "gene": "Solaet3_10g021600",
+      "len": 482,
+      "class_": "CONCORDANT",
+      "gff_pfam": [],
+      "hmm_best_cov": 0.961,
+      "full_gff": false,
+      "full_hmm": true,
+      "label": "Solyc12g006460"
+    },
+    "chr8_besthit": {
+      "gene": "Solaet3_08g005700",
+      "len": 488,
+      "class_": "UNRESOLVED",
+      "gff_pfam": [],
+      "hmm_best_cov": 0.959,
+      "full_gff": false,
+      "full_hmm": true,
+      "label": "Solyc12g006460"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+populations: {'gilo': 21, 'shum': 29, 'anguivi': 4}
+QC: excluded 411 locus SNPs failing per-SNP QC
+background windows with SNPs: 357; total background SNPs: 294576
+wrote <repo>/results/game9_locus/Table_matchednull_12.tsv
+wrote <repo>/results/game9_locus/Table_coding_burden_null_12.tsv
+coding-burden: total=36; GAME4 obs=14 exp=3.59 sim_p=0.00000 binom_p=0.00000; max-concentration p=0.00057; chi2 p=0.00001
+wrote <repo>/results/game9_locus/Fig_matched_nulls_12.pdf / .png

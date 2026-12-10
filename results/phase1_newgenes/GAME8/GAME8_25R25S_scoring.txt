@@ -1,0 +1,18 @@
+# alignment length 510; 25R-specific insertion runs (>=5 col, present in 25R, gap in 25S):
+#   cols 292-303 (len 12): 25R='SRNEQNPSKTGR'
+
+id	tag	len	loop_residues_present/total	call
+aeth__Solaet3_06g020000.1	Solyc06g061027(GAME8)	510	12/12	25R-like(has loop)
+aeth__Solaet3_06g020010.1	Solyc06g061023(paralog)	510	12/12	25R-like(has loop)
+ang__Solang8_06g020190.1	Solyc06g061027(GAME8)	510	12/12	25R-like(has loop)
+ang__Solang8_06g020200.1	Solyc06g061023(paralog)	510	12/12	25R-like(has loop)
+ang__Solang8_06g020210.1	Solyc06g061027(GAME8)	510	12/12	25R-like(has loop)
+ang__Solang8_06g020220.1	Solyc06g061023(paralog)	510	12/12	25R-like(has loop)
+mac__Solmac3_06g018390.1	Solyc06g061027(GAME8)	510	12/12	25R-like(has loop)
+mac__Solmac3_06g018400.1	Solyc06g061023(paralog)	510	12/12	25R-like(has loop)
+tor__Soltor1_06g019240.3	061023+061027(tor-cluster)	510	12/12	25R-like(has loop)
+tor__Soltor1_06g019390.2	061023+061027(tor-cluster)	510	12/12	25R-like(has loop)
+tor__Soltor1_06g019410.1	061023+061027(tor-cluster)	510	12/12	25R-like(has loop)
+tor__Soltor1_06g019490.1	Solyc06g061027(GAME8)	510	12/12	25R-like(has loop)
+REF_SlGAME8_Solyc06g061027.1.1	REF-25S	499	0/12	25S-like(no loop)
+REF_SmGAME8_25R	REF-25R	510	12/12	25R-like(has loop)

@@ -1,0 +1,332 @@
+{
+  "n_rna_runs": 237,
+  "n_runs_with_organ": 202,
+  "gate_denominator_libs": 216,
+  "union_covered": 196,
+  "coverage_pct": 90.7,
+  "metadata_labelled": 181,
+  "agreement_both": 33,
+  "agreement_match": 30,
+  "agreement_pct": 90.9,
+  "per_species": {
+    "Sprinophyllum": {
+      "n_lib": 31,
+      "n_meta": 0,
+      "n_inf_conf": 15,
+      "n_union": 15,
+      "n_none": 16,
+      "cov_pct": 48.4,
+      "agree": 0,
+      "both": 0,
+      "meta_organs": {}
+    },
+    "Saethiopicum": {
+      "n_lib": 21,
+      "n_meta": 21,
+      "n_inf_conf": 7,
+      "n_union": 21,
+      "n_none": 0,
+      "cov_pct": 100.0,
+      "agree": 3,
+      "both": 3,
+      "meta_organs": {
+        "cotyledon": 4,
+        "flower": 4,
+        "hypocotyl": 4,
+        "leaf": 3,
+        "apex": 6
+      }
+    },
+    "Scitrullifolium": {
+      "n_lib": 17,
+      "n_meta": 17,
+      "n_inf_conf": 12,
+      "n_union": 17,
+      "n_none": 0,
+      "cov_pct": 100.0,
+      "agree": 4,
+      "both": 4,
+      "meta_organs": {
+        "cotyledon": 4,
+        "flower": 4,
+        "hypocotyl": 4,
+        "apex": 5
+      }
+    },
+    "Squitoense": {
+      "n_lib": 17,
+      "n_meta": 17,
+      "n_inf_conf": 11,
+      "n_union": 17,
+      "n_none": 0,
+      "cov_pct": 100.0,
+      "agree": 6,
+      "both": 6,
+      "meta_organs": {
+        "cotyledon": 4,
+        "flower": 4,
+        "leaf": 3,
+        "hypocotyl": 4,
+        "apex": 2
+      }
+    },
+    "Scandidum": {
+      "n_lib": 16,
+      "n_meta": 16,
+      "n_inf_conf": 11,
+      "n_union": 16,
+      "n_none": 0,
+      "cov_pct": 100.0,
+      "agree": 6,
+      "both": 7,
+      "meta_organs": {
+        "cotyledon": 4,
+        "flower": 4,
+        "leaf": 3,
+        "hypocotyl": 4,
+        "apex": 1
+      }
+    },
+    "Samericanum": {
+      "n_lib": 15,
+      "n_meta": 11,
+      "n_inf_conf": 6,
+      "n_union": 11,
+      "n_none": 4,
+      "cov_pct": 73.3,
+      "agree": 0,
+      "both": 0,
+      "meta_organs": {
+        "hypocotyl": 4,
+        "cotyledon": 4,
+        "apex": 3
+      }
+    },
+    "Smacrocarpon": {
+      "n_lib": 15,
+      "n_meta": 15,
+      "n_inf_conf": 5,
+      "n_union": 15,
+      "n_none": 0,
+      "cov_pct": 100.0,
+      "agree": 0,
+      "both": 0,
+      "meta_organs": {
+        "cotyledon": 4,
+        "flower": 3,
+        "hypocotyl": 4,
+        "leaf": 3,
+        "apex": 1
+      }
+    },
+    "Smammosum": {
+      "n_lib": 14,
+      "n_meta": 14,
+      "n_inf_conf": 6,
+      "n_union": 14,
+      "n_none": 0,
+      "cov_pct": 100.0,
+      "agree": 2,
+      "both": 2,
+      "meta_organs": {
+        "cotyledon": 4,
+        "flower": 4,
+        "hypocotyl": 4,
+        "apex": 2
+      }
+    },
+    "Sanguivi": {
+      "n_lib": 13,
+      "n_meta": 13,
+      "n_inf_conf": 5,
+      "n_union": 13,
+      "n_none": 0,
+      "cov_pct": 100.0,
+      "agree": 5,
+      "both": 5,
+      "meta_organs": {
+        "cotyledon": 4,
+        "flower": 4,
+        "leaf": 3,
+        "hypocotyl": 2
+      }
+    },
+    "Sinsanum": {
+      "n_lib": 13,
+      "n_meta": 13,
+      "n_inf_conf": 10,
+      "n_union": 13,
+      "n_none": 0,
+      "cov_pct": 100.0,
+      "agree": 3,
+      "both": 3,
+      "meta_organs": {
+        "cotyledon": 4,
+        "flower": 3,
+        "hypocotyl": 3,
+        "apex": 3
+      }
+    },
+    "Storvum": {
+      "n_lib": 13,
+      "n_meta": 13,
+      "n_inf_conf": 5,
+      "n_union": 13,
+      "n_none": 0,
+      "cov_pct": 100.0,
+      "agree": 0,
+      "both": 1,
+      "meta_organs": {
+        "cotyledon": 4,
+        "flower": 4,
+        "hypocotyl": 3,
+        "apex": 2
+      }
+    },
+    "Scleistogamum": {
+      "n_lib": 12,
+      "n_meta": 12,
+      "n_inf_conf": 1,
+      "n_union": 12,
+      "n_none": 0,
+      "cov_pct": 100.0,
+      "agree": 0,
+      "both": 1,
+      "meta_organs": {
+        "flower": 4,
+        "leaf": 3,
+        "cotyledon": 4,
+        "apex": 1
+      }
+    },
+    "Sstramoniifolium": {
+      "n_lib": 12,
+      "n_meta": 12,
+      "n_inf_conf": 5,
+      "n_union": 12,
+      "n_none": 0,
+      "cov_pct": 100.0,
+      "agree": 1,
+      "both": 1,
+      "meta_organs": {
+        "cotyledon": 4,
+        "flower": 4,
+        "hypocotyl": 3,
+        "apex": 1
+      }
+    },
+    "Setuberosum": {
+      "n_lib": 7,
+      "n_meta": 7,
+      "n_inf_conf": 2,
+      "n_union": 7,
+      "n_none": 0,
+      "cov_pct": 100.0,
+      "agree": 0,
+      "both": 0,
+      "meta_organs": {
+        "flower": 4,
+        "apex": 3
+      }
+    },
+    "Sgiganteum": {
+      "n_lib": 3,
+      "n_meta": 0,
+      "n_inf_conf": 0,
+      "n_union": 0,
+      "n_none": 0,
+      "cov_pct": 0.0,
+      "agree": 0,
+      "both": 0,
+      "meta_organs": {}
+    },
+    "Shavanense": {
+      "n_lib": 3,
+      "n_meta": 0,
+      "n_inf_conf": 0,
+      "n_union": 0,
+      "n_none": 0,
+      "cov_pct": 0.0,
+      "agree": 0,
+      "both": 0,
+      "meta_organs": {}
+    },
+    "Spseudolulo": {
+      "n_lib": 3,
+      "n_meta": 0,
+      "n_inf_conf": 0,
+      "n_union": 0,
+      "n_none": 0,
+      "cov_pct": 0.0,
+      "agree": 0,
+      "both": 0,
+      "meta_organs": {}
+    },
+    "Srobustum": {
+      "n_lib": 3,
+      "n_meta": 0,
+      "n_inf_conf": 0,
+      "n_union": 0,
+      "n_none": 0,
+      "cov_pct": 0.0,
+      "agree": 0,
+      "both": 0,
+      "meta_organs": {}
+    },
+    "Sviolaceum": {
+      "n_lib": 3,
+      "n_meta": 0,
+      "n_inf_conf": 0,
+      "n_union": 0,
+      "n_none": 0,
+      "cov_pct": 0.0,
+      "agree": 0,
+      "both": 0,
+      "meta_organs": {}
+    },
+    "Sabutiloides": {
+      "n_lib": 2,
+      "n_meta": 0,
+      "n_inf_conf": 0,
+      "n_union": 0,
+      "n_none": 0,
+      "cov_pct": 0.0,
+      "agree": 0,
+      "both": 0,
+      "meta_organs": {}
+    },
+    "SmuricatumHap1": {
+      "n_lib": 2,
+      "n_meta": 0,
+      "n_inf_conf": 0,
+      "n_union": 0,
+      "n_none": 0,
+      "cov_pct": 0.0,
+      "agree": 0,
+      "both": 0,
+      "meta_organs": {}
+    },
+    "SmuricatumHap2": {
+      "n_lib": 2,
+      "n_meta": 0,
+      "n_inf_conf": 0,
+      "n_union": 0,
+      "n_none": 0,
+      "cov_pct": 0.0,
+      "agree": 0,
+      "both": 0,
+      "meta_organs": {}
+    },
+    "Slinnaeanum": {
+      "n_lib": 1,
+      "n_meta": 0,
+      "n_inf_conf": 0,
+      "n_union": 0,
+      "n_none": 0,
+      "cov_pct": 0.0,
+      "agree": 0,
+      "both": 0,
+      "meta_organs": {}
+    }
+  }
+}

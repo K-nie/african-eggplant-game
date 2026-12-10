@@ -1,0 +1,6 @@
+# SNP counts of the 54-accession resequencing call set. Commands as recorded in the VCF headers (##bcftools_*Command). Counts: bcftools view -H | wc -l on GLBRC HTCondor (cluster 155118, bcftools 1.23.1) or bcftools index -n. See README_snp_counts.md.
+step	n_snps	command	bcftools_version	date_of_original_run
+biallelic SNPs before filters	19457858	bcftools view -m2 -M2 -v snps reseq.raw.vcf.gz	1.23.1	2026-09-10
+after QUAL>=30 and F_MISSING<=0.2	15463578	bcftools view -m2 -M2 -v snps reseq.raw.vcf.gz -Ou | bcftools filter -e 'QUAL<30 || F_MISSING>0.2' -Oz -o reseq.snps.filtered.vcf.gz	1.23.1	2026-09-10
+after MAF>=0.05 and F_MISSING<=0.2, before thinning	10061328	bcftools view -e 'F_MISSING>0.2' -q 0.05:minor reseq.snps.filtered.vcf.gz	1.24 (recounted with 1.23.1)	2026-09-21
+after thinning to one SNP per 10 kb	102959	bcftools view -e 'F_MISSING>0.2' -q 0.05:minor -Ou reseq.snps.filtered.vcf.gz | bcftools +prune -w 10000bp -n 1 -Oz -o reseq.thinned_maf05_10kb.vcf.gz	1.24	2026-09-21

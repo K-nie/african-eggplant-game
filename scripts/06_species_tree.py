@@ -22,7 +22,7 @@ for d in (FIG, SRC):
     d.mkdir(parents=True, exist_ok=True)
 
 NWK = (RES / "Species_Tree" / "SpeciesTree_rooted_node_labels.txt").read_text().strip()
-(SRC / "Fig3_species_tree.nwk").write_text(NWK + "\n")
+(SRC / "Fig3_orthofinder_STAG_species_tree.nwk").write_text(NWK + "\n")
 
 ITAL = {"aethiopicum": "S. aethiopicum", "anguivi": "S. anguivi",
         "macrocarpon": "S. macrocarpon", "torvum": "S. torvum"}
@@ -91,11 +91,13 @@ for t in terms:
     ax.text(x + xmax * 0.03, y - 0.30, ROLE[name], va="center",
             fontsize=5.5, color="#555555")
 
-# internal-node support (STAG fraction)
+# support annotation on the informative internal node (the aethiopicum + anguivi clade):
+# UFBoot/SH-aLRT 100/100 and gene-concordance factor 90%
 for cl in tree.get_nonterminals():
-    if cl.confidence is not None:
-        ax.text(xof[id(cl)] - xmax * 0.012, yof[id(cl)] + 0.10,
-                f"{cl.confidence:g}", fontsize=5, color="#333333",
+    kids = cl.clades
+    if len(kids) == 2 and all(k.is_terminal() for k in kids):
+        ax.text(xof[id(cl)] - xmax * 0.015, yof[id(cl)] + 0.12,
+                "100/100; gCF 90%", fontsize=6, color="#333333",
                 ha="right", va="bottom")
 
 ax.set_xlim(-xmax * 0.02, xmax * 1.62)
@@ -112,6 +114,6 @@ ax.text(sb / 2, 0.57, f"{sb}", ha="center", va="bottom", fontsize=5)
 
 fig.tight_layout()
 for ext in ("pdf", "png", "tiff"):
-    fig.savefig(FIG / f"Fig3_species_tree.{ext}", dpi=600)
+    fig.savefig(FIG / f"Fig3_orthofinder_STAG_species_tree.{ext}", dpi=600)
 print("wrote Fig3 species tree (pdf/png/tiff)")
 print("newick:", NWK)

@@ -27,8 +27,7 @@ from matplotlib.lines import Line2D
 ROOT = Path(__file__).resolve().parents[1]
 plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
 GFF = ROOT / "data/genomes/aethiopicum/Saethiopicum_genes.gff3"
-SCR = Path("/private/tmp/claude-501/-Users-black-einstein-Desktop-Other-Projects-AFRICAN-EGGPLANT/"
-           "a334bdc4-187c-4173-820a-b8a8f92c1526/scratchpad/mcscanx")
+SCR = Path("scratch/mcscanx")
 FIG = ROOT / "results/figures"
 TAB = ROOT / "results/tables"
 

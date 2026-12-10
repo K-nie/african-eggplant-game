@@ -5,8 +5,8 @@
 # chr8 copy->tom8, GAME17->tom4, GAME18->tom5 red; other loci dark grey).
 set -euo pipefail
 JPY=$HOME/miniconda3/envs/jcvi3/bin/python
-ANA=<repo>
-J=/private/tmp/claude-501/-Users-black-einstein-Desktop-Other-Projects-AFRICAN-EGGPLANT/a334bdc4-187c-4173-820a-b8a8f92c1526/scratchpad/jcvi_s9
+ANA="$(cd "$(dirname "$0")/.." && pwd)"
+J="${SCRATCH:-$ANA/scratch}/jcvi_s9"
 cd "$J"
 
 # 1. full .simple (grey background blocks)

@@ -3,7 +3,7 @@ GAME1,core,UDP-galactosyltransferase,1,1,1,1,single-copy family,
 GAME2,core,GAME2,1,1,1,2,,
 GAME4,core,cytochrome P450 (CYP88B1),5,4,5,1,OG count inflated by P450 neighbors; true ortholog 1:1:1:1,OG-inflated
 GAME6,core,cytochrome P450,1,1,2,1,,
-GAME7,core,cytochrome P450,1,1,1,1,single-copy family,
+GAME7,core,cytochrome P450,1,1,1,0,true ortholog 1:1:1:0 (Solyc07g062510); torvum has no full-length GAME7 ortholog (CYP72 fragment array; the pre-correction outgroup Soltor1_07g022970 is a Solyc07g055350 paralog) — torvum-absent like GAME4/GAME18 (README 30),
 GAME11,core,2-oxoglutarate dioxygenase,1,1,1,1,single-copy family,
 GAME17,decorating GT,UDP-glucosyltransferase,1,1,0,0,,
 GAME18,decorating GT,UDP-glucosyltransferase,1,1,1,0,,

@@ -1,0 +1,56 @@
+{
+  "n_labelled_genes": 27824,
+  "class_counts": {
+    "CONCORDANT": 17900,
+    "UNRESOLVED": 8705,
+    "DISCORDANT": 1219
+  },
+  "discordant_rate": 0.0438,
+  "unresolved_rate": 0.3129,
+  "one_to_many_labels": 4562,
+  "positive_controls": {
+    "GAME4_chr10": {
+      "gene": "Solaet3_10g021600",
+      "label": "Solyc12g006460",
+      "cls": "CONCORDANT",
+      "syn_partner": "Solyc12g006460",
+      "block": "795"
+    },
+    "GAME4_chr8": {
+      "gene": "Solaet3_08g005700",
+      "label": "Solyc12g006460",
+      "cls": "UNRESOLVED",
+      "syn_partner": "",
+      "block": ""
+    }
+  },
+  "H1_specialised_discordant": {
+    "table": [
+      11,
+      119,
+      1208,
+      26486
+    ],
+    "OR": 2.027,
+    "p": 0.03074048568257741,
+    "CI95": [
+      1.148,
+      3.874
+    ],
+    "note": "specialised = Pfam p450(PF00067) or UDPGT(PF00201); MCScanX .tandem file ABSENT, tandem members not added"
+  },
+  "H2_discordant_silent": {
+    "table": [
+      299,
+      920,
+      1943,
+      15957
+    ],
+    "OR": 2.669,
+    "p": 5.592764980791393e-38,
+    "CI95": [
+      2.326,
+      3.069
+    ]
+  }
+}

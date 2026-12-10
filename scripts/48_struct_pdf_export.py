@@ -22,6 +22,7 @@ Output:
 """
 from __future__ import annotations
 import csv
+import os
 from collections import defaultdict
 from pathlib import Path
 import matplotlib
@@ -31,8 +32,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from PIL import Image
 
-STRUCT = Path(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-              "/results/source_data/leadenz/struct")
+STRUCT = Path(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) / "results/source_data/leadenz/struct"
 
 C_BUR = "#b32121"   # firebrick — buried
 C_SUR = "#4582b5"   # steel-blue — surface

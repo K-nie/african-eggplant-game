@@ -1,0 +1,108 @@
+{
+  "Saethiopicum": {
+    "species": "Saethiopicum",
+    "tpref": "Saet3",
+    "n_copies": 5,
+    "n_libs": 21,
+    "organs": [
+      "apex",
+      "cotyledon",
+      "flower",
+      "hypocotyl",
+      "leaf"
+    ],
+    "per_copy_tau": [
+      0.316,
+      0.832,
+      0.481,
+      0.411,
+      0.541
+    ],
+    "organ_of_max": [
+      "apex",
+      "leaf",
+      "apex",
+      "apex",
+      "apex"
+    ],
+    "n_distinct_organ_of_max": 2,
+    "observed_divergence": 0.668,
+    "null_p": 0.0001,
+    "null_mean": 0.0127,
+    "null_95pct": 0.04,
+    "distinct_organ_of_max_ge2": true,
+    "decision": "sub/neofunctionalisation SUPPORTED"
+  },
+  "Sanguivi": {
+    "species": "Sanguivi",
+    "tpref": "Sang8",
+    "n_copies": 5,
+    "n_libs": 13,
+    "organs": [
+      "cotyledon",
+      "flower",
+      "hypocotyl",
+      "leaf"
+    ],
+    "per_copy_tau": [
+      0.524,
+      0.38,
+      0.716,
+      0.585,
+      0.556
+    ],
+    "organ_of_max": [
+      "hypocotyl",
+      "hypocotyl",
+      "hypocotyl",
+      "hypocotyl",
+      "hypocotyl"
+    ],
+    "n_distinct_organ_of_max": 1,
+    "observed_divergence": 0.3586,
+    "null_p": 0.0004,
+    "null_mean": 0.0993,
+    "null_95pct": 0.24,
+    "distinct_organ_of_max_ge2": false,
+    "decision": "DOSAGE-ONLY (H0 not rejected)"
+  },
+  "Smacrocarpon": {
+    "species": "Smacrocarpon",
+    "tpref": "Smac3",
+    "n_copies": 1,
+    "n_libs": 15,
+    "organs": [
+      "apex",
+      "cotyledon",
+      "flower",
+      "hypocotyl",
+      "leaf"
+    ],
+    "per_copy_tau": [
+      0.298
+    ],
+    "organ_of_max": [
+      "flower"
+    ],
+    "n_distinct_organ_of_max": 1
+  },
+  "Storvum": {
+    "species": "Storvum",
+    "tpref": "Stor1",
+    "n_copies": 1,
+    "n_libs": 13,
+    "organs": [
+      "apex",
+      "cotyledon",
+      "flower",
+      "hypocotyl"
+    ],
+    "per_copy_tau": [
+      0.474
+    ],
+    "organ_of_max": [
+      "hypocotyl"
+    ],
+    "n_distinct_organ_of_max": 1
+  }
+}

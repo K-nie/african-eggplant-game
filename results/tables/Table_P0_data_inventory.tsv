@@ -1,0 +1,43 @@
+# Table_P0_data_inventory — Phase 0 item 0.1
+# Contents: data availability per Solanum species/accession for the upgrade.
+# Source: local file tree under data/; Benoit et al. 2025 SolPanGenomics TPM tables.
+# Columns:
+#   source — local genome dir | pangenome (TPM only)
+#   species_or_accession — name/accession (uncertain pangenome codes flagged 'confirm (Benoit Suppl.)')
+#   genome_local — genome FASTA present locally (or 'download req.')
+#   annotation_local — GFF/GTF present locally ('NO' = genome-only)
+#   proteome_local — protein FASTA present locally
+#   tpm_libraries — number of RNA-seq libraries in the pangenome TPM table
+#   domestication_status — PENDING cited source (not guessed)
+source	species_or_accession	genome_local	annotation_local	proteome_local	tpm_libraries	domestication_status
+local genome dir	aethiopicum	yes	yes	yes	-	PENDING
+local genome dir	aethiopicum_Y11	no	NO	no	-	PENDING
+local genome dir	anguivi	yes	yes	yes	-	PENDING
+local genome dir	macrocarpon	yes	yes	yes	-	PENDING
+local genome dir	melongena_Gui5	no	NO	no	-	PENDING
+local genome dir	tomato_ITAG4.0	yes	yes	yes	-	PENDING
+local genome dir	torvum	yes	yes	yes	-	PENDING
+pangenome (TPM only)	Sabu2 = confirm (Benoit Suppl.); prefix Solabu2	download req.	download req.	download req.	1	PENDING
+pangenome (TPM only)	Saet3 = S. aethiopicum	download req.	download req.	download req.	20	PENDING
+pangenome (TPM only)	Same3 = confirm (Benoit Suppl.); prefix Solame3	download req.	download req.	download req.	14	PENDING
+pangenome (TPM only)	Sang8 = S. anguivi	download req.	download req.	download req.	12	PENDING
+pangenome (TPM only)	Scan1 = confirm (Benoit Suppl.); prefix Solcan1	download req.	download req.	download req.	15	PENDING
+pangenome (TPM only)	Scit1 = confirm (Benoit Suppl.); prefix Solcit1	download req.	download req.	download req.	16	PENDING
+pangenome (TPM only)	Scle2 = confirm (Benoit Suppl.); prefix Solcle2	download req.	download req.	download req.	11	PENDING
+pangenome (TPM only)	Setu1 = confirm (Benoit Suppl.); prefix Soletu1	download req.	download req.	download req.	6	PENDING
+pangenome (TPM only)	Sgig1 = confirm (Benoit Suppl.); prefix Solgig1	download req.	download req.	download req.	2	PENDING
+pangenome (TPM only)	Shav1 = confirm (Benoit Suppl.); prefix Solhav1	download req.	download req.	download req.	2	PENDING
+pangenome (TPM only)	Sins1 = S. insanum	download req.	download req.	download req.	12	PENDING
+pangenome (TPM only)	Slin1 = confirm (Benoit Suppl.); prefix Sollin1	download req.	download req.	download req.	0	PENDING
+pangenome (TPM only)	Slyc4 = S. lycopersicum (tomato)	download req.	download req.	download req.	37	PENDING
+pangenome (TPM only)	Smac3 = S. macrocarpon	download req.	download req.	download req.	14	PENDING
+pangenome (TPM only)	Smam1 = confirm (Benoit Suppl.); prefix Solmam1	download req.	download req.	download req.	13	PENDING
+pangenome (TPM only)	Smur2hap1 = confirm (Benoit Suppl.); prefix Solmur2hap1	download req.	download req.	download req.	1	PENDING
+pangenome (TPM only)	Smur2hap2 = confirm (Benoit Suppl.); prefix Solmur2hap2	download req.	download req.	download req.	1	PENDING
+pangenome (TPM only)	Spri1 = confirm (Benoit Suppl.); prefix Solpri1	download req.	download req.	download req.	30	PENDING
+pangenome (TPM only)	Spse1 = confirm (Benoit Suppl.); prefix Solpse1	download req.	download req.	download req.	2	PENDING
+pangenome (TPM only)	Squi2 = confirm (Benoit Suppl.); prefix Solqui2	download req.	download req.	download req.	16	PENDING
+pangenome (TPM only)	Srob1 = confirm (Benoit Suppl.); prefix Solrob1	download req.	download req.	download req.	2	PENDING
+pangenome (TPM only)	Sstr1 = confirm (Benoit Suppl.); prefix Solstr1	download req.	download req.	download req.	11	PENDING
+pangenome (TPM only)	Stor1 = S. torvum	download req.	download req.	download req.	12	PENDING
+pangenome (TPM only)	Svio1 = confirm (Benoit Suppl.); prefix Solvio1	download req.	download req.	download req.	2	PENDING

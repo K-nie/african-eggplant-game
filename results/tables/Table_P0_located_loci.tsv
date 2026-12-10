@@ -1,0 +1,27 @@
+# Table_P0_located_loci — Phase 0 items 0.2 + 0.4
+# Contents: new SGA-pathway genes — verified tomato ITAG4.0 reference ID, local-ITAG4.0
+#   cross-check, S. aethiopicum (Solaet3 v1.5) ortholog located via sollyc4.0_ID tag, and
+#   54-accession Gilo/Shum SNP count in the gene body +/-2 kb (reseq.snps.filtered.vcf.gz).
+# Source: crop-domain literature (IDs + citations, cross-checked vs local ITAG4.0 proteome);
+#   Saethiopicum_genes.gff3 (tag reverse-map, scripts/85-86); tabix on reseq.snps.filtered.vcf.gz.
+# Columns:
+#   gene — pathway gene
+#   class — core_enzyme / detox / regulator
+#   tomato_ITAG4.0_id — reference Solyc ID
+#   id_status — VERIFIED(primary lit) / in_ITAG4.0(local) / UNVERIFIED(needs resolution)
+#   id_citation — source establishing the ID
+#   solaet3_ortholog — located S. aethiopicum gene (via GFF tomato tag) or 'DIAMOND (Phase 1)'
+#   locus — chrom:start-end (Solaet3) or '-'
+#   snp_count_body2kb — SNPs in gene body +/-2 kb, 54-accession panel, filtered VCF
+#   in_chr12_cluster — yes/no (GAME4-GAME12 cluster membership)
+gene	class	tomato_ITAG4.0_id	id_status	id_citation	solaet3_ortholog	locus	snp_count_body2kb	in_chr12_cluster
+GAME4	core_enzyme	Solyc12g006460	in_ITAG4.0; lit-canonical	Itkin et al. 2013 Science	Solaet3_10g021600	chr10:77052248-77058843	391	yes (chr10)
+GAME4_chr8copy	core_enzyme	Solyc12g006460	in_ITAG4.0	Itkin et al. 2013 Science	Solaet3_08g005700	chr8:9906982-9915887	117	no (lone transposition)
+GAME12	core_enzyme	Solyc12g006450	VERIFIED + in_ITAG4.0	Itkin et al. 2013 Science; Barchi et al. 2019 Sci Rep	Solaet3_10g021610	chr10:77063094-77067522	123	yes (chr10, ~4kb from GAME4)
+GAME9_ERF	regulator	Solyc01g090340	VERIFIED + in_ITAG4.0	Cardenas et al. 2016 Nat Commun; Thagun et al. 2016 PCP	Solaet3_01g025970	chr1:93691866-93693595	132	no
+E8_C27hydroxylase	detox	Solyc09g089580	VERIFIED + in_ITAG4.0	Akiyama et al. 2021 PCP	DIAMOND (Phase 1)	-	-	no
+GAME25	core_enzyme	Solyc01g073640 (chr1; Sonawane 2018 ID, ITAG2.4-era, ABSENT from ITAG4.0)	Sonawane 2018 main text (PMC6003347) uses Solyc01g073640; ITAG2.4 auto-desc 'ADH-3' (generic SDR, not disqualifying); anchor GAME25 by protein+chr1 synteny+3b-HSD domain, not the dead ID. chr4 lead Solyc04g082750 REJECTED (wrong chromosome)	Sonawane et al. 2018 PNAS (PMC6003347)	DIAMOND+synteny (Phase 1)	-	-	no
+GAME8	core_enzyme	no Solyc ID published (single tomato GAME8, not a/b)	DIAMOND-locate from SlGAME8/SmGAME8 protein (data/pathway_refs) + synteny/tree; 25R/25S set by a 12-aa loop + 8 active-site residues	Jozwiak et al. 2025 Nat Commun s41467-025-59290-4	DIAMOND+tree (Phase 1)	-	-	no
+GAME15	scaffold	Solyc07g043390	VERIFIED + in ITAG4.0; single cellulose-synthase in the chr7 GAME cluster (confirm vs Jozwiak/Boccia 2024 Science SI)	Jozwiak/Boccia et al. 2024 Science	Solaet3_07g025750 (chr7 GAME cluster)	chr7:97439411-97442907	-	yes (chr7 cluster)
+GAME31	detox	Solyc02g062460	VERIFIED + in ITAG4.0 (Cardenas 2019 Suppl Data 2); GAME31-like=Solyc02g062500; 2-ODD array -> DIAMOND+tree	Cardenas et al. 2019 Nat Commun 10:5169	DIAMOND+tree (Phase 1)	-	-	no
+GAME32	detox	no cultivated-tomato ID (S. chacoense enzyme)	Cardenas et al. 2019 Nat Commun	DIAMOND (Phase 1)	-	-	no

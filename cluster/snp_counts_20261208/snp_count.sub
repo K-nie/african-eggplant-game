@@ -1,0 +1,14 @@
+# Count SNPs at two steps of the 54-accession call set; VCFs read in place on the shared filesystem.
+universe                = vanilla
+executable              = $ENV(HOME)/projects/eggplant/snp_counts_20261208/snp_count.sh
+arguments               = $(which)
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+requirements            = (has_avx2 == true)
+request_cpus            = 1
+request_memory          = 2GB
+request_disk            = 1GB
+output                  = $ENV(HOME)/projects/eggplant/snp_counts_20261208/count_$(which).out
+error                   = $ENV(HOME)/projects/eggplant/snp_counts_20261208/count_$(which).err
+log                     = $ENV(HOME)/projects/eggplant/snp_counts_20261208/snp_count.log
+queue which in (raw_biallelic, maf05_fmiss02)

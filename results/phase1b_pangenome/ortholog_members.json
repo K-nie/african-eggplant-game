@@ -1,0 +1,1410 @@
+{
+"GAME1": {
+"Phygri1.3.fixed": [
+"Phygri_03g011110"
+],
+"Sabutiloides": [
+"Solabu2_07g011170"
+],
+"Saethiopicum": [
+"Solaet3_07g025830"
+],
+"Samericanum": [
+"Solame3_07g013390"
+],
+"Sanguivi": [
+"Solang8_07g023950"
+],
+"Scandidum": [
+"Solcan1_07g014420"
+],
+"Scitrullifolium": [
+"Solcit1_06g017900"
+],
+"Scleistogamum": [
+"Solcle2_07g011490"
+],
+"Setuberosum": [
+"Soletu1_07g012100"
+],
+"Sgiganteum": [
+"Solgig1_07g014100"
+],
+"Shavanense": [],
+"Sinsanum": [
+"Solins1_07g025330"
+],
+"Slinnaeanum": [
+"Sollin1_07g016610"
+],
+"SlycopersicumM82": [
+"SollycM82_07g013470"
+],
+"Smacrocarpon": [
+"Solmac3_07g016130"
+],
+"Smammosum": [
+"Solmam1_07g014010"
+],
+"SmuricatumHap1": [
+"Solmur2hap1_07g012000"
+],
+"SmuricatumHap2": [
+"Solmur2hap2_07g011760"
+],
+"Sprinophyllum": [
+"Solpri1_07g016740"
+],
+"Spseudolulo": [
+"Solpse1_07g002460"
+],
+"Squitoense": [
+"Solqui2_07g012400"
+],
+"Srobustum": [
+"Solrob1_07g011500"
+],
+"Sstramoniifolium": [
+"Solstr1_07g013410"
+],
+"Storvum": [
+"Soltor1_07g014640"
+],
+"Sviolaceum": [
+"Solvio1_07g014400"
+]
+},
+"GAME2": {
+"Phygri1.3.fixed": [
+"Phygri_scf00000003g000230"
+],
+"Sabutiloides": [
+"Solabu2_01g005180",
+"Solabu2_07g011140"
+],
+"Saethiopicum": [
+"Solaet3_07g025770"
+],
+"Samericanum": [
+"Solame3_07g013310"
+],
+"Sanguivi": [
+"Solang8_07g023880"
+],
+"Scandidum": [
+"Solcan1_07g014370"
+],
+"Scitrullifolium": [
+"Solcit1_06g017840"
+],
+"Scleistogamum": [
+"Solcle2_07g011590"
+],
+"Setuberosum": [
+"Soletu1_07g012040"
+],
+"Sgiganteum": [
+"Solgig1_07g014070"
+],
+"Shavanense": [
+"Solhav1_07g010070"
+],
+"Sinsanum": [
+"Solins1_07g025300"
+],
+"Slinnaeanum": [
+"Sollin1_07g016570"
+],
+"SlycopersicumM82": [
+"SollycM82_07g013400"
+],
+"Smacrocarpon": [
+"Solmac3_07g016090"
+],
+"Smammosum": [
+"Solmam1_07g013960"
+],
+"SmuricatumHap1": [
+"Solmur2hap1_07g011960",
+"Solmur2hap1_07g011970"
+],
+"SmuricatumHap2": [
+"Solmur2hap2_07g011720",
+"Solmur2hap2_07g011730"
+],
+"Sprinophyllum": [
+"Solpri1_04g017910",
+"Solpri1_07g016520"
+],
+"Spseudolulo": [
+"Solpse1_07g002420"
+],
+"Squitoense": [
+"Solqui2_07g012330"
+],
+"Srobustum": [
+"Solrob1_07g011460"
+],
+"Sstramoniifolium": [
+"Solstr1_07g013190"
+],
+"Storvum": [
+"Soltor1_07g014590",
+"Soltor1_10g021360"
+],
+"Sviolaceum": [
+"Solvio1_07g014370"
+]
+},
+"GAME4": {
+"Phygri1.3.fixed": [],
+"Sabutiloides": [
+"Solabu2_03g000400",
+"Solabu2_08g005330"
+],
+"Saethiopicum": [
+"Solaet3_08g005700",
+"Solaet3_10g021600"
+],
+"Samericanum": [],
+"Sanguivi": [
+"Solang8_08g006260",
+"Solang8_10g021550"
+],
+"Scandidum": [
+"Solcan1_03g000380",
+"Solcan1_08g004960"
+],
+"Scitrullifolium": [
+"Solcit1_03g000400",
+"Solcit1_08g004780"
+],
+"Scleistogamum": [
+"Solcle2_05g019880",
+"Solcle2_08g005060"
+],
+"Setuberosum": [
+"Soletu1_12g005130"
+],
+"Sgiganteum": [
+"Solgig1_01g000380",
+"Solgig1_01g000390",
+"Solgig1_01g000400",
+"Solgig1_01g000420"
+],
+"Shavanense": [
+"Solhav1_03g000380"
+],
+"Sinsanum": [
+"Solins1_08g005410",
+"Solins1_10g019560"
+],
+"Slinnaeanum": [
+"Sollin1_08g005720",
+"Sollin1_10g019390"
+],
+"SlycopersicumM82": [
+"SollycM82_12g001560"
+],
+"Smacrocarpon": [
+"Solmac3_08g005930",
+"Solmac3_10g020950"
+],
+"Smammosum": [
+"Solmam1_03g001810"
+],
+"SmuricatumHap1": [
+"Solmur2hap1_12g000990"
+],
+"SmuricatumHap2": [
+"Solmur2hap2_12g001040"
+],
+"Sprinophyllum": [
+"Solpri1_05g022040",
+"Solpri1_05g022060",
+"Solpri1_08g006570"
+],
+"Spseudolulo": [
+"Solpse1_03g000170",
+"Solpse1_10g010130"
+],
+"Squitoense": [
+"Solqui2_03g000490",
+"Solqui2_10g015040"
+],
+"Srobustum": [
+"Solrob1_03g000380",
+"Solrob1_08g005410"
+],
+"Sstramoniifolium": [
+"Solstr1_03g000370",
+"Solstr1_10g029700"
+],
+"Storvum": [
+"Soltor1_08g005850"
+],
+"Sviolaceum": [
+"Solvio1_08g008010",
+"Solvio1_10g019680"
+]
+},
+"GAME6": {
+"Phygri1.3.fixed": [
+"Phygri_03g011970"
+],
+"Sabutiloides": [
+"Solabu2_07g011160"
+],
+"Saethiopicum": [
+"Solaet3_07g025820"
+],
+"Samericanum": [
+"Solame3_07g013340"
+],
+"Sanguivi": [
+"Solang8_07g023940"
+],
+"Scandidum": [
+"Solcan1_07g014410"
+],
+"Scitrullifolium": [
+"Solcit1_06g017890"
+],
+"Scleistogamum": [
+"Solcle2_07g011500"
+],
+"Setuberosum": [
+"Soletu1_07g012070"
+],
+"Sgiganteum": [
+"Solgig1_07g014090"
+],
+"Shavanense": [
+"Solhav1_07g010090"
+],
+"Sinsanum": [
+"Solins1_07g025320"
+],
+"Slinnaeanum": [
+"Sollin1_07g016600"
+],
+"SlycopersicumM82": [
+"SollycM82_07g013440"
+],
+"Smacrocarpon": [
+"Solmac3_07g016120"
+],
+"Smammosum": [
+"Solmam1_07g014000"
+],
+"SmuricatumHap1": [
+"Solmur2hap1_07g012010"
+],
+"SmuricatumHap2": [
+"Solmur2hap2_07g011770"
+],
+"Sprinophyllum": [
+"Solpri1_07g016720"
+],
+"Spseudolulo": [
+"Solpse1_07g002450"
+],
+"Squitoense": [
+"Solqui2_07g012390"
+],
+"Srobustum": [
+"Solrob1_07g011480"
+],
+"Sstramoniifolium": [
+"Solstr1_07g013380"
+],
+"Storvum": [
+"Soltor1_07g014630"
+],
+"Sviolaceum": [
+"Solvio1_07g014390"
+]
+},
+"GAME7": {
+"Phygri1.3.fixed": [],
+"Sabutiloides": [
+"Solabu2_07g019390"
+],
+"Saethiopicum": [
+"Solaet3_07g036450"
+],
+"Samericanum": [
+"Solame3_07g021690"
+],
+"Sanguivi": [
+"Solang8_07g033970"
+],
+"Scandidum": [
+"Solcan1_07g024520"
+],
+"Scitrullifolium": [
+"Solcit1_07g015970"
+],
+"Scleistogamum": [
+"Solcle2_07g022510"
+],
+"Setuberosum": [
+"Soletu1_07g020400"
+],
+"Sgiganteum": [
+"Solgig1_07g023180"
+],
+"Shavanense": [
+"Solhav1_07g017440"
+],
+"Sinsanum": [],
+"Slinnaeanum": [
+"Sollin1_07g026150"
+],
+"SlycopersicumM82": [
+"SollycM82_07g021880"
+],
+"Smacrocarpon": [
+"Solmac3_07g026310"
+],
+"Smammosum": [
+"Solmam1_07g022070"
+],
+"SmuricatumHap1": [],
+"SmuricatumHap2": [
+"Solmur2hap2_07g019990"
+],
+"Sprinophyllum": [
+"Solpri1_07g026880"
+],
+"Spseudolulo": [
+"Solpse1_07g021610"
+],
+"Squitoense": [
+"Solqui2_07g021920"
+],
+"Srobustum": [
+"Solrob1_07g020510"
+],
+"Sstramoniifolium": [
+"Solstr1_07g023100"
+],
+"Storvum": [],
+"Sviolaceum": [
+"Solvio1_07g024120"
+]
+},
+"GAME11": {
+"Phygri1.3.fixed": [
+"Phygri_03g011980"
+],
+"Sabutiloides": [
+"Solabu2_01g036950",
+"Solabu2_07g011150"
+],
+"Saethiopicum": [
+"Solaet3_07g025790"
+],
+"Samericanum": [
+"Solame3_07g013330"
+],
+"Sanguivi": [
+"Solang8_07g023890"
+],
+"Scandidum": [
+"Solcan1_07g014380"
+],
+"Scitrullifolium": [
+"Solcit1_06g017880"
+],
+"Scleistogamum": [
+"Solcle2_07g011580"
+],
+"Setuberosum": [
+"Soletu1_07g012050"
+],
+"Sgiganteum": [
+"Solgig1_07g014080"
+],
+"Shavanense": [
+"Solhav1_01g032720",
+"Solhav1_07g010080",
+"Solhav1_08g004390",
+"Solhav1_08g004400",
+"Solhav1_08g004770"
+],
+"Sinsanum": [
+"Solins1_07g025310"
+],
+"Slinnaeanum": [
+"Sollin1_07g016590"
+],
+"SlycopersicumM82": [
+"SollycM82_07g013410"
+],
+"Smacrocarpon": [
+"Solmac3_07g016110"
+],
+"Smammosum": [
+"Solmam1_07g013980"
+],
+"SmuricatumHap1": [
+"Solmur2hap1_07g011980",
+"Solmur2hap1_07g012050"
+],
+"SmuricatumHap2": [
+"Solmur2hap2_07g011740",
+"Solmur2hap2_07g011810"
+],
+"Sprinophyllum": [
+"Solpri1_07g016710"
+],
+"Spseudolulo": [
+"Solpse1_07g002430"
+],
+"Squitoense": [
+"Solqui2_07g012350"
+],
+"Srobustum": [
+"Solrob1_01g038610",
+"Solrob1_01g038630",
+"Solrob1_07g011470"
+],
+"Sstramoniifolium": [
+"Solstr1_07g013200"
+],
+"Storvum": [
+"Soltor1_07g014620"
+],
+"Sviolaceum": [
+"Solvio1_07g014380"
+]
+},
+"GAME12": {
+"Phygri1.3.fixed": [
+"Phygri_03g007170",
+"Phygri_04g012540",
+"Phygri_05g003680"
+],
+"Sabutiloides": [
+"Solabu2_03g000390"
+],
+"Saethiopicum": [
+"Solaet3_10g021610"
+],
+"Samericanum": [
+"Solame3_02g002610"
+],
+"Sanguivi": [
+"Solang8_10g021560"
+],
+"Scandidum": [
+"Solcan1_03g000370"
+],
+"Scitrullifolium": [
+"Solcit1_03g000390"
+],
+"Scleistogamum": [
+"Solcle2_05g018580",
+"Solcle2_05g019890"
+],
+"Setuberosum": [
+"Soletu1_12g005140"
+],
+"Sgiganteum": [
+"Solgig1_01g000370"
+],
+"Shavanense": [
+"Solhav1_03g000370"
+],
+"Sinsanum": [
+"Solins1_10g019570"
+],
+"Slinnaeanum": [
+"Sollin1_10g019400"
+],
+"SlycopersicumM82": [
+"SollycM82_12g001550"
+],
+"Smacrocarpon": [
+"Solmac3_10g020960"
+],
+"Smammosum": [
+"Solmam1_03g001800"
+],
+"SmuricatumHap1": [
+"Solmur2hap1_12g000980"
+],
+"SmuricatumHap2": [
+"Solmur2hap2_12g001030"
+],
+"Sprinophyllum": [
+"Solpri1_05g020820",
+"Solpri1_05g022070"
+],
+"Spseudolulo": [
+"Solpse1_03g000160"
+],
+"Squitoense": [
+"Solqui2_03g000500"
+],
+"Srobustum": [
+"Solrob1_03g000370"
+],
+"Sstramoniifolium": [
+"Solstr1_03g000360"
+],
+"Storvum": [
+"Soltor1_03g000420"
+],
+"Sviolaceum": [
+"Solvio1_10g019690"
+]
+},
+"GAME8": {
+"Phygri1.3.fixed": [
+"Phygri_06g016180",
+"Phygri_06g016190"
+],
+"Sabutiloides": [
+"Solabu2_06g014440",
+"Solabu2_06g014460"
+],
+"Saethiopicum": [
+"Solaet3_06g020000"
+],
+"Samericanum": [
+"Solame3_06g013570",
+"Solame3_06g013580"
+],
+"Sanguivi": [
+"Solang8_06g020190",
+"Solang8_06g020210"
+],
+"Scandidum": [
+"Solcan1_06g017120",
+"Solcan1_06g017130",
+"Solcan1_06g017140",
+"Solcan1_06g017170"
+],
+"Scitrullifolium": [
+"Solcit1_06g021580"
+],
+"Scleistogamum": [
+"Solcle2_06g015760"
+],
+"Setuberosum": [
+"Soletu1_06g013910",
+"Soletu1_06g013920"
+],
+"Sgiganteum": [
+"Solgig1_06g017250"
+],
+"Shavanense": [
+"Solhav1_06g011410",
+"Solhav1_06g011420",
+"Solhav1_06g011430",
+"Solhav1_06g011440"
+],
+"Sinsanum": [
+"Solins1_06g019230",
+"Solins1_06g019240"
+],
+"Slinnaeanum": [
+"Sollin1_06g017730",
+"Sollin1_06g017740"
+],
+"SlycopersicumM82": [
+"SollycM82_06g014030",
+"SollycM82_06g014040"
+],
+"Smacrocarpon": [
+"Solmac3_06g018390"
+],
+"Smammosum": [
+"Solmam1_06g042820"
+],
+"SmuricatumHap1": [
+"Solmur2hap1_06g016900",
+"Solmur2hap1_06g016910",
+"Solmur2hap1_06g016920"
+],
+"SmuricatumHap2": [
+"Solmur2hap2_06g018330",
+"Solmur2hap2_06g018340"
+],
+"Sprinophyllum": [
+"Solpri1_06g020670",
+"Solpri1_06g020690"
+],
+"Spseudolulo": [
+"Solpse1_06g014370",
+"Solpse1_06g014380",
+"Solpse1_06g014400"
+],
+"Squitoense": [
+"Solqui2_06g015730",
+"Solqui2_06g015760"
+],
+"Srobustum": [
+"Solrob1_06g014420",
+"Solrob1_06g014440"
+],
+"Sstramoniifolium": [
+"Solstr1_05g026460",
+"Solstr1_06g015080",
+"Solstr1_06g015110"
+],
+"Storvum": [
+"Soltor1_06g019240",
+"Soltor1_06g019390",
+"Soltor1_06g019410",
+"Soltor1_06g019490"
+],
+"Sviolaceum": [
+"Solvio1_06g018080",
+"Solvio1_06g018090"
+]
+},
+"GAME31": {
+"Phygri1.3.fixed": [],
+"Sabutiloides": [
+"Solabu2_01g001010",
+"Solabu2_03g006300"
+],
+"Saethiopicum": [
+"Solaet3_01g001010",
+"Solaet3_01g001030"
+],
+"Samericanum": [
+"Solame3_01g000910",
+"Solame3_01g000920",
+"Solame3_01g030880"
+],
+"Sanguivi": [
+"Solang8_01g001010",
+"Solang8_01g001030"
+],
+"Scandidum": [
+"Solcan1_02g041450",
+"Solcan1_02g041460",
+"Solcan1_02g041530"
+],
+"Scitrullifolium": [
+"Solcit1_01g000910",
+"Solcit1_01g000920",
+"Solcit1_01g000970"
+],
+"Scleistogamum": [
+"Solcle2_01g000920"
+],
+"Setuberosum": [
+"Soletu1_01g001770",
+"Soletu1_01g001790",
+"Soletu1_01g001810",
+"Soletu1_01g001830",
+"Soletu1_11g005340",
+"Soletu1_11g005350",
+"Soletu1_11g005360"
+],
+"Sgiganteum": [
+"Solgig1_01g023810",
+"Solgig1_01g023820"
+],
+"Shavanense": [],
+"Sinsanum": [
+"Solins1_01g001080"
+],
+"Slinnaeanum": [
+"Sollin1_01g001030"
+],
+"SlycopersicumM82": [
+"SollycM82_01g001520",
+"SollycM82_01g001570",
+"SollycM82_02g007880",
+"SollycM82_02g007890",
+"SollycM82_02g007900",
+"SollycM82_04g015960"
+],
+"Smacrocarpon": [
+"Solmac3_01g001170",
+"Solmac3_01g001180",
+"Solmac3_01g001200",
+"Solmac3_01g001220",
+"Solmac3_01g001250"
+],
+"Smammosum": [
+"Solmam1_05g021440",
+"Solmam1_05g021530"
+],
+"SmuricatumHap1": [
+"Solmur2hap1_01g001560",
+"Solmur2hap1_01g001570",
+"Solmur2hap1_01g001600",
+"Solmur2hap1_02g007020",
+"Solmur2hap1_02g007040",
+"Solmur2hap1_02g007060",
+"Solmur2hap1_05g016160"
+],
+"SmuricatumHap2": [
+"Solmur2hap2_01g001700",
+"Solmur2hap2_01g001710",
+"Solmur2hap2_01g001740",
+"Solmur2hap2_02g006220",
+"Solmur2hap2_02g006240",
+"Solmur2hap2_02g006260",
+"Solmur2hap2_05g016200"
+],
+"Sprinophyllum": [
+"Solpri1_01g000960"
+],
+"Spseudolulo": [
+"Solpse1_01g000990",
+"Solpse1_01g001000"
+],
+"Squitoense": [
+"Solqui2_01g000890",
+"Solqui2_01g000970"
+],
+"Srobustum": [
+"Solrob1_01g001070",
+"Solrob1_01g001080",
+"Solrob1_01g001140",
+"Solrob1_01g001150",
+"Solrob1_01g012770"
+],
+"Sstramoniifolium": [
+"Solstr1_01g000940",
+"Solstr1_01g001030"
+],
+"Storvum": [
+"Soltor1_01g001050",
+"Soltor1_01g001120",
+"Soltor1_01g001130",
+"Soltor1_01g001150"
+],
+"Sviolaceum": [
+"Solvio1_01g001010"
+]
+},
+"GAME17": {
+"Phygri1.3.fixed": [
+"Phygri_07g018520"
+],
+"Sabutiloides": [],
+"Saethiopicum": [
+"Solaet3_07g008740"
+],
+"Samericanum": [],
+"Sanguivi": [
+"Solang8_07g008430"
+],
+"Scandidum": [],
+"Scitrullifolium": [
+"Solcit1_04g005070"
+],
+"Scleistogamum": [],
+"Setuberosum": [],
+"Sgiganteum": [],
+"Shavanense": [],
+"Sinsanum": [
+"Solins1_07g006910"
+],
+"Slinnaeanum": [
+"Sollin1_04g007140"
+],
+"SlycopersicumM82": [],
+"Smacrocarpon": [],
+"Smammosum": [
+"Solmam1_04g006200"
+],
+"SmuricatumHap1": [],
+"SmuricatumHap2": [],
+"Sprinophyllum": [],
+"Spseudolulo": [
+"Solpse1_04g006510"
+],
+"Squitoense": [
+"Solqui2_04g006180"
+],
+"Srobustum": [
+"Solrob1_04g007090"
+],
+"Sstramoniifolium": [
+"Solstr1_04g006600"
+],
+"Storvum": [],
+"Sviolaceum": [
+"Solvio1_04g007230"
+]
+},
+"GAME18": {
+"Phygri1.3.fixed": [
+"Phygri_05g019450",
+"Phygri_05g019460",
+"Phygri_05g019470",
+"Phygri_05g019480",
+"Phygri_05g019490",
+"Phygri_05g019510"
+],
+"Sabutiloides": [
+"Solabu2_05g021780"
+],
+"Saethiopicum": [
+"Solaet3_12g007260"
+],
+"Samericanum": [
+"Solame3_02g007380",
+"Solame3_05g022180",
+"Solame3_05g022190",
+"Solame3_05g022200"
+],
+"Sanguivi": [
+"Solang8_12g006750"
+],
+"Scandidum": [
+"Solcan1_07g001360"
+],
+"Scitrullifolium": [
+"Solcit1_12g001260"
+],
+"Scleistogamum": [
+"Solcle2_12g006580"
+],
+"Setuberosum": [
+"Soletu1_05g014290",
+"Soletu1_05g014300"
+],
+"Sgiganteum": [
+"Solgig1_12g006690",
+"Solgig1_12g006730"
+],
+"Shavanense": [
+"Solhav1_05g018310"
+],
+"Sinsanum": [
+"Solins1_12g006680"
+],
+"Slinnaeanum": [
+"Sollin1_12g006710"
+],
+"SlycopersicumM82": [
+"SollycM82_02g010190",
+"SollycM82_05g023780"
+],
+"Smacrocarpon": [
+"Solmac3_12g006910"
+],
+"Smammosum": [
+"Solmam1_12g008420"
+],
+"SmuricatumHap1": [
+"Solmur2hap1_05g023140",
+"Solmur2hap1_05g023150",
+"Solmur2hap1_05g023170",
+"Solmur2hap1_05g023180"
+],
+"SmuricatumHap2": [
+"Solmur2hap2_05g023100",
+"Solmur2hap2_05g023110",
+"Solmur2hap2_05g023130",
+"Solmur2hap2_05g023140"
+],
+"Sprinophyllum": [
+"Solpri1_12g007050",
+"Solpri1_12g007110"
+],
+"Spseudolulo": [
+"Solpse1_05g024550"
+],
+"Squitoense": [
+"Solqui2_05g024680"
+],
+"Srobustum": [
+"Solrob1_05g024680"
+],
+"Sstramoniifolium": [
+"Solstr1_05g026550"
+],
+"Storvum": [],
+"Sviolaceum": [
+"Solvio1_12g006770"
+]
+},
+"E8": {
+"Phygri1.3.fixed": [
+"Phygri_04g004860"
+],
+"Sabutiloides": [
+"Solabu2_09g019440",
+"Solabu2_09g019450",
+"Solabu2_09g022720",
+"Solabu2_09g022730"
+],
+"Saethiopicum": [
+"Solaet3_09g023180"
+],
+"Samericanum": [
+"Solame3_03g006650",
+"Solame3_03g006680",
+"Solame3_05g014230",
+"Solame3_05g014240",
+"Solame3_09g023980",
+"Solame3_09g023990",
+"Solame3_09g024000"
+],
+"Sanguivi": [
+"Solang8_09g024640"
+],
+"Scandidum": [
+"Solcan1_09g023040",
+"Solcan1_09g023050"
+],
+"Scitrullifolium": [],
+"Scleistogamum": [],
+"Setuberosum": [
+"Soletu1_09g019260",
+"Soletu1_09g019410",
+"Soletu1_09g019420"
+],
+"Sgiganteum": [],
+"Shavanense": [],
+"Sinsanum": [
+"Solins1_09g024560"
+],
+"Slinnaeanum": [
+"Sollin1_09g022640"
+],
+"SlycopersicumM82": [
+"SollycM82_03g019110",
+"SollycM82_09g022540"
+],
+"Smacrocarpon": [
+"Solmac3_09g024440"
+],
+"Smammosum": [
+"Solmam1_09g023280"
+],
+"SmuricatumHap1": [
+"Solmur2hap1_09g020720"
+],
+"SmuricatumHap2": [
+"Solmur2hap2_09g020550"
+],
+"Sprinophyllum": [
+"Solpri1_09g023480"
+],
+"Spseudolulo": [
+"Solpse1_09g021610",
+"Solpse1_09g021620"
+],
+"Squitoense": [
+"Solqui2_09g022720"
+],
+"Srobustum": [
+"Solrob1_09g021360"
+],
+"Sstramoniifolium": [
+"Solstr1_09g022360"
+],
+"Storvum": [
+"Soltor1_09g024470",
+"Soltor1_09g024500"
+],
+"Sviolaceum": [
+"Solvio1_09g025010"
+]
+},
+"GAME9_ERF": {
+"Phygri1.3.fixed": [
+"Phygri_08g020120"
+],
+"Sabutiloides": [
+"Solabu2_01g019160"
+],
+"Saethiopicum": [
+"Solaet3_01g025970"
+],
+"Samericanum": [
+"Solame3_01g021430"
+],
+"Sanguivi": [
+"Solang8_01g026960"
+],
+"Scandidum": [
+"Solcan1_01g013580"
+],
+"Scitrullifolium": [
+"Solcit1_01g021250"
+],
+"Scleistogamum": [
+"Solcle2_01g020710"
+],
+"Setuberosum": [
+"Soletu1_01g021040"
+],
+"Sgiganteum": [
+"Solgig1_05g024440"
+],
+"Shavanense": [
+"Solhav1_01g016230",
+"Solhav1_01g016260"
+],
+"Sinsanum": [
+"Solins1_01g024240"
+],
+"Slinnaeanum": [
+"Sollin1_01g023670"
+],
+"SlycopersicumM82": [
+"SollycM82_01g023650"
+],
+"Smacrocarpon": [
+"Solmac3_01g025120"
+],
+"Smammosum": [
+"Solmam1_01g018890"
+],
+"SmuricatumHap1": [
+"Solmur2hap1_01g023890"
+],
+"SmuricatumHap2": [
+"Solmur2hap2_01g022840"
+],
+"Sprinophyllum": [
+"Solpri1_01g025650"
+],
+"Spseudolulo": [
+"Solpse1_01g008800"
+],
+"Squitoense": [
+"Solqui2_01g023060"
+],
+"Srobustum": [
+"Solrob1_01g020270"
+],
+"Sstramoniifolium": [
+"Solstr1_01g023690"
+],
+"Storvum": [
+"Soltor1_01g025910"
+],
+"Sviolaceum": [
+"Solvio1_01g025500"
+]
+},
+"GAME15": {
+"Phygri1.3.fixed": [
+"Phygri_03g011990"
+],
+"Sabutiloides": [
+"Solabu2_07g011120"
+],
+"Saethiopicum": [
+"Solaet3_07g025750"
+],
+"Samericanum": [
+"Solame3_07g013290"
+],
+"Sanguivi": [
+"Solang8_07g023860"
+],
+"Scandidum": [
+"Solcan1_07g014350"
+],
+"Scitrullifolium": [
+"Solcit1_06g017820"
+],
+"Scleistogamum": [
+"Solcle2_07g011600"
+],
+"Setuberosum": [
+"Soletu1_07g012010"
+],
+"Sgiganteum": [
+"Solgig1_07g014050"
+],
+"Shavanense": [
+"Solhav1_07g010040"
+],
+"Sinsanum": [
+"Solins1_07g025280"
+],
+"Slinnaeanum": [
+"Sollin1_07g016550"
+],
+"SlycopersicumM82": [
+"SollycM82_07g013380"
+],
+"Smacrocarpon": [
+"Solmac3_07g016070"
+],
+"Smammosum": [
+"Solmam1_07g013940"
+],
+"SmuricatumHap1": [
+"Solmur2hap1_07g011950"
+],
+"SmuricatumHap2": [
+"Solmur2hap2_07g011710"
+],
+"Sprinophyllum": [
+"Solpri1_07g016500"
+],
+"Spseudolulo": [
+"Solpse1_07g002400"
+],
+"Squitoense": [
+"Solqui2_07g012310"
+],
+"Srobustum": [
+"Solrob1_07g011440"
+],
+"Sstramoniifolium": [
+"Solstr1_07g013170"
+],
+"Storvum": [
+"Soltor1_07g014560"
+],
+"Sviolaceum": [
+"Solvio1_07g014350"
+]
+},
+"SGT1": {
+"Phygri1.3.fixed": [
+"Phygri_06g027370"
+],
+"Sabutiloides": [
+"Solabu2_06g002310"
+],
+"Saethiopicum": [
+"Solaet3_06g003140",
+"Solaet3_06g003160",
+"Solaet3_06g003180",
+"Solaet3_06g003190",
+"Solaet3_06g003210"
+],
+"Samericanum": [
+"Solame3_06g001150"
+],
+"Sanguivi": [
+"Solang8_06g003170",
+"Solang8_06g003190",
+"Solang8_06g003200",
+"Solang8_06g003210",
+"Solang8_06g003230"
+],
+"Scandidum": [
+"Solcan1_06g002000"
+],
+"Scitrullifolium": [
+"Solcit1_06g001560"
+],
+"Scleistogamum": [
+"Solcle2_06g001760"
+],
+"Setuberosum": [
+"Soletu1_06g001620"
+],
+"Sgiganteum": [
+"Solgig1_06g002430"
+],
+"Shavanense": [
+"Solhav1_06g001530"
+],
+"Sinsanum": [
+"Solins1_06g002560"
+],
+"Slinnaeanum": [
+"Sollin1_06g002240"
+],
+"SlycopersicumM82": [
+"SollycM82_06g002000"
+],
+"Smacrocarpon": [
+"Solmac3_06g002520"
+],
+"Smammosum": [
+"Solmam1_06g027110"
+],
+"SmuricatumHap1": [
+"Solmur2hap1_06g002290"
+],
+"SmuricatumHap2": [
+"Solmur2hap2_06g002110"
+],
+"Sprinophyllum": [
+"Solpri1_06g002150"
+],
+"Spseudolulo": [
+"Solpse1_06g001840"
+],
+"Squitoense": [
+"Solqui2_06g001770"
+],
+"Srobustum": [
+"Solrob1_06g001890"
+],
+"Sstramoniifolium": [
+"Solstr1_06g001890"
+],
+"Storvum": [
+"Soltor1_06g002360"
+],
+"Sviolaceum": [
+"Solvio1_06g002050"
+]
+},
+"SGT2": {
+"Phygri1.3.fixed": [],
+"Sabutiloides": [
+"Solabu2_09g011930"
+],
+"Saethiopicum": [
+"Solaet3_09g014820"
+],
+"Samericanum": [
+"Solame3_09g017000"
+],
+"Sanguivi": [
+"Solang8_09g015760"
+],
+"Scandidum": [
+"Solcan1_09g013950"
+],
+"Scitrullifolium": [
+"Solcit1_09g013870"
+],
+"Scleistogamum": [
+"Solcle2_09g012440"
+],
+"Setuberosum": [
+"Soletu1_09g012650"
+],
+"Sgiganteum": [
+"Solgig1_09g015510"
+],
+"Shavanense": [
+"Solhav1_09g010920"
+],
+"Sinsanum": [
+"Solins1_09g015680"
+],
+"Slinnaeanum": [
+"Sollin1_09g014240"
+],
+"SlycopersicumM82": [
+"SollycM82_09g015350"
+],
+"Smacrocarpon": [
+"Solmac3_09g015590"
+],
+"Smammosum": [
+"Solmam1_09g018450"
+],
+"SmuricatumHap1": [
+"Solmur2hap1_09g013690"
+],
+"SmuricatumHap2": [
+"Solmur2hap2_09g013520"
+],
+"Sprinophyllum": [
+"Solpri1_09g015380"
+],
+"Spseudolulo": [
+"Solpse1_09g013170"
+],
+"Squitoense": [
+"Solqui2_09g014000"
+],
+"Srobustum": [
+"Solrob1_09g013300"
+],
+"Sstramoniifolium": [
+"Solstr1_09g013240"
+],
+"Storvum": [
+"Soltor1_09g015120"
+],
+"Sviolaceum": [
+"Solvio1_09g015330"
+]
+},
+"SGT3": {
+"Phygri1.3.fixed": [
+"Phygri_11g015170"
+],
+"Sabutiloides": [
+"Solabu2_11g010400"
+],
+"Saethiopicum": [
+"Solaet3_11g011340"
+],
+"Samericanum": [
+"Solame3_11g010590"
+],
+"Sanguivi": [
+"Solang8_11g011030"
+],
+"Scandidum": [
+"Solcan1_11g011200"
+],
+"Scitrullifolium": [
+"Solcit1_11g010220"
+],
+"Scleistogamum": [
+"Solcle2_11g010190"
+],
+"Setuberosum": [
+"Soletu1_04g020590"
+],
+"Sgiganteum": [
+"Solgig1_11g010490"
+],
+"Shavanense": [
+"Solhav1_11g009460"
+],
+"Sinsanum": [
+"Solins1_11g010540"
+],
+"Slinnaeanum": [
+"Sollin1_11g010540"
+],
+"SlycopersicumM82": [
+"SollycM82_04g020340"
+],
+"Smacrocarpon": [
+"Solmac3_11g010490"
+],
+"Smammosum": [
+"Solmam1_11g013470"
+],
+"SmuricatumHap1": [
+"Solmur2hap1_11g009810"
+],
+"SmuricatumHap2": [
+"Solmur2hap2_11g009770"
+],
+"Sprinophyllum": [
+"Solpri1_11g010890"
+],
+"Spseudolulo": [
+"Solpse1_11g028810"
+],
+"Squitoense": [
+"Solqui2_11g011320"
+],
+"Srobustum": [
+"Solrob1_11g010700"
+],
+"Sstramoniifolium": [
+"Solstr1_11g011660"
+],
+"Storvum": [
+"Soltor1_11g011990"
+],
+"Sviolaceum": [
+"Solvio1_11g010820"
+]
+}
+}

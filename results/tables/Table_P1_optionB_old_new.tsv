@@ -7,7 +7,7 @@ RELAX Stouffer combined p	0.9586 (all 10)	0.9874 (GAME 7); sterol 0.3996
 Organ-partition null: units	8 (5 GAME + 3 sterol)	5 GAME units
 Organ-partition null: observed clean units	2 (SGT2 fruit + GAME7 leaf)	1 (GAME7 leaf); sterol separate: SGT2 fruit, SGT1/SGT3 none
 Organ-partition null: empirical P	0.1291 (8 units, obs 2)	0.3050 (5 GAME units, obs 1; null mean 0.35)
-S. macrocarpon-branch substitutions total	39 (all families)	35 GAME + 4 sterol_GT = 39
+S. macrocarpon-branch substitutions total	39 (all families)	36 GAME + 4 sterol_GT = 40 (GAME7 5->4 README 30; GAME18 3->5 tomato-polarised vs UniProt A0A3Q7EZV4, doc 35)
 GAME4 macrocarpon-branch substitutions	13 (treated as macro-specific)	13, of which 220 & 337 shared w/ PI441895 (standing var.), 76 recurrent -> 11 macro-specific
 Supermatrix MG94 dN/dS domesticated (Test)	0.375 (all 10 families)	0.521 (GAME-only, 7 families; RELAX MG94xREV)
 Supermatrix MG94 dN/dS wild (Reference)	0.342 (all 10 families)	0.316 (GAME-only; RELAX MG94xREV)
