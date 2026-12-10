@@ -1,4 +1,4 @@
-# Table_P1up_newgene_anchoring — PLOS Genetics upgrade, Phase 1: gene-tree anchoring of the array genes
+# Table_P1up_newgene_anchoring: gene-tree anchoring of the array genes
 # Orthology from gene trees (DIAMOND-collect array members -> MAFFT -> IQ-TREE3 Q.PLANT/Q.BIRD +G4, 1000 UFBoot),
 # NOT best-hit. Trees + alignments under results/phase1_anchor/. Synteny from the GFF sollyc4.0_ID tag.
 # Tool versions: DIAMOND 2.1.10; MAFFT --auto; IQ-TREE3 (/usr/local/bin/iqtree3). References: data/pathway_refs/.

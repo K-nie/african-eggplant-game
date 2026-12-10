@@ -89,7 +89,7 @@ for sp, gff in GENOMES.items():
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
 with OUT.open("w") as fh:
-    fh.write("# Table_PG1_pathway_ortholog_map — PLOS Genetics upgrade, Phase 1\n")
+    fh.write("# Table_PG1_pathway_ortholog_map\n")
     fh.write("# Contents: synteny-anchored (sollyc4.0_ID tag) orthologs of the VERIFIED pathway genes\n")
     fh.write("#   across the four study genomes, with copy number and GAME4-GAME12 cluster adjacency.\n")
     fh.write("# Source: */genes.gff3 gene features (sollyc4.0_ID tags); scripts/87. Tomato IDs cross-checked\n")

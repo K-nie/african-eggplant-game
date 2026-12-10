@@ -1,9 +1,0 @@
-metric,panel,n_windows,mean,median,p90,p95
-gene_FST_GiloShum,full,1002,0.1425,0.1168,0.3353,0.3989
-gene_FST_GiloShum,40,998,0.2298,0.2044,0.4404,0.5377
-PBS_Gilo,full,1002,0.11,0.0454,0.4132,0.5332
-PBS_Gilo,40,998,0.1454,0.0792,0.4926,0.6338
-PBS_Shum,full,1002,0.0559,0.0473,0.1558,0.2023
-PBS_Shum,40,998,0.1405,0.1136,0.335,0.4837
-genomewide_agg_FST_GiloShum,full,,0.1719,,,
-genomewide_agg_FST_GiloShum,40,,0.2706,,,

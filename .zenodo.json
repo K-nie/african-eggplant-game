@@ -1,0 +1,11 @@
+{
+  "upload_type": "software",
+  "title": "Code and derived tables for: The wrong GAME4: a silent paralog mimics a domestication target in African eggplant (Solanum aethiopicum)",
+  "version": "2.0.0",
+  "creators": [
+    {"name": "Narh-Madey, Benjamin", "affiliation": "University of Wisconsin-Madison", "orcid": "0000-0002-6422-2521"}
+  ],
+  "description": "<p>Analysis code, derived tables and supplementary tables for the study \"The wrong GAME4: a silent paralog mimics a domestication target in African eggplant (<em>Solanum aethiopicum</em>)\".</p><p>The archive contains the analysis and figure scripts, the HTCondor job scripts, the configuration files, the conda environment file and the derived tables with their run logs. The folder supplementary_tables holds the 34 supplementary tables of the article in one Excel workbook, one table per sheet, with a contents sheet.</p><p>No raw data are included. Accessions of all assemblies, annotations and sequencing runs are listed in config/data_sources.tsv.</p>",
+  "license": "MIT",
+  "keywords": ["Solanum aethiopicum", "African eggplant", "steroidal glycoalkaloids", "GAME pathway", "crop domestication", "comparative genomics", "synteny", "paralogs"]
+}

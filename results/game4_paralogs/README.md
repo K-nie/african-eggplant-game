@@ -7,7 +7,7 @@ chromosome-10 copy (syntenic to tomato chr12, fruit-expressed) and the chromosom
 show structural signs of loss (broken ORF / broken motifs / eroded active-site pocket), and
 is it more similar to tomato GAME4 or to a tomato chr8 gene?
 
-Analysis only — nothing here is written into the manuscript. Run 2026-12-03.
+Run 2026-12-03.
 
 ## Inputs and provenance
 

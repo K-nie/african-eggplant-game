@@ -1,2 +1,0 @@
-observed_clean_units	n_units	null_mean	null_sd	null_p95	empirical_p	n_draws	pool_size	pool_clean_frac
-1	8	0.453	0.624	2	0.3854	10000	2828	0.0789

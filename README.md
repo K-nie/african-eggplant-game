@@ -1,10 +1,10 @@
-# African eggplant GAME pathway analysis
+# The wrong GAME4: code and derived tables
 
 Analysis code and derived tables for the study "The wrong GAME4: a silent paralog mimics a domestication target in African eggplant (*Solanum aethiopicum*)".
 
 The study compares four chromosome-scale *Solanum* genomes. These are *S. aethiopicum* (African eggplant), its wild progenitor *S. anguivi*, *S. macrocarpon* and *S. torvum*. Tomato (*S. lycopersicum*) is the reference for the steroidal glycoalkaloid (GAME) pathway genes and roots the trees. The repository also holds scripts and tables for a companion analysis of NLR immune-receptor genes in the same genomes.
 
-The manuscript and the figure files are not part of this repository. The supplementary tables are distributed with the article and with the Zenodo archive.
+The manuscript and the figure files are not part of this repository. The 34 supplementary tables of the article are in `supplementary_tables/Supplementary_Tables_S1-S34.xlsx`, one table per sheet.
 
 ## Layout
 
@@ -14,9 +14,12 @@ cluster/    HTCondor job scripts (.sh and .sub pairs, .dag files) for the heavy 
 config/     data sources and accessions, sample groups, plotting style
 envs/       conda environment file
 results/    derived tables, source data and run logs, one folder per analysis
+supplementary_tables/   the supplementary tables of the article as one Excel workbook
 ```
 
-Most folders under `results/` contain a README that states the question, the method, the commands and the output files of that analysis. Some scripts and READMEs refer to a `docs/` folder. It holds working notes and manuscript files and is not distributed.
+`results/README.md` lists every results folder with its content and the scripts that write to it. The folders of the analyses added for the article also contain a README with the method, the commands and the output files. Some scripts and READMEs refer to a `docs/` folder. It holds working notes and manuscript files and is not distributed.
+
+The supplementary tables of the article (S1 to S34) are the reference for all reported values. File names under `results/` follow the order in which the analyses were run and do not match the supplementary table numbers.
 
 ## Data
 

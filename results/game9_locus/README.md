@@ -3,7 +3,7 @@
 GAME9 is the AP2/ERF transcription factor that regulates steroidal glycoalkaloid and
 upstream mevalonate/cholesterol genes. This folder runs it through the same code paths as
 the eleven GAME/SGT loci, without touching any committed table. Run 2026-12-07; full
-50-accession panel (Gilo 21, Shum 29, anguivi 4). Analysis only — no manuscript edits.
+50-accession panel (Gilo 21, Shum 29, anguivi 4).
 
 ## 1. Identifier (primary literature)
 - Cárdenas PD et al. 2016, *Nat Commun* 7:10654, doi:10.1038/ncomms10654 (PMC4756317), full

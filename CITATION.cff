@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software or its derived outputs, please cite it as below."
-title: "African eggplant GAME pathway analysis: code and derived tables"
+title: "Code and derived tables for: The wrong GAME4: a silent paralog mimics a domestication target in African eggplant (Solanum aethiopicum)"
 abstract: >-
   Analysis code and derived tables for a comparative study of the steroidal
   glycoalkaloid (GAME) pathway in African eggplant (Solanum aethiopicum) and three

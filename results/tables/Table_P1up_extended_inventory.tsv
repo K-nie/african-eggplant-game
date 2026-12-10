@@ -1,4 +1,4 @@
-# Table_P1up_extended_inventory — PLOS Genetics upgrade, Phase 1 extended pathway inventory (new genes)
+# Table_P1up_extended_inventory extended pathway inventory (new genes)
 # Per-gene: class, copy number (aeth/ang/mac/tor), main expressed copy (pangenome max TPM), coding selection
 # (BUSTED p / RELAX p,K [test=aeth+mac] / aBSREL positive-of-tested), Fitch branch substitutions (aeth/mac),
 # within-species identity across 9 extra S. aethiopicum genomes, and status.
