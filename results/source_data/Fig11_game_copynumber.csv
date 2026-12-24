@@ -1,12 +1,10 @@
 gene,class,enzyme,aethiopicum,anguivi,macrocarpon,torvum,interpretation,og_count_flag
 GAME1,core,UDP-galactosyltransferase,1,1,1,1,single-copy family,
-GAME2,core,GAME2,1,1,1,2,,
-GAME4,core,cytochrome P450 (CYP88B1),5,4,5,1,OG count inflated by P450 neighbors; true ortholog 1:1:1:1,OG-inflated
-GAME6,core,cytochrome P450,1,1,2,1,,
-GAME7,core,cytochrome P450,1,1,1,0,true ortholog 1:1:1:0 (Solyc07g062510); torvum has no full-length GAME7 ortholog (CYP72 fragment array; the pre-correction outgroup Soltor1_07g022970 is a Solyc07g055350 paralog) — torvum-absent like GAME4/GAME18 (README 30),
-GAME11,core,2-oxoglutarate dioxygenase,1,1,1,1,single-copy family,
-GAME17,decorating GT,UDP-glucosyltransferase,1,1,0,0,,
-GAME18,decorating GT,UDP-glucosyltransferase,1,1,1,0,,
+GAME2,core,GAME2,1,1,1,1,"S. torvum: 1 syntenic copy (Soltor1_07g014590); Soltor1_10g021360 (chr10) is a non-syntenic GAME2-lineage gene, not counted (results/pathway_ortholog_audit)",
+GAME4,core,cytochrome P450 (CYP88B1),5,4,5,1,"true ortholog = chr10 Solaet3_10g021600 (tomato-chr12-syntenic, Fig S11); the chr8 copy Solaet3_08g005700 is a transposed paralog carrying the same best-hit tag; S. torvum has only the chr8-lineage paralog, so true GAME4 is 1:1:1 in aeth/ang/mac and absent in torvum (README 26)",OG-inflated
+GAME6,core,cytochrome P450,1,1,1,1,"S. macrocarpon: 1 (Solmac3_07g016120); Solmac3_04g017210 (chr4) is a non-syntenic GAME6-lineage paralog fragment, not counted (results/pathway_ortholog_audit)",
+GAME7,core,cytochrome P450,1,1,1,0,"true ortholog = Solyc07g062520 (100% to NP_001352907.1; results/pathway_ortholog_audit), 1:1:1 in aeth/ang/mac; Solyc07g062510 is its tandem neighbour. S. torvum has NO full-length GAME7 ortholog (CYP72 fragment array); Soltor1_07g022970 is a Solyc07g055350 paralog",
+GAME11,core,2-oxoglutarate dioxygenase,1,1,1,1,single-copy family; no sollyc4.0_ID assigned in annotation,
 SGT1,sterol GT,sterol glucosyltransferase,5,5,1,1,genuine tandem expansion in aethiopicum+anguivi lineage,
 SGT2,sterol GT,sterol glucosyltransferase,1,1,1,1,single-copy family,
 SGT3,sterol GT,sterol glucosyltransferase,1,1,1,1,single-copy family,

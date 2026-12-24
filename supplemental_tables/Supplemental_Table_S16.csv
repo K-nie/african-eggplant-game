@@ -1,0 +1,17 @@
+"# Supplemental Table S16. Pathway-level selection summaries by gene class. Harmonic-mean P and Stouffer’s Z for BUSTED and RELAX, for the GAME families and the sterol glucosyltransferases separately."
+# Source: per-family p-values in Supplemental Table S6 (HyPhy 2.5.101).
+# Columns:
+#   set — GAME_only / sterol_GT / all_9
+#   test — BUSTED or RELAX
+#   n_families — families combined (n)
+#   harmonic_mean_p — unweighted harmonic-mean p (Wilson 2019)
+"#   stouffer_Z — one-sided Stouffer Z, unweighted: Z = sum(Phi^-1(1 - p_i))/sqrt(k), with every family weighted equally and p clamped to [1e-6, 1 - 1e-6]"
+#   stouffer_combined_p — Stouffer combined p
+#   families — families included
+set,test,n_families,harmonic_mean_p,stouffer_Z,stouffer_combined_p,families
+GAME_only,BUSTED,6,0.3336,0.783,0.2167,"GAME1,GAME11,GAME2,GAME4,GAME6,GAME7"
+GAME_only,RELAX,6,0.4119,-1.603,0.9455,"GAME1,GAME11,GAME2,GAME4,GAME6,GAME7"
+sterol_GT,BUSTED,3,0.4678,0.125,0.4504,"SGT1,SGT2,SGT3"
+sterol_GT,RELAX,3,0.3306,0.254,0.3996,"SGT1,SGT2,SGT3"
+all_9,BUSTED,9,0.3689,0.712,0.2384,"GAME1,GAME11,GAME2,GAME4,GAME6,GAME7,SGT1,SGT2,SGT3"
+all_9,RELAX,9,0.3807,-1.162,0.8774,"GAME1,GAME11,GAME2,GAME4,GAME6,GAME7,SGT1,SGT2,SGT3"

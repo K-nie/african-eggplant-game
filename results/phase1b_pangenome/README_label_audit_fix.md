@@ -113,7 +113,7 @@ Same `.pep` input files (built on the Mac), same DIAMOND 2.1.24, MCScanX 1.0.0 a
 (HTCondor cluster 155096) returned their raw hit files.
 - **Chain C vs Ccl:** 25 of 27 tracked metrics identical; S23, S24, S25, S27 and the gene-structure counts
   identical. One number moves: *S. macrocarpon* P_orth 441/1,931 = 22.84% (C) vs 441/1,930 = 22.85% (Ccl), shown as
-  22.8 vs 22.9 (S26 and the Fig 9 panel b source data carry the difference).
+  22.8 vs 22.9 (S26 and the Figure 10 panel b source data carry the difference).
 - **Collinearity, cluster vs Mac:** blocks identical in number for all four genomes (aeth 1,142, anguivi 1,143,
   macrocarpon 1,116, torvum 1,120). Anchor pairs differing: aeth 6 of 31,288 (genome↔tomato 2 + 2 of 24,785, also vs
   the committed file), anguivi 0, macrocarpon 6 of 31,020 (3 + 3 of 24,800), torvum 0.

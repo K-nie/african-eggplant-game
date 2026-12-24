@@ -1,0 +1,32 @@
+"# Supplemental Table S14. GAME4 and GAME7 positions that differ in S. macrocarpon. Positions at which the outgroup carries the residue of S. aethiopicum and S. anguivi (resolved) and positions at which it carries a third residue are listed in separate blocks, with the variation recorded among nine further S. aethiopicum accessions (21 rows)."
+# GAME7 polarized with tomato Solyc07g062520 (2026-12-23; was Solyc07g062510).
+# Columns:
+#   gene — GAME4 (reference S. aethiopicum Solaet3_10g021600) or GAME7 (reference Solaet3_07g036450)
+#   block — resolved / third_state
+#   ref_pos — residue position on the S. aethiopicum reference protein (1-based)
+#   aethiopicum / anguivi / macrocarpon — residue in each taxon
+"#   tomato / potato — outgroup residue (GAME4: tomato Solyc12g006460, potato XM_006351919; GAME7: tomato Solyc07g062520; '-' = not used)"
+#   change — inferred S. macrocarpon-branch change (resolved) or the three residues (third_state)
+"#   note — variation at the site among nine additional S. aethiopicum accessions, where recorded"
+gene,block,ref_pos,aethiopicum,anguivi,macrocarpon,tomato,potato,change,note
+GAME4,resolved,76,A,A,S,A,A,A->S (S. macrocarpon),"S. macrocarpon A->S; accession PI 441895 carries A->P at the same site (same variable site, different derived residue)"
+GAME4,resolved,94,T,T,S,T,T,T->S (S. macrocarpon),
+GAME4,resolved,112,Y,Y,S,Y,Y,Y->S (S. macrocarpon),
+GAME4,resolved,143,P,P,S,P,P,P->S (S. macrocarpon),
+GAME4,resolved,149,L,L,F,L,L,L->F (S. macrocarpon),
+GAME4,resolved,171,T,T,M,T,T,T->M (S. macrocarpon),
+GAME4,resolved,182,H,H,Y,H,H,H->Y (S. macrocarpon),
+GAME4,resolved,196,D,D,G,D,D,D->G (S. macrocarpon),
+GAME4,resolved,198,V,V,I,V,V,V->I (S. macrocarpon),
+GAME4,resolved,220,L,L,F,L,L,L->F (S. macrocarpon),L->F also in S. aethiopicum accession PI 441895 (same derived residue)
+GAME4,resolved,337,N,N,D,N,N,N->D (S. macrocarpon),N->D also in S. aethiopicum accession PI 441895 (same derived residue)
+GAME4,third_state,13,C,C,F,L,L,"aeth/anguivi C, S. macrocarpon F, outgroup L",
+GAME4,third_state,136,H,H,R,Y,Y,"aeth/anguivi H, S. macrocarpon R, outgroup Y",
+GAME4,third_state,188,T,T,A,V,V,"aeth/anguivi T, S. macrocarpon A, outgroup V",
+GAME4,third_state,209,Q,Q,K,E,E,"aeth/anguivi Q, S. macrocarpon K, outgroup E",
+GAME4,third_state,426,T,T,S,P,P,"aeth/anguivi T, S. macrocarpon S, outgroup P",
+GAME4,third_state,481,Y,Y,C,I,I,"aeth/anguivi Y, S. macrocarpon C, outgroup I",
+GAME7,resolved,69,S,S,Y,S,-,S->Y (S. macrocarpon),
+GAME7,resolved,136,A,A,E,A,-,A->E (S. macrocarpon),
+GAME7,third_state,187,M,M,T,A,-,"aeth/anguivi M, S. macrocarpon T, outgroup A",
+GAME7,third_state,395,T,T,A,L,-,"aeth/anguivi T, S. macrocarpon A, outgroup L",

@@ -5,7 +5,8 @@ Tree (((S. aethiopicum, S. anguivi), S. macrocarpon), outgroup). Amino-acid alig
 (results/game_selection/_pathway/<FAM>/<FAM>.pep.aln.faa; GAME7: the corrected 3-taxon rerun) with the outgroup
 recorded for each family in Table_P1_macrocarpon_substitutions.tsv:
   S. torvum (from the same alignment) .. GAME1, GAME2, GAME6, GAME11, SGT1, SGT2, SGT3
-  tomato Solyc07g062510 (ITAG4.0) ...... GAME7 (the former S. torvum copy is a paralog)
+  tomato Solyc07g062520 (ITAG4.0) ...... GAME7 (the former S. torvum copy is a paralog; 2026-12-23: was Solyc07g062510,
+                                         the tandem neighbour; Solyc07g062520 is 100% identical to NP_001352907.1)
   tomato UniProt A0A3Q7EZV4 ............ GAME18 (full-length; the ITAG4.0 model is N-terminally truncated)
   tomato Solyc12g006460 + potato XM_006351919 .. GAME4 (chr10 copy)
 Tomato/potato outgroups are added with MAFFT 7.526 --localpair --maxiterate 1000 on the ungapped ingroup +
@@ -45,11 +46,11 @@ def tr(nt):
     return p.rstrip("*")
 ITAG = rf(ROOT / "data/genomes/tomato_ITAG4.0/ITAG4.0_proteins.fasta")
 def itag(g): return next(v for k, v in ITAG.items() if k.startswith(g + ".")).rstrip("*")
-OUT = {"GAME7": {"tomato": itag("Solyc07g062510")},
+OUT = {"GAME7": {"tomato": itag("Solyc07g062520")},
        "GAME18": {"tomato": list(rf(O / "tomato_GAME18_A0A3Q7EZV4.faa").values())[0]},
        "GAME4": {"tomato": itag("Solyc12g006460"),
                  "potato": tr(list(rf(ROOT / "results/game4_polarize/potato_GAME4_XM_006351919_cds.fna").values())[0])}}
-FAMS = ["GAME1", "GAME2", "GAME4", "GAME6", "GAME7", "GAME11", "GAME18", "SGT1", "SGT2", "SGT3", "GAME4_chr8", "GAME9", "GAME4_aug28"]
+FAMS = ["GAME1", "GAME2", "GAME4", "GAME6", "GAME7", "GAME11", "SGT1", "SGT2", "SGT3", "GAME4_chr8", "GAME9", "GAME4_aug28"]
 # extra rows (2026-12-08): GAME4_chr8 = the chromosome-8 copies (Solaet3_08g005700, Solang8_08g006260, Solmac3_08g005930)
 # with S. torvum Soltor1_08g005850 as outgroup, taken from the original chr8 GAME4 family alignment
 # (results/game_selection/GAME4/GAME4.pep.aln.faa); GAME9 = results/game9_locus/selection/GAME9.pep.aln.faa (S. torvum outgroup);
@@ -71,6 +72,10 @@ def alignment(fam):
         return rf(ROOT / "results/game9_locus/selection/GAME9.pep.aln.faa"), ["torvum"]
     if fam == "GAME7":
         ing = {k: tr(v) for k, v in rf(P / "GAME7_rerun_tomato3taxon/ingroup.codon.fasta").items()}
+    elif fam == "GAME2":
+        # 2026-12-23: S. torvum outgroup = the syntenic chr7 copy Soltor1_07g014590 (truncated model, C-terminal 200 of
+        # 502 codons) instead of the chr10 gene Soltor1_10g021360 (results/pathway_ortholog_audit)
+        ing = rf(ROOT / "results/game2_torvum_chr7/GAME2_chr7.pep.aln.faa")   # gapped MAFFT protein alignment
     else:
         ing = rf(P / fam / f"{fam}.pep.aln.faa")
     if fam not in OUT:

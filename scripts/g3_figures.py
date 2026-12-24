@@ -245,7 +245,9 @@ def build_figS11():
     handles = [Line2D([0], [0], marker="o", color="w", markerfacecolor=CALL_COL[k], markersize=5, label=lab)
                for k, lab in [("fruit", "fruit (Gilo elevated)"), ("leaf", "leaf (Shum elevated)"),
                               ("baseline-level", "baseline-level")]]
-    axA.legend(handles=handles, fontsize=5, loc="upper right", frameon=False)
+    # legend above the plot area in one row, so it covers neither "p90" nor a locus label (2026-12-23)
+    axA.legend(handles=handles, fontsize=5, loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=3,
+               frameon=False, handletextpad=0.2, columnspacing=1.0, borderaxespad=0.2)
     fig.tight_layout()
     g3_save(fig, "FigS11_PBS_background")
     plt.close(fig)
@@ -264,6 +266,9 @@ SCRIPT_FIGS = {
     "fig6":  ("66_fig8_resolving_game4.py", "Fig8_resolving_game4", "Fig6_resolving_GAME4"),
     "fig7":  ("26_game_selection_figure.py", "Fig10_game_selection_summary", "Fig7_selection_tests"),
     "fig9":  ("phase1b_pangenome/pg_fig9_label_audit.py", "Fig9_label_audit", "Fig9_genome_wide_audit"),
+    "figS10": ("47_game_phylocorrect_figure.py", "Fig_P1_game_copynumber_phylo", "FigS10_copynumber_on_tree"),  # 2026-12-23
+    "figS13": ("55_gilo_rnaseq_tissue_atlas.py", "Fig_P1_gilo_tissue_expression", "FigS13_gilo_tissue_expression"),  # GAME18 removed 2026-12-23
+    "figS8": ("27_game_copynumber_figure.py", "Fig11_game_copynumber", "FigS8_copy_number"),  # nine genes, 2026-12-23
 }
 
 
@@ -339,8 +344,68 @@ def build_fig1():
     print("wrote Fig1_chromosome_maps (RIdeogram + JCVI)")
 
 
+def _tsv_rows(path):
+    """Rows of a results table as dicts, numeric fields converted to float (n_snp to int)."""
+    out = []
+    with open(path) as fh:
+        rd = csv.DictReader((l for l in fh if not l.startswith("#")), delimiter="\t")
+        for r in rd:
+            d = {}
+            for k, v in r.items():
+                try:
+                    d[k] = int(v) if k == "n_snp" else float(v)
+                except (TypeError, ValueError):
+                    d[k] = v
+            out.append(d)
+    return out
 
-BUILDERS = {"fig1": build_fig1, "fig8": build_fig8, "figS11": build_figS11}
+
+def _plot_from_table(script_rel, modname, table, target_stem, g3_name, call):
+    """Run a script's own make_figure() on its saved table (no re-analysis) and export to figures_G3."""
+    import matplotlib.figure as mfig
+    mod = _import(ROOT / "scripts" / script_rel, modname)
+    rows = _tsv_rows(ROOT / table)
+    done = {}
+    orig = mfig.Figure.savefig
+
+    def patched(self, fname, *a, **k):
+        r = orig(self, fname, *a, **k)
+        if Path(str(fname)).stem == target_stem and "d" not in done:
+            done["d"] = True
+            g3_save(self, g3_name)
+        return r
+
+    mfig.Figure.savefig = patched
+    try:
+        call(mod, rows)
+    finally:
+        mfig.Figure.savefig = orig
+    if "d" not in done:
+        raise RuntimeError(f"{target_stem} was never saved by {script_rel}")
+    print(f"wrote {g3_name}  (from {script_rel}, plotted from {table})")
+
+
+def build_figS3():
+    """Supplemental Figure S3: PBS bootstrap, nine loci (Table_P1_organ_contrast_bootstrap.tsv)."""
+    _plot_from_table("51_organ_contrast_bootstrap.py", "m51", "results/tables/Table_P1_organ_contrast_bootstrap.tsv",
+                     "Fig_P1_organ_contrast_bootstrap", "FigS3_PBS_bootstrap", lambda m, rows: m.make_figure(rows))
+
+
+def build_figS5():
+    """Supplemental Figure S5: SNP-count-matched null, nine loci (Table_P1_organ_contrast_matchednull.tsv)."""
+    _plot_from_table("53_organ_contrast_matched_nulls.py", "m53", "results/tables/Table_P1_organ_contrast_matchednull.tsv",
+                     "Fig_P1_matched_nulls", "FigS5_matched_null", lambda m, rows: m.make_figure(rows, None))
+
+
+def build_figS1():
+    """Supplemental Figure S1: nine family gene trees, panels a-i (ggtree; scripts/figS1_gene_trees.R)."""
+    import subprocess
+    subprocess.run(["Rscript", str(ROOT / "scripts/figS1_gene_trees.R")], check=True)
+    print("wrote FigS1_gene_trees (ggtree)")
+
+
+BUILDERS = {"fig1": build_fig1, "fig8": build_fig8, "figS11": build_figS11,
+            "figS1": build_figS1, "figS3": build_figS3, "figS5": build_figS5}
 for _k, (_s, _stem, _name) in SCRIPT_FIGS.items():
     BUILDERS[_k] = (lambda s, st, n: (lambda: run_script_to_g3(s, st, n)))(_s, _stem, _name)
 

@@ -13,9 +13,6 @@ GAME1	522	518	T	T	S	N	third state	0
 GAME1	523	519	Q	Q	P	N	third state	0
 GAME1	524	520	R	R	K	L	third state	0
 GAME1	525	521	V	V	C	T	third state	0
-GAME2	89	89	S	S	N	N	aeth+anguivi stem	0
-GAME2	271	271	S	S	N	N	aeth+anguivi stem	0
-GAME2	296	296	L	L	V	L	S. macrocarpon branch	1
 GAME2	324	324	P	P	S	P	S. macrocarpon branch	1
 GAME2	339	339	G	G	D	G	S. macrocarpon branch	1
 GAME2	344	344	V	V	D	D	aeth+anguivi stem	0
@@ -62,31 +59,27 @@ GAME6	258	258	M	M	I	M	S. macrocarpon branch	1
 GAME6	262	262	N	N	D	N	S. macrocarpon branch	1
 GAME6	279	279	A	A	V	V	aeth+anguivi stem	0
 GAME6	306	306	K	K	N	N	aeth+anguivi stem	0
-GAME7	40	40	S	S	L	L	aeth+anguivi stem	0
-GAME7	66	66	K	K	R	K	S. macrocarpon branch	1
-GAME7	69	69	S	S	Y	N	third state	1
-GAME7	80	80	P	P	A	T	third state	0
-GAME7	136	136	A	A	E	A	S. macrocarpon branch	1
-GAME7	186	186	G	G	D	D	aeth+anguivi stem	0
-GAME7	187	187	M	M	T	A	third state	1
-GAME7	193	193	L	L	S	S	aeth+anguivi stem	0
-GAME7	245	245	F	F	I	I	aeth+anguivi stem	0
-GAME7	254	254	E	E	K	K	aeth+anguivi stem	0
-GAME7	375	374	R	R	H	H	aeth+anguivi stem	0
-GAME7	394	393	V	V	I	F	third state	0
-GAME7	396	395	T	T	A	H	third state	0
-GAME7	481	480	V	V	L	L	aeth+anguivi stem	0
-GAME7	489	488	A	A	S	S	aeth+anguivi stem	0
-GAME7	506	505	V	V	M	I	third state	0
+GAME7	12	4	S	S	I	I	aeth+anguivi stem	0
+GAME7	48	40	S	S	L	L	aeth+anguivi stem	0
+GAME7	74	66	K	K	R	R	aeth+anguivi stem	0
+GAME7	77	69	S	S	Y	S	S. macrocarpon branch	1
+GAME7	88	80	P	P	A	A	aeth+anguivi stem	0
+GAME7	144	136	A	A	E	A	S. macrocarpon branch	1
+GAME7	194	186	G	G	D	D	aeth+anguivi stem	0
+GAME7	195	187	M	M	T	A	third state	1
+GAME7	201	193	L	L	S	S	aeth+anguivi stem	0
+GAME7	253	245	F	F	I	I	aeth+anguivi stem	0
+GAME7	262	254	E	E	K	K	aeth+anguivi stem	0
+GAME7	383	374	R	R	H	H	aeth+anguivi stem	0
+GAME7	402	393	V	V	I	I	aeth+anguivi stem	0
+GAME7	404	395	T	T	A	L	third state	0
+GAME7	489	480	V	V	L	L	aeth+anguivi stem	0
+GAME7	497	488	A	A	S	S	aeth+anguivi stem	0
+GAME7	514	505	V	V	M	M	aeth+anguivi stem	0
 GAME11	99	99	K	K	R	R	aeth+anguivi stem	0
 GAME11	234	234	H	H	Q	Q	aeth+anguivi stem	0
 GAME11	285	285	I	I	V	I	S. macrocarpon branch	1
 GAME11	314	314	N	N	H	H	aeth+anguivi stem	0
-GAME18	110	110	I	I	L	I	S. macrocarpon branch	1
-GAME18	151	151	V	V	I	V	S. macrocarpon branch	1
-GAME18	188	188	A	A	D	A	S. macrocarpon branch	1
-GAME18	308	305	V	V	I	V	S. macrocarpon branch	1
-GAME18	449	423	K	K	T	R	third state	1
 SGT1	11	11	T	T	P	P	aeth+anguivi stem	0
 SGT1	19	19	K	K	E	E	aeth+anguivi stem	0
 SGT1	108	108	A	A	V	V	aeth+anguivi stem	0

@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""RQ5 Supplementary Figure S1: per-clade fold confidence and selection load.
+"""RQ5 Supplemental Figure S1: per-clade fold confidence and selection load.
 
 Three panels sharing one clade order (sorted by fold confidence):
   A  per-fold whole-model mean AlphaFold2 pLDDT of the folded representative,

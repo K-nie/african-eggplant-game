@@ -347,7 +347,7 @@ def main():
             "base_med_gilo", "base_med_shum", "pctl_gilo", "dev_gilo",
             "pctl_shum", "dev_shum", "gilo_elev", "shum_elev", "call"]
     with TAB_OUT.open("w") as o:
-        o.write("# Genome-wide-baseline-standardized PBS at the 11 GAME/SGT loci\n")
+        o.write("# Genome-wide-baseline-standardized PBS at the nine GAME/SGT loci\n")
         o.write(f"# baseline = per-window PBS over {base_ok.sum()} background windows "
                 f"(5 kb/1 Mb, >=10 SNPs; same windows as _bg_win_fst.npy) | "
                 f"Gilo n={len(idx['gilo'])} Shum n={len(idx['shum'])} "

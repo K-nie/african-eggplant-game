@@ -1,0 +1,22 @@
+"# Supplemental Table S10. Verified within-species amino-acid variants. Gene, accession, residue change and verification status, with panel allele frequencies for the two SGT2 variants."
+# GAME17 and GAME18 rows removed (no ortholog in the four genomes; Supplemental Table S35).
+# Source analysis: within-species coding audit + SGT2 panel check; GAME1 PI441899 excluded.
+# Columns:
+#   gene — GAME/SGT family
+#   source — accession / panel the variant comes from
+"#   change — amino-acid change (one-letter, reference-numbered)"
+#   position_ref — reference genomic position (chrom:pos) or '-'
+#   type — variant type (missense clean / segregating)
+#   note — provenance + frequency note
+gene,source,change,position_ref,type,note
+SGT2,"54-accession reseq panel (Supplemental Table S5, passes QC)",E306K,chr9:71918471,missense (segregating),"derived K 0.31 Gilo / 0.12 Shum / 0.00 anguivi; delta 0.19, F_ST 0.080 (Supplemental Table S5); weakly differentiated"
+SGT2,"54-accession reseq panel (Supplemental Table S5, passes QC)",Q499R,chr9:71920281,missense (segregating),"derived R 0.60 Gilo / 0.14 Shum / 0.25 anguivi; delta 0.46, F_ST 0.354 (Supplemental Table S5); reference is ancestral Q"
+GAME4,Saet_PI441895 (Gilo),I18M,-,missense (clean),within-species; full-length chr10 copy
+GAME4,Saet_PI441895 (Gilo),N67D,-,missense (clean)
+GAME4,Saet_PI441895 (Gilo),A76P,-,missense (clean)
+GAME4,Saet_PI441895 (Gilo),S151F,-,missense (clean)
+GAME4,Saet_PI441895 (Gilo),Q209K,-,missense (clean)
+GAME4,Saet_PI441895 (Gilo),L220F,-,missense (clean),derived allele also on macrocarpon branch -> shared standing variation (Supplemental Table S14)
+GAME4,Saet_PI441895 (Gilo),N337D,-,missense (clean),derived allele also on macrocarpon branch -> shared standing variation (Supplemental Table S14)
+GAME7,Saet_PI247828,S121L,-,missense (clean),within-species
+GAME7,Saet_PI247828,M187T,-,missense (clean)

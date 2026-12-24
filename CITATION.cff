@@ -6,14 +6,65 @@ abstract: >-
   glycoalkaloid (GAME) pathway in African eggplant (Solanum aethiopicum) and three
   related Solanum genomes. The analyses cover gene inventory, synteny, expression,
   codon-selection tests, the Gilo and Shum population contrast, and a genome-wide
-  audit of best-hit and syntenic gene copies.
+  audit of best-hit and syntenic gene copies. The pathway set is nine loci: six GAME
+  genes and three sterol glucosyltransferases. The 35 supplemental tables of the
+  article are included.
 type: software
 authors:
   - family-names: "Narh-Madey"
     given-names: "Benjamin"
+    affiliation: "University of Ghana; University of Wisconsin–Madison"
     orcid: "https://orcid.org/0000-0002-6422-2521"
-version: 2.0.0
-date-released: 2026-12-09
+  - family-names: "Adewale"
+    given-names: "Daniel B."
+    affiliation: "Federal University of Oye-Ekiti"
+  - family-names: "Abu"
+    given-names: "Pearl"
+    affiliation: "West Africa Centre for Crop Improvement, University of Ghana"
+  - family-names: "Komalafe"
+    given-names: "Ronke Justina"
+    affiliation: "Federal University of Oye-Ekiti"
+  - family-names: "Osei-Wusu"
+    given-names: "Mavis"
+    affiliation: "West Africa Centre for Crop Improvement, University of Ghana"
+  - family-names: "Osei"
+    given-names: "Kwame"
+    affiliation: "University of Wisconsin–Madison"
+  - family-names: "Nelimor"
+    given-names: "Charles"
+    affiliation: "CSIR–Savanna Agricultural Research Institute"
+  - family-names: "Acheampong"
+    given-names: "Elkanah Yaw"
+    affiliation: "University of Ghana"
+  - family-names: "Fobi"
+    given-names: "Esther Donkor"
+    affiliation: "University of Energy and Natural Resources"
+  - family-names: "Ehemba"
+    given-names: "Georgina Lala"
+    affiliation: "Institut Sénégalais de Recherches Agricoles (ISRA)"
+  - family-names: "Amamu"
+    given-names: "Solomon"
+    affiliation: "University of Cape Coast"
+  - family-names: "Otublo"
+    given-names: "Grace Obaiya"
+    affiliation: "University of Jos"
+  - family-names: "Adu-Gyamfi"
+    given-names: "Theophilus"
+    affiliation: "West Africa Centre for Crop Improvement, University of Ghana"
+  - family-names: "Ifie"
+    given-names: "Beatrice Elohor"
+    affiliation: "Aberystwyth University"
+  - family-names: "Dzidzienyo"
+    given-names: "Daniel"
+    affiliation: "West Africa Centre for Crop Improvement, University of Ghana"
+  - family-names: "Asare"
+    given-names: "Paul Agu"
+    affiliation: "University of Cape Coast"
+  - family-names: "Adu"
+    given-names: "Michael Osei"
+    affiliation: "University of Cape Coast"
+version: 3.0.0
+date-released: 2026-12-29
 doi: 10.5281/zenodo.22758552
 license: MIT
 repository-code: "https://github.com/K-nie/african-eggplant-game"

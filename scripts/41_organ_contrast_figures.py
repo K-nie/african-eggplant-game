@@ -261,6 +261,17 @@ def panel_delta(ax, snps, genes):
                     ok = True; break
             if ok:
                 break
+        if not ok:
+            # fallback (2026-12-22, 9-locus set: wider columns move the fixed offsets onto data): a finer,
+            # wider grid on the same side of the floor; same clearance rules
+            lo, hi = (0.04, DELTA_FLOOR - 0.06) if yp < DELTA_FLOOR else (yp + 0.05, 0.94)
+            for ty in np.arange(lo, hi, 0.02):
+                for dx in sorted(np.arange(-1.6, 1.61, 0.1), key=abs):
+                    t.set_position((xi + dx, ty))
+                    if clear(t.get_window_extent(r)):
+                        ok = True; break
+                if ok:
+                    break
         assert ok, f"Fig 8c: no clear position for label {lab!r}"
         placed.append(t.get_window_extent(r).expanded(1.28, 1.15))   # wider label-label gap
         texts.append(t); pts_x.append(xp); pts_y.append(yp)

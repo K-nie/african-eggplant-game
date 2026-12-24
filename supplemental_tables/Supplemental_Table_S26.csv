@@ -1,0 +1,11 @@
+"# Supplemental Table S26. Best-hit and syntenic copies in four genomes. For each genome, the identifiers tested, the mismatches and their proportion with 95% confidence interval, for all blocks and for orthologous blocks only."
+# Columns:
+#   genome — Solanum species
+#   n_labels_all / n_mismatch_all / P_all / CI_all — all MCScanX blocks
+#   n_labels_orth / n_mismatch_orth / P_orth / CI_orth — orthologous blocks only (Ks<0.367)
+#   n_labels_check / n_mismatch_check / P_check / CI_check — orthologous blocks, second implementation: identifiers with tied best hits or no alignment excluded, all ITAG4.0 protein identifiers matched
+genome,n_labels_all,n_mismatch_all,P_all,CI_all,n_labels_orth,n_mismatch_orth,P_orth,CI_orth,n_labels_check,n_mismatch_check,P_check,CI_check
+aethiopicum,2265,509,0.2247,0.208-0.2424,1960,471,0.2403,0.2219-0.2597,1861,434,0.2332,0.2146-0.2530
+anguivi,2203,492,0.2233,0.2064-0.2412,1872,458,0.2447,0.2257-0.2646,1766,421,0.2384,0.2191-0.2588
+macrocarpon,2311,493,0.2133,0.1971-0.2305,1931,441,0.2284,0.2102-0.2476,1828,406,0.2221,0.2036-0.2417
+torvum,2294,558,0.2432,0.2261-0.2612,1976,508,0.2571,0.2383-0.2768,1853,472,0.2547,0.2354-0.2751

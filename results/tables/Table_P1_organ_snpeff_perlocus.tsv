@@ -2,9 +2,6 @@ gene	subset	n	coding_nonsyn	coding_syn	splice	UTR	upstream_2kb	downstream_2kb	in
 SGT1	all	122	0	0	0	2	0	72	48	0
 SGT1	high_delta	0	0	0	0	0	0	0	0	0
 SGT1	high_fst	0	0	0	0	0	0	0	0	0
-GAME17	all	44	9	3	0	5	27	0	0	0
-GAME17	high_delta	16	4	2	0	5	5	0	0	0
-GAME17	high_fst	20	6	2	0	5	7	0	0	0
 GAME2	all	47	1	0	0	1	45	0	0	0
 GAME2	high_delta	9	1	0	0	0	8	0	0	0
 GAME2	high_fst	28	1	0	0	1	26	0	0	0
@@ -29,6 +26,3 @@ SGT2	high_fst	34	3	1	0	1	15	0	14	0
 SGT3	all	118	2	4	0	7	63	32	10	0
 SGT3	high_delta	6	0	0	0	0	2	4	0	0
 SGT3	high_fst	25	0	1	0	1	12	8	3	0
-GAME18	all	34	5	1	0	4	20	4	0	0
-GAME18	high_delta	0	0	0	0	0	0	0	0	0
-GAME18	high_fst	0	0	0	0	0	0	0	0	0

@@ -1,12 +1,12 @@
 gene	enzyme_class	class	enzyme	primary_OG	tomato_sollyc	aethiopicum	anguivi	macrocarpon	torvum	interpretation
 GAME1	GAME	core	UDP-galactosyltransferase	OG0019922	Solyc07g043490	1	1	1	1	single-copy family
-GAME2	GAME	core	GAME2	OG0005623	Solyc07g043410	1	1	1	2
+GAME2	GAME	core	GAME2	OG0005623	Solyc07g043410	1	1	1	1	S. torvum: 1 syntenic copy (Soltor1_07g014590); Soltor1_10g021360 (chr10) is a non-syntenic GAME2-lineage gene, not counted (results/pathway_ortholog_audit)
 GAME4	GAME	core	cytochrome P450 (CYP88B1)	OG0000319	Solyc12g006460	5	4	5	1	true ortholog = chr10 Solaet3_10g021600 (tomato-chr12-syntenic, Fig S11); the chr8 copy Solaet3_08g005700 is a transposed paralog carrying the same best-hit tag; S. torvum has only the chr8-lineage paralog, so true GAME4 is 1:1:1 in aeth/ang/mac and absent in torvum (README 26)
-GAME6	GAME	core	cytochrome P450	OG0005624	Solyc07g043460	1	1	2	1
-GAME7	GAME	core	cytochrome P450	OG0006618	Solyc07g062510	1	1	1	0	true ortholog = Solyc07g062510 (1:1:1 in aeth/ang/mac); S. torvum has NO full-length GAME7 ortholog — the GAME7 position is a tandem CYP72 array of fragments (Soltor1_07g025410 46 aa + Soltor1_07g025430 246 aa), and the gene used as the torvum outgroup in the pre-correction analyses (Soltor1_07g022970) is a distant Solyc07g055350 paralog, not GAME7. GAME7 is therefore torvum-absent like GAME4/GAME18 (README 30)
+GAME6	GAME	core	cytochrome P450	OG0005624	Solyc07g043460	1	1	1	1	S. macrocarpon: 1 (Solmac3_07g016120); Solmac3_04g017210 (chr4) is a non-syntenic GAME6-lineage paralog fragment, not counted (results/pathway_ortholog_audit)
+GAME7	GAME	core	cytochrome P450	OG0006618	Solyc07g062520	1	1	1	0	true ortholog = Solyc07g062520 (100% to NP_001352907.1; results/pathway_ortholog_audit), 1:1:1 in aeth/ang/mac; Solyc07g062510 is its tandem neighbour. S. torvum has NO full-length GAME7 ortholog (CYP72 fragment array); Soltor1_07g022970 is a Solyc07g055350 paralog
 GAME11	GAME	core	2-oxoglutarate dioxygenase	OG0009603	NA	1	1	1	1	single-copy family; no sollyc4.0_ID assigned in annotation
-GAME17	GAME	decorating GT	UDP-glucosyltransferase	OG0031951	Solyc07g043450/Solyc07g043480	1	1	0	0
-GAME18	GAME	decorating GT	UDP-glucosyltransferase	OG0029049	Solyc02g065670	1	1	1	0
+GAME17	GAME	decorating GT	UDP-glucosyltransferase	none	Solyc07g043480	0	0	0	0	no ortholog in the four genomes (results/game17_18_orthology); nearest homologs: aethiopicum Solaet3_07g008740 (64.5%); anguivi Solang8_07g008430 (64.5%); macrocarpon Solmac3_04g007640 (60.1%); torvum Soltor1_04g008260 (59.1%); former loci listed in Table_P1_mislabeled_best_hits
+GAME18	GAME	decorating GT	UDP-glucosyltransferase	none	Solyc07g043500	0	0	0	0	no ortholog in the four genomes (results/game17_18_orthology); nearest homologs: aethiopicum Solaet3_12g007260 (60.3%); anguivi Solang8_12g006750 (57.6%); macrocarpon Solmac3_12g006910 (60.1%); torvum Soltor1_04g028260 (54.9%); former loci listed in Table_P1_mislabeled_best_hits
 SGT1	sterol_GT(UGT80)	sterol GT	sterol glucosyltransferase	OG0000500	Solyc06g007980	5	5	1	1	genuine tandem expansion in aethiopicum+anguivi lineage
 SGT2	sterol_GT(UGT80)	sterol GT	sterol glucosyltransferase	OG0007191	Solyc09g061860	1	1	1	1	single-copy family
 SGT3	sterol_GT(UGT80)	sterol GT	sterol glucosyltransferase	OG0024367	Solyc04g071540	1	1	1	1	single-copy family

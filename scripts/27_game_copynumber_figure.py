@@ -11,12 +11,12 @@ so aeth+anguivi form a clade but mac+torvum do not -- an earlier
 "domesticated/wild" 2+2 split was both phylogenetically wrong (mac+torvum are not
 a clade) and biologically backwards (anguivi is wild, macrocarpon is a
 domesticate), so copy-number signal is read per species, not per imposed pair.
-Three rows carry the pathway signal and are annotated from the inventory:
-  SGT1    5:5:1:1  tandem expansion shared by aeth + anguivi -> predates domestication
-  GAME17  1:1:0:0  present in aeth + anguivi, absent in macrocarpon + torvum
-  GAME18  1:1:1:0  absent in torvum
+Nine genes (GAME17 and GAME18 removed 2026-12-23: no ortholog in any genome). The inventory is
+results/tables/Table3_GAME_inventory.tsv (GAME2 and GAME6 at 1 in every genome after the ortholog
+audit). SGT1 5:5:1:1 is the tandem expansion; GAME7 is absent from S. torvum.
 GAME4's raw orthogroup count (5:4:5:1) is inflated by dispersed P450 paralogs; its
-true ortholog is 1:1:1:0 (chr10; torvum absent), marked with * so the grid is not read as an expansion.
+true ortholog is 1:1:1:0 (chr10; torvum absent), marked with * (explained in the legend).
+No call-out text or leader lines in the figure (2026-12-23); the legend carries the reading.
 """
 from pathlib import Path
 import csv
@@ -29,7 +29,8 @@ from matplotlib.colors import Normalize
 
 ROOT = Path(__file__).resolve().parents[1]
 plt.style.use(str(ROOT / "config" / "eggplant_pub.mplstyle"))
-INV = ROOT / "results/cluster_pull/game/out/game_inventory.tsv"
+INV = ROOT / "results/tables/Table3_GAME_inventory.tsv"
+REMOVED = {"GAME17", "GAME18"}   # no ortholog in any genome (results/game17_18_orthology)
 FIG = ROOT / "results/figures"
 SRC = ROOT / "results/source_data"
 
@@ -41,7 +42,8 @@ ROLE = {"aethiopicum": "domesticated", "anguivi": "wild\nprogenitor",
 # families whose displayed OG count overstates the true ortholog dosage
 CURATION_FLAG = {"GAME4"}
 
-rows = list(csv.DictReader(open(INV), delimiter="\t"))
+rows = [r for r in csv.DictReader((l for l in open(INV) if not l.startswith("#")), delimiter="\t")
+        if r["gene"] not in REMOVED]
 
 # ---------- source data ----------
 SRC.mkdir(exist_ok=True)
@@ -54,8 +56,8 @@ with open(SRC / "Fig11_game_copynumber.csv", "w", newline="") as fh:
 
 # ---------- figure ----------
 n = len(rows)
-fig = plt.figure(figsize=(7.6, 5.2))
-ax = fig.add_axes([0.14, 0.10, 0.42, 0.80])
+fig = plt.figure(figsize=(4.2, 4.6))
+ax = fig.add_axes([0.16, 0.12, 0.80, 0.78])
 cmap = plt.get_cmap("YlGnBu")
 norm = Normalize(vmin=0, vmax=5)
 
@@ -80,34 +82,19 @@ for i, r in enumerate(rows):
 ROLE_COL = {"aethiopicum": "#0072B2", "anguivi": "#009E73",
             "macrocarpon": "#E69F00", "torvum": "#555555"}
 for j, sp in enumerate(SPP):
-    ax.text(j + 0.5, n + 0.42, f"S. {sp}", ha="center", va="bottom", fontsize=6.8,
+    ax.text(j + 0.5, n + 0.66, f"S. {sp}", ha="center", va="bottom", fontsize=6.8,
             style="italic", rotation=0)
     ax.text(j + 0.5, n + 0.06, ROLE[sp], ha="center", va="bottom", fontsize=5.6,
             color=ROLE_COL[sp], fontweight="bold", linespacing=0.95)
 
-ax.set_xlim(-1.6, 4.05)
-ax.set_ylim(-0.05, n + 1.05)
+ax.set_xlim(-1.0, 4.05)
+ax.set_ylim(-0.05, n + 1.15)
 ax.axis("off")
 # Baked-in title removed -> caption. The per-species name+role headers, gene-name
 # row and the colourbar already carry every data identifier.
 
-# ---------- interpretation call-outs ----------
-notes = {"SGT1": ("tandem expansion shared by\naeth + anguivi (predates domestication)", "#238B45"),
-         "GAME17": ("present in aeth + anguivi,\nabsent in macrocarpon + torvum", "#B22222"),
-         "GAME7": ("absent in S. torvum\n(no full-length ortholog; CYP72 fragment array)", "#B22222"),
-         "GAME18": ("absent in S. torvum", "#B22222"),
-         "GAME4": ("* orthogroup count inflated by\ndispersed P450 paralogs; true ortholog 1:1:1:0 (chr10, torvum absent)",
-                   "#555555")}
-for i, r in enumerate(rows):
-    if r["gene"] in notes:
-        y = n - 1 - i
-        txt, col = notes[r["gene"]]
-        ax.annotate(txt, xy=(4.02, y + 0.5), xytext=(4.35, y + 0.5),
-                    fontsize=6.3, color=col, va="center", ha="left",
-                    arrowprops=dict(arrowstyle="-", lw=0.7, color=col))
-
 # colorbar
-cax = fig.add_axes([0.14, 0.045, 0.42, 0.022])
+cax = fig.add_axes([0.30, 0.055, 0.58, 0.022])
 sm = ScalarMappable(norm=norm, cmap=cmap); sm.set_array([])
 cb = fig.colorbar(sm, cax=cax, orientation="horizontal")
 cb.set_label("copy number (0 = absent, hatched)", fontsize=6.8)

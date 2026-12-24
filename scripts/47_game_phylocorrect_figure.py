@@ -62,7 +62,7 @@ BRANCH = {
 ev["child"] = ev["branch"].str.split("->").str[1]
 
 fig = plt.figure(figsize=(7.2, 3.4))
-gs = fig.add_gridspec(1, 2, width_ratios=[1.35, 1.0], wspace=0.35)
+gs = fig.add_gridspec(1, 2, width_ratios=[1.35, 1.0], wspace=0.75)  # wider gap: tip tags clear panel b labels
 
 # ---------- Panel A: species tree with branch events ----------
 axA = fig.add_subplot(gs[0, 0])
@@ -117,16 +117,14 @@ for child, (p, c) in BRANCH.items():
              bbox=dict(boxstyle="round,pad=0.18", fc="white",
                        ec=col, lw=0.8, alpha=0.95))
 
-# This italic line is an in-panel explanatory annotation on the highlighted
-# branch, not a figure title, so it stays. The "Copy-number events mapped by
-# parsimony" set_title was a baked-in title and moves to the caption.
-axA.text(2.0, -0.5, "shared ancestral gains predate domestication",
-         ha="center", va="top", fontsize=5.8, style="italic", color="#D55E00")
+# (2026-12-23) the in-panel explanatory line was removed: explanations belong in the legend.
 axA.text(-0.10, 1.10, "a", transform=axA.transAxes, **PANEL_KW)
 
 # ---------- Panel B: copy-number heatmap (departure families) ----------
 axB = fig.add_subplot(gs[0, 1])
-DEP = ["GAME2", "GAME6", "GAME17", "GAME18", "GAME7", "GAME4", "SGT1"]
+# families whose copy number differs among the four genomes (2026-12-23: GAME17/GAME18 removed; GAME6/GAME2 at ortholog counts)
+_tips = ["aethiopicum", "anguivi", "macrocarpon", "torvum"]
+DEP = [g for g in ["GAME2", "GAME6", "GAME7", "GAME4", "SGT1"] if anc.set_index("gene").loc[g, _tips].astype(int).nunique() > 1]
 TIPS_ORD = ["torvum", "macrocarpon", "anguivi", "aethiopicum"]  # top->bottom
 mat = anc.set_index("gene").loc[DEP, TIPS_ORD].astype(int)
 M = mat.values.T  # rows=tips, cols=genes
@@ -154,16 +152,8 @@ axB.text(-0.28, 1.10, "b", transform=axB.transAxes, **PANEL_KW)
 cb = fig.colorbar(im, ax=axB, fraction=0.046, pad=0.04)
 cb.set_label("copies", fontsize=6.5); cb.ax.tick_params(labelsize=6)
 
-# Footnote wrapped to three short lines kept under panel a (left region), clear of panel b's
-# rotated gene labels (which the tight_layout rect lifts into the reserved bottom band).
-fig.text(0.01, 0.012,
-         "* branch assignment ambiguous under parsimony (root state unresolved).\n"
-         "   GAME4 = 1:1:1:0 (true chr10 ortholog in S. aethiopicum/anguivi/macrocarpon, absent in S. torvum).\n"
-         "   GAME7 = 1:1:1:0 (true ortholog Solyc07g062510; S. torvum has no full-length GAME7, only a CYP72\n"
-         "   fragment array). As with GAME18, the torvum-branch gain/loss is ambiguous for GAME4 and GAME7.",
-         fontsize=5.2, color="#555555", ha="left", va="bottom", linespacing=1.35)
-
-fig.tight_layout(rect=(0, 0.14, 1, 1))
+# (2026-12-23) the in-figure footnote was removed: the asterisk (ambiguous branch under parsimony) is explained in the legend.
+fig.tight_layout(rect=(0, 0.04, 1, 1))
 for ext in ("pdf", "png", "tiff"):
     fig.savefig(FIG / f"Fig_P1_game_copynumber_phylo.{ext}", dpi=600)
 # staged copy for the manuscript upload folder

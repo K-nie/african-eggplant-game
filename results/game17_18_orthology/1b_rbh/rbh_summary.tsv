@@ -1,0 +1,9 @@
+gene	tomato_query	species	best_fwd_hit	fwd_pident	fwd_qcov	fwd_scov	fwd_bitscore	second_fwd_hit	second_bitscore	best_rev_hit	rev_bitscore	rev_hit_to_query_bitscore	reciprocal_best_hit
+GAME17	Solyc07g043480	aethiopicum	Solaet3_07g008740	64.5	99.1	95.5	577.0	Solaet3_07g008750	514.0	Solyc04g008310	625.0	577.0	no
+GAME18	Solyc07g043500	aethiopicum	Solaet3_12g007260	60.3	99.1	92.7	501.0	Solaet3_04g019720	458.0	Solyc07g043500	512.0	512.0	yes
+GAME17	Solyc07g043480	anguivi	Solang8_07g008430	64.5	99.1	95.5	577.0	Solang8_07g008440	514.0	Solyc04g008310	625.0	577.0	no
+GAME18	Solyc07g043500	anguivi	Solang8_12g006750	57.6	99.1	97.8	489.0	Solang8_04g021860	457.0	Solyc07g043500	499.0	499.0	yes
+GAME17	Solyc07g043480	macrocarpon	Solmac3_04g007640	60.1	99.3	95.9	516.0	Solmac3_04g005390	502.0	Solyc04g008310	827.0	514.0	no
+GAME18	Solyc07g043500	macrocarpon	Solmac3_12g006910	60.1	99.1	97.7	503.0	Solmac3_04g026750	457.0	Solyc07g043500	514.0	514.0	yes
+GAME17	Solyc07g043480	torvum	Soltor1_04g008260	59.1	99.3	96.0	516.0	Soltor1_04g005060	513.0	Solyc04g008310	859.0	515.0	no
+GAME18	Solyc07g043500	torvum	Soltor1_04g028260	54.9	96.8	95.0	460.0	Soltor1_04g028190	457.0	Solyc11g007480	731.0	467.0	no

@@ -1,0 +1,59 @@
+
+Analysis Description
+--------------------
+Fit an MG94xREV model with several selectable options frequency
+estimator and report the fit results including dN/dS ratios, and
+synonymous and non-synonymous branch lengths. v0.2 adds LRT test for
+dN/dS != 1. v0.3 adds LRT test support for dN/dS != 1 for local models.
+v0.4 adds the lineage option
+
+- __Requirements__: in-frame codon alignment and a phylogenetic tree
+
+- __Written by__: Sergei L Kosakovsky Pond
+
+- __Contact Information__: spond@temple.edu
+
+- __Analysis Version__: 0.4
+
+rooted: No
+type: local
+
+>code => Universal
+<repo>/results/game17_18_removal/supermatrix/species.nwk
+species.nwk
+
+>Loaded a multiple sequence alignment with **4** sequences, **2918** codons, and **1** partitions from `<repo>/results/game17_18_removal/supermatrix/GAMEonly_noGAME18_supermatrix.fasta`
+
+>frequencies => CF3x4
+
+>lrt => Yes
+
+
+### Obtaining branch lengths and nucleotide substitution biases under the nucleotide GTR model
+
+>kill-zero-lengths => Yes
+* Log(L) = -14119.75, AIC-c = 28265.51 (13 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site)  0.062
+
+### Fitting Standard MG94
+* Log(L) = -13798.32, AIC-c = 27644.75 (24 estimated parameters)
+
+### Running the likelihood ratio tests for dN/dS=1 and estimating confidence intervals for dN/dS along each branch
+
+|                      Branch                      |     Length     |     dN/dS      |Approximate dN/dS CI|LRT p-value dN != dS|
+|:------------------------------------------------:|:--------------:|:--------------:|:------------------:|:------------------:|
+|                   aethiopicum                    |     0.000      |     1.000      |0.000 - 10000.000...|       1.0000       |
+|                     anguivi                      |     0.000      |10000000000.0...|0.000 - 10000.000...|       0.2898       |
+|                      Node1                       |     0.010      |     0.693      |   0.488 - 0.933    |       0.2721       |
+|                   macrocarpon                    |     0.008      |     0.602      |   0.401 - 0.842    |       0.1559       |
+|                      torvum                      |     0.045      |     0.295      |   0.243 - 0.354    |       0.0000       |
+
+### **Synonymous tree** 
+((aethiopicum:0,anguivi:0)Node1:0.00320202667922048,macrocarpon:0.002968638644865653,torvum:0.02414104227218842)
+
+### **Non-synonymous tree** 
+((aethiopicum:0,anguivi:0.0002265893965818574)Node1:0.00651329463715361,macrocarpon:0.005247133786175503,torvum:0.02094653882083008)
+**Combined tree** 
+((aethiopicum:0,anguivi:0.0002265893965818574)Node1:0.009715321316374084,macrocarpon:0.008215772431041156,torvum:0.04508758109301855)
+
+### Writing detailed analysis report to `<repo>/results/game17_18_removal/supermatrix/GAMEonly_noGAME18.FitMG94.local.json'

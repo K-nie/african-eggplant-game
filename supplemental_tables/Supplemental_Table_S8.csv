@@ -1,0 +1,13 @@
+"# Supplemental Table S8. Sites changed on both branches. Alignment columns changed on both the S. aethiopicum and S. macrocarpon branches. The file is empty, as no such site exists (K = 0)."
+# Source analysis: Fitch ancestral reconstruction; both-changed-site scan.
+# Columns:
+#    family — GAME/SGT family
+#    aln_col — alignment column (1-based)
+#    aeth_res — S. aethiopicum residue
+#    aeth_anc — aeth ancestral residue
+#    mac_res — S. macrocarpon residue
+#    mac_anc — macrocarpon ancestral residue
+#    class — convergent/divergent
+#    has_outgroup — outgroup available (bool)
+# family,aln_col,aeth_res,aeth_anc,mac_res,mac_anc,class,has_outgroup
+"# (No rows. No alignment site changed on both the S. aethiopicum and S. macrocarpon branches, so K = 0 and the permutation test was not run.)"

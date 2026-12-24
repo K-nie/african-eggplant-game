@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Job 4b: minimum gene-level Gilo-Shum F_ST that the SNP-count-matched null (scripts/53) would call
-significant after correction across the 11 loci, given each locus's SNP count.
+significant after correction across the candidate loci, given each locus's SNP count.
 
 Reproduces scripts/53 matched_fst_null() exactly (same functions imported from script 53, same
 seed 20260921, same gene order, same RNG call sequence, same QC exclusion, full 50-accession panel
@@ -8,10 +8,10 @@ via config/reseq_sample_groups.tsv) while keeping every locus's 10,000-draw null
 reproduced emp_p_matched must equal results/tables/Table_P1_organ_contrast_matchednull.tsv.
 
 Empirical p = (#null >= F + 1)/(N + 1), N = 10,000. Correction (script 53 reports both): Holm and
-BH across the 11 loci. For a single locus to be the first discovery under either procedure, its p
-must be <= 0.05/11 (Holm rank-1 bound; BH rank-1 bound), and with the other ten loci held at their
-observed p (all >= 0.0857) neither procedure admits a looser bound for any locus -- computed below,
-not assumed. Minimum significant F = the smallest F with #null>=F <= floor(p*(N+1) - 1).
+BH across the m loci of the BED. For each locus, the largest attainable p that Holm or BH accepts with
+the other m - 1 loci held at their observed p is found by stepping through every attainable p --
+computed below, not assumed (the rank-1 bound of both procedures is 0.05/m). Minimum significant
+F = the smallest F with #null>=F <= floor(p*(N+1) - 1).
 """
 import importlib.util, json, pathlib, sys, csv
 import numpy as np
@@ -84,7 +84,7 @@ mism = {g: (round(emp[g], 4), pub[g]) for g in emp if abs(round(emp[g], 4) - pub
 assert not mism, f"reproduction mismatch: {mism}"
 print("self-check: reproduced emp_p_matched == published table for all", len(emp), "loci")
 
-# --- thresholds: p* needed per locus with the other ten held at their observed p ---
+# --- thresholds: p* needed per locus with the other m - 1 held at their observed p ---
 genes_t = list(emp); m = len(genes_t)
 def holm_ok(pv, i):
     o = np.argsort(pv)
@@ -116,10 +116,10 @@ for g in genes_t:
     c05 = int(np.floor(0.05 * (N + 1) - 1)); rec["uncorr_min_fst"] = float(null[c05])
     rows.append(rec)
 with open(OUT / "fst_min_detectable.tsv", "w") as o:
-    o.write("# Minimum gene-level Gilo-Shum F_ST significant at alpha=0.05 after Holm / BH across 11 loci,\n"
+    o.write(f"# Minimum gene-level Gilo-Shum F_ST significant at alpha=0.05 after Holm / BH across {m} loci,\n"
             "# from the SNP-count-matched null of scripts/53 (seed 20260921, 10,000 contiguous runs, 50-accession panel).\n"
-            "# *_min_fst: F must strictly EXCEED this value; *_p_threshold: largest empirical p accepted with the other\n"
-            "# ten loci held at their observed p. uncorr_min_fst: same at uncorrected p<=0.05.\n")
+            f"# *_min_fst: F must strictly EXCEED this value; *_p_threshold: largest empirical p accepted with the other\n"
+            f"# {m - 1} loci held at their observed p. uncorr_min_fst: same at uncorrected p<=0.05.\n")
     cols = ["gene","n_snp","obs_fst","emp_p","null_median","holm_p_threshold","holm_min_fst","bh_p_threshold","bh_min_fst","uncorr_min_fst"]
     o.write("\t".join(cols) + "\n")
     for r in sorted(rows, key=lambda r: r["n_snp"]):

@@ -14,6 +14,3 @@ GAME4	Saet_PI441895 (Gilo)	L220F	-	missense (clean)	derived allele also on macro
 GAME4	Saet_PI441895 (Gilo)	N337D	-	missense (clean)	derived allele also on macrocarpon branch -> shared standing variation (Table_P1_game4_shared_sites)
 GAME7	Saet_PI247828	S121L	-	missense (clean)	within-species
 GAME7	Saet_PI247828	M187T	-	missense (clean)
-GAME18	Saet_PI247828	R19H	-	missense (clean)	N-terminal cluster (19-23); gene-model verified real (ref vs PI247828 both 468 aa, gap-free, 3 isolated diffs); disordered N-term pLDDT 31-34
-GAME18	Saet_PI247828	E21D	-	missense (clean)
-GAME18	Saet_PI247828	I23N	-	missense (clean)

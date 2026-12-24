@@ -1,0 +1,23 @@
+"# Supplemental Table S11. Locus anchoring audit. For each locus, the tomato identifier, the tomato chromosome of the flanking genes, synteny call, expression and orthogroup composition."
+# Rows for the loci first assigned to GAME17 and GAME18 removed (no ortholog in the four genomes; Supplemental Table S35).
+# Source analysis: anchoring audit (GFF sollyc4.0 tags and flanking-window synteny).
+# Columns:
+#   gene — GAME/SGT family
+#   solaet3_id — S. aethiopicum gene ID
+#   aeth_chr — aeth chromosome
+#   tomato_tag — tomato ortholog chromosome from the gene's sollyc4.0 tag
+#   window_dom_tomato — dominant tomato chromosome of the +/-15 flanking genes (fraction)
+#   syntenic — YES / mismatch / tag=NA
+#   aeth_maxTPM — max expression across Gilo tissues (TPM)
+#   OG — OrthoFinder orthogroup
+#   members_a_ang_m_t — copy number aeth/anguivi/macrocarpon/torvum
+#   verdict — anchoring verdict
+gene,solaet3_id,aeth_chr,tomato_tag,window_dom_tomato,syntenic,aeth_maxTPM,OG,members_a_ang_m_t,verdict
+SGT1,Solaet3_06g003210,chr6,chr6,chr6(20/20),YES,20.9,OG0000500,5/5/1/1,confirmed (chr6 tandem array)
+GAME2,Solaet3_07g025770,chr7,chr7,chr7(15/15),YES,715.7,OG0005623,1/1/1/1,confirmed 1:1:1:1 (S. torvum chromosome-10 gene is not syntenic and is not counted)
+GAME11,Solaet3_07g025790,chr7,NA,chr7(16/16),tag=NA,5710.0,OG0009603,1/1/1/1,confirmed single-copy; no tomato tag; highly expressed
+GAME6,Solaet3_07g025820,chr7,chr7,chr7(14/14),YES,488.0,OG0005624,1/1/1/1,confirmed 1:1:1:1 (S. macrocarpon chromosome-4 gene is a paralog fragment and is not counted)
+GAME1,Solaet3_07g025830,chr7,chr7,chr7(14/14),YES,74.5,OG0019922,1/1/1/1,confirmed 1:1:1:1
+GAME7,Solaet3_07g036450,chr7,chr7,chr7(27/28),YES,164.9,OG0006618,1/1/1/0,"confirmed 1:1:1:0 — aeth locus correctly anchored; S. torvum GAME7 absent (CYP72 fragment array; former outgroup Soltor1_07g022970 is a Solyc07g055350 paralog, README 30)"
+SGT2,Solaet3_09g014820,chr9,chr9,chr9(14/18),YES,24.8,OG0007191,1/1/1/1,confirmed 1:1:1:1
+SGT3,Solaet3_11g011340,chr11,chr4,chr4(16/18),YES,12.7,OG0024367,1/1/1/1,confirmed (chr11 syntenic to tomato chr4)

@@ -1,0 +1,5 @@
+panel	set	n_units	observed_clean	P_min	P_median	P_max	n_below_0.05	n_runs
+full	all_units	6	2	0.0257	0.0291	0.0313	10	10
+full	GAME_class	3	1	0.0452	0.0502	0.0551	7	16
+40acc	all_units	6	1	0.2229	0.2292	0.2382	0	10
+40acc	GAME_class	3	0	1.0000	1.0000	1.0000	0	16

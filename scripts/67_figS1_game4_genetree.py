@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Paper 1 — Supplementary Figure S1: the full OG0000319 GAME4 gene tree.
+"""Paper 1 — Supplemental Figure S1 of an earlier version: the full OG0000319 GAME4 gene tree.
 
 The complete maximum-likelihood gene tree of orthogroup OG0000319 (MAFFT + IQ-TREE,
 Q.PLANT+G4, 1000 ultrafast-bootstrap) including the 15 eggplant-clade members plus tomato

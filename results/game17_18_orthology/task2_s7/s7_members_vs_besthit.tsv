@@ -1,0 +1,45 @@
+subtree	S7_label	family	species	subtree_member	besthit_ortholog	match
+GAME1_sub01	GAME1 (single-copy ortholog)	GAME1	aethiopicum	Solaet3_07g025830	Solaet3_07g025830	yes
+GAME1_sub01	GAME1 (single-copy ortholog)	GAME1	anguivi	Solang8_07g023950	Solang8_07g023950	yes
+GAME1_sub01	GAME1 (single-copy ortholog)	GAME1	macrocarpon	Solmac3_07g016130	Solmac3_07g016130	yes
+GAME1_sub01	GAME1 (single-copy ortholog)	GAME1	torvum	Soltor1_07g014640	Soltor1_07g014640	yes
+GAME11_sub01	GAME11 (single-copy ortholog)	GAME11	aethiopicum	Solaet3_07g025790	Solaet3_07g025790	yes
+GAME11_sub01	GAME11 (single-copy ortholog)	GAME11	anguivi	Solang8_07g023890	Solang8_07g023890	yes
+GAME11_sub01	GAME11 (single-copy ortholog)	GAME11	macrocarpon	Solmac3_07g016110	Solmac3_07g016110	yes
+GAME11_sub01	GAME11 (single-copy ortholog)	GAME11	torvum	Soltor1_07g014620	Soltor1_07g014620	yes
+GAME18_sub01	GAME18 (single-copy ortholog)	GAME18	aethiopicum	Solaet3_12g007260	Solaet3_12g007260	yes
+GAME18_sub01	GAME18 (single-copy ortholog)	GAME18	anguivi	Solang8_12g006750	Solang8_12g006750	yes
+GAME18_sub01	GAME18 (single-copy ortholog)	GAME18	macrocarpon	Solmac3_12g006910	Solmac3_12g006910	yes
+GAME18_sub01	GAME18 (single-copy ortholog)	GAME18	torvum	-	Soltor1_04g028260	absent_in_subtree
+GAME2_sub01	GAME2 (single-copy ortholog)	GAME2	aethiopicum	Solaet3_07g025770	Solaet3_07g025770	yes
+GAME2_sub01	GAME2 (single-copy ortholog)	GAME2	anguivi	Solang8_07g023880	Solang8_07g023880	yes
+GAME2_sub01	GAME2 (single-copy ortholog)	GAME2	macrocarpon	Solmac3_07g016090	Solmac3_07g016090	yes
+GAME2_sub01	GAME2 (single-copy ortholog)	GAME2	torvum	Soltor1_07g014590	Soltor1_10g021360	no
+GAME4_sub01	chr6 paralog	GAME4	aethiopicum	Solaet3_06g020090	Solaet3_08g005700	no
+GAME4_sub01	chr6 paralog	GAME4	anguivi	Solang8_06g020290	Solang8_10g021550	no
+GAME4_sub01	chr6 paralog	GAME4	macrocarpon	Solmac3_06g018450	Solmac3_08g005930	no
+GAME4_sub01	chr6 paralog	GAME4	torvum	-	Soltor1_08g005850	absent_in_subtree
+GAME4_sub02	chr8 paralog	GAME4	aethiopicum	Solaet3_08g005700	Solaet3_08g005700	yes
+GAME4_sub02	chr8 paralog	GAME4	anguivi	Solang8_08g006260	Solang8_10g021550	no
+GAME4_sub02	chr8 paralog	GAME4	macrocarpon	Solmac3_08g005930	Solmac3_08g005930	yes
+GAME4_sub02	chr8 paralog	GAME4	torvum	Soltor1_08g005850	Soltor1_08g005850	yes
+GAME4_sub03	GAME4 (chr10 ortholog)	GAME4	aethiopicum	Solaet3_10g021600	Solaet3_08g005700	no
+GAME4_sub03	GAME4 (chr10 ortholog)	GAME4	anguivi	Solang8_10g021550	Solang8_10g021550	yes
+GAME4_sub03	GAME4 (chr10 ortholog)	GAME4	macrocarpon	Solmac3_10g020950	Solmac3_08g005930	no
+GAME4_sub03	GAME4 (chr10 ortholog)	GAME4	torvum	-	Soltor1_08g005850	absent_in_subtree
+GAME6_sub01	GAME6 (single-copy ortholog)	GAME6	aethiopicum	Solaet3_07g025820	Solaet3_07g025820	yes
+GAME6_sub01	GAME6 (single-copy ortholog)	GAME6	anguivi	Solang8_07g023940	Solang8_07g023940	yes
+GAME6_sub01	GAME6 (single-copy ortholog)	GAME6	macrocarpon	Solmac3_04g017210	Solmac3_07g016120	no
+GAME6_sub01	GAME6 (single-copy ortholog)	GAME6	torvum	Soltor1_07g014630	Soltor1_07g014630	yes
+GAME7_sub01	GAME7 (single-copy ortholog, 3-taxon; torvum paralog removed)	GAME7	aethiopicum	Solaet3_07g036450	Solaet3_07g036450	yes
+GAME7_sub01	GAME7 (single-copy ortholog, 3-taxon; torvum paralog removed)	GAME7	anguivi	Solang8_07g033970	Solang8_07g033970	yes
+GAME7_sub01	GAME7 (single-copy ortholog, 3-taxon; torvum paralog removed)	GAME7	macrocarpon	Solmac3_07g026310	Solmac3_07g026310	yes
+GAME7_sub01	GAME7 (single-copy ortholog, 3-taxon; torvum paralog removed)	GAME7	torvum	Soltor1_07g022970	Soltor1_07g025390	no
+SGT2_sub01	SGT2 (single-copy ortholog)	SGT2	aethiopicum	Solaet3_09g014820	Solaet3_09g014820	yes
+SGT2_sub01	SGT2 (single-copy ortholog)	SGT2	anguivi	Solang8_09g015760	Solang8_09g015760	yes
+SGT2_sub01	SGT2 (single-copy ortholog)	SGT2	macrocarpon	Solmac3_09g015590	Solmac3_09g015590	yes
+SGT2_sub01	SGT2 (single-copy ortholog)	SGT2	torvum	Soltor1_09g015120	Soltor1_09g015120	yes
+SGT3_sub01	SGT3 (single-copy ortholog)	SGT3	aethiopicum	Solaet3_11g011340	Solaet3_11g011340	yes
+SGT3_sub01	SGT3 (single-copy ortholog)	SGT3	anguivi	Solang8_11g011030	Solang8_11g011030	yes
+SGT3_sub01	SGT3 (single-copy ortholog)	SGT3	macrocarpon	Solmac3_11g010490	Solmac3_11g010490	yes
+SGT3_sub01	SGT3 (single-copy ortholog)	SGT3	torvum	Soltor1_11g011990	Soltor1_11g011990	yes

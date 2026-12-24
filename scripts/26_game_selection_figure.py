@@ -3,7 +3,7 @@
 
 Panel A  per-family RELAX + BUSTED (10 families) as -log10 p. The only marker
          past the alpha = 0.05 line is GAME4 BUSTED (p = 0.0125), and it fails
-         BH-FDR (q = 0.12), so it is annotated as non-significant after correction.
+         BH-FDR; the legend states it (no in-panel call-out, 2026-12-23).
 Panel B  the ortholog-clean per-subtree scan (11 subtrees) as -log10 p for RELAX
          and BUSTED. aBSREL (foreground-free) flagged three branches in total,
          all on S. macrocarpon -- which under the corrected 2026-10-09 foreground
@@ -14,7 +14,7 @@ Panel C  per-branch MG94xREV dN/dS on the torvum-MATCHED supermatrix (the four f
          CI: S. torvum (wild), S. macrocarpon, and Node1 (aeth+ang ancestor) — all estimated on
          the SAME genes, so the branches are directly comparable (README 30). The S. aethiopicum
          and S. anguivi terminal branches carry ~0 substitutions, so omega is not estimable
-         (noted in-panel). All estimable branches sit well below omega = 1.
+         (stated in the legend). All estimable branches sit well below omega = 1.
 Values are read straight from perfamily_selection_summary.tsv,
 subtree_selection_summary.tsv and pathway.RELAX.json -- no hand-entered numbers.
 """
@@ -76,7 +76,7 @@ pb_no4 = _load_perbranch(PWG / "GAMEnoGAME4.FitMG94.local.json")
 pb_match = _load_perbranch(PWG / "torvum_matched.FitMG94.local.json")
 
 FAM_ORDER = ["GAME1", "GAME2", "GAME4", "GAME6", "GAME7",
-             "GAME11", "GAME18", "SGT1", "SGT2", "SGT3"]
+             "GAME11", "SGT1", "SGT2", "SGT3"]          # GAME18 removed 2026-12-22 (no ortholog)
 perfam.sort(key=lambda r: FAM_ORDER.index(r["family"]))
 
 # ---------- source data ----------
@@ -129,10 +129,10 @@ def dot_panel(ax, rows, labels, get_relax, get_busted, title):
         # them off-scale (an unstable boundary-k blow-up, not a reliable hit).
         ax.scatter(min(xr, XMAX), y + OFF, s=34, color=C_RELAX, zorder=3,
                    marker=(">" if xr > XMAX else "o"),
-                   edgecolor="white", linewidth=0.5)
+                   edgecolor="white", linewidth=0.5, clip_on=False)
         ax.scatter(min(xb, XMAX), y - OFF, s=34, color=C_BUSTED, zorder=3,
                    marker=(">" if xb > XMAX else "o"),
-                   edgecolor="white", linewidth=0.5)
+                   edgecolor="white", linewidth=0.5, clip_on=False)
     ax.axvline(NLA, color="#B22222", ls="--", lw=1.0, zorder=1)
     ax.text(NLA, n - 0.35, "  p = 0.05", color="#B22222", fontsize=6.5,
             va="top", ha="left")
@@ -154,39 +154,23 @@ ysA = dot_panel(axA, perfam, [r["family"] for r in perfam],
                 lambda r: r["relax_p"], lambda r: r["busted_p"],
                 "Per-family battery (RELAX + BUSTED)")
 fig.text(0.05, 0.965, "a", **PANEL_KW)
-# annotate the one nominal hit: GAME4 BUSTED
-g4 = next(r for r in perfam if r["family"] == "GAME4")
-yg4 = ysA[[r["family"] for r in perfam].index("GAME4")]
-axA.annotate(f"GAME4 BUSTED p = {float(g4['busted_p']):.3g}\nn.s. after FDR (q = {float(g4['busted_q_BH']):.2f})",
-             xy=(nlp(g4["busted_p"]), yg4 - OFF), xytext=(1.55, yg4 - 1.4),
-             fontsize=6.2, color="#333333", ha="left", va="center",
-             arrowprops=dict(arrowstyle="->", lw=0.7, color="#888888"))
+# no arrow call-outs in the panels (2026-12-23); the legend gives the GAME4 BUSTED p and its BH q
 
 # --- Panel B: subtree scan ---
 # GAME4's three OG0000319 subtrees are paralog clades, not GAME4 copies: relabel them by
 # clade so the figure cannot be misread (sub01 = chr6 paralog, sub02 = chr8 paralog,
 # sub03 = the true chr10 GAME4). Other families keep their subNN labels.
 _GAME4_CLADE = {"GAME4_sub01": "GAME4 chr6-paralog", "GAME4_sub02": "GAME4 chr8-paralog",
-                "GAME4_sub03": "GAME4 (chr10)"}
+                "GAME4_sub03": "GAME4 (chr10)",
+                # GAME6: sub01 carries the S. macrocarpon chr4 paralog; sub02 the chr7 ortholog (2026-12-22)
+                "GAME6_sub01": "GAME6 mac chr4-paralog", "GAME6_sub02_chr7ortholog": "GAME6 (chr7)"}
 _sub_label = lambda s: _GAME4_CLADE.get(s, s.replace("_sub", " sub"))
 ysB = dot_panel(axB, subt, [_sub_label(r["subtree"]) for r in subt],
                 lambda r: r["relax_p"], lambda r: r["busted_p"],
                 "Ortholog subtree scan (RELAX + BUSTED + aBSREL)")
 fig.text(0.05, 0.485, "b", **PANEL_KW)
-# flag the one off-scale RELAX point: GAME6_sub01 k on the upper boundary, a
-# long-macrocarpon-paralog-branch blow-up (uninterpretable, not a reliable hit).
-_g6 = next((r for r in subt if r["subtree"] == "GAME6_sub01"), None)
-if _g6 is not None and nlp(_g6["relax_p"]) > XMAX:
-    yg6 = ysB[[r["subtree"] for r in subt].index("GAME6_sub01")]
-    # Place the callout in the empty top-right band (above GAME11 sub01) so it
-    # clears the GAME4 chr8-paralog / chr10 rows and their BUSTED points; the
-    # arrow runs down to the clamped off-scale marker on the GAME6 sub01 row.
-    axB.annotate(f"GAME6 sub01 RELAX p = {float(_g6['relax_p']):.1e}\n"
-                 f"k at upper bound (k = {float(_g6['relax_k']):.3g}), off-scale",
-                 xy=(XMAX, yg6 + OFF), xytext=(0.95, yg6 + 6.3),
-                 fontsize=6.0, color="#333333", ha="left", va="center",
-                 arrowprops=dict(arrowstyle="->", lw=0.7, color="#888888",
-                                 connectionstyle="arc3,rad=-0.18"))
+# the off-scale RELAX point (GAME6 S. macrocarpon chr4-paralog subtree) is the plain triangle at the
+# axis edge drawn by dot_panel; no call-out (2026-12-23), the legend gives its p and k
 
 # --- Panel C: per-branch dN/dS on the torvum-MATCHED set (GAME1/11/2/6), MLE + 95% profile CI ---
 # S. torvum (wild) and S. macrocarpon are estimated on the SAME four families that carry real S. torvum
@@ -203,9 +187,6 @@ for i, (lab, (mle, lb, ub), col) in enumerate(pc):
 axC.axhline(1.0, color="#B22222", ls="--", lw=1.0)
 axC.text(0.5, 1.0, "neutrality  $\\omega=1$", color="#B22222", fontsize=5.8,
          ha="center", va="top")
-axC.text(0.5, 0.70, r"$S.\ aethiopicum$, $S.\ anguivi$:" + "\nnot estimable\n($\\approx$0 substitutions)",
-         transform=axC.transAxes, ha="center", va="center", fontsize=5.4,
-         color="#555555", style="italic")
 axC.set_xticks(range(len(pc)))
 axC.set_xticklabels([p[0] for p in pc], fontsize=5.8, rotation=30, ha="right",
                     rotation_mode="anchor")

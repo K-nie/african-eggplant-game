@@ -2,7 +2,7 @@
 """Paper 1 — block-bootstrap CIs and PBS sign-stability for the organ contrast.
 
 README 12 reports point estimates of gene F_ST(Gilo,Shum) and the two PBS branches
-(PBS_Gilo, PBS_Shum) at the 11 GAME/SGT loci, and states as a caveat that "PBS signs
+(PBS_Gilo, PBS_Shum) at the nine GAME/SGT loci, and states as a caveat that "PBS signs
 are stable but magnitudes are approximate" because anguivi (n=4) makes the outgroup
 branch noisy. This script quantifies that caveat: it block-bootstraps the SNPs within
 each gene (SNP = resampling unit) to put 95% CIs on gene F_ST, PBS_Gilo, and PBS_Shum,

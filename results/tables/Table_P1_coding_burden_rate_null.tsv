@@ -1,19 +1,18 @@
-# SUPERSEDED (GAME7 outgroup correction, 2026-11-07): GAME7 macrocarpon count 5 -> 4 (V393I dropped; former S. torvum outgroup Soltor1_07g022970 is a Solyc07g055350 paralog), so the polarised total is 36 (was 37). This concentration-null was dropped from the manuscript (see Table_P1_macrocarpon_substitutions.tsv header) and is NOT re-run here; values below are pre-correction. If revived, re-run with GAME7=4 / total=36. README 30.
 # Rate-aware coding-burden null for the macrocarpon GAME4 concentration
-# T = 37 macrocarpon substitutions across 9 polarised families (GAME18 excluded: no torvum outgroup)
+# T = 27 macrocarpon substitutions across 9 families under the stated rule (Table 6 / S34 mac_branch_resolved; GAME18 removed 2026-12-22). Rate proxies from the Table 6 alignments and outgroups.
 # M1_length: opportunity ~ ungapped aeth protein length (reproduces README 18 part 2)
 # M2_rate_background: opportunity ~ family substitutions on ALL non-macrocarpon branches (unbiased rate proxy)
 # M3_rate_shallow: opportunity ~ aeth+anguivi terminals + n1->n2 internal (+0.5 pseudocount); shallow-timescale rate, excludes deep torvum branch
-# M1_length: GAME4 expected=3.69, binomial P(>=14)=6.33e-06, sim P(>=14)=2e-05, any-family-reaches-14 P=0.00074, chi2=39.66 GOF P=3.7e-06
-# M2_rate_background: GAME4 expected=10.54, binomial P(>=14)=0.141, sim P(>=14)=0.142, any-family-reaches-14 P=0.268, chi2=11.64 GOF P=0.168
-# M3_rate_shallow: GAME4 expected=9.06, binomial P(>=14)=0.0492, sim P(>=14)=0.0486, any-family-reaches-14 P=0.0514, chi2=10.43 GOF P=0.236
+# M1_length: GAME4 expected=2.69, binomial P(>=11)=2.77e-05, sim P(>=11)=8e-05, any-family-reaches-11 P=0.00145, chi2=31.75 GOF P=0.000103
+# M2_rate_background: GAME4 expected=10.51, binomial P(>=11)=0.495, sim P(>=11)=0.496, any-family-reaches-11 P=0.5, chi2=10.48 GOF P=0.233
+# M3_rate_shallow: GAME4 expected=6.89, binomial P(>=11)=0.0602, sim P(>=11)=0.0609, any-family-reaches-11 P=0.0719, chi2=11.90 GOF P=0.156
 family	aeth_len	mac_obs	background_sub	shallow_sub	M1_length_exp	M1_length_binom_p	M1_length_sim_p	M2_rate_background_exp	M2_rate_background_binom_p	M2_rate_background_sim_p	M3_rate_shallow_exp	M3_rate_shallow_binom_p	M3_rate_shallow_sim_p
-GAME1	554	6	45	8	4.243	0.2459	0.2459	3.565	0.141	0.1403	4.399	0.273	0.2751
-GAME2	502	4	46	7	3.845	0.5451	0.5455	3.645	0.5013	0.5014	3.881	0.5528	0.5531
-GAME4	482	14	133	17	3.692	6.327e-06	2e-05	10.537	0.1408	0.1424	9.056	0.04921	0.04862
-GAME6	516	3	16	4	3.952	0.7712	0.7714	1.268	0.1326	0.1314	2.329	0.4143	0.4142
-GAME7	518	5	131	12	3.967	0.3642	0.366	10.379	0.9892	0.9893	6.469	0.7993	0.7995
-GAME11	341	1	11	3	2.612	0.9334	0.9322	0.872	0.586	0.5856	1.811	0.8439	0.8457
-SGT1	624	1	24	8	4.779	0.994	0.9944	1.901	0.858	0.8563	4.399	0.9907	0.9905
-SGT2	624	0	35	5	4.779	1	1	2.773	1	1	2.846	1	1
-SGT3	670	3	26	3	5.131	0.9033	0.903	2.060	0.3399	0.3389	1.811	0.271	0.2727
+GAME1	554	3	45	8	3.096	0.6125	0.6155	2.993	0.5883	0.5888	3.166	0.6283	0.6268
+GAME2	502	3	21	5	2.806	0.5424	0.5434	1.397	0.1617	0.1609	2.048	0.3368	0.3366
+GAME4	482	11	158	18	2.694	2.765e-05	8e-05	10.507	0.4952	0.4963	6.890	0.06021	0.0609
+GAME6	516	3	16	4	2.884	0.5619	0.5613	1.064	0.08871	0.08869	1.676	0.2335	0.2324
+GAME7	518	2	70	14	2.895	0.8015	0.8008	4.655	0.96	0.96	5.400	0.9813	0.9808
+GAME11	341	1	11	3	1.906	0.8614	0.8598	0.732	0.5237	0.524	1.303	0.7371	0.7361
+SGT1	624	1	24	8	3.487	0.9761	0.9765	1.596	0.807	0.8058	3.166	0.9655	0.9663
+SGT2	624	0	35	5	3.487	1	1	2.328	1	1	2.048	1	1
+SGT3	670	3	26	3	3.745	0.7435	0.7437	1.729	0.2479	0.2482	1.303	0.1396	0.1401

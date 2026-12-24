@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """Orthogroup partition summary from OrthoFinder: Table 2, Figure 2, source data.
-Fig2_orthogroup_summary (the canonical supplementary panel): (a) orthogroup
+Fig2_orthogroup_summary (the canonical supplemental panel): (a) orthogroup
 partition core/shared/species-specific with the single-copy core highlighted,
 (b) genes assigned vs unassigned per genome. A separate UpSet of shared
 orthogroups is written as Fig2c_orthogroup_upset — it is not cited in the

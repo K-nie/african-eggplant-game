@@ -1,11 +1,89 @@
 {
   "upload_type": "software",
   "title": "Code and derived tables for: The wrong GAME4: a silent paralog mimics a domestication target in African eggplant (Solanum aethiopicum)",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "creators": [
-    {"name": "Narh-Madey, Benjamin", "affiliation": "University of Wisconsin-Madison", "orcid": "0000-0002-6422-2521"}
+    {
+      "name": "Narh-Madey, Benjamin",
+      "affiliation": "University of Ghana; University of Wisconsin–Madison",
+      "orcid": "0000-0002-6422-2521"
+    },
+    {
+      "name": "Adewale, Daniel B.",
+      "affiliation": "Federal University of Oye-Ekiti"
+    },
+    {
+      "name": "Abu, Pearl",
+      "affiliation": "West Africa Centre for Crop Improvement, University of Ghana"
+    },
+    {
+      "name": "Komalafe, Ronke Justina",
+      "affiliation": "Federal University of Oye-Ekiti"
+    },
+    {
+      "name": "Osei-Wusu, Mavis",
+      "affiliation": "West Africa Centre for Crop Improvement, University of Ghana"
+    },
+    {
+      "name": "Osei, Kwame",
+      "affiliation": "University of Wisconsin–Madison"
+    },
+    {
+      "name": "Nelimor, Charles",
+      "affiliation": "CSIR–Savanna Agricultural Research Institute"
+    },
+    {
+      "name": "Acheampong, Elkanah Yaw",
+      "affiliation": "University of Ghana"
+    },
+    {
+      "name": "Fobi, Esther Donkor",
+      "affiliation": "University of Energy and Natural Resources"
+    },
+    {
+      "name": "Ehemba, Georgina Lala",
+      "affiliation": "Institut Sénégalais de Recherches Agricoles (ISRA)"
+    },
+    {
+      "name": "Amamu, Solomon",
+      "affiliation": "University of Cape Coast"
+    },
+    {
+      "name": "Otublo, Grace Obaiya",
+      "affiliation": "University of Jos"
+    },
+    {
+      "name": "Adu-Gyamfi, Theophilus",
+      "affiliation": "West Africa Centre for Crop Improvement, University of Ghana"
+    },
+    {
+      "name": "Ifie, Beatrice Elohor",
+      "affiliation": "Aberystwyth University"
+    },
+    {
+      "name": "Dzidzienyo, Daniel",
+      "affiliation": "West Africa Centre for Crop Improvement, University of Ghana"
+    },
+    {
+      "name": "Asare, Paul Agu",
+      "affiliation": "University of Cape Coast"
+    },
+    {
+      "name": "Adu, Michael Osei",
+      "affiliation": "University of Cape Coast"
+    }
   ],
-  "description": "<p>Analysis code, derived tables and supplementary tables for the study \"The wrong GAME4: a silent paralog mimics a domestication target in African eggplant (<em>Solanum aethiopicum</em>)\".</p><p>The archive contains the analysis and figure scripts, the HTCondor job scripts, the configuration files, the conda environment file and the derived tables with their run logs. The folder supplementary_tables holds the 34 supplementary tables of the article in one Excel workbook, one table per sheet, with a contents sheet.</p><p>No raw data are included. Accessions of all assemblies, annotations and sequencing runs are listed in config/data_sources.tsv.</p>",
+  "description": "<p>Analysis code, derived tables and supplemental tables for the study \"The wrong GAME4: a silent paralog mimics a domestication target in African eggplant (<em>Solanum aethiopicum</em>)\".</p><p>The archive contains the analysis and figure scripts, the HTCondor job scripts, the configuration files, the conda environment file and the derived tables with their run logs. The pathway set is nine loci: six GAME genes (GAME1, GAME2, GAME4, GAME6, GAME7 and GAME11) and three sterol glucosyltransferases (SGT1, SGT2 and SGT3). The folder supplemental_tables holds the 35 supplemental tables of the article in one Excel workbook, one table per sheet, with a contents sheet, and as 35 CSV files.</p><p>No raw data are included. Accessions of all assemblies, annotations and sequencing runs are listed in config/data_sources.tsv.</p>",
   "license": "MIT",
-  "keywords": ["Solanum aethiopicum", "African eggplant", "steroidal glycoalkaloids", "GAME pathway", "crop domestication", "comparative genomics", "synteny", "paralogs"]
+  "keywords": [
+    "Solanum aethiopicum",
+    "African eggplant",
+    "steroidal glycoalkaloids",
+    "GAME pathway",
+    "crop domestication",
+    "comparative genomics",
+    "synteny",
+    "paralogs"
+  ],
+  "publication_date": "2026-12-29"
 }

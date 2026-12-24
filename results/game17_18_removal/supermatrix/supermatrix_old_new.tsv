@@ -1,0 +1,26 @@
+RELAX	old (committed; pre-GAME7-correction matrix, old HyPhy)	p=0.8252	K=1.040	dN/dS test=0.5209	reference=0.3164	runtime=no stamp
+RELAX	control: with GAME18, corrected matrix, 2.5.101	p=0.1577	K=0.713	dN/dS test=0.6725	reference=0.3384	runtime=2.5.101
+RELAX	without GAME18, 2.5.101 (GAME2 S. torvum chr10)	p=0.6034	K=0.682	dN/dS test=0.8162	reference=0.3458	runtime=2.5.101
+RELAX	new: without GAME18, GAME2 S. torvum chr7, 2.5.101	p=0.2048	K=0.718	dN/dS test=0.7978	reference=0.3611	runtime=2.5.101
+BUSTED	old (committed)	p=0.5000
+BUSTED	GAMEonly_withGAME18 single run	p=0.1489
+BUSTED	GAMEonly_withGAME18 best of 5 multi-starts	p=0.1142	GAMEonly_withGAME18.BUSTED.seed101.json	all=[0.1142, 0.1371, 0.1102, 0.1155, 0.1131]
+BUSTED	GAMEonly_noGAME18 single run	p=0.0968
+BUSTED	GAMEonly_noGAME18 best of 5 multi-starts	p=0.0966	GAMEonly_noGAME18.BUSTED.seed49.json	all=[0.1173, 0.1142, 0.131, 0.1198, 0.0966]
+BUSTED	GAMEonly_noGAME18_GAME2chr7 single run	p=0.0948
+BUSTED	GAMEonly_noGAME18_GAME2chr7 best of 5 multi-starts	p=0.0938	GAMEonly_noGAME18_GAME2chr7.BUSTED.seed101.json	all=[0.0938, 0.0932, 0.0933, 0.0968, 0.0977]
+FitMG94 GAMEonly	Node1	old=0.5846 (0.4156-0.7833)	control_withGAME18_2.5.101=0.5846 (0.4156-0.7833)	noGAME18_GAME2chr10=0.6925 (0.4885-0.9332)	new=0.6612 (0.4639-0.8945)
+FitMG94 GAMEonly	aethiopicum	old=0.0000 (0.0000-10000.0000)	control_withGAME18_2.5.101=0.0000 (0.0000-10000.0000)	noGAME18_GAME2chr10=0.0000 (0.0000-10000.0000)	new=0.0000 (0.0000-10000.0000)
+FitMG94 GAMEonly	anguivi	old=not_estimable	control_withGAME18_2.5.101=not_estimable	noGAME18_GAME2chr10=not_estimable	new=not_estimable
+FitMG94 GAMEonly	macrocarpon	old=0.5158 (0.3473-0.7178)	control_withGAME18_2.5.101=0.5158 (0.3473-0.7178)	noGAME18_GAME2chr10=0.6018 (0.4012-0.8420)	new=0.6036 (0.4019-0.8462)
+FitMG94 GAMEonly	torvum	old=0.2961 (0.2439-0.3550)	control_withGAME18_2.5.101=0.2961 (0.2439-0.3550)	noGAME18_GAME2chr10=0.2954 (0.2433-0.3544)	new=0.3005 (0.2412-0.3691)
+FitMG94 GAMEnoGAME4	Node1	old=0.4609 (0.3115-0.6419)	control_withGAME18_2.5.101=NA	noGAME18_GAME2chr10=0.5442 (0.3643-0.7666)	new=0.5164 (0.3426-0.7301)
+FitMG94 GAMEnoGAME4	aethiopicum	old=0.0000 (0.0000-10000.0000)	control_withGAME18_2.5.101=NA	noGAME18_GAME2chr10=0.0000 (0.0000-10000.0000)	new=0.0000 (0.0000-10000.0000)
+FitMG94 GAMEnoGAME4	anguivi	old=0.0000 (0.0000-10000.0000)	control_withGAME18_2.5.101=NA	noGAME18_GAME2chr10=0.0000 (0.0000-10000.0000)	new=0.0000 (0.0000-10000.0000)
+FitMG94 GAMEnoGAME4	macrocarpon	old=0.3890 (0.2482-0.5643)	control_withGAME18_2.5.101=NA	noGAME18_GAME2chr10=0.4527 (0.2863-0.6645)	new=0.4525 (0.2840-0.6650)
+FitMG94 GAMEnoGAME4	torvum	old=0.2943 (0.2425-0.3524)	control_withGAME18_2.5.101=NA	noGAME18_GAME2chr10=0.2934 (0.2421-0.3521)	new=0.2979 (0.2394-0.3656)
+FitMG94 torvum_matched	Node1	old=0.5184 (0.3308-0.7585)	control_withGAME18_2.5.101=NA	noGAME18_GAME2chr10=NA	new=0.4898 (0.3097-0.7215)
+FitMG94 torvum_matched	aethiopicum	old=0.0000 (0.0000-10000.0000)	control_withGAME18_2.5.101=NA	noGAME18_GAME2chr10=NA	new=0.0000 (0.0000-10000.0000)
+FitMG94 torvum_matched	anguivi	old=0.0000 (0.0000-10000.0000)	control_withGAME18_2.5.101=NA	noGAME18_GAME2chr10=NA	new=0.0000 (0.0000-10000.0000)
+FitMG94 torvum_matched	macrocarpon	old=0.4306 (0.2608-0.6538)	control_withGAME18_2.5.101=NA	noGAME18_GAME2chr10=NA	new=0.4278 (0.2571-0.6527)
+FitMG94 torvum_matched	torvum	old=0.2950 (0.2431-0.3533)	control_withGAME18_2.5.101=NA	noGAME18_GAME2chr10=NA	new=0.2976 (0.2395-0.3655)

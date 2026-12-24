@@ -1,0 +1,62 @@
+# family	tomato_anchor	extra_tomato	species	locus	role
+GAME1	Solyc07g043490	-	aethiopicum	Solaet3_07g025830	pathway
+GAME1	Solyc07g043490	-	anguivi	Solang8_07g023950	pathway
+GAME1	Solyc07g043490	-	macrocarpon	Solmac3_07g016130	pathway
+GAME1	Solyc07g043490	-	torvum	Soltor1_07g014640	pathway
+GAME2	Solyc07g043410	-	aethiopicum	Solaet3_07g025770	pathway
+GAME2	Solyc07g043410	-	anguivi	Solang8_07g023880	pathway
+GAME2	Solyc07g043410	-	macrocarpon	Solmac3_07g016090	pathway
+GAME2	Solyc07g043410	-	torvum	Soltor1_07g014590	pathway
+GAME2	Solyc07g043410	-	torvum	Soltor1_10g021360	extra copy in inventory (chr10 best hit)
+GAME4	Solyc12g006460	-	aethiopicum	Solaet3_10g021600	pathway
+GAME4	Solyc12g006460	-	anguivi	Solang8_10g021550	pathway
+GAME4	Solyc12g006460	-	macrocarpon	Solmac3_10g020950	pathway
+GAME4	Solyc12g006460	-	aethiopicum	Solaet3_08g005700	chr8 copy
+GAME4	Solyc12g006460	-	anguivi	Solang8_08g006260	chr8 copy
+GAME4	Solyc12g006460	-	macrocarpon	Solmac3_08g005930	chr8 copy
+GAME4	Solyc12g006460	-	torvum	Soltor1_08g005850	chr8 copy (only torvum copy)
+GAME6	Solyc07g043460	-	aethiopicum	Solaet3_07g025820	pathway
+GAME6	Solyc07g043460	-	anguivi	Solang8_07g023940	pathway
+GAME6	Solyc07g043460	-	macrocarpon	Solmac3_07g016120	pathway
+GAME6	Solyc07g043460	-	torvum	Soltor1_07g014630	pathway
+GAME6	Solyc07g043460	-	macrocarpon	Solmac3_04g017210	extra copy in inventory (chr4)
+GAME7	Solyc07g062520	Solyc07g062510	aethiopicum	Solaet3_07g036450	pathway
+GAME7	Solyc07g062520	Solyc07g062510	anguivi	Solang8_07g033970	pathway
+GAME7	Solyc07g062520	Solyc07g062510	macrocarpon	Solmac3_07g026310	pathway
+GAME7	Solyc07g062520	Solyc07g062510	torvum	Soltor1_07g022970	locus table 'normal'; README 30: paralog
+GAME11	Solyc07g043420	-	aethiopicum	Solaet3_07g025790	pathway
+GAME11	Solyc07g043420	-	anguivi	Solang8_07g023890	pathway
+GAME11	Solyc07g043420	-	macrocarpon	Solmac3_07g016110	pathway
+GAME11	Solyc07g043420	-	torvum	Soltor1_07g014620	pathway
+SGT1	Solyc06g007980	-	aethiopicum	Solaet3_06g003210	pathway
+SGT1	Solyc06g007980	-	aethiopicum	Solaet3_06g003140	array copy
+SGT1	Solyc06g007980	-	aethiopicum	Solaet3_06g003160	array copy
+SGT1	Solyc06g007980	-	aethiopicum	Solaet3_06g003180	array copy
+SGT1	Solyc06g007980	-	aethiopicum	Solaet3_06g003190	array copy
+SGT1	Solyc06g007980	-	anguivi	Solang8_06g003230	pathway
+SGT1	Solyc06g007980	-	anguivi	Solang8_06g003170	array copy
+SGT1	Solyc06g007980	-	anguivi	Solang8_06g003190	array copy
+SGT1	Solyc06g007980	-	anguivi	Solang8_06g003200	array copy
+SGT1	Solyc06g007980	-	anguivi	Solang8_06g003210	array copy
+SGT1	Solyc06g007980	-	macrocarpon	Solmac3_06g002520	pathway
+SGT1	Solyc06g007980	-	torvum	Soltor1_06g002360	pathway
+SGT2	Solyc09g061860	-	aethiopicum	Solaet3_09g014820	pathway
+SGT2	Solyc09g061860	-	anguivi	Solang8_09g015760	pathway
+SGT2	Solyc09g061860	-	macrocarpon	Solmac3_09g015590	pathway
+SGT2	Solyc09g061860	-	torvum	Soltor1_09g015120	pathway
+SGT3	Solyc04g071540	-	aethiopicum	Solaet3_11g011340	pathway
+SGT3	Solyc04g071540	-	anguivi	Solang8_11g011030	pathway
+SGT3	Solyc04g071540	-	macrocarpon	Solmac3_11g010490	pathway
+SGT3	Solyc04g071540	-	torvum	Soltor1_11g011990	pathway
+GAME9	Solyc01g090340	-	aethiopicum	Solaet3_01g025970	GAME9 (separate)
+GAME9	Solyc01g090340	-	anguivi	Solang8_01g026960	GAME9 (separate)
+GAME9	Solyc01g090340	-	macrocarpon	Solmac3_01g025120	GAME9 (separate)
+GAME9	Solyc01g090340	-	torvum	Soltor1_01g025910	GAME9 (separate)
+GAME17	Solyc07g043480	-	aethiopicum	Solaet3_07g008740	removed (comparison)
+GAME17	Solyc07g043480	-	anguivi	Solang8_07g008430	removed (comparison)
+GAME17	Solyc07g043480	-	macrocarpon	Solmac3_04g007640	removed (comparison)
+GAME17	Solyc07g043480	-	torvum	Soltor1_04g008260	removed (comparison)
+GAME18	Solyc07g043500	-	aethiopicum	Solaet3_12g007260	removed (comparison)
+GAME18	Solyc07g043500	-	anguivi	Solang8_12g006750	removed (comparison)
+GAME18	Solyc07g043500	-	macrocarpon	Solmac3_12g006910	removed (comparison)
+GAME18	Solyc07g043500	-	torvum	Soltor1_04g028260	removed (comparison)

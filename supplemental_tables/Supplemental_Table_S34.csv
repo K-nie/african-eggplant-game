@@ -1,0 +1,25 @@
+"# Supplemental Table S34. Branch substitution counts. For each family, the changes assigned to the S. macrocarpon branch, the sites at which the outgroup carries a third residue, and the changes on the branch shared by S. aethiopicum and S. anguivi and on their terminal branches, with the counts under Fitch parsimony for comparison. The chromosome-8 GAME4 copies and GAME9 are included (11 rows)."
+"# Updated 2026-12-23: GAME18 row removed; GAME7 polarized with tomato Solyc07g062520 (was its tandem neighbour Solyc07g062510); GAME2 polarized with the syntenic S. torvum chromosome-7 copy (truncated model, 200 scored columns)."
+# Columns:
+#   family — GAME or SGT family
+#   outgroup — sequence used to polarize changes
+#   scored_columns — alignment columns with a residue in every sequence
+#   mac_branch_resolved — changes assigned to the S. macrocarpon branch (Table 6)
+"#   mac_third_state — sites at which the outgroup, S. macrocarpon and the other two species all differ; not assigned"
+#   aeth_anguivi_stem — changes on the branch shared by S. aethiopicum and S. anguivi
+#   outgroups_disagree — sites at which two outgroups differ (GAME4 only)
+#   aeth_terminal / anguivi_terminal — changes on the S. aethiopicum and S. anguivi terminal branches
+#   aeth_anguivi_unresolved — sites at which S. aethiopicum and S. anguivi differ and each matches another sequence
+"#   fitch_alpha_mac / fitch_alpha_aeth — counts under Fitch parsimony with ties broken alphabetically, given for comparison"
+family,outgroup,scored_columns,mac_branch_resolved,mac_third_state,aeth_anguivi_stem,outgroups_disagree,aeth_terminal,anguivi_terminal,aeth_anguivi_unresolved,fitch_alpha_mac,fitch_alpha_aeth
+GAME1,torvum,471,3,8,3,0,0,0,0,6,0
+GAME2,torvum,200,3,0,5,0,0,0,0,3,0
+GAME4,tomato+potato,481,11,6,12,0,0,1,1,13,0
+GAME6,torvum,516,3,0,4,0,0,0,0,3,0
+GAME7,tomato,518,2,2,13,0,0,0,0,3,0
+GAME11,torvum,341,1,0,3,0,0,0,0,1,0
+SGT1,torvum,624,1,1,7,0,0,0,0,1,0
+SGT2,torvum,601,0,0,4,0,1,0,0,0,1
+SGT3,torvum,670,3,0,3,0,0,0,0,3,0
+GAME4_chr8,torvum,488,3,0,9,0,0,2,0,3,0
+GAME9,torvum,212,5,0,1,0,0,0,0,5,0

@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Paper 1 — Supplementary Figure S11 (reviewer pass): GAME4 synteny.
+"""Paper 1 — Supplemental Figure S11 of an earlier version (reviewer pass): GAME4 synteny.
 
 Replaces the old chr8 CYP neighbourhood panel with the synteny evidence that resolves GAME4
 identity (README 26): the true GAME4 is the chr10 copy sitting in a tomato-chr12-syntenic

@@ -121,10 +121,31 @@ def null_test(obs, weight, label, rng):
                 max_reach=max_reach, chisq=chisq, chi_p=chi_p, T=T)
 
 
+T6 = ROOT / "results/table6_branch_subs"
+
+
+def t6_alignment(f):
+    """2026-12-23: the Table 6 alignments and outgroups (scripts/table6_branch_substitutions.py), so the rate proxies use
+    the same polarisation as the stated-rule counts. The outgroup sequence is put in the 'torvum' slot of reconstruct():
+    GAME4 tomato (of tomato+potato), GAME7 tomato Solyc07g062520, GAME2 the S. torvum chr7 copy, others S. torvum."""
+    if f in ("GAME4", "GAME7"):
+        a = read_aln(T6 / f"{f}.aln.faa"); a["torvum"] = a.pop("tomato"); a.pop("potato", None); return a
+    if f == "GAME2":
+        return read_aln(ROOT / "results/game2_torvum_chr7/GAME2_chr7.pep.aln.faa")
+    return read_aln(SELDIR / f / f"{f}.pep.aln.faa")
+
+
+def stated_counts():
+    """S. macrocarpon-branch counts under the stated rule (Table 6 / S34 mac_branch_resolved)."""
+    rows = [l.rstrip("\n").split("\t") for l in open(T6 / "Table_branch_substitutions.tsv") if not l.startswith("#")]
+    h = rows[0]; d = {r[0]: int(r[h.index("mac_branch_resolved")]) for r in rows[1:]}
+    return np.array([d[f] for f in FAMILIES])
+
+
 def main():
     rng = np.random.default_rng(SEED)
-    rec = {f: reconstruct(read_aln(SELDIR / f / f"{f}.pep.aln.faa")) for f in FAMILIES}
-    obs = np.array([rec[f]["mac"] for f in FAMILIES])
+    rec = {f: reconstruct(t6_alignment(f)) for f in FAMILIES}
+    obs = stated_counts()
     length = np.array([rec[f]["aethL"] for f in FAMILIES], float)
     background = np.array([rec[f]["background"] for f in FAMILIES], float)
     shallow = np.array([rec[f]["shallow"] for f in FAMILIES], float)
@@ -138,8 +159,8 @@ def main():
 
     with TAB.open("w") as o:
         o.write("# Rate-aware coding-burden null for the macrocarpon GAME4 concentration\n")
-        o.write("# T = 37 macrocarpon substitutions across 9 polarised families "
-                "(GAME18 excluded: no torvum outgroup)\n")
+        o.write(f"# T = {int(obs.sum())} macrocarpon substitutions across 9 families under the stated rule (Table 6 / S34 "
+                "mac_branch_resolved; GAME18 removed 2026-12-22). Rate proxies from the Table 6 alignments and outgroups.\n")
         o.write("# M1_length: opportunity ~ ungapped aeth protein length (reproduces "
                 "README 18 part 2)\n")
         o.write("# M2_rate_background: opportunity ~ family substitutions on ALL "
@@ -149,9 +170,9 @@ def main():
                 "torvum branch\n")
         for m in models:
             o.write(f"# {m['label']}: GAME4 expected={m['exp'][gi]:.2f}, "
-                    f"binomial P(>=14)={m['binom_p'][gi]:.3g}, "
-                    f"sim P(>=14)={m['sim_p'][gi]:.3g}, "
-                    f"any-family-reaches-14 P={m['max_reach']:.3g}, "
+                    f"binomial P(>={obs[gi]})={m['binom_p'][gi]:.3g}, "
+                    f"sim P(>={obs[gi]})={m['sim_p'][gi]:.3g}, "
+                    f"any-family-reaches-{obs[gi]} P={m['max_reach']:.3g}, "
                     f"chi2={m['chisq']:.2f} GOF P={m['chi_p']:.3g}\n")
         hdr = ["family", "aeth_len", "mac_obs", "background_sub", "shallow_sub"]
         for m in models:
@@ -196,7 +217,7 @@ def main():
     ax.text(2.4, 0.056, "P = 0.05", fontsize=6.5, ha="right")
     ax.set_yscale("log")
     ax.set_xticks(np.arange(3)); ax.set_xticklabels(labels)
-    ax.set_ylabel("GAME4 P(≥14 subs)")
+    ax.set_ylabel(f"GAME4 P(≥{obs[gi]} subs)")
     for b, p in zip(bars, p14):
         ax.text(b.get_x() + b.get_width() / 2, p * 1.3, f"{p:.2g}",
                 ha="center", fontsize=6.5)
@@ -220,8 +241,8 @@ def main():
               f"{models[2]['exp'][i]:8.2f}{models[2]['binom_p'][i]:8.2g}")
     for m in models:
         print(f"[{m['label']}] GAME4 exp={m['exp'][gi]:.2f} "
-              f"binomP(>=14)={m['binom_p'][gi]:.3g} simP={m['sim_p'][gi]:.3g} "
-              f"anyReach14={m['max_reach']:.3g} chi2={m['chisq']:.2f} "
+              f"binomP(>={obs[gi]})={m['binom_p'][gi]:.3g} simP={m['sim_p'][gi]:.3g} "
+              f"anyReach{obs[gi]}={m['max_reach']:.3g} chi2={m['chisq']:.2f} "
               f"GOFp={m['chi_p']:.3g}")
     print(f"wrote {TAB}")
     print(f"wrote {FIGDIR}/Fig_P1_coding_burden_rate_null.{{pdf,png}}")

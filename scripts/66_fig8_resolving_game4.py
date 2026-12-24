@@ -181,7 +181,7 @@ def panel_oldnew(ax):
 
 
 def main():
-    # printed size 7.0 in wide (G3 max 7.0 x 9.0), reading order a, b, c, d:
+    # printed size 7.0 in wide (journal maximum 7.0 x 9.0), reading order a, b, c, d:
     # a (tree) across the top, b (long horizontal gene map) full width directly under
     # it, c (coverage) and d (statistics) side by side on the bottom row.
     # a and b are rendered by scripts/95 at exactly these sizes and placed 1:1.

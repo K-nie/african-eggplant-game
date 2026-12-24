@@ -1,0 +1,17 @@
+species	block	block_header	tomato_gene	eggplant_gene
+aethiopicum	598	score=12525.0 e_value=0 N=259 ae07&sl07 plus	Solyc07g043410	Solaet3_07g025770
+aethiopicum	598	score=12525.0 e_value=0 N=259 ae07&sl07 plus	Solyc07g043420	Solaet3_07g025790
+aethiopicum	598	score=12525.0 e_value=0 N=259 ae07&sl07 plus	Solyc07g043460	Solaet3_07g025820
+aethiopicum	598	score=12525.0 e_value=0 N=259 ae07&sl07 plus	Solyc07g043490	Solaet3_07g025830
+anguivi	611	score=13222.0 e_value=0 N=273 ag07&sl07 plus	Solyc07g043410	Solang8_07g023880
+anguivi	611	score=13222.0 e_value=0 N=273 ag07&sl07 plus	Solyc07g043420	Solang8_07g023890
+anguivi	611	score=13222.0 e_value=0 N=273 ag07&sl07 plus	Solyc07g043460	Solang8_07g023940
+anguivi	611	score=13222.0 e_value=0 N=273 ag07&sl07 plus	Solyc07g043490	Solang8_07g023950
+macrocarpon	579	score=13394.0 e_value=0 N=276 mc07&sl07 plus	Solyc07g043410	Solmac3_07g016090
+macrocarpon	579	score=13394.0 e_value=0 N=276 mc07&sl07 plus	Solyc07g043420	Solmac3_07g016110
+macrocarpon	579	score=13394.0 e_value=0 N=276 mc07&sl07 plus	Solyc07g043460	Solmac3_07g016120
+macrocarpon	579	score=13394.0 e_value=0 N=276 mc07&sl07 plus	Solyc07g043490	Solmac3_07g016130
+torvum	566	score=15563.0 e_value=0 N=323 sl07&tv07 plus	Solyc07g043410	Soltor1_07g014590
+torvum	566	score=15563.0 e_value=0 N=323 sl07&tv07 plus	Solyc07g043420	Soltor1_07g014620
+torvum	566	score=15563.0 e_value=0 N=323 sl07&tv07 plus	Solyc07g043460	Soltor1_07g014630
+torvum	566	score=15563.0 e_value=0 N=323 sl07&tv07 plus	Solyc07g043490	Soltor1_07g014640

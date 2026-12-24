@@ -1,0 +1,36 @@
+"# Supplemental Table S12. Synteny and duplication classes. MCScanX collinear blocks with tomato ITAG4.0 for each locus and the chromosome-8 GAME4 copy (block ID, anchors, tomato chromosome), agreement with the flanking-window calls, and MCScanX duplication class for each duplicate pair."
+# Rows for the loci first assigned to GAME17 and GAME18 removed (no ortholog in the four genomes; Supplemental Table S35).
+# Source analysis: scripts/78_synteny_duplication.py (flanking-window synteny; MCScanX duplicate_gene_classifier) and the MCScanX collinearity run against tomato ITAG4.0.
+# Columns:
+#   part — A (synteny row) or B (duplication row)
+#   locus — locus label (part A) or duplicate description (part B)
+#   gene_id — S. aethiopicum gene ID (part A) or the duplicate gene ID (part B)
+#   aeth_chrom — S. aethiopicum chromosome (part A)
+#   focal_tomato_chr — tomato chromosome of the tomato gene named in the annotation for this locus (part A)
+#   neighbourhood_tomato_chr — dominant tomato chromosome among the 15 genes on either side (part A)
+"#   flanking_orthologs_on_dominant_chr — flanking genes with tomato orthologs on that chromosome / flanking genes with any tomato ortholog; the focal gene is excluded, so 22/24 for chromosome-10 GAME4 corresponds to 23 of 31 genes including GAME4 itself (part A)"
+"#   synteny_call — syntenic, or not syntenic with the named tomato gene (part A)"
+"#   mcscanx_block — confirming MCScanX block: block ID (tomato chromosome, anchor count, or ""region"" when the locus lies inside a block without being an anchor) (part A)"
+"#   duplication_class — MCScanX duplicate_gene_classifier class: tandem, proximal, dispersed, segmental or singleton (part B)"
+part,locus,gene_id,aeth_chrom,focal_tomato_chr,neighbourhood_tomato_chr,flanking_orthologs_on_dominant_chr,synteny_call,mcscanx_block,duplication_class
+A,GAME4 (chr10),Solaet3_10g021600,chr10,tom_chr12,tom_chr12,22/24,syntenic,"795(tom12,191a)",
+A,GAME4 chr8 copy,Solaet3_08g005700,chr8,tom_chr12,tom_chr08,13/20,NOT syntenic (focal tom chr12 vs neighbourhood chr08),"659(tom8,region)",
+A,GAME1,Solaet3_07g025830,chr7,tom_chr07,tom_chr07,13/13,syntenic,598(tom7),
+A,GAME2,Solaet3_07g025770,chr7,tom_chr07,tom_chr07,14/14,syntenic,598(tom7),
+A,GAME6,Solaet3_07g025820,chr7,tom_chr07,tom_chr07,13/13,syntenic,598(tom7),
+A,GAME11,Solaet3_07g025790,chr7,tom_chrNA,tom_chr07,16/16,no tomato ortholog tag (neighbourhood syntenic to tom chr07),598(tom7),
+A,GAME7,Solaet3_07g036450,chr7,tom_chr07,tom_chr07,26/27,syntenic,"597(tom7,406a)",
+A,SGT1,Solaet3_06g003210,chr6,tom_chr06,tom_chr06,19/19,syntenic,"527(tom6,region)",
+A,SGT2,Solaet3_09g014820,chr9,tom_chr09,tom_chr09,13/17,syntenic,"716(tom9,700a)",
+A,SGT3,Solaet3_11g011340,chr11,tom_chr04,tom_chr04,15/17,syntenic,"821(tom4,155a)",
+B,GAME4 chr10,Solaet3_10g021600,,,,,,,dispersed
+B,GAME4 chr8 copy,Solaet3_08g005700,,,,,,,dispersed
+B,SGT1 array,Solaet3_06g003140,,,,,,,proximal
+B,SGT1 array,Solaet3_06g003160,,,,,,,proximal
+B,SGT1 array,Solaet3_06g003180,,,,,,,tandem
+B,SGT1 array,Solaet3_06g003190,,,,,,,tandem
+B,SGT1 array,Solaet3_06g003210,,,,,,,proximal
+B,GAME6 macrocarpon,Solmac3_07g016120,,,,,,,dispersed
+B,GAME6 macrocarpon,Solmac3_04g017210,,,,,,,dispersed
+B,GAME2 torvum,Soltor1_07g014590,,,,,,,dispersed
+B,GAME2 torvum,Soltor1_10g021360,,,,,,,dispersed

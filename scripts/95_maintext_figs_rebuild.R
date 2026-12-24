@@ -1,7 +1,7 @@
 #!/usr/bin/env Rscript
 # Main-text tree + gene-map panels on the established pipeline, rendered at their
 # EXACT final print size so R font sizes are true printed sizes (composited 1:1 in
-# Python; G3 limit 7.0 x 9.0 in).
+# Python; journal limit 7.0 x 9.0 in).
 #   ggtree  -> Fig 2 species tree, Fig 4b GAME4 tree, Fig 4c SGT1 tree,
 #              Fig 6a GAME4 9-tip pruned tree, Supp Fig S6a gCF 4-taxon tree
 #   gggenes -> Fig 5 SGT1 tandem array, Fig 6b GAME4 neighbourhoods

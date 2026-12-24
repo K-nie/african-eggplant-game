@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Paper 2 — Supplementary Figure S2: folded site-frequency spectrum at NLR vs
+"""Paper 2 — Supplemental Figure S2: folded site-frequency spectrum at NLR vs
 matched-control genes, split by site class (RQ4 reviewer-response).
 
 Visualises the persisted output of scripts/39_nlr_sfs.py. Nothing here recomputes

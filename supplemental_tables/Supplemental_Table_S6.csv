@@ -1,0 +1,19 @@
+"# Supplemental Table S6. Selection tests per family. RELAX and BUSTED results for each of the nine families, with GAME4 on its chromosome-10 ortholog. GAME4 and GAME7 were tested on three taxa."
+# HyPhy 2.5.101. GAME4 and GAME7 tested on three taxa (no S. torvum ortholog). BUSTED: best of 10 starting points x 5 seeds (highest alternative likelihood). q values: Benjamini-Hochberg across the nine families.
+# Columns:
+#   family — GAME/SGT family
+#   relax_p — RELAX p-value (relaxation/intensification)
+#   relax_q_BH — RELAX Benjamini-Hochberg q
+#   relax_k — RELAX selection-intensity parameter K
+#   busted_p — BUSTED p-value (episodic diversifying selection)
+#   busted_q_BH — BUSTED BH q
+family,relax_p,relax_q_BH,relax_k,busted_p,busted_q_BH
+GAME1,0.5214,0.7821,1.77,0.4629,0.5000
+GAME11,0.1951,0.7371,0,0.5000,0.5000
+GAME2,0.3276,0.7371,0,0.5000,0.5000
+GAME4,0.5197,0.7821,0.564,0.1760,0.5000
+GAME6,0.6463,0.831,0.409,0.3546,0.5000
+GAME7,1,1,1,0.3009,0.5000
+SGT1,0.2155,0.7371,19.8,0.5000,0.5000
+SGT2,0.7967,0.8963,1.25,0.4145,0.5000
+SGT3,0.3146,0.7371,2.04,0.5000,0.5000

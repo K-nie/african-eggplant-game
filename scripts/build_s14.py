@@ -3,7 +3,7 @@
 'resolved' (the outgroup carries the S. aethiopicum + S. anguivi residue: a change on the S. macrocarpon branch) and
 'third_state' (outgroup, S. aethiopicum + S. anguivi and S. macrocarpon all differ: not assigned to a branch).
 Source: results/table6_branch_subs/sites.tsv from scripts/table6_branch_substitutions.py (GAME4 outgroups tomato
-Solyc12g006460 + potato XM_006351919; GAME7 outgroup tomato Solyc07g062510). ref_pos = residue number on the
+Solyc12g006460 + potato XM_006351919; GAME7 outgroup tomato Solyc07g062520 since 2026-12-23, was Solyc07g062510). ref_pos = residue number on the
 S. aethiopicum protein (GAME4 Solaet3_10g021600, GAME7 Solaet3_07g036450). Notes for positions 76, 220 and 337 are carried
 over from the previous S14 (variation in the nine additional S. aethiopicum accessions)."""
 import csv, pathlib
@@ -31,7 +31,7 @@ hdr = f"""# S14 Dataset. S. macrocarpon-branch amino-acid positions of GAME4 (ch
 #   block — resolved / third_state
 #   ref_pos — residue position on the S. aethiopicum reference protein (1-based)
 #   aethiopicum / anguivi / macrocarpon — residue in each taxon
-#   tomato / potato — outgroup residue (GAME4: tomato Solyc12g006460, potato XM_006351919; GAME7: tomato Solyc07g062510; '-' = not used)
+#   tomato / potato — outgroup residue (GAME4: tomato Solyc12g006460, potato XM_006351919; GAME7: tomato Solyc07g062520; '-' = not used)
 #   change — inferred S. macrocarpon-branch change (resolved) or the three residues (third_state)
 #   note — variation at the site among nine additional S. aethiopicum accessions, where recorded
 """

@@ -88,3 +88,7 @@ Interpreter: conda base Python 3.12.3. Tools: bcftools (eggplant-phase1 env), DI
 - Within-species `gaps` column = DIAMOND gap openings (outfmt `gapopen`); the original
   `Table_P1_within_species_coding.tsv` producer is not in the repo, so whether its `gaps` counted
   openings or gap positions could not be checked. Indels were not inspected for frameshift/annotation artefacts.
+
+## Release 3.0.0: GAME17 and GAME18 loci removed
+
+GAME17 and GAME18 have no ortholog in the four genomes (`results/game17_18_orthology/`). Their loci were dropped from the tables of this folder after the run: the rows of `GAME_candidate_loci_12.bed`, `organ_contrast_per_snp_12.tsv`, `Table_matchednull_12.tsv`, `Table_organ_contrast_12.tsv` and `Table_pbs_standardized_12.tsv`, and the positions inside their gene windows (gene ± 2 kb) in `organ_qc_fail_positions_12.tsv`. The remaining values were not recomputed. The GAME9 values (Supplemental Table S33) are per-locus and do not depend on the other loci. The Holm and BH columns were computed over the original twelve loci. The run logs (`run40.log`, `run53.log`, `run56.log`) are the unedited output of the run.

@@ -1,0 +1,62 @@
+family	species	locus	role	identity_pct	reverse_best_hit_is_tomato_gene	strict_RBH	tree_groups_with_tomato_gene_only (SH-aLRT/UFBoot)	collinear_with_tomato_gene	at_syntenic_position	verdict
+GAME1	aethiopicum	Solaet3_07g025830	pathway	81.0	yes	yes	yes (100/100)	yes (block 598)	yes	ortholog
+GAME1	anguivi	Solang8_07g023950	pathway	81.0	yes	yes	yes (100/100)	yes (block 611)	yes	ortholog
+GAME1	macrocarpon	Solmac3_07g016130	pathway	81.0	yes	yes	yes (100/100)	yes (block 579)	yes	ortholog
+GAME1	torvum	Soltor1_07g014640	pathway	80.1	yes	yes	yes (100/100)	yes (block 566)	yes	ortholog
+GAME2	aethiopicum	Solaet3_07g025770	pathway	75.1	yes	yes	yes (100/100)	yes (block 598)	yes	ortholog
+GAME2	anguivi	Solang8_07g023880	pathway	75.1	yes	yes	yes (100/100)	yes (block 611)	yes	ortholog
+GAME2	macrocarpon	Solmac3_07g016090	pathway	75.5	yes	yes	yes (100/100)	yes (block 579)	yes	ortholog
+GAME2	torvum	Soltor1_07g014590	pathway	79.0	yes	no	yes (100/100)	yes (block 566)	yes	ortholog
+GAME2	torvum	Soltor1_10g021360	extra copy in inventory (chr10 best hit)	75.7	yes	yes	yes (100/100)	no	no	anchor-lineage copy, not at the syntenic position (not the positional ortholog)
+GAME4	aethiopicum	Solaet3_10g021600	pathway	68.0	yes	no	yes (100/100)	yes (block 795)	yes	ortholog
+GAME4	anguivi	Solang8_10g021550	pathway	68.2	yes	yes	yes (100/100)	yes (block 803)	yes	ortholog
+GAME4	macrocarpon	Solmac3_10g020950	pathway	68.2	yes	no	yes (100/100)	yes (block 772)	yes	ortholog
+GAME4	aethiopicum	Solaet3_08g005700	chr8 copy	67.2	yes	yes	yes (100/100)	no	no	anchor-lineage copy, not at the syntenic position (not the positional ortholog)
+GAME4	anguivi	Solang8_08g006260	chr8 copy	66.8	yes	no	yes (100/100)	no	no	anchor-lineage copy, not at the syntenic position (not the positional ortholog)
+GAME4	macrocarpon	Solmac3_08g005930	chr8 copy	67.2	yes	yes	yes (100/100)	no	no	anchor-lineage copy, not at the syntenic position (not the positional ortholog)
+GAME4	torvum	Soltor1_08g005850	chr8 copy (only torvum copy)	66.1	yes	yes	yes (100/100)	no	no	anchor-lineage copy, not at the syntenic position (not the positional ortholog)
+GAME6	aethiopicum	Solaet3_07g025820	pathway	92.8	yes	yes	yes (100/100)	yes (block 598)	yes	ortholog
+GAME6	anguivi	Solang8_07g023940	pathway	92.8	yes	yes	yes (100/100)	yes (block 611)	yes	ortholog
+GAME6	macrocarpon	Solmac3_07g016120	pathway	93.0	yes	yes	yes (100/100)	yes (block 579)	yes	ortholog
+GAME6	torvum	Soltor1_07g014630	pathway	93.0	yes	yes	yes (100/100)	yes (block 566)	yes	ortholog
+GAME6	macrocarpon	Solmac3_04g017210	extra copy in inventory (chr4)	NA	yes	no	yes (100/100)	no	no	anchor-lineage copy, not at the syntenic position (not the positional ortholog)
+GAME7	aethiopicum	Solaet3_07g036450	pathway	86.5	yes	yes	yes (93.1/92)	no	yes	ortholog
+GAME7	anguivi	Solang8_07g033970	pathway	85.7	yes	yes	yes (93.1/92)	no	yes	ortholog
+GAME7	macrocarpon	Solmac3_07g026310	pathway	87.8	yes	yes	yes (93.1/92)	no	yes	ortholog
+GAME7	torvum	Soltor1_07g022970	locus table 'normal'; README 30: paralog	75.0	no	no	no (Solyc07g055350 (99.1/100))	no	no	not an ortholog (tree places it with another tomato gene)
+GAME11	aethiopicum	Solaet3_07g025790	pathway	85.3	yes	yes	yes (97.1/99)	yes (block 598)	yes	ortholog
+GAME11	anguivi	Solang8_07g023890	pathway	85.3	yes	yes	yes (97.1/99)	yes (block 611)	yes	ortholog
+GAME11	macrocarpon	Solmac3_07g016110	pathway	85.6	yes	yes	yes (97.1/99)	yes (block 579)	yes	ortholog
+GAME11	torvum	Soltor1_07g014620	pathway	86.8	yes	yes	yes (97.1/99)	yes (block 566)	yes	ortholog
+SGT1	aethiopicum	Solaet3_06g003210	pathway	87.9	yes	yes	yes (95.3/89)	no	yes	ortholog
+SGT1	aethiopicum	Solaet3_06g003140	array copy	83.7	yes	no	yes (95.3/89)	yes (block 527)	yes	co-ortholog (tandem-array copy)
+SGT1	aethiopicum	Solaet3_06g003160	array copy	82.1	yes	no	yes (95.3/89)	no	yes	co-ortholog (tandem-array copy)
+SGT1	aethiopicum	Solaet3_06g003180	array copy	82.1	yes	no	yes (95.3/89)	no	yes	co-ortholog (tandem-array copy)
+SGT1	aethiopicum	Solaet3_06g003190	array copy	87.3	yes	no	yes (95.3/89)	no	yes	co-ortholog (tandem-array copy)
+SGT1	anguivi	Solang8_06g003230	pathway	87.9	yes	yes	yes (95.3/89)	no	yes	ortholog
+SGT1	anguivi	Solang8_06g003170	array copy	83.5	yes	no	yes (95.3/89)	yes (block 549)	yes	co-ortholog (tandem-array copy)
+SGT1	anguivi	Solang8_06g003190	array copy	82.1	yes	no	yes (95.3/89)	no	yes	co-ortholog (tandem-array copy)
+SGT1	anguivi	Solang8_06g003200	array copy	82.1	yes	no	yes (95.3/89)	no	yes	co-ortholog (tandem-array copy)
+SGT1	anguivi	Solang8_06g003210	array copy	87.3	yes	no	yes (95.3/89)	no	yes	co-ortholog (tandem-array copy)
+SGT1	macrocarpon	Solmac3_06g002520	pathway	88.5	yes	yes	yes (95.3/89)	yes (block 529)	yes	ortholog
+SGT1	torvum	Soltor1_06g002360	pathway	87.3	yes	yes	yes (95.3/89)	yes (block 488)	yes	ortholog
+SGT2	aethiopicum	Solaet3_09g014820	pathway	85.5	yes	yes	yes (99/100)	yes (block 716)	yes	ortholog
+SGT2	anguivi	Solang8_09g015760	pathway	85.7	yes	yes	yes (99/100)	yes (block 725)	yes	ortholog
+SGT2	macrocarpon	Solmac3_09g015590	pathway	86.3	yes	yes	yes (99/100)	yes (block 697)	yes	ortholog
+SGT2	torvum	Soltor1_09g015120	pathway	84.9	yes	yes	yes (99/100)	yes (block 674)	yes	ortholog
+SGT3	aethiopicum	Solaet3_11g011340	pathway	83.0	yes	yes	yes (99.4/100)	yes (block 821)	yes	ortholog
+SGT3	anguivi	Solang8_11g011030	pathway	83.0	yes	yes	yes (99.4/100)	yes (block 826)	yes	ortholog
+SGT3	macrocarpon	Solmac3_11g010490	pathway	83.1	yes	yes	yes (99.4/100)	yes (block 799)	yes	ortholog
+SGT3	torvum	Soltor1_11g011990	pathway	84.1	yes	yes	yes (99.4/100)	yes (block 360)	yes	ortholog
+GAME9	aethiopicum	Solaet3_01g025970	GAME9 (separate)	79.1	yes	yes	yes (99.9/100)	yes (block 37)	yes	ortholog
+GAME9	anguivi	Solang8_01g026960	GAME9 (separate)	79.1	yes	yes	yes (99.9/100)	yes (block 56)	yes	ortholog
+GAME9	macrocarpon	Solmac3_01g025120	GAME9 (separate)	74.0	yes	yes	yes (99.9/100)	yes (block 38)	yes	ortholog
+GAME9	torvum	Soltor1_01g025910	GAME9 (separate)	78.3	yes	yes	yes (99.9/100)	no	yes	ortholog
+GAME17	aethiopicum	Solaet3_07g008740	removed (comparison)	64.5	no	no	no (Solyc05g053120,Solyc05g053400,Solyc07g043480 (98.1/93))	no	no	not an ortholog (tree places it with another tomato gene)
+GAME17	anguivi	Solang8_07g008430	removed (comparison)	64.5	no	no	no (Solyc05g053120,Solyc05g053400,Solyc07g043480 (98.1/93))	no	no	not an ortholog (tree places it with another tomato gene)
+GAME17	macrocarpon	Solmac3_04g007640	removed (comparison)	60.1	no	no	no (Solyc04g008310 (99.2/100))	no	no	not an ortholog (tree places it with another tomato gene)
+GAME17	torvum	Soltor1_04g008260	removed (comparison)	59.1	no	no	no (Solyc04g008310 (99.2/100))	no	no	not an ortholog (tree places it with another tomato gene)
+GAME18	aethiopicum	Solaet3_12g007260	removed (comparison)	60.3	yes	yes	no (Solyc03g071850,Solyc05g005930,Solyc07g043500,Solyc08g150105... (80.9/75))	no	no	not an ortholog (tree places it with another tomato gene)
+GAME18	anguivi	Solang8_12g006750	removed (comparison)	57.6	yes	yes	no (Solyc03g071850,Solyc05g005930,Solyc07g043500,Solyc08g150105... (80.9/75))	no	no	not an ortholog (tree places it with another tomato gene)
+GAME18	macrocarpon	Solmac3_12g006910	removed (comparison)	60.1	yes	yes	no (Solyc03g071850,Solyc05g005930,Solyc07g043500,Solyc08g150105... (80.9/75))	no	no	not an ortholog (tree places it with another tomato gene)
+GAME18	torvum	Soltor1_04g028260	removed (comparison)	54.9	no	no	no (Solyc11g007480 (64.3/62))	no	no	not an ortholog (tree places it with another tomato gene)

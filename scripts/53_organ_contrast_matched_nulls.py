@@ -302,7 +302,7 @@ def coding_burden_null(rng):
                 "multinomially with P(family) proportional to ungapped aethiopicum "
                 "protein length\n")
         o.write(f"# total substitutions = {total} across {len(fams)} polarised "
-                f"families (GAME18 excluded: no torvum outgroup) | sims={N_BURDEN} | "
+                f"families (counts = Table 7 stated-rule sites = Table 6; GAME18 removed 2026-12-22) | sims={N_BURDEN} | "
                 f"seed={SEED}\n")
         o.write(f"# overall: max-concentration P(any family >= {obs_max}) = "
                 f"{p_maxconcentration:.5f} ; chi-square goodness-of-fit P = "
@@ -313,7 +313,7 @@ def coding_burden_null(rng):
             o.write(f"{f}\t{int(lens[i])}\t{obs[i]}\t{exp[i]:.2f}\t{p[i]:.4f}\t"
                     f"{ge[i]:.5f}\t{binom_p[i]:.5f}\n")
     print(f"wrote {TAB_BURDEN}")
-    print(f"coding-burden: total={total}; GAME4 obs=14 exp={exp[fams.index('GAME4')]:.2f} "
+    print(f"coding-burden: total={total}; GAME4 obs={obs[fams.index('GAME4')]} exp={exp[fams.index('GAME4')]:.2f} "
           f"sim_p={ge[fams.index('GAME4')]:.5f} binom_p={binom_p[fams.index('GAME4')]:.5f}; "
           f"max-concentration p={p_maxconcentration:.5f}; chi2 p={p_chisq:.5f}")
     return dict(fams=fams, lens=lens, obs=obs, exp=exp, ge=ge,
@@ -342,14 +342,19 @@ def make_figure(fst_rows, burden):
     labs = [r["gene"] for r in tested]
     yy = np.arange(len(tested))
     axA.barh(yy, [r["null_p95_fst"] for r in tested], color="0.8",
-             height=0.7, label="matched-null 95th pct")
+             height=0.7, label="matched-null 95th percentile")
     sig = [r["emp_p_matched"] < 0.05 for r in tested]
     cols = ["#D55E00" if s else "#0072B2" for s in sig]
     axA.scatter([r["gene_fst_gs"] for r in tested], yy, color=cols, s=26,
-                zorder=3, label="observed gene F_ST")
+                zorder=3, label=r"observed gene $F_{ST}$")
+    # empirical matched-null P beside each locus (data labels, 2026-12-23)
+    xp = max(r["null_p95_fst"] for r in tested) + 0.015
+    for r, y0 in zip(tested, yy):
+        axA.text(xp, y0, f"P = {r['emp_p_matched']:.3f}", va="center", ha="left", fontsize=7)
+    axA.set_xlim(0, xp + 0.11)
     axA.set_yticks(yy); axA.set_yticklabels(labs)
-    axA.set_xlabel("gene F_ST (Gilo, Shum)")
-    axA.legend(fontsize=7, loc="lower right", frameon=False)
+    axA.set_xlabel(r"gene $F_{ST}$ (Gilo, Shum)")
+    axA.legend(fontsize=7, loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2, frameon=False)
 
     fig.tight_layout()
     for ext in ("pdf", "png"):

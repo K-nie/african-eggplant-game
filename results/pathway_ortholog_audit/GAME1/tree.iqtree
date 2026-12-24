@@ -1,0 +1,447 @@
+IQ-TREE 3.1.3 built Jul 26 2026
+
+Input file name: results/pathway_ortholog_audit/GAME1/set.mafft.trimal.faa
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 20261223
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 48 sequences with 360 amino-acid sites
+Number of constant sites: 34 (= 9.44444% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 34 (= 9.44444% of all sites)
+Number of parsimony informative sites: 297
+Number of distinct site patterns: 354
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: Q.PLANT+G4
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+Q.PLANT+G4        -8239.047   16666.095 +    0.705   16733.491 +    0.848   17031.389 +    0.943
+Q.PLANT+I+G4      -8238.917   16667.834 +    0.295   16736.925 +    0.152   17037.014 +   0.0566
+JTT+G4            -8281.547   16751.094 - 2.46e-19   16818.490 - 2.96e-19   17116.387 - 3.29e-19
+JTTDCMUT+G4       -8283.378   16754.756 - 3.94e-20   16822.153 - 4.74e-20   17120.050 - 5.27e-20
+JTT+I+G4          -8280.828   16751.655 - 1.86e-19   16820.746 - 9.57e-20   17120.835 - 3.56e-20
+JTTDCMUT+I+G4     -8283.022   16756.045 - 2.07e-20   16825.136 - 1.07e-20   17125.225 - 3.97e-21
+Q.PLANT+F+G4      -8232.261   16690.522 -  3.5e-06   16795.253 - 3.29e-14   17129.652 - 4.34e-22
+LG+G4             -8288.753   16765.505 - 1.83e-22   16832.902 -  2.2e-22   17130.799 - 2.44e-22
+Q.INSECT+G4       -8289.590   16767.179 -  7.9e-23   16834.575 - 9.51e-23   17132.473 - 1.06e-22
+Q.PLANT+F+I+G4    -8232.281   16692.561 - 1.26e-06   16799.582 - 3.77e-15   17135.577 - 2.24e-23
+LG+I+G4           -8288.294   16766.588 - 1.06e-22   16835.679 - 5.48e-23   17135.768 - 2.04e-23
+Q.INSECT+I+G4     -8289.557   16769.114 -    3e-23   16838.205 - 1.55e-23   17138.294 - 5.76e-24
+Q.YEAST+G4        -8293.372   16774.744 -  1.8e-24   16842.140 - 2.17e-24   17140.037 - 2.41e-24
+LG+I+R2           -8289.897   16771.794 - 7.86e-24   16842.608 - 1.71e-24   17144.860 - 2.16e-25
+Q.YEAST+I+G4      -8293.244   16776.487 - 7.53e-25   16845.578 - 3.88e-25   17145.667 - 1.44e-25
+LG+R2             -8293.333   16776.666 - 6.88e-25   16845.757 - 3.55e-25   17145.846 - 1.32e-25
+LG+R3             -8289.472   16772.944 - 4.43e-24   16845.509 - 4.02e-25   17149.896 - 1.74e-26
+JTT+F+G4          -8242.710   16711.420 - 1.01e-10   16816.152 - 9.52e-19   17150.550 - 1.26e-26
+JTTDCMUT+F+G4     -8243.036   16712.072 - 7.31e-11   16816.804 - 6.87e-19   17151.202 - 9.07e-27
+LG+I+R3           -8288.445   16772.890 - 4.55e-24   16847.235 - 1.69e-25   17153.728 - 2.56e-27
+JTT+F+I+G4        -8242.858   16713.715 - 3.22e-11   16820.736 - 9.62e-20   17156.731 - 5.71e-28
+JTTDCMUT+F+I+G4   -8242.981   16713.962 - 2.84e-11   16820.982 - 8.51e-20   17156.978 - 5.05e-28
+Q.PFAM+G4         -8302.812   16793.624 - 1.43e-28   16861.020 - 1.72e-28   17158.917 - 1.91e-28
+Q.PFAM+I+G4       -8302.471   16794.943 -  7.4e-29   16864.034 - 3.81e-29   17164.123 - 1.42e-29
+CPREV+G4          -8312.056   16812.111 - 1.38e-32   16879.507 - 1.66e-32   17177.405 - 1.85e-32
+CPREV+I+G4        -8312.034   16814.068 -  5.2e-33   16883.159 - 2.68e-33   17183.248 - 9.97e-34
+WAG+G4            -8315.920   16819.840 -  2.9e-34   16887.236 - 3.49e-34   17185.134 - 3.88e-34
+WAG+I+G4          -8313.805   16817.609 - 8.85e-34   16886.700 - 4.56e-34   17186.789 -  1.7e-34
+Q.MAMMAL+G4       -8327.656   16843.312 - 2.32e-39   16910.708 - 2.79e-39   17208.606 - 3.11e-39
+WAG+F+G4          -8272.141   16770.282 - 1.68e-23   16875.014 - 1.57e-31   17209.412 - 2.08e-39
+WAG+F+I+G4        -8271.238   16770.476 - 1.52e-23   16877.497 - 4.55e-32   17213.492 -  2.7e-40
+LG+F+G4           -8274.314   16774.628 - 1.91e-24   16879.360 - 1.79e-32   17213.758 - 2.36e-40
+Q.MAMMAL+I+G4     -8327.716   16845.432 - 8.04e-40   16914.523 - 4.15e-40   17214.612 - 1.54e-40
+VT+G4             -8331.460   16850.920 - 5.17e-41   16918.317 - 6.22e-41   17216.214 - 6.92e-41
+LG+F+I+G4         -8274.486   16776.973 -  5.9e-25   16883.993 - 1.77e-33   17219.989 - 1.05e-41
+VT+I+G4           -8330.447   16850.894 - 5.24e-41   16919.984 -  2.7e-41   17220.073 - 1.01e-41
+Q.PFAM+F+G4       -8284.196   16794.392 - 9.74e-29   16899.123 - 9.15e-37   17233.521 - 1.21e-44
+Q.PFAM+F+I+G4     -8284.478   16796.955 -  2.7e-29   16903.976 - 8.09e-38   17239.971 -  4.8e-46
+Q.BIRD+G4         -8344.638   16877.275 - 9.79e-47   16944.672 - 1.18e-46   17242.569 - 1.31e-46
+CPREV+F+G4        -8288.955   16803.911 - 8.35e-31   16908.642 - 7.85e-39   17243.041 - 1.04e-46
+Q.BIRD+I+G4       -8344.736   16879.472 - 3.26e-47   16948.563 - 1.68e-47   17248.652 - 6.26e-48
+CPREV+F+I+G4      -8288.930   16805.861 - 3.15e-31   16912.881 - 9.42e-40   17248.877 - 5.59e-48
+Q.YEAST+F+G4      -8294.427   16814.855 - 3.51e-33   16919.586 -  3.3e-41   17253.985 - 4.35e-49
+Q.YEAST+F+I+G4    -8294.469   16816.939 - 1.24e-33   16923.959 -  3.7e-42   17259.955 -  2.2e-50
+FLU+G4            -8357.023   16902.047 - 4.09e-52   16969.443 - 4.92e-52   17267.341 - 5.47e-52
+Q.INSECT+F+G4     -8301.484   16828.967 - 3.02e-36   16933.699 - 2.84e-44   17268.097 - 3.75e-52
+FLU+I+G4          -8357.019   16904.037 - 1.51e-52   16973.128 - 7.79e-53   17273.217 -  2.9e-53
+Q.INSECT+F+I+G4   -8301.574   16831.148 - 1.02e-36   16938.168 - 3.04e-45   17274.164 - 1.81e-53
+Q.MAMMAL+F+G4     -8307.303   16840.606 - 8.98e-39   16945.337 - 8.44e-47   17279.735 - 1.11e-54
+Q.MAMMAL+F+I+G4   -8307.521   16843.041 - 2.66e-39   16950.062 - 7.95e-48   17286.057 - 4.72e-56
+LG+I              -8368.244   16924.488 - 5.48e-57   16991.884 - 6.59e-57   17289.781 - 7.33e-57
+VT+F+G4           -8312.684   16851.367 - 4.14e-41   16956.099 - 3.89e-49   17290.497 - 5.13e-57
+FLU+F+G4          -8315.252   16856.505 - 3.17e-42   16961.236 - 2.98e-50   17295.634 - 3.93e-58
+VT+F+I+G4         -8312.438   16852.875 - 1.95e-41   16959.895 - 5.82e-50   17295.891 - 3.46e-58
+MTINV+F+G4        -8316.820   16859.641 - 6.61e-43   16964.372 - 6.21e-51   17298.770 - 8.19e-59
+FLU+F+I+G4        -8315.253   16858.506 - 1.17e-42   16965.527 - 3.49e-51   17301.522 - 2.07e-59
+MTINV+F+I+G4      -8316.821   16861.642 - 2.43e-43   16968.662 - 7.27e-52   17304.658 - 4.32e-60
+Q.BIRD+F+G4       -8329.871   16885.742 - 1.42e-48   16990.474 - 1.33e-56   17324.872 - 1.76e-64
+Q.BIRD+F+I+G4     -8330.216   16888.431 -  3.7e-49   16995.452 - 1.11e-57   17331.447 - 6.57e-66
+MTMET+F+G4        -8333.240   16892.481 - 4.89e-50   16997.212 - 4.59e-58   17331.610 - 6.06e-66
+HIVB+F+G4         -8334.294   16894.588 -  1.7e-50   16999.320 -  1.6e-58   17333.718 - 2.11e-66
+MTMET+F+I+G4      -8333.260   16894.521 - 1.76e-50   17001.541 - 5.27e-59   17337.537 - 3.13e-67
+HIVB+F+I+G4       -8334.293   16896.585 - 6.27e-51   17003.606 - 1.88e-59   17339.601 - 1.11e-67
+DAYHOFF+F+G4      -8340.317   16906.634 - 4.13e-53   17011.365 - 3.88e-61   17345.763 - 5.12e-69
+DCMUT+F+G4        -8341.385   16908.770 - 1.42e-53   17013.501 - 1.33e-61   17347.899 - 1.76e-69
+LG                -8400.684   16987.369 - 1.21e-70   17053.098 - 3.36e-70   17348.776 - 1.13e-69
+DAYHOFF+F+I+G4    -8339.740   16907.481 -  2.7e-53   17014.501 - 8.08e-62   17350.497 -  4.8e-70
+DCMUT+F+I+G4      -8340.803   16909.605 - 9.34e-54   17016.626 - 2.79e-62   17352.621 - 1.66e-70
+HIVB+G4           -8403.471   16994.943 - 2.75e-72   17062.339 - 3.31e-72   17360.236 - 3.68e-72
+HIVB+I+G4         -8403.468   16996.937 - 1.02e-72   17066.028 - 5.23e-73   17366.117 - 1.95e-73
+MTREV+F+G4        -8352.977   16931.954 - 1.31e-58   17036.685 - 1.23e-66   17371.084 - 1.63e-74
+MTREV+F+I+G4      -8352.972   16933.944 - 4.85e-59   17040.964 - 1.45e-67   17376.959 - 8.61e-76
+BLOSUM62+G4       -8415.576   17019.151 - 1.52e-77   17086.547 - 1.83e-77   17384.445 - 2.04e-77
+PMB+G4            -8416.960   17021.920 - 3.82e-78   17089.316 - 4.59e-78   17387.214 - 5.11e-78
+BLOSUM62+I+G4     -8414.854   17019.708 - 1.15e-77   17088.799 - 5.94e-78   17388.888 - 2.21e-78
+PMB+I+G4          -8416.525   17023.051 - 2.17e-78   17092.142 - 1.12e-78   17392.231 - 4.16e-79
+RTREV+F+G4        -8371.305   16968.611 - 1.44e-66   17073.342 - 1.35e-74   17407.740 - 1.78e-82
+RTREV+G4          -8428.762   17045.524 - 2.86e-83   17112.920 - 3.44e-83   17410.818 - 3.82e-83
+RTREV+F+I+G4      -8371.301   16970.601 - 5.31e-67   17077.622 - 1.59e-75   17413.617 - 9.44e-84
+DAYHOFF+G4        -8430.844   17049.688 - 3.56e-84   17117.085 - 4.29e-84   17414.982 - 4.77e-84
+RTREV+I+G4        -8428.752   17047.503 - 1.06e-83   17116.594 - 5.48e-84   17416.683 - 2.04e-84
+DAYHOFF+I+G4      -8428.883   17047.765 - 9.32e-84   17116.856 -  4.8e-84   17416.945 - 1.79e-84
+DCMUT+G4          -8431.892   17051.784 - 1.25e-84   17119.180 -  1.5e-84   17417.077 - 1.67e-84
+DCMUT+I+G4        -8429.956   17049.912 - 3.18e-84   17119.003 - 1.64e-84   17419.092 - 6.11e-85
+MTZOA+F+G4        -8384.258   16994.515 - 3.41e-72   17099.247 -  3.2e-80   17433.645 - 4.22e-88
+MTZOA+F+I+G4      -8384.297   16996.594 - 1.21e-72   17103.614 - 3.61e-81   17439.610 - 2.14e-89
+PMB+F+G4          -8398.430   17022.859 - 2.39e-78   17127.591 - 2.24e-86   17461.989 - 2.96e-94
+MTVER+F+G4        -8400.251   17026.501 - 3.86e-79   17131.233 - 3.63e-87   17465.631 - 4.79e-95
+PMB+F+I+G4        -8398.294   17024.588 -    1e-78   17131.609 - 3.01e-87   17467.604 - 1.79e-95
+MTVER+F+I+G4      -8400.257   17028.513 - 1.41e-79   17135.533 - 4.23e-88   17471.529 - 2.51e-96
+BLOSUM62+F+G4     -8407.924   17041.847 -  1.8e-82   17146.579 - 1.69e-90   17480.977 - 2.23e-98
+BLOSUM62+F+I+G4   -8407.478   17042.956 - 1.03e-82   17149.976 - 3.09e-91   17485.972 - 1.83e-99
+FLAVI+G4          -8507.839   17203.677 - 1.3e-117   17271.073 - 1.56e-117   17568.971 - 1.74e-117
+FLAVI+I+G4        -8507.837   17205.673 - 4.79e-118   17274.764 - 2.47e-118   17574.853 - 9.18e-119
+FLAVI+F+G4        -8459.968   17145.936 - 4.49e-105   17250.667 - 4.22e-113   17585.065 - 5.56e-121
+FLAVI+F+I+G4      -8459.968   17147.937 - 1.65e-105   17254.957 - 4.93e-114   17590.953 - 2.93e-122
+MTMET+G4          -8560.927   17309.855 - 1.14e-140   17377.251 - 1.37e-140   17675.149 - 1.53e-140
+MTMAM+F+G4        -8507.993   17241.985 - 6.24e-126   17346.717 - 5.86e-134   17681.115 - 7.73e-142
+MTMET+I+G4        -8560.976   17311.952 -   4e-141   17381.043 - 2.06e-141   17681.132 - 7.67e-142
+HIVW+F+G4         -8508.093   17242.185 - 5.64e-126   17346.917 - 5.3e-134   17681.315 -   7e-142
+MTMAM+F+I+G4      -8507.992   17243.983 - 2.3e-126   17351.004 - 6.87e-135   17686.999 - 4.08e-143
+HIVW+F+I+G4       -8508.086   17244.173 - 2.09e-126   17351.193 - 6.25e-135   17687.189 - 3.71e-143
+MTZOA+G4          -8577.661   17343.321 - 6.17e-148   17410.718 - 7.42e-148   17708.615 - 8.26e-148
+MTZOA+I+G4        -8577.755   17345.509 - 2.07e-148   17414.600 - 1.06e-148   17714.689 - 3.96e-149
+MTINV+G4          -8606.672   17401.345 - 1.55e-160   17468.741 - 1.87e-160   17766.638 - 2.08e-160
+MTINV+I+G4        -8606.680   17403.360 - 5.66e-161   17472.451 - 2.92e-161   17772.540 - 1.09e-161
+MTREV+G4          -8618.446   17424.893 - 1.19e-165   17492.289 - 1.44e-165   17790.186 - 1.6e-165
+MTART+F+G4        -8563.996   17353.992 - 2.97e-150   17458.724 - 2.79e-158   17793.122 - 3.68e-166
+MTREV+I+G4        -8618.757   17427.515 - 3.22e-166   17496.606 - 1.66e-166   17796.695 - 6.17e-167
+MTART+F+I+G4      -8564.101   17356.203 - 9.84e-151   17463.223 - 2.94e-159   17799.219 - 1.75e-167
+HIVW+G4           -8625.608   17439.216 - 9.27e-169   17506.612 - 1.11e-168   17804.509 - 1.24e-168
+HIVW+I+G4         -8625.599   17441.198 - 3.44e-169   17510.289 - 1.77e-169   17810.378 - 6.6e-170
+MTVER+G4          -8645.657   17479.314 - 1.82e-177   17546.710 - 2.19e-177   17844.607 - 2.43e-177
+MTVER+I+G4        -8645.678   17481.356 - 6.55e-178   17550.447 - 3.38e-178   17850.536 - 1.26e-178
+MTMAM+G4          -8768.189   17724.378 - 1.11e-230   17791.774 - 1.33e-230   18089.672 - 1.48e-230
+MTMAM+I+G4        -8768.190   17726.381 - 4.07e-231   17795.472 - 2.1e-231   18095.561 - 7.81e-232
+MTART+G4          -8815.209   17818.417 - 4.21e-251   17885.814 - 5.07e-251   18183.711 - 5.64e-251
+MTART+I+G4        -8815.414   17820.828 - 1.26e-251   17889.919 - 6.5e-252   18190.008 - 2.42e-252
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.PLANT+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.6470
+
+ Category  Relative_rate  Proportion
+  1         0.2472         0.2500
+  2         0.6113         0.2500
+  3         1.0580         0.2500
+  4         2.0835         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8238.2804 (s.e. 235.3796)
+Unconstrained log-likelihood (without tree): -2110.6797
+Number of free parameters (#branches + #model parameters): 94
+Akaike information criterion (AIC) score: 16664.5607
+Corrected Akaike information criterion (AICc) score: 16731.9569
+Bayesian information criterion (BIC) score: 17029.8545
+
+Total tree length (sum of branch lengths): 7.2479
+Sum of internal branch lengths: 3.4173 (47.1494% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0028) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'tomato|Solyc05g012670' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
+             +--tomato|Solyc01g107780
+          +--| (48.5/77)
+          |  |        +--aethiopicum|Solaet3_01g040690
+          |  |     +--| (92/100)
+          |  |     |  +**anguivi|Solang8_01g042230
+          |  |  +--| (89.4/98)
+          |  |  |  +--macrocarpon|Solmac3_01g040030
+          |  +--| (98.3/98)
+          |     +--torvum|Soltor1_01g041060
+   +------| (99.9/100)
+   |      |     +**aethiopicum|Solaet3_01g040680
+   |      |  +--| (75.6/98)
+   |      |  |  +--anguivi|Solang8_01g042220
+   |      +--| (99.9/100)
+   |         +--macrocarpon|Solmac3_01g040020
++--| (75.8/88)
+|  |                     +--tomato|Solyc07g043410
+|  |                +----| (99.9/100)
+|  |                |    |        +**aethiopicum|Solaet3_07g025770
+|  |                |    |     +--| (93.7/100)
+|  |                |    |     |  +**anguivi|Solang8_07g023880
+|  |                |    |  +--| (98/100)
+|  |                |    |  |  +--macrocarpon|Solmac3_07g016090
+|  |                |    +--| (91.7/97)
+|  |                |       +--torvum|Soltor1_10g021360
+|  |         +------| (100/100)
+|  |         |      |   +--aethiopicum|Solaet3_12g002300
+|  |         |      +---| (99.9/100)
+|  |         |          +--macrocarpon|Solmac3_12g002140
+|  |      +--| (80.3/90)
+|  |      |  |            +---tomato|Solyc12g088690
+|  |      |  |         +--| (95.2/96)
+|  |      |  |         |  |  +--aethiopicum|Solaet3_12g024180
+|  |      |  |         |  +--| (98.2/99)
+|  |      |  |         |     +--torvum|Soltor1_12g024980
+|  |      |  |      +--| (37.4/65)
+|  |      |  |      |  |  +--tomato|Solyc12g088700
+|  |      |  |      |  +--| (89.3/92)
+|  |      |  |      |     +--tomato|Solyc12g088710
+|  |      |  |   +--| (86.9/90)
+|  |      |  |   |  |        +**aethiopicum|Solaet3_12g024200
+|  |      |  |   |  |     +--| (94.5/100)
+|  |      |  |   |  |     |  +**anguivi|Solang8_12g024790
+|  |      |  |   |  |  +--| (38.6/79)
+|  |      |  |   |  |  |  +--torvum|Soltor1_12g025000
+|  |      |  |   |  +--| (98.5/98)
+|  |      |  |   |     +--macrocarpon|Solmac3_12g023180
+|  |      |  +---| (100/100)
+|  |      |      |     +--aethiopicum|Solaet3_12g024190
+|  |      |      |  +--| (98.4/97)
+|  |      |      |  |  +--anguivi|Solang8_12g024780
+|  |      |      +--| (90.8/96)
+|  |      |         +--torvum|Soltor1_12g024990
+|  +------| (99.9/98)
+|         |        +--tomato|Solyc07g043490
+|         |    +---| (100/100)
+|         |    |   |        +**aethiopicum|Solaet3_07g025830
+|         |    |   |     +--| (87.4/99)
+|         |    |   |     |  +**anguivi|Solang8_07g023950
+|         |    |   |  +--| (99.9/100)
+|         |    |   |  |  +--macrocarpon|Solmac3_07g016130
+|         |    |   +--| (96.6/99)
+|         |    |      +--torvum|Soltor1_07g014640
+|         +----| (100/100)
+|              |  +--tomato|Solyc08g077080
+|              +--| (98/100)
+|                 |           +**aethiopicum|Solaet3_08g020910
+|                 |        +--| (79.8/97)
+|                 |        |  +**anguivi|Solang8_08g022000
+|                 |     +--| (93.2/94)
+|                 |     |  |     +--torvum|Soltor1_08g020400
+|                 |     |  |  +--| (87.4/96)
+|                 |     |  |  |  |  +**torvum|Soltor1_08g020440
+|                 |     |  |  |  +--| (76.6/98)
+|                 |     |  |  |     +**torvum|Soltor1_08g020460
+|                 |     |  +--| (95/99)
+|                 |     |     +--torvum|Soltor1_08g020420
+|                 |  +--| (59.4/44)
+|                 |  |  +--macrocarpon|Solmac3_08g019680
+|                 +--| (97.1/99)
+|                    |     +**aethiopicum|Solaet3_08g020950
+|                    |  +--| (87.2/97)
+|                    |  |  +**anguivi|Solang8_08g022030
+|                    +--| (83.3/45)
+|                       +--macrocarpon|Solmac3_08g019710
+|
++----------------------------------------------------------tomato|Solyc05g012670
+|
+|          +--anguivi|Solang8_01g042280
+|       +**| (0/60)
+|       |  +--macrocarpon|Solmac3_12g019670
++-------| (98.8/99)
+        |  +**anguivi|Solang8_01g042300
+        +--| (92.4/94)
+           +--macrocarpon|Solmac3_01g040080
+
+Tree in newick format:
+
+((((tomato|Solyc01g107780:0.0983800136,(((aethiopicum|Solaet3_01g040690:0.0028547074,anguivi|Solang8_01g042230:0.0000010246)92/100:0.0086404675,macrocarpon|Solmac3_01g040030:0.0028528368)89.4/98:0.0155277130,torvum|Soltor1_01g041060:0.0317100803)98.3/98:0.0478362857)48.5/77:0.0409276020,((aethiopicum|Solaet3_01g040680:0.0000010246,anguivi|Solang8_01g042220:0.0028355887)75.6/98:0.0029023598,macrocarpon|Solmac3_01g040020:0.0200260754)99.9/100:0.1217235883)99.9/100:0.3052064188,((((tomato|Solyc07g043410:0.1368173102,(((aethiopicum|Solaet3_07g025770:0.0000010246,anguivi|Solang8_07g023880:0.0000010246)93.7/100:0.0116819602,macrocarpon|Solmac3_07g016090:0.0028989954)98/100:0.0373554971,torvum|Soltor1_10g021360:0.0449963039)91.7/97:0.0453367598)99.9/100:0.2145592752,(aethiopicum|Solaet3_12g002300:0.0157768051,macrocarpon|Solmac3_12g002140:0.0274216282)99.9/100:0.1934553825)100/100:0.3012504297,((((tomato|Solyc12g088690:0.2006139269,(aethiopicum|Solaet3_12g024180:0.0357748078,torvum|Soltor1_12g024980:0.0149440892)98.2/99:0.0566036347)95.2/96:0.0418432559,(tomato|Solyc12g088700:0.0407172912,tomato|Solyc12g088710:0.0754666892)89.3/92:0.0244437836)37.4/65:0.0212619901,(((aethiopicum|Solaet3_12g024200:0.0000010246,anguivi|Solang8_12g024790:0.0000010246)94.5/100:0.0148205464,torvum|Soltor1_12g025000:0.0256591996)38.6/79:0.0081321255,macrocarpon|Solmac3_12g023180:0.0104746042)98.5/98:0.0492944996)86.9/90:0.0313537855,((aethiopicum|Solaet3_12g024190:0.0109037646,anguivi|Solang8_12g024780:0.0181441282)98.4/97:0.0314072109,torvum|Soltor1_12g024990:0.0628159479)90.8/96:0.0267097828)100/100:0.2015806540)80.3/90:0.0360423933,((tomato|Solyc07g043490:0.1292501172,(((aethiopicum|Solaet3_07g025830:0.0000010246,anguivi|Solang8_07g023950:0.0000010246)87.4/99:0.0083284564,macrocarpon|Solmac3_07g016130:0.0060069174)99.9/100:0.0519294394,torvum|Soltor1_07g014640:0.0206488086)96.6/99:0.0605863091)100/100:0.1956963892,(tomato|Solyc08g077080:0.1025457578,((((aethiopicum|Solaet3_08g020910:0.0000010246,anguivi|Solang8_08g022000:0.0000028432)79.8/97:0.0084815193,((torvum|Soltor1_08g020400:0.0383408448,(torvum|Soltor1_08g020440:0.0000010246,torvum|Soltor1_08g020460:0.0000010246)76.6/98:0.0038052915)87.4/96:0.0077252156,torvum|Soltor1_08g020420:0.0028467267)95/99:0.0163242557)93.2/94:0.0213239456,macrocarpon|Solmac3_08g019680:0.0303045087)59.4/44:0.0121075882,((aethiopicum|Solaet3_08g020950:0.0000010246,anguivi|Solang8_08g022030:0.0000010246)87.2/97:0.0089560756,macrocarpon|Solmac3_08g019710:0.0232779726)83.3/45:0.0101489538)97.1/99:0.0473743486)98/100:0.0912155282)100/100:0.2284847589)99.9/98:0.2895625817)75.8/88:0.1602685123,tomato|Solyc05g012670:2.4763595629,((anguivi|Solang8_01g042280:0.0094934715,macrocarpon|Solmac3_12g019670:0.0337851812)0/60:0.0000026176,(anguivi|Solang8_01g042300:0.0000023429,macrocarpon|Solmac3_01g040080:0.0195007450)92.4/94:0.0214270698)98.8/99:0.3397528142);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8238.286348
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+             +--tomato|Solyc01g107780
+          +--| (77)
+          |  |        +--aethiopicum|Solaet3_01g040690
+          |  |     +--| (100)
+          |  |     |  +--anguivi|Solang8_01g042230
+          |  |  +--| (98)
+          |  |  |  +--macrocarpon|Solmac3_01g040030
+          |  +--| (98)
+          |     +--torvum|Soltor1_01g041060
+   +------| (100)
+   |      |     +--aethiopicum|Solaet3_01g040680
+   |      |  +--| (98)
+   |      |  |  +--anguivi|Solang8_01g042220
+   |      +--| (100)
+   |         +--macrocarpon|Solmac3_01g040020
++--| (88)
+|  |                     +--tomato|Solyc07g043410
+|  |                +----| (100)
+|  |                |    |        +--aethiopicum|Solaet3_07g025770
+|  |                |    |     +--| (100)
+|  |                |    |     |  +--anguivi|Solang8_07g023880
+|  |                |    |  +--| (100)
+|  |                |    |  |  +--macrocarpon|Solmac3_07g016090
+|  |                |    +--| (97)
+|  |                |       +--torvum|Soltor1_10g021360
+|  |         +------| (100)
+|  |         |      |   +--aethiopicum|Solaet3_12g002300
+|  |         |      +---| (100)
+|  |         |          +--macrocarpon|Solmac3_12g002140
+|  |      +--| (90)
+|  |      |  |            +---tomato|Solyc12g088690
+|  |      |  |         +--| (96)
+|  |      |  |         |  |  +--aethiopicum|Solaet3_12g024180
+|  |      |  |         |  +--| (99)
+|  |      |  |         |     +--torvum|Soltor1_12g024980
+|  |      |  |      +--| (65)
+|  |      |  |      |  |  +--tomato|Solyc12g088700
+|  |      |  |      |  +--| (92)
+|  |      |  |      |     +--tomato|Solyc12g088710
+|  |      |  |   +--| (90)
+|  |      |  |   |  |        +--aethiopicum|Solaet3_12g024200
+|  |      |  |   |  |     +--| (100)
+|  |      |  |   |  |     |  +--anguivi|Solang8_12g024790
+|  |      |  |   |  |  +--| (79)
+|  |      |  |   |  |  |  +--torvum|Soltor1_12g025000
+|  |      |  |   |  +--| (98)
+|  |      |  |   |     +--macrocarpon|Solmac3_12g023180
+|  |      |  +---| (100)
+|  |      |      |     +--aethiopicum|Solaet3_12g024190
+|  |      |      |  +--| (97)
+|  |      |      |  |  +--anguivi|Solang8_12g024780
+|  |      |      +--| (96)
+|  |      |         +--torvum|Soltor1_12g024990
+|  +------| (98)
+|         |        +--tomato|Solyc07g043490
+|         |    +---| (100)
+|         |    |   |        +--aethiopicum|Solaet3_07g025830
+|         |    |   |     +--| (99)
+|         |    |   |     |  +--anguivi|Solang8_07g023950
+|         |    |   |  +--| (100)
+|         |    |   |  |  +--macrocarpon|Solmac3_07g016130
+|         |    |   +--| (99)
+|         |    |      +--torvum|Soltor1_07g014640
+|         +----| (100)
+|              |  +--tomato|Solyc08g077080
+|              +--| (100)
+|                 |           +--aethiopicum|Solaet3_08g020910
+|                 |        +--| (97)
+|                 |        |  +--anguivi|Solang8_08g022000
+|                 |     +--| (94)
+|                 |     |  |     +--torvum|Soltor1_08g020400
+|                 |     |  |  +--| (96)
+|                 |     |  |  |  |  +--torvum|Soltor1_08g020440
+|                 |     |  |  |  +--| (98)
+|                 |     |  |  |     +--torvum|Soltor1_08g020460
+|                 |     |  +--| (99)
+|                 |     |     +--torvum|Soltor1_08g020420
+|                 |  +--| (44)
+|                 |  |  +--macrocarpon|Solmac3_08g019680
+|                 +--| (99)
+|                    |     +--aethiopicum|Solaet3_08g020950
+|                    |  +--| (97)
+|                    |  |  +--anguivi|Solang8_08g022030
+|                    +--| (45)
+|                       +--macrocarpon|Solmac3_08g019710
+|
++-----------------------------------------------------------tomato|Solyc05g012670
+|
+|          +--anguivi|Solang8_01g042280
+|       +--| (60)
+|       |  +--macrocarpon|Solmac3_12g019670
++-------| (99)
+        |  +--anguivi|Solang8_01g042300
+        +--| (94)
+           +--macrocarpon|Solmac3_01g040080
+
+
+Consensus tree in newick format: 
+
+((((tomato|Solyc01g107780:0.0983640315,(((aethiopicum|Solaet3_01g040690:0.0028532299,anguivi|Solang8_01g042230:0.0000023591)100:0.0086387579,macrocarpon|Solmac3_01g040030:0.0028513591)98:0.0155246864,torvum|Soltor1_01g041060:0.0317051556)98:0.0478286374)77:0.0409337091,((aethiopicum|Solaet3_01g040680:0.0000023591,anguivi|Solang8_01g042220:0.0028340315)98:0.0029008272,macrocarpon|Solmac3_01g040020:0.0200220132)100:0.1216900415)100:0.3052344523,((((tomato|Solyc07g043410:0.1367905882,(((aethiopicum|Solaet3_07g025770:0.0000023591,anguivi|Solang8_07g023880:0.0000023591)100:0.0116791879,macrocarpon|Solmac3_07g016090:0.0028973322)100:0.0373455870,torvum|Soltor1_10g021360:0.0449879014)97:0.0453235320)100:0.2145037369,(aethiopicum|Solaet3_12g002300:0.0157748039,macrocarpon|Solmac3_12g002140:0.0274132828)100:0.1934115930)100:0.3011649222,((((tomato|Solyc12g088690:0.2005579471,(aethiopicum|Solaet3_12g024180:0.0357655684,torvum|Soltor1_12g024980:0.0149400753)99:0.0565876806)96:0.0418386478,(tomato|Solyc12g088700:0.0407039730,tomato|Solyc12g088710:0.0754464920)92:0.0244381276)65:0.0212525598,(((aethiopicum|Solaet3_12g024200:0.0000023591,anguivi|Solang8_12g024790:0.0000023591)100:0.0148168492,torvum|Soltor1_12g025000:0.0256526761)79:0.0081312109,macrocarpon|Solmac3_12g023180:0.0104700728)98:0.0492807410)90:0.0313501562,((aethiopicum|Solaet3_12g024190:0.0109032461,anguivi|Solang8_12g024780:0.0181376251)97:0.0313983394,torvum|Soltor1_12g024990:0.0628008542)96:0.0267045733)100:0.2015220930)90:0.0360293831,((tomato|Solyc07g043490:0.1292171845,(((aethiopicum|Solaet3_07g025830:0.0000023591,anguivi|Solang8_07g023950:0.0000023591)99:0.0083251817,macrocarpon|Solmac3_07g016130:0.0060048327)100:0.0519121141,torvum|Soltor1_07g014640:0.0206429691)99:0.0605625670)100:0.1956145421,(tomato|Solyc08g077080:0.1025056484,((((aethiopicum|Solaet3_08g020910:0.0000023591,anguivi|Solang8_08g022000:0.0000023626)97:0.0084775339,((torvum|Soltor1_08g020400:0.0383263939,(torvum|Soltor1_08g020440:0.0000023591,torvum|Soltor1_08g020460:0.0000023591)98:0.0038037964)96:0.0077217415,torvum|Soltor1_08g020420:0.0028446927)99:0.0163184808)94:0.0213192691,macrocarpon|Solmac3_08g019680:0.0302919067)44:0.0121024208,((aethiopicum|Solaet3_08g020950:0.0000023591,anguivi|Solang8_08g022030:0.0000023591)97:0.0089517495,macrocarpon|Solmac3_08g019710:0.0232707397)45:0.0101457210)99:0.0473642045)100:0.0912152197)100:0.2284194247)98:0.2894991434)88:0.1574903621,tomato|Solyc05g012670:2.4765007110,((anguivi|Solang8_01g042280:0.0094920272,macrocarpon|Solmac3_12g019670:0.0337791029)60:0.0000025219,(anguivi|Solang8_01g042300:0.0000023626,macrocarpon|Solmac3_01g040080:0.0194963637)94:0.0214230621)99:0.3419628627);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/pathway_ortholog_audit/GAME1/tree.treefile -m "Q.PLANT+G4{1.647}" --length 360
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/pathway_ortholog_audit/GAME1/set.mafft.trimal.faa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/pathway_ortholog_audit/GAME1/set.mafft.trimal.faa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec 23 07:12:03 2026
+Total CPU time used: 185.470674 seconds (0h:3m:5s)
+Total wall-clock time used: 106.7959099 seconds (0h:1m:46s)
+

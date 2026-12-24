@@ -116,7 +116,7 @@ labels = [short[k] for k, _ in GENOMES]
 colors = [OKABE[v["species"]] for _, v in GENOMES]
 hatch = ["//" if v["assembly"] == "T2T" else "" for _, v in GENOMES]
 
-# BUSCO completeness lives in the supplementary parity table (keyed by the short
+# BUSCO completeness lives in the supplemental parity table (keyed by the short
 # genome name), so pull it here rather than re-running BUSCO just for panel d.
 busco = pd.read_csv(ROOT / "results" / "supplementary" / "paper1" /
                     "SupplementaryData_P1S1_genome_parity_busco.tsv", sep="\t")

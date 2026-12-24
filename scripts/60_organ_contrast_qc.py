@@ -50,6 +50,11 @@ QC_FAIL = ROOT / "results/source_data/organ_qc_fail_positions.tsv"
 # thresholds (documented in the module docstring)
 EXCHET_MIN = 1e-6
 DP_LO_FRAC, DP_HI_FRAC = 0.25, 2.0
+# 2026-12-22 (GAME17/GAME18 removed, 9 loci): DP thresholds frozen at the 11-locus values (median 1,091 ->
+# [272.75, 2182]) so the SNP set at the nine retained loci is unchanged and matches scripts/62 (DP 273-2182).
+# Re-deriving the median from the nine loci (1,039 -> [259.75, 2078]) would flip 31 SNPs at retained loci.
+# Set to None to re-derive from the current loci.
+DP_FIXED = (272.75, 2182.0)
 MQ_MIN = 40.0
 MQ0F_MAX = 0.10
 
@@ -106,6 +111,8 @@ def main():
     dps = [s["dp"] for s in all_snps if s["dp"] is not None]
     dp_med = statistics.median(dps) if dps else 0.0
     dp_lo, dp_hi = DP_LO_FRAC * dp_med, DP_HI_FRAC * dp_med
+    if DP_FIXED is not None:   # thresholds frozen at the 11-locus values (see DP_FIXED)
+        dp_lo, dp_hi = DP_FIXED
 
     for s in all_snps:
         reasons = []

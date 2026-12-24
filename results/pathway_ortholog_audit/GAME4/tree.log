@@ -1,0 +1,203 @@
+IQ-TREE version 3.1.3 for MacOS Intel 64-bit built Jul 26 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Benjamins-MacBook-Pro.local (SSE4.2, 32 GB RAM)
+Command: iqtree3 -s results/pathway_ortholog_audit/GAME4/set.mafft.trimal.faa -m MFP -B 1000 -alrt 1000 -T 2 --seed 20261223 -o tomato|Solyc03g111930 --prefix results/pathway_ortholog_audit/GAME4/tree -redo --quiet
+Seed:    20261223 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Wed Dec 23 07:10:16 2026
+Kernel:  SSE2 - 2 threads (12 CPU cores detected)
+
+Reading alignment file results/pathway_ortholog_audit/GAME4/set.mafft.trimal.faa ... Fasta format detected
+Reading fasta file: done in 0.000441074 secs using 90.46% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.000792027 secs using 167.7% CPU
+Alignment has 51 sequences with 408 columns, 401 distinct patterns
+367 parsimony-informative, 20 singleton sites, 21 constant sites
+                               Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 3.00407e-05 secs using 149.8% CPU
+   1  tomato|Solyc01g080900            2.21%    passed     90.15%
+   2  tomato|Solyc02g065750           23.04%    passed     85.00%
+   3  tomato|Solyc02g089160            6.86%    passed     82.24%
+   4  tomato|Solyc03g111930            8.09%    passed     37.27%
+   5  tomato|Solyc03g121510           10.29%    passed     81.40%
+   6  tomato|Solyc04g078900            4.66%    passed     77.33%
+   7  tomato|Solyc08g005610            6.13%    passed     96.17%
+   8  tomato|Solyc08g007050            1.47%    passed     99.42%
+   9  tomato|Solyc08g075320            7.35%    passed     81.81%
+  10  tomato|Solyc10g007860            2.94%    passed     86.03%
+  11  tomato|Solyc12g006460            2.94%    passed     96.77%
+  12  aethiopicum|Solaet3_01g024730    2.21%    passed     89.41%
+  13  aethiopicum|Solaet3_06g009740    5.39%    passed     81.11%
+  14  aethiopicum|Solaet3_06g020090    1.96%    passed     72.63%
+  15  aethiopicum|Solaet3_08g005700    2.94%    passed     95.74%
+  16  aethiopicum|Solaet3_08g021040   53.19%    passed     87.23%
+  17  aethiopicum|Solaet3_08g021050   53.43%    passed      9.43%
+  18  aethiopicum|Solaet3_10g021600    2.94%    passed     90.15%
+  19  aethiopicum|Solaet3_12g024450    1.47%    passed     99.99%
+  20  aethiopicum|Solaet3_12g024460    1.47%    passed     97.34%
+  21  aethiopicum|Solaet3_12g024480    3.68%    passed     98.82%
+  22  anguivi|Solang8_01g025800        2.21%    passed     89.41%
+  23  anguivi|Solang8_02g031490        6.86%    passed     93.54%
+  24  anguivi|Solang8_06g009600        5.39%    passed     81.11%
+  25  anguivi|Solang8_06g020290        1.96%    passed     72.63%
+  26  anguivi|Solang8_08g006260        2.94%    passed     94.63%
+  27  anguivi|Solang8_10g021550        2.94%    passed     91.92%
+  28  anguivi|Solang8_11g004350        4.66%    passed     69.87%
+  29  anguivi|Solang8_12g025040        1.47%    passed     99.98%
+  30  anguivi|Solang8_12g025050        1.47%    passed     95.97%
+  31  anguivi|Solang8_12g025060        1.47%    passed     98.52%
+  32  macrocarpon|Solmac3_01g023820    2.21%    passed     90.70%
+  33  macrocarpon|Solmac3_06g018450    8.58%    passed     77.27%
+  34  macrocarpon|Solmac3_08g005930    2.94%    passed     94.72%
+  35  macrocarpon|Solmac3_08g019900    3.19%    passed     64.76%
+  36  macrocarpon|Solmac3_08g019910    3.19%    passed     64.76%
+  37  macrocarpon|Solmac3_08g019920   51.72%    passed     99.91%
+  38  macrocarpon|Solmac3_10g020950    2.94%    passed     73.02%
+  39  macrocarpon|Solmac3_12g023430    1.47%    passed     99.96%
+  40  macrocarpon|Solmac3_12g023440    2.70%    passed     98.97%
+  41  macrocarpon|Solmac3_12g023450    3.92%    passed     99.80%
+  42  torvum|Soltor1_01g024660         2.21%    passed     94.31%
+  43  torvum|Soltor1_02g030720         6.86%    passed     87.95%
+  44  torvum|Soltor1_03g037730        11.03%    passed     73.63%
+  45  torvum|Soltor1_06g011890         5.39%    passed     63.49%
+  46  torvum|Soltor1_08g002280         6.13%    passed     98.62%
+  47  torvum|Soltor1_08g005850         2.94%    passed     93.28%
+  48  torvum|Soltor1_11g004770         4.66%    passed     88.02%
+  49  torvum|Soltor1_12g025270         1.47%    passed     99.78%
+  50  torvum|Soltor1_12g025290         1.47%    passed     99.03%
+  51  torvum|Soltor1_12g025310         1.47%    passed     99.02%
+WARNING: 3 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                            7.11%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+NOTE: anguivi|Solang8_01g025800 is identical to aethiopicum|Solaet3_01g024730 but kept for subsequent analysis
+NOTE: anguivi|Solang8_06g009600 is identical to aethiopicum|Solaet3_06g009740 but kept for subsequent analysis
+NOTE: anguivi|Solang8_06g020290 is identical to aethiopicum|Solaet3_06g020090 but kept for subsequent analysis
+NOTE: macrocarpon|Solmac3_08g019910 is identical to macrocarpon|Solmac3_08g019900 but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.000540972 secs using 91.32% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.008 seconds
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -13633.232
+Optimal log-likelihood: -13632.489
+Proportion of invariable sites: 0.027
+Gamma shape alpha: 3.107
+Parameters optimization took 1 rounds (0.199 sec)
+Time for fast ML tree search: 2.252 seconds
+
+NOTE: ModelFinder requires 34 MB RAM!
+ModelFinder will test up to 1232 protein models (sample size: 408 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+Akaike Information Criterion:           Q.PLANT+F+I+G4
+Corrected Akaike Information Criterion: Q.PLANT+F+I+G4
+Bayesian Information Criterion:         Q.PLANT+I+G4
+Best-fit model: Q.PLANT+I+G4 chosen according to BIC
+
+All model information printed to results/pathway_ortholog_audit/GAME4/tree.model.gz
+CPU time for ModelFinder: 85.560 seconds (0h:1m:25s)
+Wall-clock time for ModelFinder: 50.006 seconds (0h:0m:50s)
+Generating 1000 samples for ultrafast bootstrap (seed: 20261223)...
+
+NOTE: 14 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+Thoroughly optimizing +I+G parameters from 10 start values...
+Init pinv, alpha: 0.000, 3.374 / Estimate: 0.032, 2.587 / LogL: -13605.425
+Init pinv, alpha: 0.006, 3.374 / Estimate: 0.031, 2.585 / LogL: -13605.427
+Init pinv, alpha: 0.011, 3.374 / Estimate: 0.032, 2.597 / LogL: -13605.420
+Init pinv, alpha: 0.017, 3.374 / Estimate: 0.032, 2.592 / LogL: -13605.426
+Init pinv, alpha: 0.023, 3.374 / Estimate: 0.032, 2.599 / LogL: -13605.423
+Init pinv, alpha: 0.029, 3.374 / Estimate: 0.032, 2.603 / LogL: -13605.421
+Init pinv, alpha: 0.034, 3.374 / Estimate: 0.033, 2.608 / LogL: -13605.421
+Init pinv, alpha: 0.040, 3.374 / Estimate: 0.033, 2.608 / LogL: -13605.421
+Init pinv, alpha: 0.046, 3.374 / Estimate: 0.033, 2.610 / LogL: -13605.421
+Init pinv, alpha: 0.051, 3.374 / Estimate: 0.033, 2.611 / LogL: -13605.421
+Optimal pinv,alpha: 0.032, 2.597 / LogL: -13605.420
+
+Parameters optimization took 6.196 sec
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.101594 secs using 198.3% CPU
+Computing ML distances took 0.101945 sec (of wall-clock time) 0.201782 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 9.39369e-05 secs using 206.5% CPU
+Constructing RapidNJ tree: done in 0.00133109 secs using 190.4% CPU
+Computing RapidNJ tree took 0.001477 sec (of wall-clock time) 0.002968 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -13641.053
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.824 second
+Computing log-likelihood of 98 initial trees ... 3.929 seconds
+Current best score: -13605.420
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -13603.777
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 4: -13601.959
+Iteration 10 / LogL: -13603.829 / Time: 0h:1m:5s
+Iteration 20 / LogL: -13603.483 / Time: 0h:1m:11s
+Finish initializing candidate tree set (8)
+Current best tree score: -13601.959 / CPU time: 14.978
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -13606.336 / Time: 0h:1m:19s (0h:1m:15s left)
+Iteration 40 / LogL: -13603.174 / Time: 0h:1m:26s (0h:1m:0s left)
+Iteration 50 / LogL: -13603.093 / Time: 0h:1m:33s (0h:0m:47s left)
+Log-likelihood cutoff on original alignment: -13639.320
+Iteration 60 / LogL: -13605.959 / Time: 0h:1m:41s (0h:0m:38s left)
+Iteration 70 / LogL: -13603.510 / Time: 0h:1m:49s (0h:0m:29s left)
+Iteration 80 / LogL: -13603.864 / Time: 0h:1m:57s (0h:0m:20s left)
+Iteration 90 / LogL: -13604.324 / Time: 0h:2m:4s (0h:0m:11s left)
+Iteration 100 / LogL: -13604.206 / Time: 0h:2m:11s (0h:0m:3s left)
+Log-likelihood cutoff on original alignment: -13639.320
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.999
+TREE SEARCH COMPLETED AFTER 105 ITERATIONS / Time: 0h:2m:14s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -13601.959
+Optimal log-likelihood: -13601.955
+Proportion of invariable sites: 0.032
+Gamma shape alpha: 2.571
+Parameters optimization took 1 rounds (0.110 sec)
+BEST SCORE FOUND : -13601.955
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.282 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file results/pathway_ortholog_audit/GAME4/tree.splits.nex
+Total tree length: 12.694
+
+Total number of iterations: 105
+CPU time used for tree search: 141.286 sec (0h:2m:21s)
+Wall-clock time used for tree search: 78.073 sec (0h:1m:18s)
+Total CPU time used: 240.309 sec (0h:4m:0s)
+Total wall-clock time used: 135.193 sec (0h:2m:15s)
+
+Computing bootstrap consensus tree...
+Reading input file results/pathway_ortholog_audit/GAME4/tree.splits.nex...
+51 taxa and 180 splits.
+Consensus tree written to results/pathway_ortholog_audit/GAME4/tree.contree
+Reading input trees file results/pathway_ortholog_audit/GAME4/tree.contree
+Log-likelihood of consensus tree: -13601.984
+
+Analysis results written to: 
+  IQ-TREE report:                results/pathway_ortholog_audit/GAME4/tree.iqtree
+  Maximum-likelihood tree:       results/pathway_ortholog_audit/GAME4/tree.treefile
+  Likelihood distances:          results/pathway_ortholog_audit/GAME4/tree.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          results/pathway_ortholog_audit/GAME4/tree.splits.nex
+  Consensus tree:                results/pathway_ortholog_audit/GAME4/tree.contree
+  Screen log file:               results/pathway_ortholog_audit/GAME4/tree.log
+
+Date and Time: Wed Dec 23 07:12:31 2026

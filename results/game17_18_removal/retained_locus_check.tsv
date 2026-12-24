@@ -1,0 +1,135 @@
+file	row	column	status	old	new
+results/tables/Table_P1_organ_contrast.tsv	SGT2	holm_p	changed	0.9103	0.7448
+results/tables/Table_P1_organ_contrast.tsv	SGT2	bh_p	changed	0.3553	0.3634
+results/tables/Table_P1_organ_contrast.tsv	GAME1	holm_p	changed	1.0000	0.9013
+results/tables/Table_P1_organ_contrast.tsv	GAME1	bh_p	changed	0.3553	0.3634
+results/tables/Table_P1_organ_contrast.tsv	GAME17	-	row removed		
+results/tables/Table_P1_organ_contrast.tsv	GAME11	bh_p	changed	0.3553	0.3634
+results/tables/Table_P1_organ_contrast.tsv	GAME2	bh_p	changed	0.3553	0.3634
+results/tables/Table_P1_organ_contrast.tsv	GAME6	bh_p	changed	0.5730	0.5358
+results/tables/Table_P1_organ_contrast.tsv	GAME7	bh_p	changed	0.5730	0.5358
+results/tables/Table_P1_organ_contrast.tsv	GAME4	bh_p	changed	0.5730	0.5358
+results/tables/Table_P1_organ_contrast.tsv	SGT3	bh_p	changed	0.6471	0.5956
+results/tables/Table_P1_organ_contrast.tsv	GAME18	-	row removed		
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME17	-	row removed		
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME2	gene_fst_gs_lo	changed	0.2142	0.2152
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME2	gene_fst_gs_hi	changed	0.3130	0.3132
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME2	pbs_gilo_lo	changed	0.0944	0.0940
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME2	pbs_gilo_hi	changed	0.1405	0.1402
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME2	pbs_shum_lo	changed	0.1291	0.1290
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME2	pbs_shum_hi	changed	0.2537	0.2539
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME2	partition_sign_stability	changed	0.9848	0.9852
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME11	gene_fst_gs_lo	changed	0.2187	0.2181
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME11	gene_fst_gs_hi	changed	0.3132	0.3130
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME11	pbs_gilo_lo	changed	0.0560	0.0555
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME11	pbs_gilo_hi	changed	0.1322	0.1320
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME11	pbs_shum_lo	changed	0.1644	0.1637
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME11	pbs_shum_hi	changed	0.2677	0.2684
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME11	partition_sign_stability	changed	0.9999	0.9998
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME6	gene_fst_gs_lo	changed	0.1316	0.1318
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME6	gene_fst_gs_hi	changed	0.2032	0.2036
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME6	pbs_gilo_lo	changed	0.0691	0.0697
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME6	pbs_gilo_hi	changed	0.1034	0.1036
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME6	pbs_shum_lo	changed	0.0692	0.0693
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME6	pbs_shum_hi	changed	0.1313	0.1311
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME6	partition_sign_stability	changed	0.6188	0.6215
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME1	gene_fst_gs_lo	changed	0.2541	0.2554
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME1	gene_fst_gs_hi	changed	0.3656	0.3653
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME1	pbs_gilo_lo	changed	0.1007	0.1013
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME1	pbs_gilo_hi	changed	0.1825	0.1830
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME1	pbs_shum_lo	changed	0.1735	0.1750
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME1	pbs_shum_hi	changed	0.2957	0.2945
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME1	partition_sign_stability	changed	0.9980	0.9985
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME7	gene_fst_gs_lo	changed	0.1204	0.1201
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME7	gene_fst_gs_hi	changed	0.1673	0.1667
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME7	pbs_gilo_lo	changed	-0.0546	-0.0542
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME7	pbs_gilo_hi	changed	0.0209	0.0205
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME7	pbs_shum_lo	changed	0.1303	0.1314
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME7	pbs_shum_hi	changed	0.2170	0.2162
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME7	pbs_gilo_pos_frac	changed	0.1721	0.1732
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME4	pbs_gilo_lo	changed	0.0452	0.0453
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME4	pbs_shum_lo	changed	0.0790	0.0788
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME4	pbs_shum_hi	changed	0.1160	0.1157
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT2	gene_fst_gs_lo	changed	0.3060	0.3065
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT2	pbs_gilo_lo	changed	0.4500	0.4499
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT2	pbs_gilo_hi	changed	0.5881	0.5888
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT2	pbs_shum_lo	changed	-0.1107	-0.1096
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT2	pbs_shum_hi	changed	-0.0270	-0.0261
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT2	pbs_shum_pos_frac	changed	0.0012	0.0005
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT3	gene_fst_gs_lo	changed	0.0828	0.0830
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT3	gene_fst_gs_hi	changed	0.1256	0.1255
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT3	pbs_gilo_lo	changed	0.0693	0.0692
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT3	pbs_gilo_hi	changed	0.1339	0.1336
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT3	pbs_shum_lo	changed	-0.0172	-0.0176
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT3	pbs_shum_hi	changed	0.0365	0.0366
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT3	partition_sign_stability	changed	0.9991	0.9989
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT3	pbs_shum_pos_frac	changed	0.7232	0.7255
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME18	-	row removed		
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT2	null_median_fst	changed	0.1184	0.1174
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT2	null_p95_fst	changed	0.4029	0.4009
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT2	emp_p_matched	changed	0.0857	0.0787
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT2	holm_matched	changed	0.9426	0.7082
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT2	bh_matched	changed	0.3350	0.3354
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME1	null_median_fst	changed	0.1167	0.1186
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME1	null_p95_fst	changed	0.3995	0.4067
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME1	emp_p_matched	changed	0.1113	0.1153
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME1	holm_matched	changed	1.0000	0.9223
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME1	bh_matched	changed	0.3350	0.3354
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME17	-	row removed		
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME2	null_median_fst	changed	0.1171	0.1170
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME2	null_p95_fst	changed	0.4009	0.4016
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME2	emp_p_matched	changed	0.1513	0.1491
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME2	bh_matched	changed	0.3350	0.3354
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME11	null_median_fst	changed	0.1178	0.1174
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME11	null_p95_fst	changed	0.4029	0.4010
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME11	emp_p_matched	changed	0.1523	0.1481
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME11	bh_matched	changed	0.3350	0.3354
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME6	null_median_fst	changed	0.1206	0.1188
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME6	null_p95_fst	changed	0.4031	0.4004
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME6	emp_p_matched	changed	0.3409	0.3338
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME6	bh_matched	changed	0.6179	0.5672
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME7	null_median_fst	changed	0.1188	0.1205
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME7	null_p95_fst	changed	0.3952	0.3960
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME7	emp_p_matched	changed	0.4063	0.4144
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME7	bh_matched	changed	0.6179	0.5672
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME4	null_median_fst	changed	0.1260	0.1244
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME4	null_p95_fst	changed	0.4000	0.3991
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME4	emp_p_matched	changed	0.4494	0.4412
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME4	bh_matched	changed	0.6179	0.5672
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT3	null_median_fst	changed	0.1242	0.1219
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT3	null_p95_fst	changed	0.3992	0.4017
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT3	emp_p_matched	changed	0.5623	0.5503
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT3	bh_matched	changed	0.6873	0.6191
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME18	-	row removed		
+results/tables/Table_P1_pbs_standardized.tsv	GAME17	-	row removed		
+results/tables/Table_P1_pbs_standardized.tsv	GAME18	-	row removed		
+results/tables/Table_P1_organ_qc_per_locus.tsv	GAME17	-	row removed		
+results/tables/Table_P1_organ_qc_per_locus.tsv	GAME18	-	row removed		
+results/tables/Table_P1_coding_burden_null.tsv	GAME1	exp_subs	changed	4.24	4.13
+results/tables/Table_P1_coding_burden_null.tsv	GAME1	sim_p_ge_obs	changed	0.24589	0.22684
+results/tables/Table_P1_coding_burden_null.tsv	GAME1	binom_p_ge_obs	changed	0.24586	0.22621
+results/tables/Table_P1_coding_burden_null.tsv	GAME2	exp_subs	changed	3.84	3.74
+results/tables/Table_P1_coding_burden_null.tsv	GAME2	sim_p_ge_obs	changed	0.54455	0.52417
+results/tables/Table_P1_coding_burden_null.tsv	GAME2	binom_p_ge_obs	changed	0.54505	0.52277
+results/tables/Table_P1_coding_burden_null.tsv	GAME4	exp_subs	changed	3.69	3.59
+results/tables/Table_P1_coding_burden_null.tsv	GAME4	sim_p_ge_obs	changed	0.00001	0.00000
+results/tables/Table_P1_coding_burden_null.tsv	GAME4	binom_p_ge_obs	changed	0.00001	0.00000
+results/tables/Table_P1_coding_burden_null.tsv	GAME6	exp_subs	changed	3.95	3.85
+results/tables/Table_P1_coding_burden_null.tsv	GAME6	sim_p_ge_obs	changed	0.77007	0.75297
+results/tables/Table_P1_coding_burden_null.tsv	GAME6	binom_p_ge_obs	changed	0.77117	0.75468
+results/tables/Table_P1_coding_burden_null.tsv	GAME7	obs_subs	changed	5	4
+results/tables/Table_P1_coding_burden_null.tsv	GAME7	exp_subs	changed	3.97	3.86
+results/tables/Table_P1_coding_burden_null.tsv	GAME7	sim_p_ge_obs	changed	0.36616	0.54799
+results/tables/Table_P1_coding_burden_null.tsv	GAME7	binom_p_ge_obs	changed	0.36419	0.54862
+results/tables/Table_P1_coding_burden_null.tsv	GAME11	exp_subs	changed	2.61	2.54
+results/tables/Table_P1_coding_burden_null.tsv	GAME11	sim_p_ge_obs	changed	0.93358	0.92912
+results/tables/Table_P1_coding_burden_null.tsv	GAME11	binom_p_ge_obs	changed	0.93336	0.92830
+results/tables/Table_P1_coding_burden_null.tsv	SGT1	exp_subs	changed	4.78	4.65
+results/tables/Table_P1_coding_burden_null.tsv	SGT1	sim_p_ge_obs	changed	0.99448	0.99297
+results/tables/Table_P1_coding_burden_null.tsv	SGT1	binom_p_ge_obs	changed	0.99401	0.99312
+results/tables/Table_P1_coding_burden_null.tsv	SGT2	exp_subs	changed	4.78	4.65
+results/tables/Table_P1_coding_burden_null.tsv	SGT3	exp_subs	changed	5.13	4.99
+results/tables/Table_P1_coding_burden_null.tsv	SGT3	sim_p_ge_obs	changed	0.90510	0.89435
+results/tables/Table_P1_coding_burden_null.tsv	SGT3	binom_p_ge_obs	changed	0.90335	0.89285
+results/tables/Table_P1_partition_null.tsv	GAME17	-	row removed		
+results/tables/Table_P1_partition_null.tsv	GAME18	-	row removed		

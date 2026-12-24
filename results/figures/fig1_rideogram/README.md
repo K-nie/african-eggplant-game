@@ -1,4 +1,4 @@
-# Fig 1 build (2026-12-08)
+# Figure 1 build (2026-12-08)
 
 Panels a–d: `scripts/fig1_rideogram.R` (RIdeogram 0.2.2). Karyotypes `docs/manuscript/tbtools_inputs/chromosome_map/<sp>.chrlen.txt`
 (chromosomes 1–12, to scale), gene density in 1 Mb windows (`GFFex` on `<sp>.genes.gff3`, gray #f0f0f0 → #4d4d4d), loci from

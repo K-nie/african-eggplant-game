@@ -1,0 +1,10 @@
+species	candidate	candidate_chr	candidate_collinear_tomato	flank_blocks(10 genes each side)	flank_tomato_region
+aethiopicum	Solaet3_07g008740	chr7	-	{585: 15}	Solyc04g008220..Solyc04g008420 (15 tomato genes; chr ['SL4.0ch04'])
+aethiopicum	Solaet3_12g007260	chr12	Solyc05g055343[879];Solyc11g007470[905]	{905: 12, 879: 12}	Solyc05g055300..Solyc11g007770 (24 tomato genes; chr ['SL4.0ch05', 'SL4.0ch11'])
+anguivi	Solang8_07g008430	chr7	-	{602: 15, 594: 2}	Solyc01g005070..Solyc04g008420 (17 tomato genes; chr ['SL4.0ch01', 'SL4.0ch04'])
+anguivi	Solang8_12g006750	chr12	Solyc05g055343[883];Solyc11g007470[908]	{908: 11, 883: 12}	Solyc05g055300..Solyc11g007770 (23 tomato genes; chr ['SL4.0ch05', 'SL4.0ch11'])
+macrocarpon	Solmac3_04g007640	chr4	-	{324: 3, 337: 14}	Solyc01g005040..Solyc04g008420 (17 tomato genes; chr ['SL4.0ch01', 'SL4.0ch04'])
+macrocarpon	Solmac3_12g006910	chr12	Solyc05g055343[854];Solyc11g007470[883]	{854: 13, 883: 11}	Solyc05g055290..Solyc11g007770 (24 tomato genes; chr ['SL4.0ch05', 'SL4.0ch11'])
+macrocarpon	Solmac3_12g003900	chr12	Solyc05g053120[854];Solyc05g053400[858]	{854: 6, 858: 12}	Solyc05g053050..Solyc05g053430 (18 tomato genes; chr ['SL4.0ch05'])
+torvum	Soltor1_04g008260	chr4	-	{337: 13, 77: 2}	Solyc01g005070..Solyc04g008410 (15 tomato genes; chr ['SL4.0ch01', 'SL4.0ch04'])
+torvum	Soltor1_04g028260	chr4	-	{780: 4, 393: 2}	Solyc05g055360..Solyc11g007520 (6 tomato genes; chr ['SL4.0ch05', 'SL4.0ch11'])

@@ -1,0 +1,22 @@
+"# Supplemental Table S33. The regulator GAME9. Copy number, synteny, Gilo–Shum differentiation, branch substitutions, codon tests and expression of GAME9, obtained with the procedures used for the nine pathway loci (16 rows)."
+# Columns:
+#   item — analysis
+#   value — result
+"# GAME9 was kept out of the nine-locus tests, so the corrected values in Table 5 are unchanged."
+item,value
+Tomato identifier,Solyc01g090340 (Cárdenas et al. 2016)
+S. aethiopicum gene,"Solaet3_01g025970 (chr1: 93,689,865-93,695,595)"
+Copy number (S. aethiopicum / S. anguivi / S. macrocarpon / S. torvum),1 / 1 / 1 / 1 (orthogroup OG0011135)
+Synteny with tomato,collinear with tomato chromosome 1; MCScanX anchor paired with Solyc01g090340
+SNPs before / after quality filters,132 / 105
+Gilo-Shum gene FST (ratio of sums),0.021
+PBS Gilo / PBS Shum,0.0183 / 0.0029
+"Background percentile, Gilo / Shum branch",32.9 / 25.5 (background)
+Empirical p against background windows,0.8584
+Empirical p against the SNP-count-matched null,0.8364
+"Substitutions, S. aethiopicum branch / S. macrocarpon branch",0 / 5 (212 scored columns)
+RELAX (test branches S. aethiopicum and S. macrocarpon),"p = 0.1943, K = 0.602"
+BUSTED,p = 0.2714
+"Organ atlas, mean TPM (leaf / fruit / flower / root)",0.1 / 0.5 / 0.0 / 0.0
+"Pangenome libraries, S. aethiopicum",expressed in 21 of 21 (TPM 2.2-38.1)
+Protein identical to the reference in further S. aethiopicum genomes,6 of 9

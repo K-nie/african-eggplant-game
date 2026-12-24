@@ -12,8 +12,9 @@ not enriched at the GAME pathway and is descriptive only.
 
 Design (matches the reviewer's spec):
   unit            a gene body +/-2 kb; the chr7 GAME1/2/6/11 block is collapsed to ONE
-                  unit (one 0.51 Mb window); GAME7 (18.5 Mb from the cluster) and GAME17
-                  (88 Mb away) are INDEPENDENT units (reported).
+                  unit (one 0.51 Mb window); GAME7 (18.5 Mb from the cluster) is an
+                  INDEPENDENT unit. GAME17 and GAME18 were removed 2026-12-22 (no ortholog;
+                  results/game17_18_orthology), leaving 6 units.
   background      random protein-coding genes, body +/-2 kb, EXCLUDING any gene within
                   +/-100 kb of a GAME locus. QC-filtered with the identical per-SNP
                   filters as the loci (ExcHet<1e-6, DP in [273,2182], MQ<40, MQ0F>0.10).
@@ -22,7 +23,7 @@ Design (matches the reviewer's spec):
                   = one branch PBS > genome-wide p90, the OTHER branch < genome-wide median
                   (p90 Gilo=0.4132, Shum=0.1558; median Gilo=0.0454, Shum=0.0473, from the
                   1002-window baseline, script 56).
-  test            observed = # of the 8 GAME units that load cleanly. Null = draw 8
+  test            observed = # of the 6 GAME units that load cleanly. Null = draw 6
                   background genes MATCHED on QC-passed SNP count (nearest), 10,000 times,
                   count clean loaders each draw; empirical P = P(null >= observed).
 
@@ -227,11 +228,9 @@ def main():
                                             ("chr7", 97935492, 97942298),
                                             ("chr7", 97951506, 97958046)]),
              ("GAME7", [("chr7", 116426376, 116434181)]),
-             ("GAME17", [("chr7", 9331161, 9336562)]),
              ("GAME4_chr10", [("chr10", 77050248, 77060843)]),
              ("SGT1", [("chr6", 4179758, 4196031)]),
-             ("SGT3", [("chr11", 11958953, 11975734)]),
-             ("GAME18", [("chr12", 7505885, 7511481)])]
+             ("SGT3", [("chr11", 11958953, 11975734)])]
     ubed = ROOT / "results/source_data/_partition_units.tmp.bed"
     ubed.write_text("".join(f"{c}\t{s}\t{e}\n" for _, regs in units for c, s, e in regs))
     EXT = extract_regions(ubed, samples, idx)

@@ -31,9 +31,6 @@ GAME2	499	N	D	ASN	0.527	surface	ok
 GAME6	186	G	D	GLY	0.479	surface	ok
 GAME6	258	M	I	MET	0.341	surface	ok
 GAME6	262	N	D	ASN	0.403	surface	ok
-GAME18	110	I	L	ILE	0.619	surface	ok
-GAME18	188	A	D	ALA	0.256	surface	ok
-GAME18	423	K	T	LYS	0.772	surface	ok
 SGT3	59	M	T	MET	0.768	surface	ok
 SGT3	133	M	V	MET	0.788	surface	ok
 SGT3	195	V	A	VAL	0.658	surface	ok

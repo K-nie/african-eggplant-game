@@ -42,7 +42,6 @@ FAMILY_GENE = [
     ("GAME6", "Solaet3_07g025820"),
     ("GAME7", "Solaet3_07g036450"),
     ("GAME11", "Solaet3_07g025790"),
-    ("GAME18", "Solaet3_12g007260"),
     ("SGT1", "Solaet3_06g003140"),
     ("SGT2", "Solaet3_09g014820"),
     ("SGT3", "Solaet3_11g011340"),

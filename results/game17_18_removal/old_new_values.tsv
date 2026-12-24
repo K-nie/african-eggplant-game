@@ -1,0 +1,942 @@
+file	row	column	old	new	change
+docs/manuscript/PLOS_supporting_datasets/S10_Dataset.tsv	GAME18|Saet_PI247828|R19H	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S10_Dataset.tsv	GAME18|Saet_PI247828|E21D	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S10_Dataset.tsv	GAME18|Saet_PI247828|I23N	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7	ref_pos	66	69	changed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7	aethiopicum	K	S	changed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7	anguivi	K	S	changed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7	macrocarpon	R	Y	changed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7	tomato	K	S	changed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7	change	K->R (S. macrocarpon)	S->Y (S. macrocarpon)	changed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7''	ref_pos	69	187	changed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7''	aethiopicum	S	M	changed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7''	anguivi	S	M	changed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7''	macrocarpon	Y	T	changed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7''	tomato	N	A	changed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7''	change	aeth/anguivi S, S. macrocarpon Y, outgroup N	aeth/anguivi M, S. macrocarpon T, outgroup A	changed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7'''	ref_pos	80	395	changed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7'''	aethiopicum	P	T	changed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7'''	anguivi	P	T	changed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7'''	tomato	T	L	changed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7'''	change	aeth/anguivi P, S. macrocarpon A, outgroup T	aeth/anguivi T, S. macrocarpon A, outgroup L	changed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7''''	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7'''''	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7''''''	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S14_Dataset.tsv	GAME7'''''''	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S16_Dataset.tsv	GAME_only|BUSTED	n_families	7	6	changed
+docs/manuscript/PLOS_supporting_datasets/S16_Dataset.tsv	GAME_only|BUSTED	harmonic_mean_p	0.3503	0.3336	changed
+docs/manuscript/PLOS_supporting_datasets/S16_Dataset.tsv	GAME_only|BUSTED	stouffer_Z	0.725	0.783	changed
+docs/manuscript/PLOS_supporting_datasets/S16_Dataset.tsv	GAME_only|BUSTED	stouffer_combined_p	0.2342	0.2167	changed
+docs/manuscript/PLOS_supporting_datasets/S16_Dataset.tsv	GAME_only|BUSTED	families	GAME1,GAME11,GAME18,GAME2,GAME4,GAME6,GAME7	GAME1,GAME11,GAME2,GAME4,GAME6,GAME7	changed
+docs/manuscript/PLOS_supporting_datasets/S16_Dataset.tsv	GAME_only|RELAX	n_families	7	6	changed
+docs/manuscript/PLOS_supporting_datasets/S16_Dataset.tsv	GAME_only|RELAX	harmonic_mean_p	0.5111	0.4119	changed
+docs/manuscript/PLOS_supporting_datasets/S16_Dataset.tsv	GAME_only|RELAX	stouffer_Z	-3.835	-1.603	changed
+docs/manuscript/PLOS_supporting_datasets/S16_Dataset.tsv	GAME_only|RELAX	stouffer_combined_p	0.9999	0.9455	changed
+docs/manuscript/PLOS_supporting_datasets/S16_Dataset.tsv	GAME_only|RELAX	families	GAME1,GAME11,GAME18,GAME2,GAME4,GAME6,GAME7	GAME1,GAME11,GAME2,GAME4,GAME6,GAME7	changed
+docs/manuscript/PLOS_supporting_datasets/S16_Dataset.tsv	all_10|BUSTED	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S16_Dataset.tsv	all_10|RELAX	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S16_Dataset.tsv	all_9|BUSTED	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S16_Dataset.tsv	all_9|RELAX	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S17_Dataset.tsv	game_units	value	5	3	changed
+docs/manuscript/PLOS_supporting_datasets/S17_Dataset.tsv	null_mean	value	0.346	0.046	changed
+docs/manuscript/PLOS_supporting_datasets/S17_Dataset.tsv	null_sd	value	0.561	0.210	changed
+docs/manuscript/PLOS_supporting_datasets/S17_Dataset.tsv	null_p95	value	1	0	changed
+docs/manuscript/PLOS_supporting_datasets/S17_Dataset.tsv	empirical_p	value	0.3050	0.0462	changed
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME18|within_species|R19H	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME18|within_species|E21D	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME18|within_species|I23N	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME4|macrocarpon_branch|C13F	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME4|macrocarpon_branch|H136R	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME7|macrocarpon_branch|K66R	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME7|macrocarpon_branch|M187T	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME1|macrocarpon_branch|A204G	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME1|macrocarpon_branch|E514S	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME1|macrocarpon_branch|C515H	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME2|macrocarpon_branch|L296V	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME18|macrocarpon_branch|I110L	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME18|macrocarpon_branch|V151I	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME18|macrocarpon_branch|A188D	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME18|macrocarpon_branch|V305I	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME18|macrocarpon_branch|K423T	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME4|macrocarpon_third_state|C13F	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME4|macrocarpon_third_state|H136R	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME7|macrocarpon_not_assigned|K66R	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME7|macrocarpon_third_state|M187T	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME1|macrocarpon_third_state|A204G	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME1|macrocarpon_third_state|E514S	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME1|macrocarpon_third_state|C515H	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	GAME2|macrocarpon_not_assigned|L296V	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S19_Dataset.tsv	GAME18	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S20_Dataset.tsv	GAME17	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S20_Dataset.tsv	GAME18	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S21_Dataset.tsv	aethiopicum|Solaet3_07g008740	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S21_Dataset.tsv	aethiopicum|Solaet3_12g007260	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S21_Dataset.tsv	anguivi|Solang8_07g008430	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S21_Dataset.tsv	anguivi|Solang8_12g006750	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S21_Dataset.tsv	macrocarpon|Solmac3_04g017210	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S21_Dataset.tsv	macrocarpon|Solmac3_12g006910	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S21_Dataset.tsv	torvum|Soltor1_10g021360	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S21_Dataset.tsv	torvum|Soltor1_07g022970	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S28_Dataset.tsv	GAME17	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S28_Dataset.tsv	GAME17'	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S28_Dataset.tsv	GAME17''	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S28_Dataset.tsv	GAME17'''	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S28_Dataset.tsv	GAME18	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S28_Dataset.tsv	GAME18'	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S28_Dataset.tsv	GAME18''	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S28_Dataset.tsv	GAME18'''	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S28_Dataset.tsv	(header)	label			column added
+docs/manuscript/PLOS_supporting_datasets/S28_Dataset.tsv	(header)	species			column added
+docs/manuscript/PLOS_supporting_datasets/S28_Dataset.tsv	(header)	locus			column added
+docs/manuscript/PLOS_supporting_datasets/S28_Dataset.tsv	(header)	coordinates			column added
+docs/manuscript/PLOS_supporting_datasets/S28_Dataset.tsv	(header)	used_as			column added
+docs/manuscript/PLOS_supporting_datasets/S28_Dataset.tsv	(header)	identity_to_tomato_label_pct			column added
+docs/manuscript/PLOS_supporting_datasets/S28_Dataset.tsv	(header)	reciprocal_best_hit			column added
+docs/manuscript/PLOS_supporting_datasets/S28_Dataset.tsv	(header)	tree_placement			column added
+docs/manuscript/PLOS_supporting_datasets/S28_Dataset.tsv	(header)	synteny			column added
+docs/manuscript/PLOS_supporting_datasets/S3_Dataset.tsv	GAME18	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S5_Dataset.tsv	(all)	(rows)	1013	935	rows removed (GAME17/GAME18 only)
+docs/manuscript/PLOS_supporting_datasets/S6_Dataset.tsv	GAME1	relax_q_BH	1	0.7821	changed
+docs/manuscript/PLOS_supporting_datasets/S6_Dataset.tsv	GAME11	relax_q_BH	1	0.7371	changed
+docs/manuscript/PLOS_supporting_datasets/S6_Dataset.tsv	GAME18	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S6_Dataset.tsv	GAME2	relax_p	0.8461	0.3276	changed
+docs/manuscript/PLOS_supporting_datasets/S6_Dataset.tsv	GAME2	relax_q_BH	1	0.7371	changed
+docs/manuscript/PLOS_supporting_datasets/S6_Dataset.tsv	GAME4	relax_q_BH	1	0.7821	changed
+docs/manuscript/PLOS_supporting_datasets/S6_Dataset.tsv	GAME6	relax_q_BH	1	0.831	changed
+docs/manuscript/PLOS_supporting_datasets/S6_Dataset.tsv	SGT1	relax_q_BH	1	0.7371	changed
+docs/manuscript/PLOS_supporting_datasets/S6_Dataset.tsv	SGT2	relax_q_BH	1	0.8963	changed
+docs/manuscript/PLOS_supporting_datasets/S6_Dataset.tsv	SGT3	relax_q_BH	1	0.7371	changed
+docs/manuscript/PLOS_supporting_datasets/S7_Dataset.tsv	GAME18_sub01	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S7_Dataset.tsv	GAME6_sub01	clade	GAME6 (single-copy ortholog)	GAME6 S. macrocarpon chromosome-4 paralog (Solmac3_04g017210), not the ortholog	changed
+docs/manuscript/PLOS_supporting_datasets/S7_Dataset.tsv	GAME7_sub01	busted_p	0.1020	0.2970	changed
+docs/manuscript/PLOS_supporting_datasets/S7_Dataset.tsv	GAME6_sub02_chr7ortholog	(row)	absent	added	row added
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_804750136|GAME17	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_804750136|GAME18	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_804750187|GAME17	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_804750187|GAME18	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_PI247828|GAME17	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_PI247828|GAME18	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_PI374695|GAME17	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_PI374695|GAME18	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_PI441895|GAME17	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_PI441895|GAME18	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_PI441899|GAME17	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_PI441899|GAME18	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_PI666075|GAME17	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_PI666075|GAME18	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_PI666076|GAME17	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_PI666076|GAME18	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_PI666078|GAME17	(row)	present	removed	row removed
+docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	Saet_PI666078|GAME18	(row)	present	removed	row removed
+figures_G3/figure_manifest.tsv	Figure 1	printed_width_in	6.18	7.00	changed
+figures_G3/figure_manifest.tsv	Figure 1	pixel_width_x_height	3709 x 4367	4200 x 5296	changed
+figures_G3/figure_manifest.tsv	Figure 1	tiff_size_MB	5.06	3.19	changed
+figures_G3/figure_manifest.tsv	Figure 1	pdf_size_MB	1.19	0.23	changed
+figures_G3/figure_manifest.tsv	Figure 4	printed_width_in	6.70	6.91	changed
+figures_G3/figure_manifest.tsv	Figure 4	pixel_width_x_height	4020 x 3415	4146 x 4050	changed
+figures_G3/figure_manifest.tsv	Figure 4	tiff_size_MB	0.96	1.20	changed
+figures_G3/figure_manifest.tsv	Figure 4	pdf_size_MB	1.88	1.82	changed
+figures_G3/figure_manifest.tsv	Figure 7	printed_width_in	6.69	6.92	changed
+figures_G3/figure_manifest.tsv	Figure 7	pixel_width_x_height	4014 x 3119	4149 x 3098	changed
+figures_G3/figure_manifest.tsv	Figure 7	tiff_size_MB	0.71	0.72	changed
+figures_G3/figure_manifest.tsv	Figure 7	pdf_size_MB	1.88	1.18	changed
+figures_G3/figure_manifest.tsv	Figure 8	printed_width_in	6.50	6.53	changed
+figures_G3/figure_manifest.tsv	Figure 8	pixel_width_x_height	3901 x 5128	3919 x 5133	changed
+figures_G3/figure_manifest.tsv	Figure 8	tiff_size_MB	1.90	1.93	changed
+figures_G3/figure_manifest.tsv	Figure 8	pdf_size_MB	1.59	0.08	changed
+figures_G3/figure_manifest.tsv	Supplementary Figure S11	printed_width_in	6.56	6.57	changed
+figures_G3/figure_manifest.tsv	Supplementary Figure S11	pixel_width_x_height	3936 x 3133	3941 x 3128	changed
+figures_G3/figure_manifest.tsv	Supplementary Figure S11	tiff_size_MB	0.78	0.75	changed
+figures_G3/figure_manifest.tsv	Supplementary Figure S11	pdf_size_MB	1.18	1.17	changed
+figures_G3/figure_manifest.tsv	Supplementary Figure S14	(row)	absent	added	row added
+figures_G3/figure_manifest.tsv	Supplementary Figure S10	(row)	absent	added	row added
+figures_G3/figure_manifest.tsv	Supplementary Figure S13	(row)	absent	added	row added
+results/game_phylocorrect/ancestral_states.tsv	GAME2	torvum	2	1	changed
+results/game_phylocorrect/ancestral_states.tsv	GAME2	N0	1-2	1	changed
+results/game_phylocorrect/ancestral_states.tsv	GAME6	macrocarpon	2	1	changed
+results/game_phylocorrect/ancestral_states.tsv	GAME17	(row)	present	removed	row removed
+results/game_phylocorrect/ancestral_states.tsv	GAME18	(row)	present	removed	row removed
+results/game_phylocorrect/branch_events.tsv	GAME2	(row)	present	removed	row removed
+results/game_phylocorrect/branch_events.tsv	GAME6	(row)	present	removed	row removed
+results/game_phylocorrect/branch_events.tsv	GAME17	(row)	present	removed	row removed
+results/game_phylocorrect/branch_events.tsv	GAME18	(row)	present	removed	row removed
+results/power_analysis/fst_min_detectable.tsv	GAME18	(row)	present	removed	row removed
+results/power_analysis/fst_min_detectable.tsv	GAME1	emp_p	0.1113	0.1153	changed
+results/power_analysis/fst_min_detectable.tsv	GAME1	null_median	0.1167	0.1186	changed
+results/power_analysis/fst_min_detectable.tsv	GAME1	holm_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	GAME1	holm_min_fst	0.5099	0.5096	changed
+results/power_analysis/fst_min_detectable.tsv	GAME1	bh_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	GAME1	bh_min_fst	0.5099	0.5096	changed
+results/power_analysis/fst_min_detectable.tsv	GAME1	uncorr_min_fst	0.3995	0.4072	changed
+results/power_analysis/fst_min_detectable.tsv	GAME17	(row)	present	removed	row removed
+results/power_analysis/fst_min_detectable.tsv	GAME2	emp_p	0.1513	0.1491	changed
+results/power_analysis/fst_min_detectable.tsv	GAME2	null_median	0.1171	0.1170	changed
+results/power_analysis/fst_min_detectable.tsv	GAME2	holm_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	GAME2	holm_min_fst	0.5114	0.5043	changed
+results/power_analysis/fst_min_detectable.tsv	GAME2	bh_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	GAME2	bh_min_fst	0.5114	0.5043	changed
+results/power_analysis/fst_min_detectable.tsv	GAME2	uncorr_min_fst	0.4010	0.4017	changed
+results/power_analysis/fst_min_detectable.tsv	GAME11	emp_p	0.1523	0.1481	changed
+results/power_analysis/fst_min_detectable.tsv	GAME11	null_median	0.1178	0.1174	changed
+results/power_analysis/fst_min_detectable.tsv	GAME11	holm_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	GAME11	holm_min_fst	0.5076	0.5078	changed
+results/power_analysis/fst_min_detectable.tsv	GAME11	bh_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	GAME11	bh_min_fst	0.5076	0.5078	changed
+results/power_analysis/fst_min_detectable.tsv	GAME11	uncorr_min_fst	0.4029	0.4011	changed
+results/power_analysis/fst_min_detectable.tsv	SGT2	emp_p	0.0857	0.0787	changed
+results/power_analysis/fst_min_detectable.tsv	SGT2	null_median	0.1184	0.1174	changed
+results/power_analysis/fst_min_detectable.tsv	SGT2	holm_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	SGT2	holm_min_fst	0.5050	0.4975	changed
+results/power_analysis/fst_min_detectable.tsv	SGT2	bh_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	SGT2	bh_min_fst	0.5050	0.4975	changed
+results/power_analysis/fst_min_detectable.tsv	SGT2	uncorr_min_fst	0.4030	0.4009	changed
+results/power_analysis/fst_min_detectable.tsv	GAME6	emp_p	0.3409	0.3338	changed
+results/power_analysis/fst_min_detectable.tsv	GAME6	null_median	0.1206	0.1188	changed
+results/power_analysis/fst_min_detectable.tsv	GAME6	holm_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	GAME6	holm_min_fst	0.5062	0.4966	changed
+results/power_analysis/fst_min_detectable.tsv	GAME6	bh_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	GAME6	bh_min_fst	0.5062	0.4966	changed
+results/power_analysis/fst_min_detectable.tsv	GAME6	uncorr_min_fst	0.4031	0.4007	changed
+results/power_analysis/fst_min_detectable.tsv	GAME7	emp_p	0.4063	0.4144	changed
+results/power_analysis/fst_min_detectable.tsv	GAME7	null_median	0.1188	0.1205	changed
+results/power_analysis/fst_min_detectable.tsv	GAME7	holm_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	GAME7	holm_min_fst	0.5018	0.4936	changed
+results/power_analysis/fst_min_detectable.tsv	GAME7	bh_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	GAME7	bh_min_fst	0.5018	0.4936	changed
+results/power_analysis/fst_min_detectable.tsv	GAME7	uncorr_min_fst	0.3955	0.3961	changed
+results/power_analysis/fst_min_detectable.tsv	SGT3	emp_p	0.5623	0.5503	changed
+results/power_analysis/fst_min_detectable.tsv	SGT3	null_median	0.1242	0.1219	changed
+results/power_analysis/fst_min_detectable.tsv	SGT3	holm_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	SGT3	holm_min_fst	0.4957	0.4969	changed
+results/power_analysis/fst_min_detectable.tsv	SGT3	bh_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	SGT3	bh_min_fst	0.4957	0.4969	changed
+results/power_analysis/fst_min_detectable.tsv	SGT3	uncorr_min_fst	0.3993	0.4018	changed
+results/power_analysis/fst_min_detectable.tsv	SGT1	holm_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	SGT1	holm_min_fst	0.5009	0.4972	changed
+results/power_analysis/fst_min_detectable.tsv	SGT1	bh_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	SGT1	bh_min_fst	0.5009	0.4972	changed
+results/power_analysis/fst_min_detectable.tsv	GAME4	emp_p	0.4494	0.4412	changed
+results/power_analysis/fst_min_detectable.tsv	GAME4	null_median	0.1260	0.1244	changed
+results/power_analysis/fst_min_detectable.tsv	GAME4	holm_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	GAME4	holm_min_fst	0.4909	0.4860	changed
+results/power_analysis/fst_min_detectable.tsv	GAME4	bh_p_threshold	0.0045	0.0055	changed
+results/power_analysis/fst_min_detectable.tsv	GAME4	bh_min_fst	0.4909	0.4860	changed
+results/power_analysis/fst_min_detectable.tsv	GAME4	uncorr_min_fst	0.4006	0.3991	changed
+results/source_data/Fig10_selection_summary.csv	per_family'	relax_p	0.8461	0.3276	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	per_family''''''	unit	GAME18	SGT1	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	per_family''''''	relax_p	1	0.2155	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	per_family''''''	relax_k	1	19.8	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	per_family'''''''	unit	SGT1	SGT2	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	per_family'''''''	relax_p	0.2155	0.7967	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	per_family'''''''	relax_k	19.8	1.25	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	per_family'''''''	busted_p	0.5000	0.4145	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	per_family''''''''	unit	SGT2	SGT3	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	per_family''''''''	relax_p	0.7967	0.3146	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	per_family''''''''	relax_k	1.25	2.04	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	per_family''''''''	busted_p	0.4145	0.5000	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	per_family'''''''''	(row)	present	removed	row removed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree''	unit	GAME18_sub01	GAME2_sub01	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree''	relax_p	0.9959	0.3281	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree''	relax_k	0.839	0	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree'''	unit	GAME2_sub01	GAME4_sub01	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree'''	relax_p	0.3281	1	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree'''	relax_k	0	1	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree'''	busted_p	0.5000	0.4949	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree'''	absrel_positive	0	1	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree'''	absrel_dom_hits	-	macrocarpon(1.5e-06)	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree''''	unit	GAME4_sub01	GAME4_sub02	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree''''	relax_p	1	0.5008	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree''''	relax_k	1	0.553	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree''''	busted_p	0.4949	0.0472	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree''''	absrel_positive	1	0	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree''''	absrel_dom_hits	macrocarpon(1.5e-06)	-	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree'''''	unit	GAME4_sub02	GAME4_sub03	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree'''''	relax_p	0.5008	0.5376	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree'''''	relax_k	0.553	0.624	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree'''''	busted_p	0.0472	0.1706	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree''''''	unit	GAME4_sub03	GAME6_sub01	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree''''''	relax_p	0.5376	1.046e-05	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree''''''	relax_k	0.624	50	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree''''''	busted_p	0.1706	0.5000	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree''''''	absrel_positive	0	1	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree''''''	absrel_dom_hits	-	macrocarpon(6.85e-07)	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree'''''''	unit	GAME6_sub01	GAME6_sub02_chr7ortholog	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree'''''''	relax_p	1.046e-05	0.8085	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree'''''''	relax_k	50	0.817	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree'''''''	busted_p	0.5000	0.3579	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree'''''''	absrel_positive	1	0	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree'''''''	absrel_dom_hits	macrocarpon(6.85e-07)	-	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	subtree''''''''	busted_p	0.1020	0.2970	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	perbranch_dnds'	relax_p	0.2950	0.2976	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	perbranch_dnds'	relax_k	0.2431	0.2395	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	perbranch_dnds'	busted_p	0.3533	0.3655	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	perbranch_dnds''	relax_p	0.4306	0.4278	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	perbranch_dnds''	relax_k	0.2608	0.2571	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	perbranch_dnds''	busted_p	0.6538	0.6527	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	perbranch_dnds'''	relax_p	0.5184	0.4898	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	perbranch_dnds'''	relax_k	0.3308	0.3097	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	perbranch_dnds'''	busted_p	0.7585	0.7215	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	perbranch_dnds''''	relax_p	0.5158	0.6036	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	perbranch_dnds''''	relax_k	0.3473	0.4019	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	perbranch_dnds''''	busted_p	0.7178	0.8462	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	perbranch_dnds'''''	relax_p	0.3890	0.4525	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	perbranch_dnds'''''	relax_k	0.2482	0.2840	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig10_selection_summary.csv	perbranch_dnds'''''	busted_p	0.5643	0.6650	changed [regenerated by scripts/26 from the current summaries (was older than doc 41)]
+results/source_data/Fig11_game_copynumber.csv	GAME2	torvum	2	1	changed
+results/source_data/Fig11_game_copynumber.csv	GAME2	interpretation		S. torvum: 1 syntenic copy (Soltor1_07g014590); Soltor1_10g021360 (chr10) is a non-syntenic GAME2-lineage gene, not counted (results/pathway_ortholog_audit)	changed
+results/source_data/Fig11_game_copynumber.csv	GAME6	macrocarpon	2	1	changed
+results/source_data/Fig11_game_copynumber.csv	GAME6	interpretation		S. macrocarpon: 1 (Solmac3_07g016120); Solmac3_04g017210 (chr4) is a non-syntenic GAME6-lineage paralog fragment, not counted (results/pathway_ortholog_audit)	changed
+results/source_data/Fig11_game_copynumber.csv	GAME17	aethiopicum	1	0	changed
+results/source_data/Fig11_game_copynumber.csv	GAME17	anguivi	1	0	changed
+results/source_data/Fig11_game_copynumber.csv	GAME17	interpretation		no ortholog in the four genomes; nearest homologs are paralogs (Table_P1_mislabeled_best_hits)	changed
+results/source_data/Fig11_game_copynumber.csv	GAME17	og_count_flag		no-ortholog	changed
+results/source_data/Fig11_game_copynumber.csv	GAME18	aethiopicum	1	0	changed
+results/source_data/Fig11_game_copynumber.csv	GAME18	anguivi	1	0	changed
+results/source_data/Fig11_game_copynumber.csv	GAME18	macrocarpon	1	0	changed
+results/source_data/Fig11_game_copynumber.csv	GAME18	interpretation		no ortholog in the four genomes; nearest homologs are paralogs (Table_P1_mislabeled_best_hits)	changed
+results/source_data/Fig11_game_copynumber.csv	GAME18	og_count_flag		no-ortholog	changed
+results/source_data/GAME_candidate_loci.bed	GAME17	(row)	present	removed	row removed
+results/source_data/GAME_candidate_loci.bed	GAME18	(row)	present	removed	row removed
+results/source_data/_partition_bg_pool.tsv	(all)	(rows)	2833	2847	regenerated
+results/source_data/organ_contrast_per_snp.tsv	(all)	(rows)	1013	935	rows removed (GAME17/GAME18 only)
+results/source_data/organ_qc_fail_positions.tsv	(all)	(rows)	383	316	rows removed (GAME17/GAME18 only)
+results/source_data/organ_qc_per_snp.tsv	(all)	(rows)	1397	1252	rows removed (GAME17/GAME18 only)
+results/source_data/organ_snpeff_per_snp.tsv	(all)	(rows)	1013	935	rows removed (GAME17/GAME18 only)
+results/supplementary/paper1/SupplementaryData_P1S3_game_tree_congruence.tsv	GAME18	(row)	present	removed	row removed
+results/supplementary/paper1/SupplementaryData_P1S5_organ_contrast_per_snp.tsv	(all)	(rows)	1013	935	rows removed (GAME17/GAME18 only)
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME1	relax_q_BH	1	0.7821	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME1	busted_p	0.4728	0.4629	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME1	busted_q_BH	0.5	0.5000	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME11	relax_q_BH	1	0.7371	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME11	busted_p	0.5	0.5000	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME11	busted_q_BH	0.5	0.5000	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME18	(row)	present	removed	row removed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME2	relax_p	0.8461	0.3276	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME2	relax_q_BH	1	0.7371	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME2	busted_p	0.5	0.5000	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME2	busted_q_BH	0.5	0.5000	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME4	relax_q_BH	1	0.7821	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME4	busted_p	0.1743	0.1760	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME4	busted_q_BH	0.5	0.5000	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME6	relax_q_BH	1	0.831	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME6	busted_q_BH	0.5	0.5000	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME7	busted_p	0.297	0.3009	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	GAME7	busted_q_BH	0.5	0.5000	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	SGT1	relax_q_BH	1	0.7371	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	SGT1	busted_p	0.4922	0.5000	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	SGT1	busted_q_BH	0.5	0.5000	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	SGT2	relax_q_BH	1	0.8963	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	SGT2	busted_p	0.4825	0.4145	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	SGT2	busted_q_BH	0.5	0.5000	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	SGT3	relax_q_BH	1	0.7371	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	SGT3	busted_p	0.5	0.5000	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	SGT3	busted_q_BH	0.5	0.5000	changed [source was pre-doc-41 (older BUSTED p); now = S6 body]
+results/supplementary/paper1/SupplementaryData_P1S7_selection_subtree.tsv	GAME1_sub01	busted_p	0.4619	0.4629	changed [source was pre-doc-41 (older BUSTED p); now = S7 body]
+results/supplementary/paper1/SupplementaryData_P1S7_selection_subtree.tsv	GAME11_sub01	busted_p	0.5	0.5000	changed [source was pre-doc-41 (older BUSTED p); now = S7 body]
+results/supplementary/paper1/SupplementaryData_P1S7_selection_subtree.tsv	GAME18_sub01	(row)	present	removed	row removed [source was pre-doc-41 (older BUSTED p); now = S7 body]
+results/supplementary/paper1/SupplementaryData_P1S7_selection_subtree.tsv	GAME2_sub01	busted_p	0.5	0.5000	changed [source was pre-doc-41 (older BUSTED p); now = S7 body]
+results/supplementary/paper1/SupplementaryData_P1S7_selection_subtree.tsv	GAME4_sub01	busted_p	0.5	0.4949	changed [source was pre-doc-41 (older BUSTED p); now = S7 body]
+results/supplementary/paper1/SupplementaryData_P1S7_selection_subtree.tsv	GAME4_sub02	busted_p	0.4953	0.0472	changed [source was pre-doc-41 (older BUSTED p); now = S7 body]
+results/supplementary/paper1/SupplementaryData_P1S7_selection_subtree.tsv	GAME4_sub03	busted_p	0.1773	0.1706	changed [source was pre-doc-41 (older BUSTED p); now = S7 body]
+results/supplementary/paper1/SupplementaryData_P1S7_selection_subtree.tsv	GAME6_sub01	clade	GAME6 (single-copy ortholog)	GAME6 S. macrocarpon chromosome-4 paralog (Solmac3_04g017210), not the ortholog	changed [source was pre-doc-41 (older BUSTED p); now = S7 body]
+results/supplementary/paper1/SupplementaryData_P1S7_selection_subtree.tsv	GAME6_sub01	busted_p	0.5	0.5000	changed [source was pre-doc-41 (older BUSTED p); now = S7 body]
+results/supplementary/paper1/SupplementaryData_P1S7_selection_subtree.tsv	GAME7_sub01	busted_p	0.297	0.2970	changed [source was pre-doc-41 (older BUSTED p); now = S7 body]
+results/supplementary/paper1/SupplementaryData_P1S7_selection_subtree.tsv	SGT2_sub01	busted_p	0.4148	0.4146	changed [source was pre-doc-41 (older BUSTED p); now = S7 body]
+results/supplementary/paper1/SupplementaryData_P1S7_selection_subtree.tsv	SGT3_sub01	busted_p	0.5	0.4985	changed [source was pre-doc-41 (older BUSTED p); now = S7 body]
+results/supplementary/paper1/SupplementaryData_P1S7_selection_subtree.tsv	GAME6_sub02_chr7ortholog	(row)	absent	added	row added [source was pre-doc-41 (older BUSTED p); now = S7 body]
+results/table6_branch_subs/Table_branch_substitutions.tsv	GAME2	scored_columns	502	200	changed
+results/table6_branch_subs/Table_branch_substitutions.tsv	GAME2	mac_branch_resolved	4	3	changed
+results/table6_branch_subs/Table_branch_substitutions.tsv	GAME2	aeth_anguivi_stem	7	5	changed
+results/table6_branch_subs/Table_branch_substitutions.tsv	GAME2	fitch_alpha_mac	4	3	changed
+results/table6_branch_subs/Table_branch_substitutions.tsv	GAME7	scored_columns	512	518	changed
+results/table6_branch_subs/Table_branch_substitutions.tsv	GAME7	mac_third_state	6	2	changed
+results/table6_branch_subs/Table_branch_substitutions.tsv	GAME7	aeth_anguivi_stem	8	13	changed
+results/table6_branch_subs/Table_branch_substitutions.tsv	GAME7	fitch_alpha_mac	4	3	changed
+results/table6_branch_subs/Table_branch_substitutions.tsv	GAME18	(row)	present	removed	row removed
+results/table6_branch_subs/sites.tsv	(all)	(rows)	159	152	rows removed (GAME17/GAME18 only)
+results/tables/Table3_GAME_inventory.tsv	GAME2	torvum	2	1	changed
+results/tables/Table3_GAME_inventory.tsv	GAME2	interpretation		S. torvum: 1 syntenic copy (Soltor1_07g014590); Soltor1_10g021360 (chr10) is a non-syntenic GAME2-lineage gene, not counted (results/pathway_ortholog_audit)	changed
+results/tables/Table3_GAME_inventory.tsv	GAME6	macrocarpon	2	1	changed
+results/tables/Table3_GAME_inventory.tsv	GAME6	interpretation		S. macrocarpon: 1 (Solmac3_07g016120); Solmac3_04g017210 (chr4) is a non-syntenic GAME6-lineage paralog fragment, not counted (results/pathway_ortholog_audit)	changed
+results/tables/Table3_GAME_inventory.tsv	GAME7	tomato_sollyc	Solyc07g062510	Solyc07g062520	changed
+results/tables/Table3_GAME_inventory.tsv	GAME7	interpretation	true ortholog = Solyc07g062510 (1:1:1 in aeth/ang/mac); S. torvum has NO full-length GAME7 ortholog — the GAME7 position is a tandem CYP72 array of fragments (Soltor1_07g025410 46 aa + Soltor1_07g025430 246 aa), and the gene used as the torvum outgroup in the pre-correction analyses (Soltor1_07g022970) is a distant Solyc07g055350 paralog, not GAME7. GAME7 is therefore torvum-absent like GAME4/GAME18 (README 30)	true ortholog = Solyc07g062520 (100% to NP_001352907.1; results/pathway_ortholog_audit), 1:1:1 in aeth/ang/mac; Solyc07g062510 is its tandem neighbour. S. torvum has NO full-length GAME7 ortholog (CYP72 fragment array); Soltor1_07g022970 is a Solyc07g055350 paralog	changed
+results/tables/Table3_GAME_inventory.tsv	GAME17	primary_OG	OG0031951	none	changed
+results/tables/Table3_GAME_inventory.tsv	GAME17	tomato_sollyc	Solyc07g043450/Solyc07g043480	Solyc07g043480	changed
+results/tables/Table3_GAME_inventory.tsv	GAME17	aethiopicum	1	0	changed
+results/tables/Table3_GAME_inventory.tsv	GAME17	anguivi	1	0	changed
+results/tables/Table3_GAME_inventory.tsv	GAME17	interpretation		no ortholog in the four genomes (results/game17_18_orthology); nearest homologs: aethiopicum Solaet3_07g008740 (64.5%); anguivi Solang8_07g008430 (64.5%); macrocarpon Solmac3_04g007640 (60.1%); torvum Soltor1_04g008260 (59.1%); former loci listed in Table_P1_mislabeled_best_hits	changed
+results/tables/Table3_GAME_inventory.tsv	GAME18	primary_OG	OG0029049	none	changed
+results/tables/Table3_GAME_inventory.tsv	GAME18	tomato_sollyc	Solyc02g065670	Solyc07g043500	changed
+results/tables/Table3_GAME_inventory.tsv	GAME18	aethiopicum	1	0	changed
+results/tables/Table3_GAME_inventory.tsv	GAME18	anguivi	1	0	changed
+results/tables/Table3_GAME_inventory.tsv	GAME18	macrocarpon	1	0	changed
+results/tables/Table3_GAME_inventory.tsv	GAME18	interpretation		no ortholog in the four genomes (results/game17_18_orthology); nearest homologs: aethiopicum Solaet3_12g007260 (60.3%); anguivi Solang8_12g006750 (57.6%); macrocarpon Solmac3_12g006910 (60.1%); torvum Soltor1_04g028260 (54.9%); former loci listed in Table_P1_mislabeled_best_hits	changed
+results/tables/Table5_GAME_tree_congruence.tsv	GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_coding_burden_null.tsv	GAME1	obs_subs	6	3	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME1	exp_subs	4.24	3.10	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME1	sim_p_ge_obs	0.24589	0.61288	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME1	binom_p_ge_obs	0.24586	0.61254	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME2	obs_subs	4	3	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME2	exp_subs	3.84	2.81	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME2	sim_p_ge_obs	0.54455	0.53911	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME2	binom_p_ge_obs	0.54505	0.54243	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME4	obs_subs	14	11	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME4	exp_subs	3.69	2.69	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME4	sim_p_ge_obs	0.00001	0.00002	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME4	binom_p_ge_obs	0.00001	0.00003	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME6	exp_subs	3.95	2.88	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME6	sim_p_ge_obs	0.77007	0.56197	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME6	binom_p_ge_obs	0.77117	0.56194	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME7	obs_subs	5	2	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME7	exp_subs	3.97	2.90	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME7	sim_p_ge_obs	0.36616	0.80272	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME7	binom_p_ge_obs	0.36419	0.80153	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME11	exp_subs	2.61	1.91	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME11	sim_p_ge_obs	0.93358	0.85947	changed
+results/tables/Table_P1_coding_burden_null.tsv	GAME11	binom_p_ge_obs	0.93336	0.86144	changed
+results/tables/Table_P1_coding_burden_null.tsv	SGT1	exp_subs	4.78	3.49	changed
+results/tables/Table_P1_coding_burden_null.tsv	SGT1	sim_p_ge_obs	0.99448	0.97529	changed
+results/tables/Table_P1_coding_burden_null.tsv	SGT1	binom_p_ge_obs	0.99401	0.97611	changed
+results/tables/Table_P1_coding_burden_null.tsv	SGT2	exp_subs	4.78	3.49	changed
+results/tables/Table_P1_coding_burden_null.tsv	SGT3	exp_subs	5.13	3.74	changed
+results/tables/Table_P1_coding_burden_null.tsv	SGT3	sim_p_ge_obs	0.90510	0.74773	changed
+results/tables/Table_P1_coding_burden_null.tsv	SGT3	binom_p_ge_obs	0.90335	0.74347	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME1	mac_obs	6	3	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME1	M1_length_exp	4.243	3.096	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME1	M1_length_binom_p	0.2459	0.6125	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME1	M1_length_sim_p	0.2459	0.6155	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME1	M2_rate_background_exp	3.565	2.993	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME1	M2_rate_background_binom_p	0.141	0.5883	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME1	M2_rate_background_sim_p	0.1403	0.5888	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME1	M3_rate_shallow_exp	4.399	3.166	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME1	M3_rate_shallow_binom_p	0.273	0.6283	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME1	M3_rate_shallow_sim_p	0.2751	0.6268	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME2	mac_obs	4	3	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME2	background_sub	46	21	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME2	shallow_sub	7	5	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME2	M1_length_exp	3.845	2.806	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME2	M1_length_binom_p	0.5451	0.5424	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME2	M1_length_sim_p	0.5455	0.5434	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME2	M2_rate_background_exp	3.645	1.397	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME2	M2_rate_background_binom_p	0.5013	0.1617	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME2	M2_rate_background_sim_p	0.5014	0.1609	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME2	M3_rate_shallow_exp	3.881	2.048	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME2	M3_rate_shallow_binom_p	0.5528	0.3368	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME2	M3_rate_shallow_sim_p	0.5531	0.3366	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME4	mac_obs	14	11	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME4	background_sub	133	158	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME4	shallow_sub	17	18	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME4	M1_length_exp	3.692	2.694	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME4	M1_length_binom_p	6.327e-06	2.765e-05	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME4	M1_length_sim_p	2e-05	8e-05	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME4	M2_rate_background_exp	10.537	10.507	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME4	M2_rate_background_binom_p	0.1408	0.4952	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME4	M2_rate_background_sim_p	0.1424	0.4963	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME4	M3_rate_shallow_exp	9.056	6.890	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME4	M3_rate_shallow_binom_p	0.04921	0.06021	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME4	M3_rate_shallow_sim_p	0.04862	0.0609	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME6	M1_length_exp	3.952	2.884	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME6	M1_length_binom_p	0.7712	0.5619	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME6	M1_length_sim_p	0.7714	0.5613	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME6	M2_rate_background_exp	1.268	1.064	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME6	M2_rate_background_binom_p	0.1326	0.08871	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME6	M2_rate_background_sim_p	0.1314	0.08869	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME6	M3_rate_shallow_exp	2.329	1.676	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME6	M3_rate_shallow_binom_p	0.4143	0.2335	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME6	M3_rate_shallow_sim_p	0.4142	0.2324	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME7	mac_obs	5	2	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME7	background_sub	131	70	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME7	shallow_sub	12	14	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME7	M1_length_exp	3.967	2.895	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME7	M1_length_binom_p	0.3642	0.8015	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME7	M1_length_sim_p	0.366	0.8008	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME7	M2_rate_background_exp	10.379	4.655	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME7	M2_rate_background_binom_p	0.9892	0.96	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME7	M2_rate_background_sim_p	0.9893	0.96	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME7	M3_rate_shallow_exp	6.469	5.400	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME7	M3_rate_shallow_binom_p	0.7993	0.9813	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME7	M3_rate_shallow_sim_p	0.7995	0.9808	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME11	M1_length_exp	2.612	1.906	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME11	M1_length_binom_p	0.9334	0.8614	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME11	M1_length_sim_p	0.9322	0.8598	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME11	M2_rate_background_exp	0.872	0.732	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME11	M2_rate_background_binom_p	0.586	0.5237	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME11	M2_rate_background_sim_p	0.5856	0.524	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME11	M3_rate_shallow_exp	1.811	1.303	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME11	M3_rate_shallow_binom_p	0.8439	0.7371	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	GAME11	M3_rate_shallow_sim_p	0.8457	0.7361	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT1	M1_length_exp	4.779	3.487	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT1	M1_length_binom_p	0.994	0.9761	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT1	M1_length_sim_p	0.9944	0.9765	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT1	M2_rate_background_exp	1.901	1.596	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT1	M2_rate_background_binom_p	0.858	0.807	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT1	M2_rate_background_sim_p	0.8563	0.8058	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT1	M3_rate_shallow_exp	4.399	3.166	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT1	M3_rate_shallow_binom_p	0.9907	0.9655	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT1	M3_rate_shallow_sim_p	0.9905	0.9663	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT2	M1_length_exp	4.779	3.487	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT2	M2_rate_background_exp	2.773	2.328	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT2	M3_rate_shallow_exp	2.846	2.048	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT3	M1_length_exp	5.131	3.745	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT3	M1_length_binom_p	0.9033	0.7435	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT3	M1_length_sim_p	0.903	0.7437	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT3	M2_rate_background_exp	2.060	1.729	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT3	M2_rate_background_binom_p	0.3399	0.2479	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT3	M2_rate_background_sim_p	0.3389	0.2482	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT3	M3_rate_shallow_exp	1.811	1.303	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT3	M3_rate_shallow_binom_p	0.271	0.1396	changed
+results/tables/Table_P1_coding_burden_rate_null.tsv	SGT3	M3_rate_shallow_sim_p	0.2727	0.1401	changed
+results/tables/Table_P1_convergence.tsv	GAME1	mac_branch_sub	6	3	changed
+results/tables/Table_P1_convergence.tsv	GAME2	n_cols	502	200	changed
+results/tables/Table_P1_convergence.tsv	GAME2	mac_branch_sub	4	3	changed
+results/tables/Table_P1_convergence.tsv	GAME4	n_cols	478	481	changed
+results/tables/Table_P1_convergence.tsv	GAME4	mac_branch_sub	13	11	changed
+results/tables/Table_P1_convergence.tsv	GAME7	n_cols	512	518	changed
+results/tables/Table_P1_convergence.tsv	GAME7	mac_branch_sub	4	2	changed
+results/tables/Table_P1_convergence.tsv	GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_game4_macsubs_chr10.tsv	13	branch	macrocarpon	third_state (not assigned)	changed
+results/tables/Table_P1_game4_macsubs_chr10.tsv	136	branch	macrocarpon	third_state (not assigned)	changed
+results/tables/Table_P1_game4_macsubs_chr10.tsv	336	(row)	present	removed	row removed
+results/tables/Table_P1_game4_macsubs_chr10.tsv	188	(row)	absent	added	row added
+results/tables/Table_P1_game4_macsubs_chr10.tsv	209	(row)	absent	added	row added
+results/tables/Table_P1_game4_macsubs_chr10.tsv	337	(row)	absent	added	row added
+results/tables/Table_P1_game4_macsubs_chr10.tsv	426	(row)	absent	added	row added
+results/tables/Table_P1_game4_macsubs_chr10.tsv	481	(row)	absent	added	row added
+results/tables/Table_P1_game4_macsubs_chr10.tsv	(header)	outgroup			column added
+results/tables/Table_P1_gilo_tissue_expression.tsv	GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME1|204	(row)	present	removed	row removed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME1|514	(row)	present	removed	row removed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME1|515	(row)	present	removed	row removed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME18|110	(row)	present	removed	row removed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME18|188	(row)	present	removed	row removed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME18|423	(row)	present	removed	row removed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME2|296	(row)	present	removed	row removed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME4|13	(row)	present	removed	row removed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME4|19	(row)	present	removed	row removed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME4|76	wild_conserved	0	1	changed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME4|125	(row)	present	removed	row removed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME4|136	(row)	present	removed	row removed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME4|182	wild_conserved	0	1	changed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME7|66	(row)	present	removed	row removed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME7|69	wild_conserved	0	1	changed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME7|136	wild_conserved	0	1	changed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME7|187	(row)	present	removed	row removed
+results/tables/Table_P1_lead_enzyme_variants.tsv	GAME4|94	(row)	absent	added	row added
+results/tables/Table_P1_locus_coordinates.tsv	aethiopicum|Solaet3_07g008740	(row)	present	removed	row removed
+results/tables/Table_P1_locus_coordinates.tsv	aethiopicum|Solaet3_12g007260	(row)	present	removed	row removed
+results/tables/Table_P1_locus_coordinates.tsv	anguivi|Solang8_07g008430	(row)	present	removed	row removed
+results/tables/Table_P1_locus_coordinates.tsv	anguivi|Solang8_12g006750	(row)	present	removed	row removed
+results/tables/Table_P1_locus_coordinates.tsv	macrocarpon|Solmac3_04g017210	(row)	present	removed	row removed
+results/tables/Table_P1_locus_coordinates.tsv	macrocarpon|Solmac3_12g006910	(row)	present	removed	row removed
+results/tables/Table_P1_locus_coordinates.tsv	torvum|Soltor1_10g021360	(row)	present	removed	row removed
+results/tables/Table_P1_locus_coordinates.tsv	torvum|Soltor1_07g022970	(row)	present	removed	row removed
+results/tables/Table_P1_macrocarpon_substitutions.tsv	GAME4	mac_branch_sub	13	11	changed
+results/tables/Table_P1_macrocarpon_substitutions.tsv	GAME4	note	re-anchored; was chr8/torvum aeth0 mac14	chr10 ortholog; stated rule 11 (+6 third-state sites); earlier 13 (Fitch alphabetical) and 14 (chr8/torvum)	changed
+results/tables/Table_P1_macrocarpon_substitutions.tsv	GAME1	mac_branch_sub	6	3	changed
+results/tables/Table_P1_macrocarpon_substitutions.tsv	GAME7	outgroup	tomato (Solyc07g062510)	tomato (Solyc07g062520)	changed
+results/tables/Table_P1_macrocarpon_substitutions.tsv	GAME7	mac_branch_sub	4	2	changed
+results/tables/Table_P1_macrocarpon_substitutions.tsv	GAME7	note	outgroup corrected: former S. torvum Soltor1_07g022970 is a Solyc07g055350 paralog; V393I dropped (README 30)	outgroup tomato GAME7 Solyc07g062520 (2026-12-23; was Solyc07g062510, its tandem neighbour); former S. torvum Soltor1_07g022970 is a Solyc07g055350 paralog	changed
+results/tables/Table_P1_macrocarpon_substitutions.tsv	GAME2	outgroup	S. torvum	S. torvum chr7 Soltor1_07g014590 (truncated; 200 columns)	changed
+results/tables/Table_P1_macrocarpon_substitutions.tsv	GAME2	mac_branch_sub	4	3	changed
+results/tables/Table_P1_macrocarpon_substitutions.tsv	GAME2	note		S. torvum outgroup = syntenic chr7 copy (2026-12-23; was the chr10 gene Soltor1_10g021360); L296V lies outside the truncated model and is not polarized	changed
+results/tables/Table_P1_macrocarpon_substitutions.tsv	GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_macrocarpon_substitutions_by_class.tsv	GAME4	mac_branch_sub	13	11	changed
+results/tables/Table_P1_macrocarpon_substitutions_by_class.tsv	GAME1	mac_branch_sub	6	3	changed
+results/tables/Table_P1_macrocarpon_substitutions_by_class.tsv	GAME7	mac_branch_sub	4	2	changed
+results/tables/Table_P1_macrocarpon_substitutions_by_class.tsv	GAME2	mac_branch_sub	4	3	changed
+results/tables/Table_P1_macrocarpon_substitutions_by_class.tsv	GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_macrocarpon_substitutions_by_class.tsv	(header)	mac_third_state			column added
+results/tables/Table_P1_macrocarpon_substitutions_by_class.tsv	(header)	note			column removed
+results/tables/Table_P1_mislabeled_best_hits.tsv	GAME17	(row)	absent	added	row added
+results/tables/Table_P1_mislabeled_best_hits.tsv	GAME17'	(row)	absent	added	row added
+results/tables/Table_P1_mislabeled_best_hits.tsv	GAME17''	(row)	absent	added	row added
+results/tables/Table_P1_mislabeled_best_hits.tsv	GAME17'''	(row)	absent	added	row added
+results/tables/Table_P1_mislabeled_best_hits.tsv	GAME18	(row)	absent	added	row added
+results/tables/Table_P1_mislabeled_best_hits.tsv	GAME18'	(row)	absent	added	row added
+results/tables/Table_P1_mislabeled_best_hits.tsv	GAME18''	(row)	absent	added	row added
+results/tables/Table_P1_mislabeled_best_hits.tsv	GAME18'''	(row)	absent	added	row added
+results/tables/Table_P1_mislabeled_best_hits.tsv	(header)	label			column added
+results/tables/Table_P1_mislabeled_best_hits.tsv	(header)	species			column added
+results/tables/Table_P1_mislabeled_best_hits.tsv	(header)	locus			column added
+results/tables/Table_P1_mislabeled_best_hits.tsv	(header)	coordinates			column added
+results/tables/Table_P1_mislabeled_best_hits.tsv	(header)	used_as			column added
+results/tables/Table_P1_mislabeled_best_hits.tsv	(header)	identity_to_tomato_label_pct			column added
+results/tables/Table_P1_mislabeled_best_hits.tsv	(header)	reciprocal_best_hit			column added
+results/tables/Table_P1_mislabeled_best_hits.tsv	(header)	tree_placement			column added
+results/tables/Table_P1_mislabeled_best_hits.tsv	(header)	synteny			column added
+results/tables/Table_P1_organ_contrast.tsv	SGT2	holm_p	0.9103	0.7448	changed
+results/tables/Table_P1_organ_contrast.tsv	SGT2	bh_p	0.3553	0.3634	changed
+results/tables/Table_P1_organ_contrast.tsv	GAME1	holm_p	1.0000	0.9013	changed
+results/tables/Table_P1_organ_contrast.tsv	GAME1	bh_p	0.3553	0.3634	changed
+results/tables/Table_P1_organ_contrast.tsv	GAME17	(row)	present	removed	row removed
+results/tables/Table_P1_organ_contrast.tsv	GAME11	bh_p	0.3553	0.3634	changed
+results/tables/Table_P1_organ_contrast.tsv	GAME2	bh_p	0.3553	0.3634	changed
+results/tables/Table_P1_organ_contrast.tsv	GAME6	bh_p	0.5730	0.5358	changed
+results/tables/Table_P1_organ_contrast.tsv	GAME7	bh_p	0.5730	0.5358	changed
+results/tables/Table_P1_organ_contrast.tsv	GAME4	bh_p	0.5730	0.5358	changed
+results/tables/Table_P1_organ_contrast.tsv	SGT3	bh_p	0.6471	0.5956	changed
+results/tables/Table_P1_organ_contrast.tsv	GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME17	(row)	present	removed	row removed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME2	gene_fst_gs_lo	0.2142	0.2152	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME2	gene_fst_gs_hi	0.3130	0.3132	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME2	pbs_gilo_lo	0.0944	0.0940	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME2	pbs_gilo_hi	0.1405	0.1402	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME2	pbs_shum_lo	0.1291	0.1290	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME2	pbs_shum_hi	0.2537	0.2539	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME2	partition_sign_stability	0.9848	0.9852	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME11	gene_fst_gs_lo	0.2187	0.2181	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME11	gene_fst_gs_hi	0.3132	0.3130	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME11	pbs_gilo_lo	0.0560	0.0555	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME11	pbs_gilo_hi	0.1322	0.1320	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME11	pbs_shum_lo	0.1644	0.1637	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME11	pbs_shum_hi	0.2677	0.2684	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME11	partition_sign_stability	0.9999	0.9998	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME6	gene_fst_gs_lo	0.1316	0.1318	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME6	gene_fst_gs_hi	0.2032	0.2036	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME6	pbs_gilo_lo	0.0691	0.0697	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME6	pbs_gilo_hi	0.1034	0.1036	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME6	pbs_shum_lo	0.0692	0.0693	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME6	pbs_shum_hi	0.1313	0.1311	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME6	partition_sign_stability	0.6188	0.6215	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME1	gene_fst_gs_lo	0.2541	0.2554	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME1	gene_fst_gs_hi	0.3656	0.3653	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME1	pbs_gilo_lo	0.1007	0.1013	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME1	pbs_gilo_hi	0.1825	0.1830	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME1	pbs_shum_lo	0.1735	0.1750	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME1	pbs_shum_hi	0.2957	0.2945	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME1	partition_sign_stability	0.9980	0.9985	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME7	gene_fst_gs_lo	0.1204	0.1201	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME7	gene_fst_gs_hi	0.1673	0.1667	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME7	pbs_gilo_lo	-0.0546	-0.0542	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME7	pbs_gilo_hi	0.0209	0.0205	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME7	pbs_shum_lo	0.1303	0.1314	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME7	pbs_shum_hi	0.2170	0.2162	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME7	pbs_gilo_pos_frac	0.1721	0.1732	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME4	pbs_gilo_lo	0.0452	0.0453	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME4	pbs_shum_lo	0.0790	0.0788	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME4	pbs_shum_hi	0.1160	0.1157	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT2	gene_fst_gs_lo	0.3060	0.3065	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT2	pbs_gilo_lo	0.4500	0.4499	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT2	pbs_gilo_hi	0.5881	0.5888	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT2	pbs_shum_lo	-0.1107	-0.1096	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT2	pbs_shum_hi	-0.0270	-0.0261	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT2	pbs_shum_pos_frac	0.0012	0.0005	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT3	gene_fst_gs_lo	0.0828	0.0830	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT3	gene_fst_gs_hi	0.1256	0.1255	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT3	pbs_gilo_lo	0.0693	0.0692	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT3	pbs_gilo_hi	0.1339	0.1336	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT3	pbs_shum_lo	-0.0172	-0.0176	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT3	pbs_shum_hi	0.0365	0.0366	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT3	partition_sign_stability	0.9991	0.9989	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	SGT3	pbs_shum_pos_frac	0.7232	0.7255	changed
+results/tables/Table_P1_organ_contrast_bootstrap.tsv	GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT2	null_median_fst	0.1184	0.1174	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT2	null_p95_fst	0.4029	0.4009	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT2	emp_p_matched	0.0857	0.0787	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT2	holm_matched	0.9426	0.7082	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT2	bh_matched	0.3350	0.3354	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME1	null_median_fst	0.1167	0.1186	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME1	null_p95_fst	0.3995	0.4067	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME1	emp_p_matched	0.1113	0.1153	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME1	holm_matched	1.0000	0.9223	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME1	bh_matched	0.3350	0.3354	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME17	(row)	present	removed	row removed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME2	null_median_fst	0.1171	0.1170	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME2	null_p95_fst	0.4009	0.4016	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME2	emp_p_matched	0.1513	0.1491	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME2	bh_matched	0.3350	0.3354	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME11	null_median_fst	0.1178	0.1174	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME11	null_p95_fst	0.4029	0.4010	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME11	emp_p_matched	0.1523	0.1481	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME11	bh_matched	0.3350	0.3354	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME6	null_median_fst	0.1206	0.1188	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME6	null_p95_fst	0.4031	0.4004	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME6	emp_p_matched	0.3409	0.3338	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME6	bh_matched	0.6179	0.5672	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME7	null_median_fst	0.1188	0.1205	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME7	null_p95_fst	0.3952	0.3960	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME7	emp_p_matched	0.4063	0.4144	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME7	bh_matched	0.6179	0.5672	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME4	null_median_fst	0.1260	0.1244	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME4	null_p95_fst	0.4000	0.3991	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME4	emp_p_matched	0.4494	0.4412	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME4	bh_matched	0.6179	0.5672	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT3	null_median_fst	0.1242	0.1219	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT3	null_p95_fst	0.3992	0.4017	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT3	emp_p_matched	0.5623	0.5503	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	SGT3	bh_matched	0.6873	0.6191	changed
+results/tables/Table_P1_organ_contrast_matchednull.tsv	GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_organ_qc_per_locus.tsv	GAME17	(row)	present	removed	row removed
+results/tables/Table_P1_organ_qc_per_locus.tsv	GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_organ_snpeff_perlocus.tsv	GAME17|all	(row)	present	removed	row removed
+results/tables/Table_P1_organ_snpeff_perlocus.tsv	GAME17|high_delta	(row)	present	removed	row removed
+results/tables/Table_P1_organ_snpeff_perlocus.tsv	GAME17|high_fst	(row)	present	removed	row removed
+results/tables/Table_P1_organ_snpeff_perlocus.tsv	GAME18|all	(row)	present	removed	row removed
+results/tables/Table_P1_organ_snpeff_perlocus.tsv	GAME18|high_delta	(row)	present	removed	row removed
+results/tables/Table_P1_organ_snpeff_perlocus.tsv	GAME18|high_fst	(row)	present	removed	row removed
+results/tables/Table_P1_partition_null.tsv	GAME17	(row)	present	removed	row removed
+results/tables/Table_P1_partition_null.tsv	GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_partition_null_by_class.tsv	game_units	value	5	3	changed
+results/tables/Table_P1_partition_null_by_class.tsv	null_mean	value	0.346	0.046	changed
+results/tables/Table_P1_partition_null_by_class.tsv	null_sd	value	0.561	0.210	changed
+results/tables/Table_P1_partition_null_by_class.tsv	null_p95	value	1	0	changed
+results/tables/Table_P1_partition_null_by_class.tsv	empirical_p	value	0.3050	0.0462	changed
+results/tables/Table_P1_partition_null_summary.tsv	2	n_units	8	6	changed
+results/tables/Table_P1_partition_null_summary.tsv	2	null_mean	0.639	0.306	changed
+results/tables/Table_P1_partition_null_summary.tsv	2	null_sd	0.761	0.532	changed
+results/tables/Table_P1_partition_null_summary.tsv	2	null_p95	2	1	changed
+results/tables/Table_P1_partition_null_summary.tsv	2	empirical_p	0.1291	0.0327	changed
+results/tables/Table_P1_partition_null_summary.tsv	2	pool_size	2833	2847	changed
+results/tables/Table_P1_partition_null_summary.tsv	2	pool_clean_frac	0.0950	0.0917	changed
+results/tables/Table_P1_pbs_standardized.tsv	GAME17	(row)	present	removed	row removed
+results/tables/Table_P1_pbs_standardized.tsv	GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly	dN	1.298191868891503e-10	1.298647774118209e-10	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly	dS	4.353545499806532e-10	4.348426094762008e-10	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly'	dN_dS_MLE	568.9410813964453	664.1571680347818	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly'	dN	0.0002550003921502819	0.0002942161621863225	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly'	dS	4.353545499806532e-10	4.348426094762008e-10	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly'	LRT_p_wEQ1	0.2917241071192715	0.2946341004057279	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly''	dN_dS_MLE	0.5157504566468667	0.6036015646666174	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly''	CI_low	0.3473277780272567	0.4018751671582677	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly''	CI_high	0.7177652030476066	0.8462229996603023	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly''	dN	0.006222834194792301	0.00686941448888061	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly''	dS	0.01369602035610779	0.01267867032376432	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly''	LRT_p_wEQ1	0.06414912057799305	0.1732351176067748	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly'''	dN_dS_MLE	0.2961106787491281	0.3005466408708669	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly'''	CI_low	0.243895284980172	0.2411731914095951	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly'''	CI_high	0.3549714719198822	0.3691460791112027	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly'''	dN	0.02727281599863047	0.02560552235727277	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly'''	dS	0.1045494366724786	0.09491308856858513	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly'''	LRT_p_wEQ1	0	7.716050021144838e-14	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly''''	dN_dS_MLE	0.5846243269387144	0.6611902409311852	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly''''	CI_low	0.415603774685004	0.4639011247867646	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly''''	CI_high	0.7832573115990284	0.894477146869778	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly''''	dN	0.00768117337292262	0.008407280419780528	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly''''	dS	0.014914080032648	0.01416555004929101	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEonly''''	LRT_p_wEQ1	0.1055508536069233	0.2277204529297132	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4	dN	1.300824671439893e-10	1.301833056228606e-10	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4	dS	4.32419543654287e-10	4.313089734089982e-10	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4'	dN	1.300824671439893e-10	1.301833056228606e-10	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4'	dS	4.32419543654287e-10	4.313089734089982e-10	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4''	dN_dS_MLE	0.3890415572749943	0.452549691365171	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4''	CI_low	0.2482123638459988	0.2840381051729073	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4''	CI_high	0.564345469823785	0.664972003051442	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4''	dN	0.005128956651220506	0.005671417351129067	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4''	dS	0.01478220740232689	0.01372562304913178	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4''	LRT_p_wEQ1	0.01174567915313696	0.04125001384448335	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4'''	dN_dS_MLE	0.2942545584794248	0.2978908209043106	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4'''	CI_low	0.242489123524334	0.2394193072070558	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4'''	CI_high	0.3524060386542649	0.3656221739020674	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4'''	dN	0.02749991821057755	0.02586004908214206	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4'''	dS	0.1047887019140406	0.09507776335273001	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4'''	LRT_p_wEQ1	0	5.728750807065808e-14	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4''''	dN_dS_MLE	0.4609123294147717	0.5164283489863574	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4''''	CI_low	0.3115380456585215	0.342647713014788	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4''''	CI_high	0.6418834712545461	0.7300953561904564	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4''''	dN	0.00640057201388898	0.007028430909596445	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4''''	dS	0.01557064920271644	0.01490579137773723	changed
+results/tables/Table_P1_perbranch_dnds.tsv	GAMEnoGAME4''''	LRT_p_wEQ1	0.02750283462723291	0.071155171971515	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched	dN	1.301764821830349e-10	1.301992208420026e-10	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched	dS	4.313838882658744e-10	4.311343710593842e-10	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched'	dN	1.301764821830349e-10	1.301992208420026e-10	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched'	dS	4.313838882658744e-10	4.311343710593842e-10	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched''	dN_dS_MLE	0.4305695471557159	0.4278178661957643	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched''	CI_low	0.2607598208534669	0.2571303421286129	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched''	CI_high	0.6537528775666445	0.6527494909769066	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched''	dN	0.005313566629341591	0.005349519329428239	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched''	dS	0.01390341268132183	0.01364761705849138	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched''	LRT_p_wEQ1	0.03160277631154251	0.03634484929123782	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched'''	dN_dS_MLE	0.2950138852925557	0.2976006624570565	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched'''	CI_low	0.2430755386477678	0.239528566493791	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched'''	CI_high	0.3533359758659073	0.3655488321794232	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched'''	dN	0.02756244489968506	0.02593861192684382	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched'''	dS	0.1052576996685139	0.09512919512027879	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched'''	LRT_p_wEQ1	0	6.550315845288424e-14	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched''''	dN_dS_MLE	0.5183929415484675	0.4898092551407655	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched''''	CI_low	0.3307726432564266	0.3097412541568452	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched''''	CI_high	0.7584913792888849	0.7214997205603292	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched''''	dN	0.00666436325669996	0.006630780481220969	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched''''	dS	0.01448365511806906	0.0147753796083171	changed
+results/tables/Table_P1_perbranch_dnds.tsv	torvum_matched''''	LRT_p_wEQ1	0.08033525419084397	0.064307830916984	changed
+results/tables/Table_P1_protein_features.tsv	GAME17	(row)	present	removed	row removed
+results/tables/Table_P1_protein_features.tsv	GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_selection_by_class.tsv	GAME_only|BUSTED	n_families	7	6	changed [table was older than doc 41; the pre-removal values cited in the paper are in S16 (see the S16 rows)]
+results/tables/Table_P1_selection_by_class.tsv	GAME_only|BUSTED	harmonic_mean_p	0.3493	0.3336	changed [table was older than doc 41; the pre-removal values cited in the paper are in S16 (see the S16 rows)]
+results/tables/Table_P1_selection_by_class.tsv	GAME_only|BUSTED	stouffer_Z	0.722	0.783	changed [table was older than doc 41; the pre-removal values cited in the paper are in S16 (see the S16 rows)]
+results/tables/Table_P1_selection_by_class.tsv	GAME_only|BUSTED	stouffer_combined_p	0.2350	0.2167	changed [table was older than doc 41; the pre-removal values cited in the paper are in S16 (see the S16 rows)]
+results/tables/Table_P1_selection_by_class.tsv	GAME_only|BUSTED	families	GAME1,GAME11,GAME18,GAME2,GAME4,GAME6,GAME7	GAME1,GAME11,GAME2,GAME4,GAME6,GAME7	changed [table was older than doc 41; the pre-removal values cited in the paper are in S16 (see the S16 rows)]
+results/tables/Table_P1_selection_by_class.tsv	GAME_only|RELAX	n_families	7	6	changed [table was older than doc 41; the pre-removal values cited in the paper are in S16 (see the S16 rows)]
+results/tables/Table_P1_selection_by_class.tsv	GAME_only|RELAX	harmonic_mean_p	0.5111	0.4119	changed [table was older than doc 41; the pre-removal values cited in the paper are in S16 (see the S16 rows)]
+results/tables/Table_P1_selection_by_class.tsv	GAME_only|RELAX	stouffer_Z	-3.835	-1.603	changed [table was older than doc 41; the pre-removal values cited in the paper are in S16 (see the S16 rows)]
+results/tables/Table_P1_selection_by_class.tsv	GAME_only|RELAX	stouffer_combined_p	0.9999	0.9455	changed [table was older than doc 41; the pre-removal values cited in the paper are in S16 (see the S16 rows)]
+results/tables/Table_P1_selection_by_class.tsv	GAME_only|RELAX	families	GAME1,GAME11,GAME18,GAME2,GAME4,GAME6,GAME7	GAME1,GAME11,GAME2,GAME4,GAME6,GAME7	changed [table was older than doc 41; the pre-removal values cited in the paper are in S16 (see the S16 rows)]
+results/tables/Table_P1_selection_by_class.tsv	sterol_GT|BUSTED	harmonic_mean_p	0.4915	0.4678	changed [table was older than doc 41; the pre-removal values cited in the paper are in S16 (see the S16 rows)]
+results/tables/Table_P1_selection_by_class.tsv	sterol_GT|BUSTED	stouffer_Z	0.037	0.125	changed [table was older than doc 41; the pre-removal values cited in the paper are in S16 (see the S16 rows)]
+results/tables/Table_P1_selection_by_class.tsv	sterol_GT|BUSTED	stouffer_combined_p	0.4854	0.4504	changed [table was older than doc 41; the pre-removal values cited in the paper are in S16 (see the S16 rows)]
+results/tables/Table_P1_selection_by_class.tsv	all_10|BUSTED	(row)	present	removed	row removed [table was older than doc 41; the pre-removal values cited in the paper are in S16 (see the S16 rows)]
+results/tables/Table_P1_selection_by_class.tsv	all_10|RELAX	(row)	present	removed	row removed [table was older than doc 41; the pre-removal values cited in the paper are in S16 (see the S16 rows)]
+results/tables/Table_P1_selection_by_class.tsv	all_9|BUSTED	(row)	absent	added	row added [table was older than doc 41; the pre-removal values cited in the paper are in S16 (see the S16 rows)]
+results/tables/Table_P1_selection_by_class.tsv	all_9|RELAX	(row)	absent	added	row added [table was older than doc 41; the pre-removal values cited in the paper are in S16 (see the S16 rows)]
+results/tables/Table_P1_snpeff_enrichment.tsv	GAME17	(row)	present	removed	row removed
+results/tables/Table_P1_snpeff_enrichment.tsv	GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_snpeff_enrichment.tsv	POOLED	n_qc_snps	1013	935	changed
+results/tables/Table_P1_snpeff_enrichment.tsv	POOLED	n_high_delta	118	102	changed
+results/tables/Table_P1_snpeff_enrichment.tsv	POOLED	noncoding_frac_all	0.911	0.923	changed
+results/tables/Table_P1_snpeff_enrichment.tsv	POOLED	noncoding_frac_highdelta	0.881	0.922	changed
+results/tables/Table_P1_snpeff_enrichment.tsv	POOLED	fisher_OR	0.689	0.978	changed
+results/tables/Table_P1_snpeff_enrichment.tsv	POOLED	fisher_p_greater	0.9126	0.6158	changed
+results/tables/Table_P1_structural_superposition_qc.tsv	GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_structural_variant_map.tsv	GAME18|within_species|R19H	(row)	present	removed	row removed
+results/tables/Table_P1_structural_variant_map.tsv	GAME18|within_species|E21D	(row)	present	removed	row removed
+results/tables/Table_P1_structural_variant_map.tsv	GAME18|within_species|I23N	(row)	present	removed	row removed
+results/tables/Table_P1_structural_variant_map.tsv	GAME4|macrocarpon_branch|C13F	(row)	present	removed	row removed
+results/tables/Table_P1_structural_variant_map.tsv	GAME4|macrocarpon_branch|H136R	(row)	present	removed	row removed
+results/tables/Table_P1_structural_variant_map.tsv	GAME7|macrocarpon_branch|K66R	(row)	present	removed	row removed
+results/tables/Table_P1_structural_variant_map.tsv	GAME7|macrocarpon_branch|M187T	(row)	present	removed	row removed
+results/tables/Table_P1_structural_variant_map.tsv	GAME1|macrocarpon_branch|A204G	(row)	present	removed	row removed
+results/tables/Table_P1_structural_variant_map.tsv	GAME1|macrocarpon_branch|E514S	(row)	present	removed	row removed
+results/tables/Table_P1_structural_variant_map.tsv	GAME1|macrocarpon_branch|C515H	(row)	present	removed	row removed
+results/tables/Table_P1_structural_variant_map.tsv	GAME2|macrocarpon_branch|L296V	(row)	present	removed	row removed
+results/tables/Table_P1_structural_variant_map.tsv	GAME18|macrocarpon_branch|I110L	(row)	present	removed	row removed
+results/tables/Table_P1_structural_variant_map.tsv	GAME18|macrocarpon_branch|V151I	(row)	present	removed	row removed
+results/tables/Table_P1_structural_variant_map.tsv	GAME18|macrocarpon_branch|A188D	(row)	present	removed	row removed
+results/tables/Table_P1_structural_variant_map.tsv	GAME18|macrocarpon_branch|V305I	(row)	present	removed	row removed
+results/tables/Table_P1_structural_variant_map.tsv	GAME18|macrocarpon_branch|K423T	(row)	present	removed	row removed
+results/tables/Table_P1_structural_variant_map.tsv	GAME4|macrocarpon_third_state|C13F	(row)	absent	added	row added
+results/tables/Table_P1_structural_variant_map.tsv	GAME4|macrocarpon_third_state|H136R	(row)	absent	added	row added
+results/tables/Table_P1_structural_variant_map.tsv	GAME7|macrocarpon_not_assigned|K66R	(row)	absent	added	row added
+results/tables/Table_P1_structural_variant_map.tsv	GAME7|macrocarpon_third_state|M187T	(row)	absent	added	row added
+results/tables/Table_P1_structural_variant_map.tsv	GAME1|macrocarpon_third_state|A204G	(row)	absent	added	row added
+results/tables/Table_P1_structural_variant_map.tsv	GAME1|macrocarpon_third_state|E514S	(row)	absent	added	row added
+results/tables/Table_P1_structural_variant_map.tsv	GAME1|macrocarpon_third_state|C515H	(row)	absent	added	row added
+results/tables/Table_P1_structural_variant_map.tsv	GAME2|macrocarpon_not_assigned|L296V	(row)	absent	added	row added
+results/tables/Table_P1_within_species_coding.tsv	Saet_804750136|GAME17	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_coding.tsv	Saet_804750136|GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_coding.tsv	Saet_804750187|GAME17	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_coding.tsv	Saet_804750187|GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_coding.tsv	Saet_PI247828|GAME17	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_coding.tsv	Saet_PI247828|GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_coding.tsv	Saet_PI374695|GAME17	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_coding.tsv	Saet_PI374695|GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_coding.tsv	Saet_PI441895|GAME17	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_coding.tsv	Saet_PI441895|GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_coding.tsv	Saet_PI441899|GAME17	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_coding.tsv	Saet_PI441899|GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_coding.tsv	Saet_PI666075|GAME17	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_coding.tsv	Saet_PI666075|GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_coding.tsv	Saet_PI666076|GAME17	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_coding.tsv	Saet_PI666076|GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_coding.tsv	Saet_PI666078|GAME17	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_coding.tsv	Saet_PI666078|GAME18	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_variants.tsv	GAME18|Saet_PI247828|R19H	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_variants.tsv	GAME18|Saet_PI247828|E21D	(row)	present	removed	row removed
+results/tables/Table_P1_within_species_variants.tsv	GAME18|Saet_PI247828|I23N	(row)	present	removed	row removed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	aethiopicum|GAME7	tomato_id	Solyc07g062510	Solyc07g062520	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	aethiopicum|GAME17	tomato_id	Solyc07g043450/Solyc07g043480	Solyc07g043480	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	aethiopicum|GAME17	copy_number	1	0	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	aethiopicum|GAME17	ortholog_id	Solaet3_07g008740	NO ORTHOLOG (nearest homolog Solaet3_07g008740, 64.5%)	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	aethiopicum|GAME17	chrom	chr7	-	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	aethiopicum|GAME17	coords	9333162-9334562	-	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	aethiopicum|GAME18	tomato_id	Solyc02g065670	Solyc07g043500	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	aethiopicum|GAME18	copy_number	1	0	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	aethiopicum|GAME18	ortholog_id	Solaet3_12g007260	NO ORTHOLOG (nearest homolog Solaet3_12g007260, 60.3%)	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	aethiopicum|GAME18	chrom	chr12	-	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	aethiopicum|GAME18	coords	7507886-7509481	-	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	anguivi|GAME7	tomato_id	Solyc07g062510	Solyc07g062520	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	anguivi|GAME17	tomato_id	Solyc07g043450/Solyc07g043480	Solyc07g043480	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	anguivi|GAME17	copy_number	1	0	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	anguivi|GAME17	ortholog_id	Solang8_07g008430	NO ORTHOLOG (nearest homolog Solang8_07g008430, 64.5%)	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	anguivi|GAME17	chrom	chr7	-	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	anguivi|GAME17	coords	8576411-8577811	-	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	anguivi|GAME18	tomato_id	Solyc02g065670	Solyc07g043500	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	anguivi|GAME18	copy_number	1	0	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	anguivi|GAME18	ortholog_id	Solang8_12g006750	NO ORTHOLOG (nearest homolog Solang8_12g006750, 57.6%)	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	anguivi|GAME18	chrom	chr12	-	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	anguivi|GAME18	coords	6724407-6725804	-	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	macrocarpon|GAME7	tomato_id	Solyc07g062510	Solyc07g062520	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	macrocarpon|GAME17	tomato_id	Solyc07g043450/Solyc07g043480	Solyc07g043480	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	macrocarpon|GAME17	copy_number	1	0	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	macrocarpon|GAME17	ortholog_id	Solmac3_04g007630	NO ORTHOLOG (nearest homolog Solmac3_04g007640, 60.1%)	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	macrocarpon|GAME17	chrom	chr4	-	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	macrocarpon|GAME17	coords	7927874-7929251	-	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	macrocarpon|GAME18	tomato_id	Solyc02g065670	Solyc07g043500	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	macrocarpon|GAME18	copy_number	1	0	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	macrocarpon|GAME18	ortholog_id	Solmac3_12g006910	NO ORTHOLOG (nearest homolog Solmac3_12g006910, 60.1%)	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	macrocarpon|GAME18	chrom	chr12	-	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	macrocarpon|GAME18	coords	8364609-8365943	-	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	torvum|GAME2	ortholog_id	Soltor1_10g021360	Soltor1_07g014590	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	torvum|GAME2	chrom	chr10	chr7	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	torvum|GAME2	coords	91352688-91354362	80746123-80747964	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	torvum|GAME7	tomato_id	Solyc07g062510	Solyc07g062520	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	torvum|GAME17	tomato_id	Solyc07g043450/Solyc07g043480	Solyc07g043480	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	torvum|GAME17	ortholog_id	ABSENT (no tag)	NO ORTHOLOG (nearest homolog Soltor1_04g008260, 59.1%)	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	torvum|GAME18	tomato_id	Solyc02g065670	Solyc07g043500	changed
+results/tables/Table_PG1_pathway_ortholog_map.tsv	torvum|GAME18	ortholog_id	ABSENT (no tag)	NO ORTHOLOG (nearest homolog Soltor1_04g028260, 54.9%)	changed
+results/tables/Table_P1_convergence.tsv	(comment: totals)	mac_branch_sub total	GAME 36 + sterol GT 4 = 40	GAME 31 + sterol GT 4 = 35	changed
+results/game_selection/_pathway/perfamily_selection_summary.tsv	GAME1	relax_q_BH	1	0.7821	changed
+results/game_selection/_pathway/perfamily_selection_summary.tsv	GAME11	relax_q_BH	1	0.7371	changed
+results/game_selection/_pathway/perfamily_selection_summary.tsv	GAME18	(row)	present	removed	row removed
+results/game_selection/_pathway/perfamily_selection_summary.tsv	GAME2	relax_p	0.8461	0.3276	changed
+results/game_selection/_pathway/perfamily_selection_summary.tsv	GAME2	relax_q_BH	1	0.7371	changed
+results/game_selection/_pathway/perfamily_selection_summary.tsv	GAME4	relax_q_BH	1	0.7821	changed
+results/game_selection/_pathway/perfamily_selection_summary.tsv	GAME6	relax_q_BH	1	0.831	changed
+results/game_selection/_pathway/perfamily_selection_summary.tsv	SGT1	relax_q_BH	1	0.7371	changed
+results/game_selection/_pathway/perfamily_selection_summary.tsv	SGT2	relax_q_BH	1	0.8963	changed
+results/game_selection/_pathway/perfamily_selection_summary.tsv	SGT3	relax_q_BH	1	0.7371	changed
+results/game_selection/_pathway/subtree_selection_summary.tsv	GAME18_sub01	(row)	present	removed	row removed
+results/game_selection/_pathway/subtree_selection_summary.tsv	GAME7_sub01	busted_p	0.1020	0.2970	changed
+results/game_selection/_pathway/subtree_selection_summary.tsv	GAME6_sub02_chr7ortholog	(row)	absent	added	row added
+results/game_selection/label_sensitivity_40acc/Table_partition_null_summary_40.tsv		n_units	8	6	changed
+results/game_selection/label_sensitivity_40acc/Table_partition_null_summary_40.tsv		null_mean	0.453	0.259	changed
+results/game_selection/label_sensitivity_40acc/Table_partition_null_summary_40.tsv		null_sd	0.624	0.493	changed
+results/game_selection/label_sensitivity_40acc/Table_partition_null_summary_40.tsv		null_p95	2	1	changed
+results/game_selection/label_sensitivity_40acc/Table_partition_null_summary_40.tsv		empirical_p	0.3854	0.2352	changed
+results/game_selection/label_sensitivity_40acc/Table_partition_null_summary_40.tsv		pool_size	2828	2840	changed
+results/game_selection/label_sensitivity_40acc/Table_partition_null_summary_40.tsv		pool_clean_frac	0.0789	0.0775	changed
+results/game_selection/label_sensitivity_40acc/Table_partition_null_by_class_40.tsv	game_units	value	5	3	changed
+results/game_selection/label_sensitivity_40acc/Table_partition_null_by_class_40.tsv	null_mean	value	0.201	0.094	changed
+results/game_selection/label_sensitivity_40acc/Table_partition_null_by_class_40.tsv	null_sd	value	0.422	0.300	changed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	SGT2	empp_matched_full	0.0857	0.0787	changed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	SGT2	empp_matched_40	0.0621	0.0642	changed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	GAME1	empp_matched_full	0.1113	0.1153	changed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	GAME1	empp_matched_40	0.3074	0.3123	changed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	GAME11	empp_matched_full	0.1523	0.1481	changed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	GAME11	empp_matched_40	0.3446	0.3434	changed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	GAME2	empp_matched_full	0.1513	0.1491	changed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	GAME2	empp_matched_40	0.3993	0.3964	changed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	GAME6	empp_matched_full	0.3409	0.3338	changed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	GAME6	empp_matched_40	0.7381	0.7261	changed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	GAME7	empp_matched_full	0.4063	0.4144	changed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	GAME7	empp_matched_40	0.4232	0.4209	changed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	GAME4	empp_matched_full	0.4494	0.4412	changed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	GAME4	empp_matched_40	0.3162	0.3254	changed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	SGT3	empp_matched_full	0.5623	0.5503	changed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	SGT3	empp_matched_40	0.3703	0.3627	changed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	GAME17	(row)	present	removed	row removed
+results/game_selection/label_sensitivity_40acc/label_sensitivity_9loci.csv (vs item5_label_sensitivity_11loci.csv)	GAME18	(row)	present	removed	row removed
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	RELAX	old (committed; pre-GAME7-correction matrix, old HyPhy)		p=0.8252; K=1.040; dN/dS test=0.5209; reference=0.3164; runtime=no stamp	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	RELAX	control: with GAME18, corrected matrix, 2.5.101		p=0.1577; K=0.713; dN/dS test=0.6725; reference=0.3384; runtime=2.5.101	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	RELAX	without GAME18, 2.5.101 (GAME2 S. torvum chr10)		p=0.6034; K=0.682; dN/dS test=0.8162; reference=0.3458; runtime=2.5.101	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	RELAX	new: without GAME18, GAME2 S. torvum chr7, 2.5.101		p=0.2048; K=0.718; dN/dS test=0.7978; reference=0.3611; runtime=2.5.101	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	BUSTED	old (committed)		p=0.5000	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	BUSTED	GAMEonly_withGAME18 single run		p=0.1489	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	BUSTED	GAMEonly_withGAME18 best of 5 multi-starts		p=0.1142; GAMEonly_withGAME18.BUSTED.seed101.json; all=[0.1142, 0.1371, 0.1102, 0.1155, 0.1131]	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	BUSTED	GAMEonly_noGAME18 single run		p=0.0968	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	BUSTED	GAMEonly_noGAME18 best of 5 multi-starts		p=0.0966; GAMEonly_noGAME18.BUSTED.seed49.json; all=[0.1173, 0.1142, 0.131, 0.1198, 0.0966]	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	BUSTED	GAMEonly_noGAME18_GAME2chr7 single run		p=0.0948	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	BUSTED	GAMEonly_noGAME18_GAME2chr7 best of 5 multi-starts		p=0.0938; GAMEonly_noGAME18_GAME2chr7.BUSTED.seed101.json; all=[0.0938, 0.0932, 0.0933, 0.0968, 0.0977]	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	FitMG94 GAMEonly	Node1		old=0.5846 (0.4156-0.7833); control_withGAME18_2.5.101=0.5846 (0.4156-0.7833); noGAME18_GAME2chr10=0.6925 (0.4885-0.9332); new=0.6612 (0.4639-0.8945)	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	FitMG94 GAMEonly	aethiopicum		old=0.0000 (0.0000-10000.0000); control_withGAME18_2.5.101=0.0000 (0.0000-10000.0000); noGAME18_GAME2chr10=0.0000 (0.0000-10000.0000); new=0.0000 (0.0000-10000.0000)	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	FitMG94 GAMEonly	anguivi		old=not_estimable; control_withGAME18_2.5.101=not_estimable; noGAME18_GAME2chr10=not_estimable; new=not_estimable	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	FitMG94 GAMEonly	macrocarpon		old=0.5158 (0.3473-0.7178); control_withGAME18_2.5.101=0.5158 (0.3473-0.7178); noGAME18_GAME2chr10=0.6018 (0.4012-0.8420); new=0.6036 (0.4019-0.8462)	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	FitMG94 GAMEonly	torvum		old=0.2961 (0.2439-0.3550); control_withGAME18_2.5.101=0.2961 (0.2439-0.3550); noGAME18_GAME2chr10=0.2954 (0.2433-0.3544); new=0.3005 (0.2412-0.3691)	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	FitMG94 GAMEnoGAME4	Node1		old=0.4609 (0.3115-0.6419); control_withGAME18_2.5.101=NA; noGAME18_GAME2chr10=0.5442 (0.3643-0.7666); new=0.5164 (0.3426-0.7301)	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	FitMG94 GAMEnoGAME4	aethiopicum		old=0.0000 (0.0000-10000.0000); control_withGAME18_2.5.101=NA; noGAME18_GAME2chr10=0.0000 (0.0000-10000.0000); new=0.0000 (0.0000-10000.0000)	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	FitMG94 GAMEnoGAME4	anguivi		old=0.0000 (0.0000-10000.0000); control_withGAME18_2.5.101=NA; noGAME18_GAME2chr10=0.0000 (0.0000-10000.0000); new=0.0000 (0.0000-10000.0000)	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	FitMG94 GAMEnoGAME4	macrocarpon		old=0.3890 (0.2482-0.5643); control_withGAME18_2.5.101=NA; noGAME18_GAME2chr10=0.4527 (0.2863-0.6645); new=0.4525 (0.2840-0.6650)	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	FitMG94 GAMEnoGAME4	torvum		old=0.2943 (0.2425-0.3524); control_withGAME18_2.5.101=NA; noGAME18_GAME2chr10=0.2934 (0.2421-0.3521); new=0.2979 (0.2394-0.3656)	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	FitMG94 torvum_matched	Node1		old=0.5184 (0.3308-0.7585); control_withGAME18_2.5.101=NA; noGAME18_GAME2chr10=NA; new=0.4898 (0.3097-0.7215)	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	FitMG94 torvum_matched	aethiopicum		old=0.0000 (0.0000-10000.0000); control_withGAME18_2.5.101=NA; noGAME18_GAME2chr10=NA; new=0.0000 (0.0000-10000.0000)	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	FitMG94 torvum_matched	anguivi		old=0.0000 (0.0000-10000.0000); control_withGAME18_2.5.101=NA; noGAME18_GAME2chr10=NA; new=0.0000 (0.0000-10000.0000)	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	FitMG94 torvum_matched	macrocarpon		old=0.4306 (0.2608-0.6538); control_withGAME18_2.5.101=NA; noGAME18_GAME2chr10=NA; new=0.4278 (0.2571-0.6527)	refit 2026-12-23
+results/game_selection/_pathway_GAMEonly (supermatrix fits; see supermatrix/supermatrix_old_new.tsv)	FitMG94 torvum_matched	torvum		old=0.2950 (0.2431-0.3533); control_withGAME18_2.5.101=NA; noGAME18_GAME2chr10=NA; new=0.2976 (0.2395-0.3655)	refit 2026-12-23

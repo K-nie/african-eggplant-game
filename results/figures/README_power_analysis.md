@@ -2,9 +2,9 @@
 
 Two questions. (4a) If the *S. aethiopicum* (or *S. macrocarpon*) branch had elevated dN/dS, how often
 would the per-family BUSTED and RELAX tests used in Table 6 have detected it, given the real trees,
-branch lengths and alignment lengths? (4b) For each of the 11 organ-contrast loci, how large would the
+branch lengths and alignment lengths? (4b) For each of the nine organ-contrast loci, how large would the
 gene-level Gilo–Shum F<sub>ST</sub> have to be for the SNP-count-matched null to call it significant after
-correction across the 11 loci?
+correction across the nine loci?
 
 ## 4b — minimum significant F<sub>ST</sub> (complete)
 
@@ -13,28 +13,27 @@ correction across the 11 loci?
 sequence, same per-SNP QC exclusion, 10,000 contiguous n_snp runs inside 60-kb background windows
 every 3 Mb, full 50-accession panel: Gilo n = 21, Shum n = 29).
 **Self-check:** the reproduced empirical p equals `results/tables/Table_P1_organ_contrast_matchednull.tsv`
-for all 11 loci (the script asserts this).
+for all 9 loci (the script asserts this).
 **Rule:** empirical p = (#null ≥ F + 1)/(N + 1), N = 10,000. Script 53 reports both Holm and BH. With the
-other ten loci held at their observed p (all ≥ 0.0857), each procedure admits a locus only at
-p ≤ 0.05/11 (computed by stepping through every attainable p, not assumed), i.e. #null ≥ F ≤ 44;
-the minimum significant F is the 45th-largest null value (F must strictly exceed it).
+other 8 loci held at their observed p (all ≥ 0.0787), each procedure admits a locus only at
+p ≤ 0.00550 = 55/10,001, the largest attainable p at or below 0.05/9 (computed by stepping through every
+attainable p, not assumed), i.e. #null ≥ F ≤ 54; the minimum significant F is the 55th-largest null value
+(F must strictly exceed it).
 **Output:** `fst_min_detectable.tsv`.
 
-| locus | SNPs | observed F<sub>ST</sub> | empirical p | null median | min F<sub>ST</sub>, Holm (p ≤ 0.0045) | min F<sub>ST</sub>, BH (p ≤ 0.0045) | min F<sub>ST</sub>, uncorrected (p ≤ 0.05) |
+| locus | SNPs | observed F<sub>ST</sub> | empirical p | null median | min F<sub>ST</sub>, Holm (p ≤ 0.0055) | min F<sub>ST</sub>, BH (p ≤ 0.0055) | min F<sub>ST</sub>, uncorrected (p ≤ 0.05) |
 |---|---|---|---|---|---|---|---|
-| GAME18 | 34 | 0.010 | 0.8895 | 0.117 | > 0.510 | > 0.510 | > 0.400 |
-| GAME1 | 38 | 0.318 | 0.1113 | 0.117 | > 0.510 | > 0.510 | > 0.400 |
-| GAME17 | 44 | 0.284 | 0.1358 | 0.116 | > 0.507 | > 0.507 | > 0.401 |
-| GAME2 | 47 | 0.269 | 0.1513 | 0.117 | > 0.511 | > 0.511 | > 0.401 |
-| GAME11 | 51 | 0.271 | 0.1523 | 0.118 | > 0.508 | > 0.508 | > 0.403 |
-| SGT2 | 53 | 0.365 | 0.0857 | 0.118 | > 0.505 | > 0.505 | > 0.403 |
-| GAME6 | 77 | 0.167 | 0.3409 | 0.121 | > 0.506 | > 0.506 | > 0.403 |
-| GAME7 | 90 | 0.145 | 0.4063 | 0.119 | > 0.502 | > 0.502 | > 0.396 |
-| SGT3 | 118 | 0.104 | 0.5623 | 0.124 | > 0.496 | > 0.496 | > 0.399 |
-| SGT1 | 122 | 0.001 | 0.9401 | 0.121 | > 0.501 | > 0.501 | > 0.402 |
-| GAME4 | 339 | 0.140 | 0.4494 | 0.126 | > 0.491 | > 0.491 | > 0.401 |
+| GAME1 | 38 | 0.318 | 0.1153 | 0.119 | > 0.510 | > 0.510 | > 0.407 |
+| GAME2 | 47 | 0.269 | 0.1491 | 0.117 | > 0.504 | > 0.504 | > 0.402 |
+| GAME11 | 51 | 0.271 | 0.1481 | 0.117 | > 0.508 | > 0.508 | > 0.401 |
+| SGT2 | 53 | 0.365 | 0.0787 | 0.117 | > 0.498 | > 0.498 | > 0.401 |
+| GAME6 | 77 | 0.167 | 0.3338 | 0.119 | > 0.497 | > 0.497 | > 0.401 |
+| GAME7 | 90 | 0.145 | 0.4144 | 0.121 | > 0.494 | > 0.494 | > 0.396 |
+| SGT3 | 118 | 0.104 | 0.5503 | 0.122 | > 0.497 | > 0.497 | > 0.402 |
+| SGT1 | 122 | 0.001 | 0.9401 | 0.121 | > 0.497 | > 0.497 | > 0.402 |
+| GAME4 | 339 | 0.140 | 0.4412 | 0.124 | > 0.486 | > 0.486 | > 0.399 |
 
-The minimum significant F<sub>ST</sub> is 0.491–0.511 after correction at every locus and 0.396–0.403 uncorrected, almost independent of SNP count (34–339). Each null draw is a contiguous run inside one 60-kb window, so added SNPs in LD carry little independent information and the null's spread barely narrows with k. No observed locus F<sub>ST</sub> (maximum 0.365, SGT2) reaches even the uncorrected bound.
+The minimum significant F<sub>ST</sub> is 0.486–0.510 after correction at every locus and 0.396–0.407 uncorrected, almost independent of SNP count (38–339). Each null draw is a contiguous run inside one 60-kb window, so added SNPs in LD carry little independent information and the null's spread barely narrows with k. No observed locus F<sub>ST</sub> (maximum 0.365, SGT2) reaches even the uncorrected bound.
 
 
 ## 4a — codon-test power by simulation

@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Figure 4: GAME/SGT steroidal-glycoalkaloid pathway inventory across the four
-assembled Solanum genomes. Panel A = orthogroup copy-number matrix for the 11
-verified reference genes. Panel B/C = confirmation gene trees for the two large
+assembled Solanum genomes. Panel A = orthogroup copy-number matrix for the 9
+verified reference genes (GAME17/GAME18 removed 2026-12-22). Panel B/C = confirmation gene trees for the two large
 orthogroups (GAME4, SGT1), showing that the GAME4 orthogroup count is inflated
 by neighbouring P450 paralogs (true ortholog is single-copy) whereas the SGT1
 count is a genuine tandem expansion in the aethiopicum+anguivi lineage.
@@ -28,11 +28,20 @@ for d in (FIG, SRC):
 SPECIES = ["aethiopicum", "anguivi", "macrocarpon", "torvum"]
 SP_IT = ["S. aethiopicum", "S. anguivi", "S. macrocarpon", "S. torvum"]
 rows = list(csv.DictReader(open(PULL / "game/out/game_inventory.tsv"), delimiter="\t"))
+# GAME17 and GAME18 removed from the pathway set 2026-12-22: no ortholog in the four genomes; the inventory
+# entries were best hits to paralogs (results/game17_18_orthology; Table_P1_mislabeled_best_hits.tsv).
+rows = [r for r in rows if r["gene"] not in ("GAME17", "GAME18")]
+# Ortholog counts corrected 2026-12-23 (results/pathway_ortholog_audit): the second OG member is not at the syntenic
+# position and is not the pathway ortholog: GAME6 S. macrocarpon chr4 paralog fragment Solmac3_04g017210, GAME2
+# S. torvum chr10 gene Soltor1_10g021360. GAME4 stays the OG count (asterisk; true ortholog 1:1:1:0).
+for r in rows:
+    if r["gene"] == "GAME6": r["macrocarpon"] = "1"
+    if r["gene"] == "GAME2": r["torvum"] = "1"
 
 # panel-letter styling (global rule: lowercase bold, top-left, 11 pt)
 PANEL_KW = dict(fontsize=11, fontweight="bold", va="top", ha="left")
 
-# ---------- layout (inches; printed size 7.0 in wide, G3 max 7.0 x 9.0) ----------
+# ---------- layout (inches; printed size 7.0 in wide, journal maximum 7.0 x 9.0) ----------
 # panel a across the top; b (GAME4) and c (SGT1) side by side beneath it at 1:1
 # scale (rendered at their final size by scripts/95, so tip labels print at 6 pt);
 # one shared species + UFBoot legend for both trees.

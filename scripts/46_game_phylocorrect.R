@@ -40,6 +40,12 @@ TIPS <- c("aethiopicum", "anguivi", "macrocarpon", "torvum")
 # count so the reconstruction reflects biology, not annotation artefact.
 inv[inv$gene == "GAME4", c("aethiopicum", "anguivi", "macrocarpon")] <- 1L
 inv[inv$gene == "GAME4", "torvum"] <- 0L
+# 2026-12-23: GAME17 and GAME18 removed (no ortholog; results/game17_18_orthology). Ortholog counts for GAME6 and GAME2:
+# the second orthogroup members (S. macrocarpon Solmac3_04g017210, S. torvum Soltor1_10g021360) are not at the syntenic
+# position and are not the pathway ortholog (results/pathway_ortholog_audit).
+inv <- inv[!inv$gene %in% c("GAME17", "GAME18"), ]
+inv[inv$gene == "GAME6", "macrocarpon"] <- 1L
+inv[inv$gene == "GAME2", "torvum"] <- 1L
 
 # ---- ordered Sankoff parsimony on the fixed rooted 4-taxon tree ----
 # Tree is rooted with torvum as outgroup, which polarises gain vs loss.

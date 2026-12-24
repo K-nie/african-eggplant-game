@@ -1,0 +1,186 @@
+category	path	lines_GAME17	lines_GAME18
+inventory / locus definition	docs/manuscript/PLOS_supporting_datasets/S23_Dataset.tsv	1	1
+inventory / locus definition	docs/manuscript/manuscript_pass_tables/Table_P1_locus_anchoring_audit.tsv	2	2
+inventory / locus definition	docs/manuscript/manuscript_pass_tables/Table_P1_locus_coordinates.tsv	2	3
+inventory / locus definition	docs/manuscript/manuscript_pass_tables/Table_P1_mcscanx_tomato_confirm.tsv	2	1
+inventory / locus definition	docs/manuscript/manuscript_pass_tables/Table_P1_synteny_duplication.tsv	1	1
+inventory / locus definition	results/cluster_pull/game/out/game_besthit_supp.tsv	1	1
+inventory / locus definition	results/cluster_pull/game/out/game_inventory.tsv	1	2
+inventory / locus definition	results/game9_locus/GAME_candidate_loci_12.bed	1	1
+inventory / locus definition	results/phase1b_pangenome/Table_A5_label_audit.tsv	1	1
+inventory / locus definition	results/phase1b_pangenome/copynumber_matrix.tsv	1	1
+inventory / locus definition	results/source_data/Fig11_game_copynumber.csv	1	2
+inventory / locus definition	results/source_data/GAME_candidate_loci.bed	1	1
+inventory / locus definition	results/source_data/GAME_tomato_anchors.tsv	1	1
+inventory / locus definition	results/tables/Table3_GAME_inventory.tsv	1	2
+inventory / locus definition	results/tables/Table_P1_locus_anchoring_audit.tsv	2	2
+inventory / locus definition	results/tables/Table_P1_locus_coordinates.tsv	2	3
+inventory / locus definition	results/tables/Table_P1_mcscanx_tomato_confirm.tsv	2	1
+inventory / locus definition	results/tables/Table_P1_synteny_duplication.tsv	1	1
+inventory / locus definition	results/tables/Table_PG1_outgroup_audit.tsv	1	3
+inventory / locus definition	results/tables/Table_PG1_pathway_ortholog_map.tsv	4	4
+Table 6 branch substitutions and derived	docs/manuscript/manuscript_pass_tables/Table_P1_macrocarpon_substitutions_by_class.tsv	0	2
+Table 6 branch substitutions and derived	docs/manuscript/manuscript_pass_tables/Table_P1_optionB_old_new.tsv	0	1
+Table 6 branch substitutions and derived	docs/manuscript/manuscript_pass_tables/Table_P1_structural_superposition_qc.tsv	0	1
+Table 6 branch substitutions and derived	docs/manuscript/manuscript_pass_tables/Table_P1_structural_variant_map.tsv	0	6
+Table 6 branch substitutions and derived	results/source_data/leadenz/struct/substitution_burial.tsv	0	3
+Table 6 branch substitutions and derived	results/source_data/leadenz/struct/substitution_colors.tsv	0	3
+Table 6 branch substitutions and derived	results/table6_branch_subs/README.md	0	3
+Table 6 branch substitutions and derived	results/table6_branch_subs/Table_branch_substitutions.tsv	0	1
+Table 6 branch substitutions and derived	results/table6_branch_subs/sites.tsv	0	5
+Table 6 branch substitutions and derived	results/tables/Table_P1_convergence.tsv	0	3
+Table 6 branch substitutions and derived	results/tables/Table_P1_lead_enzyme_variants.tsv	0	3
+Table 6 branch substitutions and derived	results/tables/Table_P1_macrocarpon_substitutions.tsv	0	1
+Table 6 branch substitutions and derived	results/tables/Table_P1_macrocarpon_substitutions_by_class.tsv	0	2
+Table 6 branch substitutions and derived	results/tables/Table_P1_optionB_old_new.tsv	0	1
+Table 6 branch substitutions and derived	results/tables/Table_P1_structural_superposition_qc.tsv	0	1
+Table 6 branch substitutions and derived	results/tables/Table_P1_structural_variant_map.tsv	0	8
+population contrast	docs/manuscript/PLOS_supporting_datasets/S10_Dataset.tsv	0	4
+population contrast	docs/manuscript/PLOS_supporting_datasets/S11_Dataset.tsv	1	1
+population contrast	docs/manuscript/PLOS_supporting_datasets/S12_Dataset.tsv	1	1
+population contrast	docs/manuscript/PLOS_supporting_datasets/S18_Dataset.tsv	0	8
+population contrast	docs/manuscript/PLOS_supporting_datasets/S19_Dataset.tsv	0	1
+population contrast	docs/manuscript/PLOS_supporting_datasets/S20_Dataset.tsv	1	1
+population contrast	docs/manuscript/PLOS_supporting_datasets/S21_Dataset.tsv	2	3
+population contrast	docs/manuscript/PLOS_supporting_datasets/S22_Dataset.tsv	1	1
+population contrast	docs/manuscript/PLOS_supporting_datasets/S5_Dataset.tsv	44	34
+population contrast	docs/manuscript/PLOS_supporting_datasets/S9_Dataset.tsv	9	9
+population contrast	docs/manuscript/manuscript_pass_tables/Table_P1_partition_null_by_class.tsv	1	1
+population contrast	docs/manuscript/manuscript_pass_tables/Table_P1_within_species_coding.tsv	9	9
+population contrast	docs/manuscript/manuscript_pass_tables/Table_P1_within_species_variants.tsv	0	3
+population contrast	figures_G3/PBS_locus_percentiles.tsv	1	1
+population contrast	results/game9_locus/README.md	0	1
+population contrast	results/game9_locus/Table_coding_burden_null_12.tsv	0	1
+population contrast	results/game9_locus/Table_matchednull_12.tsv	1	1
+population contrast	results/game9_locus/Table_organ_contrast_12.tsv	1	1
+population contrast	results/game9_locus/Table_pbs_standardized_12.tsv	1	1
+population contrast	results/game9_locus/organ_contrast_per_snp_12.tsv	44	34
+population contrast	results/game9_locus/run40.log	1	1
+population contrast	results/game9_locus/run56.log	1	1
+population contrast	results/game_selection/label_sensitivity_40acc/Table_coding_burden_null_40.tsv	0	1
+population contrast	results/game_selection/label_sensitivity_40acc/Table_matchednull_40.tsv	1	1
+population contrast	results/game_selection/label_sensitivity_40acc/Table_organ_contrast_40.tsv	1	1
+population contrast	results/game_selection/label_sensitivity_40acc/Table_partition_null_40.tsv	1	1
+population contrast	results/game_selection/label_sensitivity_40acc/Table_partition_null_by_class_40.tsv	1	1
+population contrast	results/game_selection/label_sensitivity_40acc/Table_pbs_standardized_40.tsv	1	1
+population contrast	results/game_selection/label_sensitivity_40acc/organ_contrast_per_snp_40.tsv	44	34
+population contrast	results/phase1b_pangenome/a5_h3_pergene_fst.tsv	1	1
+population contrast	results/source_data/organ_contrast_per_snp.tsv	44	34
+population contrast	results/source_data/organ_qc_per_snp.tsv	100	45
+population contrast	results/source_data/organ_snpeff_per_snp.tsv	44	34
+population contrast	results/supplementary/paper1/SupplementaryData_P1S5_organ_contrast_per_snp.tsv	44	34
+population contrast	results/tables/Table_P1_coding_burden_null.tsv	0	1
+population contrast	results/tables/Table_P1_coding_burden_rate_null.tsv	0	1
+population contrast	results/tables/Table_P1_organ_contrast.tsv	1	1
+population contrast	results/tables/Table_P1_organ_contrast_bootstrap.tsv	1	1
+population contrast	results/tables/Table_P1_organ_contrast_matchednull.tsv	1	1
+population contrast	results/tables/Table_P1_organ_qc_per_locus.tsv	1	1
+population contrast	results/tables/Table_P1_organ_snpeff_perlocus.tsv	3	3
+population contrast	results/tables/Table_P1_partition_null.tsv	1	1
+population contrast	results/tables/Table_P1_partition_null_by_class.tsv	1	1
+population contrast	results/tables/Table_P1_pbs_standardized.tsv	1	1
+population contrast	results/tables/Table_P1_snpeff_enrichment.tsv	1	1
+population contrast	results/tables/Table_P1_within_species_coding.tsv	9	9
+population contrast	results/tables/Table_P1_within_species_variants.tsv	0	3
+population contrast	results/tables/Table_P1up_aeth_fixed_segregating_all17.tsv	1	1
+codon / selection tests and gene trees	docs/manuscript/PLOS_supporting_datasets/S16_Dataset.tsv	0	4
+codon / selection tests and gene trees	docs/manuscript/PLOS_supporting_datasets/S3_Dataset.tsv	0	1
+codon / selection tests and gene trees	docs/manuscript/PLOS_supporting_datasets/S6_Dataset.tsv	0	2
+codon / selection tests and gene trees	docs/manuscript/PLOS_supporting_datasets/S7_Dataset.tsv	0	1
+codon / selection tests and gene trees	docs/manuscript/manuscript_pass_tables/Fig10_selection_summary.csv	0	2
+codon / selection tests and gene trees	docs/manuscript/manuscript_pass_tables/Table_P1_selection_by_class.tsv	1	5
+codon / selection tests and gene trees	results/cluster_pull/game/family/GAME18/iqtree.log	0	18
+codon / selection tests and gene trees	results/cluster_pull/game/family/GAME18/iqtree/GAME18.contree	0	1
+codon / selection tests and gene trees	results/cluster_pull/game/family/GAME18/iqtree/GAME18.iqtree	0	15
+codon / selection tests and gene trees	results/cluster_pull/game/family/GAME18/iqtree/GAME18.log	0	18
+codon / selection tests and gene trees	results/cluster_pull/game/family/GAME18/iqtree/GAME18.treefile	0	1
+codon / selection tests and gene trees	results/cluster_pull/game/family/GAME18/raxml.log	0	11
+codon / selection tests and gene trees	results/cluster_pull/game/family/GAME18/raxml/GAME18.raxml.bestTree	0	1
+codon / selection tests and gene trees	results/cluster_pull/game/family/GAME18/raxml/GAME18.raxml.log	0	11
+codon / selection tests and gene trees	results/cluster_pull/game/family/GAME18/raxml/GAME18.raxml.support	0	1
+codon / selection tests and gene trees	results/figures/README_power_analysis.md	1	4
+codon / selection tests and gene trees	results/figures/Table_power_codon.tsv	0	7
+codon / selection tests and gene trees	results/game_selection/GAME18/GAME18.ingroup.nwk	0	1
+codon / selection tests and gene trees	results/game_selection/GAME18/GAME18.tips.tsv	0	3
+codon / selection tests and gene trees	results/game_selection/GAME18/subtrees/GAME18_sub01/GAME18_sub01.relax.nwk	0	1
+codon / selection tests and gene trees	results/game_selection/GAME18/subtrees/GAME18_sub01/GAME18_sub01.tips.txt	0	3
+codon / selection tests and gene trees	results/game_selection/GAME18/subtrees/GAME18_sub01/GAME18_sub01.tree.nwk	0	1
+codon / selection tests and gene trees	results/game_selection/GAME18/subtrees/condor.out	0	16
+codon / selection tests and gene trees	results/game_selection/GAME18/subtrees/subtree_manifest.tsv	0	1
+codon / selection tests and gene trees	results/game_selection/_pathway/pathway_manifest.tsv	0	1
+codon / selection tests and gene trees	results/game_selection/_pathway/pathway_partitions.tsv	0	1
+codon / selection tests and gene trees	results/game_selection/_pathway/perfamily_selection_summary.precorr.tsv	0	1
+codon / selection tests and gene trees	results/game_selection/_pathway/perfamily_selection_summary.tsv	0	1
+codon / selection tests and gene trees	results/game_selection/_pathway/selection_writeup.md	1	1
+codon / selection tests and gene trees	results/game_selection/_pathway/selection_writeup.share.md	1	1
+codon / selection tests and gene trees	results/game_selection/_pathway/subtree_selection_summary.tsv	0	1
+codon / selection tests and gene trees	results/game_selection/label_sensitivity_40acc/README.md	1	1
+codon / selection tests and gene trees	results/game_selection/label_sensitivity_40acc/label_sensitivity_11loci.csv	1	1
+codon / selection tests and gene trees	results/game_selection/label_sensitivity_40acc/s62_40acc.log	1	1
+codon / selection tests and gene trees	results/source_data/Fig10_selection_summary.csv	0	2
+codon / selection tests and gene trees	results/supplementary/paper1/SupplementaryData_P1S3_game_tree_congruence.tsv	0	1
+codon / selection tests and gene trees	results/supplementary/paper1/SupplementaryData_P1S6_selection_perfamily.tsv	0	1
+codon / selection tests and gene trees	results/supplementary/paper1/SupplementaryData_P1S7_selection_subtree.tsv	0	1
+codon / selection tests and gene trees	results/tables/Table5_GAME_tree_congruence.tsv	0	1
+codon / selection tests and gene trees	results/tables/Table_P1_selection_by_class.tsv	1	5
+codon / selection tests and gene trees	results/tables/Table_PG1_game7_selection_recount.tsv	0	1
+expression	results/tables/Table_P1_gilo_tissue_expression.tsv	0	1
+other (features, promoters, maps)	docs/manuscript/manuscript_pass_tables/Table_P1_protein_features.tsv	1	1
+other (features, promoters, maps)	results/figures/fig1_rideogram/aethiopicum.genes.renamed.gff3	1	1
+other (features, promoters, maps)	results/figures/fig1_rideogram/aethiopicum.markers.tsv	1	1
+other (features, promoters, maps)	results/figures/fig1_rideogram/anguivi.genes.renamed.gff3	1	1
+other (features, promoters, maps)	results/figures/fig1_rideogram/anguivi.markers.tsv	1	1
+other (features, promoters, maps)	results/figures/fig1_rideogram/jcvi/aeth.bed	1	1
+other (features, promoters, maps)	results/figures/fig1_rideogram/jcvi/aeth.tomato.anchors	0	2
+other (features, promoters, maps)	results/figures/fig1_rideogram/jcvi/aeth.tomato.hl.simple	0	1
+other (features, promoters, maps)	results/figures/fig1_rideogram/macrocarpon.genes.renamed.gff3	1	1
+other (features, promoters, maps)	results/figures/fig1_rideogram/macrocarpon.markers.tsv	0	1
+other (features, promoters, maps)	results/figures/fig1_rideogram/torvum.genes.renamed.gff3	1	1
+other (features, promoters, maps)	results/nlr_load/nlr_load_per_gene.tsv	1	1
+other (features, promoters, maps)	results/tables/Table_P1_promoter_motifs.tsv	2	2
+other (features, promoters, maps)	results/tables/Table_P1_protein_features.tsv	1	1
+other	figures_G3/README.md	1	1
+other	results/phase1b_pangenome/README.md	4	4
+scripts (producers)	scripts/11_game_cophylo.py	0	1
+scripts (producers)	scripts/12_ggtree_game_figures.R	0	1
+scripts (producers)	scripts/22_game_pathway_prep.py	0	2
+scripts (producers)	scripts/23_pathway_concat.py	0	1
+scripts (producers)	scripts/26_game_selection_figure.py	0	1
+scripts (producers)	scripts/27_game_copynumber_figure.py	2	2
+scripts (producers)	scripts/42_threeway_convergence.py	0	4
+scripts (producers)	scripts/43_lead_enzyme_variants.py	0	1
+scripts (producers)	scripts/44_biochem_mechanism_figure.py	2	1
+scripts (producers)	scripts/46_game_phylocorrect.R	0	1
+scripts (producers)	scripts/46_substitution_structure.py	0	1
+scripts (producers)	scripts/47_game_phylocorrect_figure.py	2	2
+scripts (producers)	scripts/47_substitution_composite.py	0	1
+scripts (producers)	scripts/53_organ_contrast_matched_nulls.py	0	2
+scripts (producers)	scripts/54_coding_burden_rate_null.py	0	3
+scripts (producers)	scripts/55_gilo_rnaseq_tissue_atlas.py	0	1
+scripts (producers)	scripts/62_gene_level_partition_null.py	2	1
+scripts (producers)	scripts/68_package_upload_v2.py	0	2
+scripts (producers)	scripts/69_structural_variant_mapping.py	2	3
+scripts (producers)	scripts/72_structural_variant_mapping_v2.py	4	4
+scripts (producers)	scripts/73_recompute_by_class.py	3	5
+scripts (producers)	scripts/74_add_class_column.py	2	2
+scripts (producers)	scripts/76_chromosome_map.py	4	4
+scripts (producers)	scripts/77_protein_features.py	1	1
+scripts (producers)	scripts/78_synteny_duplication.py	2	2
+scripts (producers)	scripts/79_promoter_scan.py	1	1
+scripts (producers)	scripts/80_mcscanx_tomato_confirm.py	1	1
+scripts (producers)	scripts/81_make_tbtools_inputs.py	2	2
+scripts (producers)	scripts/83_jcvi_s9.sh	2	2
+scripts (producers)	scripts/84_build_plos_datasets.py	0	2
+scripts (producers)	scripts/87_pathway_ortholog_map.py	2	1
+scripts (producers)	scripts/89_outgroup_audit.py	1	1
+scripts (producers)	scripts/90_game7_selection_rerun.sh	0	1
+scripts (producers)	scripts/91_phase1b_turnover_tomato_rooted.py	1	1
+scripts (producers)	scripts/game9_53_matched_nulls.py	0	2
+scripts (producers)	scripts/phase1_newgenes/aeth_fixed_segregating_all17.py	2	2
+scripts (producers)	scripts/phase1_newgenes/aeth_fixed_segregating_all17_v2.py	2	2
+scripts (producers)	scripts/phase1b_pangenome/audit_table6_fitch.py	0	6
+scripts (producers)	scripts/phase1b_pangenome/pg_copynumber.py	2	2
+scripts (producers)	scripts/power_codon_params.py	0	1
+scripts (producers)	scripts/s53_40acc.py	0	2
+scripts (producers)	scripts/s62_40acc.py	2	1
+scripts (producers)	scripts/table6_branch_substitutions.py	0	3

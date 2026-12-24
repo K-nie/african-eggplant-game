@@ -17,8 +17,8 @@ ROOT = Path(__file__).resolve().parents[1]
 G3 = ROOT / "figures_G3"
 
 # print-size envelope: figures are built at their final printed size so no journal shrink is needed
-MAX_W_IN = 6.9      # G3 full-page width (slightly under 7.0 so the tight-bbox pad still prints <=7 in)
-MAX_H_IN = 8.9      # G3 page height (under 9.0 for the same reason)
+MAX_W_IN = 6.9      # full-page width (slightly under 7.0 so the tight-bbox pad still prints <=7 in)
+MAX_H_IN = 8.9      # page height (under 9.0 for the same reason)
 FONT_LO, FONT_HI = 6.0, 8.0     # body text 6-8 pt
 PANEL_PT = 9.0                  # lowercase bold panel letters 9 pt
 MIN_LW = 0.5                    # minimum line width (pt)
